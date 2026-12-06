@@ -31,7 +31,7 @@
   },
   "inputs": {
     "providers_sha256": "5079093e8e948584fc3c85b0f1454fdf8c12e51b996ce122b1943386bd5ba10a",
-    "fused_manifest_sha256": "e90a0d9b75e1ed4a403615632bf462e603ea95890cc87fb3f44f0004b2a67b40",
+    "fused_manifest_sha256": "476007339671dd417f3d5fe1b78f3ec96d115fd37e8fa7296ce998cc40e1c642",
     "files": {
       "rulesets/source/routing-graph.js": "308c386d80c03ad1f1af341fdf7a6ad0ab2a02318d4e6dea0f3a8edf378ecf5c",
       "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",

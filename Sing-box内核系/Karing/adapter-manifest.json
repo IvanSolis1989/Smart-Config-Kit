@@ -6,7 +6,7 @@
   "authority": "rulesets/source/routing-graph.js -> fused manifest -> generated SingBox 1.13 route",
   "input_hashes": {
     "Sing-box内核系/SingBox/SingBox(sing-box)-1.13.json": "97adcf4c0ab8fd2410e9bb6d9e2ed68b0e5c750c77b735fdafbb95ded96136a7",
-    "rulesets/generated/fused/manifest.json": "6b1186645af8ea70a78e6ba4ef747a82b8493739f95a03099ec2c224171ccb0d",
+    "rulesets/generated/fused/manifest.json": "de23f6e89dea08a8d4ceef55ccd8d93681db15fef3ccc864a913305aaec9d4e9",
     "rulesets/source/karing-support/manifest.json": "414065959125b3ef83e39af6ee99396a83db22d813eba81a0e2c08d60b3a3c5c",
     "rulesets/source/routing-graph.js": "308c386d80c03ad1f1af341fdf7a6ad0ab2a02318d4e6dea0f3a8edf378ecf5c",
     "tools/generate-karing.js": "bb343bdd4f14fe7aa06223c1def64987f9c2e9cc1e6be1dfabb5abd727c43d12",

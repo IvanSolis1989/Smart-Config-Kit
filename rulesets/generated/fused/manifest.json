@@ -11767,7 +11767,7 @@
     "schema_version": 1,
     "source_ledger": {
       "path": "rulesets/generated/source-ledger.json",
-      "sha256": "54bf7bd574cf759d9cdd8ca99db15b16e6d5de2f204d452a12575b5f1b8452c6",
+      "sha256": "5c2d2320c49222dc98b6e4d1b364d2314fcb921d0513240ad4e37735c4eb28bd",
       "mode": "partial-sync",
       "raw_provider_count": 401,
       "normalized_provider_count": 525

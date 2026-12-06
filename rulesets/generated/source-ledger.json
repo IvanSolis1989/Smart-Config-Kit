@@ -137219,8 +137219,8 @@
     },
     {
       "path": "tools/generate-karing.js",
-      "sha256": "7cbba1ad1c9c7fe90fae73ca23ef42122ef122938edf451ceb53a62d651df292",
-      "bytes": 24321,
+      "sha256": "bb343bdd4f14fe7aa06223c1def64987f9c2e9cc1e6be1dfabb5abd727c43d12",
+      "bytes": 24472,
       "text_normalization": "LF"
     },
     {
