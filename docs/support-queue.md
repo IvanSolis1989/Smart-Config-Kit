@@ -40,15 +40,15 @@ Recorded integration and individual checks:
 - Actual Android execution passed QuickJS input preservation/failure atomicity, JNI named HTTP proxy and cancellation ownership, and four JNI file-rule parsing/corruption-rejection cases.
 - Custom-header delivery, full logical/Geo/prepared conversion and the complete 256-resource path do not yet have a passing result in this recorded round. See [integration evidence](../Meow内核系/Aerove%20Lite/VALIDATION.md) for pinned source and execution references.
 
-Local candidate checks:
+Local checks on the tested shard snapshot. For current rule and resource counts and byte totals, see the [adapter manifest](../Meow内核系/adapter-manifest.json) and [resource manifest](../Meow内核系/Aerove%20Lite/rule-assets/manifest.json). App validation is tracked below.
 
 - Original per-resource budgets are retained. Ads are split into four shards and China-site rules into two; the other 147 sources are reused, retaining position, target and provider metadata.
-- The projection contains 153 rule resources, 172 main rules and 55 fixture groups, totaling 4,496,629 rule-resource bytes. All 111 projected MRS files passed the pinned Rust reader and unchanged app header/entry budgets. Both canonical and native-leaf unions have `missing=0 / added=0` for the two split sources.
+- The tested projection contained 153 rule resources, 172 main rules and 55 fixture groups, totaling 4,496,629 rule-resource bytes. All 111 projected MRS files passed the pinned Rust reader and unchanged app header/entry budgets. Both canonical and native-leaf unions had `missing=0 / added=0` for the two split sources.
 - Shared fused assets, the authoritative graph and official Meow YAML bytes are unchanged. All 23 component tests passed without skips. Those checks do not execute the full app checked matcher, native preflight, JNI, APK, HTTP or VPN. See [splitting evidence and licensing boundaries](../Meow内核系/Aerove%20Lite/RESOURCE-SPLITTING.md).
 
 Remaining production/device checks:
 
-1. Consume the matching script, shards and hashes in AEROVE; update bundled content, URLs and the single provenance manifest, then rerun the real Smart case in the pinned target APK.
+1. Pin the target APK version, host source commit and core commit. Recheck the host input, protocol support, and DNS/TUN fields. Update AEROVE's bundled script, shards, URLs and provenance manifest together, then rerun the real Smart case in that APK.
 2. Download every resource, retain per-resource preflight, immutable storage and byte verification, and complete prepared validation. Count Geo, subscription and derived records within the final 256-resource / 256 MiB bundle budget.
 3. Read back final YAML; verify named proxy/header downloads, trusted Geo context, rule order, updates and recovery. Then validate Android VPN, ads, China/non-China and service exits, distinguishing emulator and physical-device results.
 

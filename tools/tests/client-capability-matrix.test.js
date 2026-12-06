@@ -53,7 +53,9 @@ test('generated Markdown is deterministic and checked in', () => {
   const matrix = readClientCapabilityMatrix(REPOSITORY_ROOT);
   const rendered = renderClientCapabilityMatrix(matrix);
   const checkedIn = fs.readFileSync(path.join(REPOSITORY_ROOT, ...MATRIX_OUTPUT.split('/')), 'utf8');
-  assert.equal(checkedIn, rendered);
+  assert.equal(checkedIn.replace(/\r\n/g, '\n'), rendered);
+  assert.ok(rendered.includes(`This matrix covers ${matrix.products.length} products.`));
+  assert.ok(rendered.includes('[support queue](support-queue.md)'));
   assert.match(rendered, /## Mihomo family/);
   assert.doesNotMatch(rendered, /\| 产品 \|/);
   for (const product of matrix.products) {
@@ -67,7 +69,10 @@ test('generated Markdown is deterministic and checked in', () => {
   assert.match(rendered, /Clash Party/);
   assert.match(rendered, /Passwall2/);
   const zh = renderClientCapabilityMatrix(matrix, 'zh-CN');
-  assert.equal(fs.readFileSync(path.join(REPOSITORY_ROOT, 'docs/client-capability-matrix.zh-CN.md'), 'utf8'), zh);
+  const checkedInZh = fs.readFileSync(path.join(REPOSITORY_ROOT, 'docs/client-capability-matrix.zh-CN.md'), 'utf8');
+  assert.equal(checkedInZh.replace(/\r\n/g, '\n'), zh);
+  assert.ok(zh.includes(`本矩阵收录 ${matrix.products.length} 个产品`));
+  assert.ok(zh.includes('[支持队列](support-queue.zh-CN.md)'));
   assert.match(zh, /## Mihomo 内核系列/);
   for (const product of matrix.products) for (const c of Object.values(product.capabilities)) assert.ok(zh.includes(c.summary));
   assert.throws(() => renderClientCapabilityMatrix(matrix, 'auto'), /Unsupported matrix locale/);

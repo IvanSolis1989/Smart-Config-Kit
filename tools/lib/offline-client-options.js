@@ -30,6 +30,9 @@ function buildClientOptionSpec(clientId, source) {
     : ['cmfa','stash','meow','shadowrocket','surge','loon','singbox-1.14','singbox-1.13'].includes(clientId) ? ['healthCheckProfile','quicPolicy']
     : clientId === 'quantumultx' ? ['healthCheckProfile'] : ['karing','v2rayn'].includes(clientId) ? ['quicPolicy'] : [];
   for (const key of keys) spec.schema[key] = JSON.parse(JSON.stringify(definitions[key]));
+  if (['smart', 'normal'].includes(clientId)) {
+    spec.schema.zeroTierPlanetProxy.description = '只设置没有缓存时的初始选项。请在客户端的「🛰️ ZeroTier 根节点」中明确选择 PASS 或「🇺🇸 美国节点」，将选项保存到本机。';
+  }
   if (clientId === 'v2rayn') {
     const guards=getQuicRules('block-foreign'), data=JSON.parse(source);
     const managed=data.filter(rule=>guards.some(guard=>rule.remarks?.startsWith(`inline ${guard} -> `)));

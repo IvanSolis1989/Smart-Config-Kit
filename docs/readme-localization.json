@@ -30,8 +30,8 @@
     {
       "english": "Mihomo内核系/Clash Party/README.md",
       "chinese": "Mihomo内核系/Clash Party/README.zh-CN.md",
-      "english_sha256": "3a534c81741809bcd1743a8bbdec459d42d55ead46f13bccbcec223da265bdcd",
-      "chinese_sha256": "7be727930568bb3bfe386843d42c3e831caa161d07e82aa3142ba590764a6b0d"
+      "english_sha256": "0ff7e6bc6ddf85f6639285e513048d9b4ea15207ab9251c4de660e1ef852dc7a",
+      "chinese_sha256": "7af3cf1448d916d80a07602b9904790f37b849bec748ae99c883b7be8fa91059"
     },
     {
       "english": "Mihomo内核系/FlClash/README.md",
@@ -60,8 +60,8 @@
     {
       "english": "Sing-box内核系/Karing/README.md",
       "chinese": "Sing-box内核系/Karing/README.zh-CN.md",
-      "english_sha256": "a48ecdbe9c498386d4f3df1baddac95b0c2c5b884d92f84897b3f49b08d9e3a5",
-      "chinese_sha256": "7162cae0723cef8383778dd1a5bc9925c2638134996136fde2ff890ded759ada"
+      "english_sha256": "3cf8ec57c84fcd0da6ce84252e7281faa8126525227d82a21e5fbd6f36e4d665",
+      "chinese_sha256": "34128a228518051b24c861446692c51782b62d55a680a5dbb9b642202b3de298"
     },
     {
       "english": "Sing-box内核系/README.md",
@@ -150,8 +150,8 @@
     {
       "english": "tools/README.md",
       "chinese": "tools/README.zh-CN.md",
-      "english_sha256": "489b5a7069bd7c0224b35ff8ffaccebdaff5bd0ccfab4a0954a82034c9864e01",
-      "chinese_sha256": "354c9070d4b2d39b73be8e4f9b0be836057beb86f4ad43c1822c112b4924b6bb"
+      "english_sha256": "457a7158ed8f305c9896da25a6c28e79c8aa506ff4a93d645fd8f065b9cdb0a2",
+      "chinese_sha256": "2a9934354581f0f0e5b4badfa7bcf9099779c134de1d494e744d904cdfe399da"
     },
     {
       "english": "tools/fixtures/karing/README.md",

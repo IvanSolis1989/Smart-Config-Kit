@@ -50,7 +50,8 @@ test('generated page is current and has no executable network or dynamic code ca
   const executable = html.replace(/^const bundle = .*;$/m, 'const bundle = {};');
   assert.equal(/(?:src|href)=["']https?:|\b(?:fetch|XMLHttpRequest|WebSocket|EventSource|eval)\s*\(/i.test(executable), false);
   assert.equal(/\bFunction\s*\(/.test(executable), false);
-  assert.ok(html.includes(fs.readFileSync(path.join(root, 'tools/vendor/fflate/LICENSE'), 'utf8')));
+  const license = fs.readFileSync(path.join(root, 'tools/vendor/fflate/LICENSE'), 'utf8');
+  assert.ok(html.replace(/\r\n/g, '\n').includes(license.replace(/\r\n/g, '\n')));
 });
 test('responsive form wraps long paths and allows mobile grids and controls to shrink', () => {
   const css = html.match(/<style>([\s\S]*?)<\/style>/)[1];

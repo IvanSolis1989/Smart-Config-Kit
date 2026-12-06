@@ -333,7 +333,8 @@ function relPath(...parts) {
 }
 
 function readText(relativePath) {
-  return fs.readFileSync(relPath(relativePath), 'utf8');
+  // Git may check out repository text as CRLF. sha256() still hashes exact bytes.
+  return fs.readFileSync(relPath(relativePath), 'utf8').replace(/\r\n/g, '\n');
 }
 
 function readJson(relativePath) {

@@ -19,6 +19,8 @@ Browse by core family, then inspect subscription input, dynamic grouping, endpoi
 
 > Generated from `docs/client-capability-matrix.json` and its display-only translation catalog. After changing claims or evidence, run `node tools/generate-client-capability-matrix.js`; CI rejects drift with `--check`.
 
+This matrix covers 15 products. See the [support queue](support-queue.md) for the Meow and AEROVE Lite adapters and app validation status.
+
 This matrix describes **integration points owned by this repository's artifacts**, not a client's advertised protocol list. A client's ability to import subscriptions does not mean these artifacts can read, rewrite or project them at runtime.
 
 - **Built-in**: The artifact has a trusted runtime hook that performs the capability during subscription refresh.

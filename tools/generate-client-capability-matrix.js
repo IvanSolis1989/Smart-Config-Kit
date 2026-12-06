@@ -17,7 +17,7 @@ function usage() {
   return [
     'Usage: node tools/generate-client-capability-matrix.js [--check]',
     '',
-    'Generates docs/client-capability-matrix.md from its evidence-backed JSON source.',
+    'Generates the English and Chinese capability matrices from their evidence-backed JSON source.',
   ].join('\n');
 }
 
@@ -35,24 +35,24 @@ function main(argv) {
   const validation = validateClientCapabilityMatrix(matrix, REPOSITORY_ROOT);
   if (!validation.ok) throw new Error(`invalid client capability matrix: ${formatIssues(validation.issues)}`);
 
-  const translated = renderClientCapabilityMatrix(matrix, 'zh-CN');
-  const translatedTarget = path.join(REPOSITORY_ROOT, 'docs/client-capability-matrix.zh-CN.md');
-  if (args.has('--check')) {
-    if (!fs.existsSync(translatedTarget) || fs.readFileSync(translatedTarget, 'utf8') !== translated) throw new Error('Chinese capability matrix is stale');
-  } else fs.writeFileSync(translatedTarget, translated, 'utf8');
-  const rendered = renderClientCapabilityMatrix(matrix);
-  const target = path.join(REPOSITORY_ROOT, ...MATRIX_OUTPUT.split('/'));
-  const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
-  if (args.has('--check')) {
-    if (current !== rendered) {
-      throw new Error(`${MATRIX_OUTPUT} is stale; run node tools/generate-client-capability-matrix.js`);
+  const outputs = [
+    ['en', MATRIX_OUTPUT],
+    ['zh-CN', 'docs/client-capability-matrix.zh-CN.md'],
+  ];
+  const check = args.has('--check');
+  for (const [locale, relativePath] of outputs) {
+    const target = path.join(REPOSITORY_ROOT, relativePath);
+    const rendered = renderClientCapabilityMatrix(matrix, locale);
+    if (check) {
+      const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') : null;
+      if (current !== rendered) {
+        throw new Error(`${relativePath} is stale; run node tools/generate-client-capability-matrix.js`);
+      }
+    } else {
+      fs.writeFileSync(target, rendered, 'utf8');
     }
-    console.log(`PASS client capability matrix is current (${matrix.products.length} products)`);
-    return;
   }
-
-  fs.writeFileSync(target, rendered, 'utf8');
-  console.log(`WROTE ${MATRIX_OUTPUT} (${matrix.products.length} products)`);
+  console.log(`${check ? 'PASS' : 'WROTE'} English and Chinese client capability matrices (${matrix.products.length} products)`);
 }
 
 try {

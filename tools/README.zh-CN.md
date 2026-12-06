@@ -156,9 +156,8 @@ node tools/generate-karing.js --check
 
 ### 跨客户端能力矩阵
 
-`docs/client-capability-matrix.json` is the evidence-backed source for the 14
-semantic products. It distinguishes repository-owned runtime hooks from client
-subscription import, documented manual overlays, and routing-only fallbacks.
+`docs/client-capability-matrix.json` 提供生成矩阵所用的产品数量和能力证据，涵盖本仓库的运行时入口、客户端订阅导入、文档说明的手工覆写和仅分流的回退方案。
+Meow 与 AEROVE Lite 的 App 验收进度见[支持队列](../docs/support-queue.zh-CN.md)。
 
 ```bash
 # Regenerate the checked-in Markdown matrix after changing the source.
@@ -170,7 +169,7 @@ node --test tools/tests/client-capability-matrix.test.js
 node --test tools/tests/subscription-adapter-profiles.test.js
 ```
 
-The generated result is [docs/client-capability-matrix.md](../docs/client-capability-matrix.zh-CN.md).
+生成结果见[中文版能力矩阵](../docs/client-capability-matrix.zh-CN.md)。
 
 ## 同步运行时模块
 

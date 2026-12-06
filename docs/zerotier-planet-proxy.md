@@ -21,9 +21,9 @@ Use this local option only on a device where direct root-node UDP has been confi
 <a id="使用入口"></a>
 ## Clash Party with a remote override
 
-Refresh the Smart or Normal override, then choose 🇺🇸 美国节点 in 🛰️ ZeroTier 根节点 on the device that needs it. Clash Party stores the explicit selection with Mihomo's [profile.store-selected](https://wiki.metacubex.one/en/config/general/#cache). Refresh the override again and verify the selected group, ZeroTier ONLINE status and actual peer connectivity.
+Several devices can share the same remote Smart or Normal override and keep independent choices. After refreshing the override, open 🛰️ ZeroTier 根节点 on each device. Choose 🇺🇸 美国节点 on the device that needs the proxy, or PASS to use the ordinary routing rules. Make the choice explicitly once, even if it is already displayed as the initial value, so Mihomo saves it in that device's cache. [Mihomo profile.store-selected](https://wiki.metacubex.one/en/config/general/#cache)
 
-The published scripts include four exact UDP/9993 root rules. On a new device the selector defaults to [PASS](https://wiki.metacubex.one/en/config/proxies/built-in/#pass), which continues through the ordinary rules. If the subscription has no US group, PASS is the only available choice. The local JS constant sets only the initial preference before there is a stored selection.
+The published scripts include four exact UDP/9993 root rules and default to PASS, the sole choice when the subscription has no US group. The configuration form and local JS constant set the initial preference before a selection is saved. Choose again after clearing the core cache or switching core data directories. After an override or subscription refresh, check the active choice, ZeroTier ONLINE status and peer connectivity. [Mihomo PASS](https://wiki.metacubex.one/en/config/proxies/built-in/#pass)
 
 ## Local copies and FlClash
 
@@ -84,21 +84,21 @@ The documentation also states that a node without UDP support continues matching
 <details>
 <summary>Maintainers: authority, synchronization, and platform boundaries</summary>
 
-`getZeroTierPlanetProxyPolicy()` in `rulesets/source/routing-graph.js` is the sole definition of the four addresses, port, protocol, and target. `tools/sync-traffic-options.js` projects it into the shared runtime and three JS files.
+`getZeroTierPlanetProxyPolicy()` in `rulesets/source/routing-graph.js` defines the addresses, port, protocol and US target. `getClashPartyZeroTierPlanetProxyPolicy()` derives the Clash Party selector and PASS behavior. `tools/sync-traffic-options.js` synchronizes the shared runtime and adds the dedicated selector runtime to Smart and Normal.
 
 It is not added to the default source/fused graph or cross-platform `traffic-options.json`. Synchronization uses source presets for health-check/QUIC while preserving an explicit ZeroTier `true` or `false`. All three repository-published scripts remain `false`.
 
-The local-copy entry point preserves the device choice from the target file.
+The local-copy tool preserves the ZeroTier constant from the target JS file.
 
 | Output | Treatment in this revision |
 | --- | --- |
-| Clash Party Smart / Normal | Local switch, pre-write checks, leading rules, and regressions synchronized; off by default |
-| FlClash JS | Same runtime synchronized; existing url-test regional groups retained; off by default |
+| Clash Party Smart / Normal | Native device selector with PASS as the published default |
+| FlClash JS | Local switch in the shared runtime, off by default |
 | CMFA / Stash / OpenClash Normal / Smart | Static/shell option entry points not extended; default graph and actual output bytes unchanged |
 | Shadowrocket / Surge / Loon / Quantumult X / Egern | No new local option in their independent formats; default rules and asset bytes unchanged. Egern manifest only updates actual source hashes |
 | SingBox / v2rayN / Passwall / Passwall2 | Static outbound/routing option entry points not extended; default rules and asset bytes unchanged |
 
-This is a trusted local JS option for affected devices, not a cross-platform default-routing change. The protocol/port/exact-IP `AND` combination is a logical rule permitted inline by the maintenance contract. Putting it in default supplemental/fused sets would affect all devices, so it stays separate. The original 55 group definitions and each platform’s default ad-first ordering remain unchanged; only the four exact exceptions on locally enabled devices take precedence.
+The maintenance contract permits the protocol, port, and exact-IP `AND` rules inline. Clash Party routes the four matches through the local selector. PASS resumes matching the ordinary rules.
 
 </details>
 

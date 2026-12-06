@@ -40,15 +40,15 @@ Meow Android GitHub v1.0.11 内嵌 meow-rs v0.29.0，iOS/tvOS App Store 2.0 内�
 - 真实 Android execution 已通过 QuickJS 输入保持/失败原子性、JNI 命名 HTTP 代理及取消所有权，以及四项 JNI 文件规则解析/损坏拒绝用例。
 - 自定义 header 实传、完整逻辑与 Geo/prepared 转换、256 资源边界全流程尚未取得本轮通过结果。固定源码和 execution 行号见[最新联调核查](../Meow内核系/Aerove%20Lite/VALIDATION.md)。
 
-已完成的本地候选检查：
+以下是当时分片快照的本地检查。当前规则数、资源数和字节数见[适配清单](../Meow内核系/adapter-manifest.json)及[资源清单](../Meow内核系/Aerove%20Lite/rule-assets/manifest.json)，App 验收进度见下文。
 
 - 保留原单资源安全预算，将广告资源拆为四片、国内站点拆为两片，其他 147 个规则源复用；原位置、目标与 provider 元数据保持。
-- 投影为 153 个规则资源、172 条主规则、55 个 fixture 组，规则资源共 4,496,629 字节；全部 111 个投影 MRS 通过固定 Rust reader 和 App 原样头部/条目预算。两个来源的 canonical 与实际原生 leaf 并集均已确认 `missing=0 / added=0`。
+- 当时的投影包含 153 个规则资源、172 条主规则、55 个 fixture 组，规则资源共 4,496,629 字节。全部 111 个投影 MRS 通过固定 Rust reader 和 App 原样头部/条目预算。两个来源的 canonical 与实际原生 leaf 并集均已确认 `missing=0 / added=0`。
 - 共享 fused、规则权威源和官方 Meow YAML 字节不变，23 项组件测试通过且无跳过；完整 App checked matcher、native preflight、JNI、APK、HTTP 和 VPN 均未由该检查覆盖。详细身份及许可边界见[分片依据](../Meow内核系/Aerove%20Lite/RESOURCE-SPLITTING.md)。
 
 剩余生产与设备验收：
 
-1. AEROVE 接取同批脚本、分片和 SHA，更新内置内容、URL 与唯一来源清单，在固定目标 APK 重新运行实际 Smart 用例。
+1. 固定目标 APK 版本、宿主源码提交及核心提交，重新核对宿主输入、协议支持与 DNS/TUN 字段。同步更新 AEROVE 内置脚本、分片、URL 和来源清单，再用目标 APK 重新运行实际 Smart 用例。
 2. 实际下载所有资源，沿用逐资源预检、不可变保存和字节校验、完整 prepared 校验；把 Geo、订阅和派生记录一并纳入 256 资源/256 MiB 的最终 bundle 预算。
 3. 读回最终 YAML，核对命名代理/header 下载、可信 Geo 上下文、规则顺序、更新及恢复，再验收 Android VPN、广告、国内/国外与业务出口，区分模拟器和真机。
 

@@ -32,7 +32,7 @@
 | **Normal JS** | 普通 Mihomo；Clash Verge Rev 官方发行版使用这一份，区域组为 url-test |
 | **Smart JS** | 已安装 vernesong/mihomo Smart 内核和 Model.bin，区域组为 smart |
 
-MetaCubeX Alpha 不等于 Smart。两份脚本规则、DNS 与业务组相同，最多生成 22 区域组 + 33 业务组；脚本不设置会话粘性策略。
+MetaCubeX Alpha 不等于 Smart。两份脚本规则、DNS 与业务组相同，最多生成 22 个区域组与 33 个业务组，另有全球选择器和 ZeroTier 设备选择器。脚本不设置会话粘性策略。
 
 <a id="一安装客户端"></a>
 
@@ -59,7 +59,9 @@ MetaCubeX Alpha 不等于 Smart。两份脚本规则、DNS 与业务组相同，
 
 打开[在线配置页面](https://ivansolis1989.github.io/Smart-Config-Kit/)，按实际内核选择 Clash Party Smart 或 Normal，选择 Full / Lite / Custom 和该端支持的参数并下载 JS。按下文创建 JavaScript 覆写、粘贴全文并关联订阅；通常关闭客户端二次 DNS 覆写。Clash Verge Rev 官方内核使用 Normal。页面在本机生成，不读取或上传订阅及个人配置。
 
-更新时刷新页面，重新选择相同业务方案与参数，下载并替换本地覆写。官方远程 URL 指向完整默认脚本，不能自动保留定制；业务范围见[统一配置指南](../../docs/configuration.zh-CN.md)。
+更新时刷新页面，重新选择相同业务方案与参数，下载并替换本地覆写。官方远程 URL 提供完整默认脚本，源码定制需单独保存。业务范围见[统一配置指南](../../docs/configuration.zh-CN.md)。
+
+使用 Clash Party 远程覆写时，在需要代理的设备上打开「🛰️ ZeroTier 根节点」，显式选择「🇺🇸 美国节点」。如果旧脚本已通过本地常量选中美国节点，也要手动选择一次。核心缓存、组名和已选候选都可用时，刷新会恢复该选项。请逐台核验 UDP 回包。[ZeroTier 设置与核验](../../docs/zerotier-planet-proxy.zh-CN.md)
 
 [![下载 Smart JS](../../docs/assets/readme/zh-CN/button-smart-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/ClashParty%28mihomo-smart%29.js) [![下载 Normal JS](../../docs/assets/readme/zh-CN/button-normal-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/ClashParty%28mihomo%29.js)
 
@@ -148,9 +150,9 @@ Smart 与 Normal 二选一，按所用内核选择；两者均为 JS 覆写脚�
 
 ## 导入后核验
 
-1. **代理组**：最多 22 区域组 + 33 业务组；Smart 区域组为 smart，Normal 为 url-test；候选节点与区域相符。
+1. **代理组**：检查全球选择器、ZeroTier 设备选择器和预期的区域组与业务组。Smart 区域组用 `smart`，Normal 用 `url-test`。候选节点应与区域相符。
 2. **连接记录**：分别访问 AI、Netflix、国内流媒体，核对实际规则、业务组和出站。进阶部分说明按服务需求验证出口的方法，以实际组名和连接结果为准。
-3. **规则**：当前基线为 168 条主规则、149 个融合 rule-providers；不要用未融合源规则数判断是否完整。
+3. **规则**：默认完整配置包含 168 条基线规则、4 条 ZeroTier 设备规则和 149 个融合 rule-providers。ZeroTier 选择器默认 `PASS`，继续按普通规则匹配。开启浏览器 UDP 保护或裁剪业务后，规则数量可能变化。
 4. **日志与 DNS**：无解析错误或规则集加载失败；最终 DNS 包含脚本 DoH 与 blacklist 模式。完整清单见专题页的[导入后验证](../../docs/guide/dns-and-verification.zh-CN.md#verification)。
 
 <a id="七常见问题"></a>

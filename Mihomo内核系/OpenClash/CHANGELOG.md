@@ -39,6 +39,10 @@
 
 - Route `static.dingtalk.com` and `mcs.doubao.com` through the exact DIRECT guard before ad blocking. Existing adjacent-host rules are preserved (#203).
 
+## v6.0.21-oc-reference.3 (2026-11-06)
+
+- Updated the override-module reference metadata after checking the two authoritative shell scripts for v6.0.21 FCM routing and optional profiles. Module settings were unchanged. The review covered the repository files.
+
 ## v6.0.21-oc-normal.18 / v6.0.21-oc-smart.19 (2026-10-29)
 
 - Both shell/Ruby variants synchronize explicit hosts-only profiles and local environment options; only exact active-node IP hosts are projected, preserving node domains, repository hosts, and existing DNS/rules.

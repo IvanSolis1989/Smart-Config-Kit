@@ -235,6 +235,10 @@ function renderClientCapabilityMatrix(matrix, locale = 'en') {
     '',
     '> 此文件由 `docs/client-capability-matrix.json` 生成。修改能力声明或证据后运行 `node tools/generate-client-capability-matrix.js`；CI 使用 `--check` 拒绝漂移。',
     '',
+    locale === 'en'
+      ? `This matrix covers ${matrix.products.length} products. See the [support queue](support-queue.md) for the Meow and AEROVE Lite adapters and app validation status.`
+      : `本矩阵收录 ${matrix.products.length} 个产品。Meow 与 AEROVE Lite 的适配及 App 验收进度见[支持队列](support-queue.zh-CN.md)。`,
+    '',
     '这张矩阵描述的是**本仓库交付物拥有的适配 seam**，不是客户端宣传的协议支持列表：客户端能导入订阅，不等于本仓库可以在运行时读取、重写或投影该订阅。',
     '',
     '- **内置自动**：产物有受信任的运行时 hook，能在刷新订阅时执行该能力。',

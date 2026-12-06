@@ -30,7 +30,7 @@ Prepare a subscription returning Mihomo-format nodes and a client supporting JS 
 | **Normal JS** | Regular Mihomo. Use this with official Clash Verge Rev builds; regional groups use url-test. |
 | **Smart JS** | Installed vernesong/mihomo Smart core and Model.bin; regional groups use smart. |
 
-MetaCubeX Alpha is not Smart. Both scripts share rules, DNS and service groups, generating up to 22 regional + 33 service groups. The scripts do not set a session-stickiness strategy.
+MetaCubeX Alpha is not Smart. Both scripts share rules, DNS and service groups, generating up to 22 regional and 33 service groups, plus the global selector and the ZeroTier device selector. The scripts do not set a session-stickiness strategy.
 
 <a id="一安装客户端"></a>
 
@@ -56,7 +56,9 @@ The stable channel includes Clash Party v2.0.5. The Windows x64 release build in
 
 Open the [configuration page](https://ivansolis1989.github.io/Smart-Config-Kit/), choose Clash Party Smart or Normal for the actual core, select Full / Lite / Custom and supported parameters, then download JS. Create a JavaScript override, paste its complete content and associate the subscription as below. Normally disable secondary client DNS override. Official Clash Verge Rev cores use Normal. Generation is local without reading/uploading subscriptions or personal configuration.
 
-To update, refresh the page, select the same profile and parameters, download and replace the local override. Official remote URLs target complete default scripts and cannot preserve customizations automatically. See the [configuration guide](../../docs/configuration.md) for service scope.
+To update, refresh the page, select the same profile and parameters, download and replace the local override. The official remote URLs serve the complete default scripts. Keep any source customizations separately. See the [configuration guide](../../docs/configuration.md) for service scope.
+
+With a Clash Party remote override, explicitly choose `🇺🇸 美国节点` in `🛰️ ZeroTier 根节点` on each device that needs it, even if a previously customized script already shows it as selected. Refreshes use the saved selection when the core cache, group name and selected candidate are available. Verify UDP replies on each device. [ZeroTier setup and checks](../../docs/zerotier-planet-proxy.md)
 
 [![Download Smart JS](../../docs/assets/readme/button-smart-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/ClashParty%28mihomo-smart%29.js) [![Download Normal JS](../../docs/assets/readme/button-normal-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/ClashParty%28mihomo%29.js)
 
@@ -141,9 +143,9 @@ Switch to the associated subscription and connect. Initial rule/model downloads 
 
 ## Post-import verification
 
-1. **Groups:** up to 22 regional + 33 service groups. Smart regions use smart; Normal uses url-test. Candidate nodes should match regions.
+1. **Groups:** check the global selector, the ZeroTier device selector and the expected regional and service groups. Smart regions use `smart`, and Normal uses `url-test`. Candidate nodes should match regions.
 2. **Connections:** access AI, Netflix and China-streaming services separately; verify actual rules, service groups and outbounds. The advanced section describes how to verify exits against service requirements; actual group names and connection results are authoritative.
-3. **Rules:** the baseline contains 168 main rules and 149 fused rule-providers. Do not compare against unfused source counts to judge completeness.
+3. **Rules:** the default full profile contains 168 baseline rules plus four ZeroTier device rules and uses 149 fused rule-providers. The ZeroTier selector defaults to `PASS`, which continues through the ordinary rules. Browser UDP protection and service filtering can change the count.
 4. **Logs and DNS:** no parser or rule-set loading errors. Final DNS includes script DoH and blacklist mode. See the full [post-import checklist](../../docs/guide/dns-and-verification.md#verification).
 
 <a id="七常见问题"></a>

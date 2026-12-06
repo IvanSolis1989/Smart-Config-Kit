@@ -160,9 +160,9 @@ node tools/generate-karing.js --check
 
 ### Cross-client capability matrix
 
-`docs/client-capability-matrix.json` is the evidence-backed source for the 14
-semantic products. It distinguishes repository-owned runtime hooks from client
-subscription import, documented manual overlays, and routing-only fallbacks.
+`docs/client-capability-matrix.json` supplies the product count and supporting evidence for the generated matrix.
+It distinguishes repository-owned runtime hooks from client subscription import, documented manual overlays, and routing-only fallbacks.
+See the [support queue](../docs/support-queue.md) for Meow and AEROVE Lite app validation.
 
 ```bash
 # Regenerate the checked-in Markdown matrix after changing the source.

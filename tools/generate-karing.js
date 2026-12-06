@@ -23,8 +23,8 @@ const SUPPORT_PATH = `${SUPPORT_DIR}/manifest.json`;
 const ASSET_DIR = 'rulesets/generated/karing';
 const PROFILE_PATH = `${CLIENT_DIR}/diversion_rules_custom.json`;
 const MANIFEST_PATH = `${CLIENT_DIR}/adapter-manifest.json`;
-const VERSION = `${SOURCE_GRAPH_VERSION}-karing.6`;
-const BUILD = '2026-11-28';
+const VERSION = `${SOURCE_GRAPH_VERSION}-karing.7`;
+const BUILD = '2026-12-07';
 const MAX_ASSET_BYTES = 18 * 1024 * 1024;
 const NON_TERMINAL = new Set(['sniff', 'resolve', 'route-options']);
 // Headless source format version 3 (sing-box >= 1.11). Unknown route-only
@@ -291,7 +291,9 @@ function checkKaringOutputs(root, built) {
   const changed = [];
   for (const [relative, content] of Object.entries(outputs(built))) {
     const file = safePath(root, relative);
-    if (!fs.existsSync(file) || !fs.readFileSync(file).equals(Buffer.from(content))) changed.push(relative);
+    // Latin-1 preserves each byte while allowing Git's CRLF conversion.
+    const expected = Buffer.from(content).toString('latin1');
+    if (!fs.existsSync(file) || fs.readFileSync(file, 'latin1').replace(/\r\n/g, '\n') !== expected) changed.push(relative);
   }
   return [...changed, ...staleAssets(root, built)];
 }

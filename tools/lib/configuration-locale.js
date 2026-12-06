@@ -36,6 +36,7 @@ const EN = {
   '保留仓库默认拦截，或显式按后续规则处理。': 'Keep the repository’s default block, or explicitly follow subsequent rules.',
   '默认关闭；拒绝仅匹配 Windows Chrome、Edge、Firefox 的全部 UDP，需 TUN 接管和进程识别。TCP 不变；HTTP/3 和 UDP 通话可能失败或回退，不保证覆盖全部 WebRTC。': 'Off by default. Reject matches all UDP from Windows Chrome, Edge, and Firefox, requiring TUN interception and process detection. TCP is unchanged. HTTP/3 and UDP calls may fail or fall back; this does not guarantee coverage of all WebRTC traffic.',
   '仅设备本地显式选择；默认关闭。': 'Explicit device-local choice only; off by default.',
+  '只设置没有缓存时的初始选项。请在客户端的「🛰️ ZeroTier 根节点」中明确选择 PASS 或「🇺🇸 美国节点」，将选项保存到本机。': 'Sets the initial choice before one is saved. In the client, select PASS or the 🇺🇸 U.S. group in the 🛰️ ZeroTier root selector to save the choice on this device.',
   'adaptive 为默认；hosts-only 仅接收活动节点精确 IP 映射。': 'Adaptive is the default. Hosts-only accepts exact IP mappings for active nodes only.',
   '留空关闭筛选；只过滤明确高于上限的倍率。': 'Leave blank to disable filtering. Only explicit multipliers above the limit are filtered.',
   '仅调整原生 url-test 检测间隔：标准 300 秒 / 省电 900 秒。': 'Changes only the native url-test interval: standard 300 seconds, power saving 900 seconds.',

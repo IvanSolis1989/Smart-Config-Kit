@@ -19,9 +19,9 @@
 
 ## Clash Party 远程覆写
 
-刷新 Smart 或 Normal 覆写后，在需要代理的设备上打开「🛰️ ZeroTier 根节点」，明确选择「🇺🇸 美国节点」。Mihomo 通过 [profile.store-selected](https://wiki.metacubex.one/en/config/general/#cache) 保存本机选择。再次刷新覆写并核对当前选项、ZeroTier ONLINE 状态和对端连接。
+多台设备可以共用同一份远程 Smart 或 Normal 覆写，各自保存选择。刷新覆写后，在每台设备打开「🛰️ ZeroTier 根节点」。需要代理的设备选择「🇺🇸 美国节点」，沿用原分流的设备选择 PASS。即使界面已显示想要的初始选项，也要明确选一次，Mihomo 才会写入本机缓存。[Mihomo profile.store-selected](https://wiki.metacubex.one/en/config/general/#cache)
 
-发布脚本包含四条精确的 UDP/9993 根节点规则。新设备默认使用 [PASS](https://wiki.metacubex.one/config/proxies/built-in/#pass)，继续匹配原有规则。订阅没有美国节点组时只提供 PASS。本地 JS 常量只决定没有缓存时的初始选项。
+发布脚本包含四条精确的 UDP/9993 根节点规则，默认使用 PASS。订阅没有美国节点组时只提供 PASS。配置表单与本地 JS 常量只决定没有缓存时的初始选项。清空核心缓存或更换核心数据目录后需重新选择。刷新覆写或订阅后，核对当前选项、ZeroTier ONLINE 状态和对端连接。[Mihomo PASS](https://wiki.metacubex.one/config/proxies/built-in/#pass)
 
 ## 本地副本与 FlClash
 
@@ -79,21 +79,21 @@ FlClash 每条使用 `AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,<地址>/32,no
 <details>
 <summary>维护者：权威来源、同步范围与平台边界</summary>
 
-四地址、端口、协议及目标由 `rulesets/source/routing-graph.js` 的 `getZeroTierPlanetProxyPolicy()` 唯一定义，经 `tools/sync-traffic-options.js` 写入共享运行时和三份 JS。
+四个地址、端口、协议和美国目标组由 `rulesets/source/routing-graph.js` 的 `getZeroTierPlanetProxyPolicy()` 定义。`getClashPartyZeroTierPlanetProxyPolicy()` 基于它生成 Clash Party 选择组与 PASS 行为。`tools/sync-traffic-options.js` 同步共享运行时，并为 Smart 和 Normal 同步专用选择组运行时。
 
 它不进入默认 source graph / fused 规则图，也不写入全平台 `traffic-options.json`。同步时测速/QUIC 沿用源预设，ZeroTier 的明确 `true` 或 `false` 原样保留；仓库三份发布脚本仍为 `false`。
 
-本地复制入口从目标文件保留该设备选择。
+本地复制工具保留目标 JS 文件中的 ZeroTier 常量。
 
 | 产物 | 本次处理 |
 | --- | --- |
 | Clash Party Smart / Normal | 四条前置规则及本机选择组，默认 PASS |
-| FlClash JS | 同步相同运行时，区域组仍为原有 url-test；默认关闭 |
+| FlClash JS | 共享运行时的本地开关，默认关闭 |
 | CMFA / Stash / OpenClash Normal / Smart | 本次未扩展其静态或 shell 参数入口，默认图和实际产物字节不变 |
 | Shadowrocket / Surge / Loon / Quantumult X / Egern | 本次未新增其独立格式的本地选项入口，默认规则与实际资产字节不变；Egern 清单只更新源文件真实哈希 |
 | SingBox / v2rayN / Passwall / Passwall2 | 本次未扩展静态出站及路由选项入口，默认规则与资产字节不变 |
 
-这是受限设备的可信 JS 本地选项，不是跨平台默认分流策略变更。协议、端口和精确 IP 的 `AND` 组合属于维护契约允许内联的逻辑规则；放入默认补充/fused 规则集会扩大所有设备的行为，因此保持独立。原来的 55 个组定义和各平台默认广告前置不变；仅本地启用设备的四条精确例外优先。
+维护契约允许内联组合协议、端口与精确 IP 的 `AND` 规则。Clash Party 将四条匹配交给本机选择组，选 PASS 时继续匹配原分流规则。
 
 </details>
 

@@ -11,6 +11,10 @@
 
 > Native custom-routing artifacts follow the authoritative routing graph. See README and adapter manifest for platform differences.
 
+## v6.0.24-karing.7 (2026-12-07)
+
+- The read-only generation check accepts Git's CRLF checkout while still detecting content changes and missing or extra assets. The manifest records the updated generator receipt.
+
 ## v6.0.24-karing.6 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

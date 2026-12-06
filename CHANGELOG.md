@@ -16,6 +16,11 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## Windows checkout and client documentation (2026-12-07)
+
+- Accept Git's CRLF checkout in the artifact, capability matrix and [Karing generation checks](Sing-box内核系/Karing/CHANGELOG.md#v6024-karing7-2026-12-07).
+- Clarify the [ZeroTier device cache](docs/zerotier-planet-proxy.md) and [AEROVE app verification](docs/support-queue.md), and record the [OpenClash reference snapshot](Mihomo内核系/OpenClash/CHANGELOG.md).
+
 ## v6.0.24 (2026-11-28)
 
 - Restore the exact Copilot public-code detection API, narrow the Dola, ByteDance and Fathom AI matches, and fix the order of the primary sing-box DNS ad filter.

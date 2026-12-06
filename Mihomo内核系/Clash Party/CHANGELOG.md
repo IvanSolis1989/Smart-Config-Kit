@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.md) · [Documentation center](../../docs/README.md)
 
+## Maintenance tools (2026-12-07)
+
+- Accept Git's CRLF checkout in the shared artifact and Karing generation checks. Document the first explicit ZeroTier selection and the device cache lifecycle.
+
 ## v6.0.24-dns.31 / v6.0.24-normal.31 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches. Remove the broad Fathom AI match while preserving its analytics block.

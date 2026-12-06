@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "v6.0.24-karing.6",
-  "build": "2026-11-28",
+  "version": "v6.0.24-karing.7",
+  "build": "2026-12-07",
   "baseline_version": "v6.0.24",
   "authority": "rulesets/source/routing-graph.js -> fused manifest -> generated SingBox 1.13 route",
   "input_hashes": {
@@ -9,7 +9,7 @@
     "rulesets/generated/fused/manifest.json": "6b1186645af8ea70a78e6ba4ef747a82b8493739f95a03099ec2c224171ccb0d",
     "rulesets/source/karing-support/manifest.json": "414065959125b3ef83e39af6ee99396a83db22d813eba81a0e2c08d60b3a3c5c",
     "rulesets/source/routing-graph.js": "308c386d80c03ad1f1af341fdf7a6ad0ab2a02318d4e6dea0f3a8edf378ecf5c",
-    "tools/generate-karing.js": "7cbba1ad1c9c7fe90fae73ca23ef42122ef122938edf451ceb53a62d651df292",
+    "tools/generate-karing.js": "bb343bdd4f14fe7aa06223c1def64987f9c2e9cc1e6be1dfabb5abd727c43d12",
     "tools/lib/karing-registration.js": "36b02b35a2bfb7a7179a762d82c56edfbb3e135c160da3ad33aac19cc4091e9e",
     "tools/client-layout.json": "83e85a68844c27cf0e758699bf8e496c20cad0305acca24d0b6d3e476d4b6eab",
     "rulesets/generated/fused/sing-box/scki-fused-001-direct.srs": "d5e7d6dea20c1bf51a2aa60dc38c0258f71a0eaf08fbe1eb227d0eeeecf69230",

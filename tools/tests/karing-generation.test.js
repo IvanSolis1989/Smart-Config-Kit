@@ -170,6 +170,18 @@ test('generation reads back deterministically and check mode detects drift witho
     const first = fs.readFileSync(filename);
     api().writeKaringOutputs(root, api().buildKaring(input));
     assert.deepEqual(fs.readFileSync(filename), first);
+    // Check-only must accept CRLF without rewriting profile, manifest or assets.
+    const published = [api().PROFILE_PATH, api().MANIFEST_PATH, ...Object.keys(built.assets)];
+    for (const relative of published) {
+      const file = path.join(root, relative);
+      fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(/\n/g, '\r\n'));
+    }
+    const before = published.map(relative => fs.readFileSync(path.join(root, relative)));
+    assert.deepEqual(api().checkKaringOutputs(root, built), []);
+    published.forEach((relative, index) => assert.deepEqual(fs.readFileSync(path.join(root, relative)), before[index]));
+    const asset = Object.keys(built.assets)[0];
+    fs.appendFileSync(path.join(root, asset), ' ');
+    assert.ok(api().checkKaringOutputs(root, built).includes(asset), 'non-EOL drift remains an error');
     fs.writeFileSync(filename, '{}\n');
     assert.ok(api().checkKaringOutputs(root, built).includes(api().PROFILE_PATH));
     assert.equal(fs.readFileSync(filename, 'utf8'), '{}\n');
