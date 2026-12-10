@@ -1,6 +1,11 @@
 DOMAIN,login.nvidia.cn
 DOMAIN,dns.weixin.qq.com
 DOMAIN,dns.weixin.qq.com.cn
+DOMAIN,szlong.weixin.qq.com
+DOMAIN,hklong.weixin.qq.com
+DOMAIN,hkshort.weixin.qq.com
+DOMAIN,static.dingtalk.com
+DOMAIN,mcs.doubao.com
 DOMAIN,drpf-g10.proxima.nie.netease.com
 DOMAIN,sigma-performance-g10.proxima.nie.netease.com
 DOMAIN-SUFFIX,account.xiaomi.com
@@ -24,8 +29,3 @@ DOMAIN,crl3.digicert.com
 DOMAIN,crl4.digicert.com
 DOMAIN,ocsp.digicert.com
 DOMAIN,ocsp.sectigo.com
-DOMAIN,szlong.weixin.qq.com
-DOMAIN,hklong.weixin.qq.com
-DOMAIN,hkshort.weixin.qq.com
-DOMAIN,static.dingtalk.com
-DOMAIN,mcs.doubao.com

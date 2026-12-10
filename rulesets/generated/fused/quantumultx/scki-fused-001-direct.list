@@ -1,6 +1,11 @@
 host, login.nvidia.cn
 host, dns.weixin.qq.com
 host, dns.weixin.qq.com.cn
+host, szlong.weixin.qq.com
+host, hklong.weixin.qq.com
+host, hkshort.weixin.qq.com
+host, static.dingtalk.com
+host, mcs.doubao.com
 host, drpf-g10.proxima.nie.netease.com
 host, sigma-performance-g10.proxima.nie.netease.com
 host-suffix, account.xiaomi.com
@@ -24,8 +29,3 @@ host, crl3.digicert.com
 host, crl4.digicert.com
 host, ocsp.digicert.com
 host, ocsp.sectigo.com
-host, szlong.weixin.qq.com
-host, hklong.weixin.qq.com
-host, hkshort.weixin.qq.com
-host, static.dingtalk.com
-host, mcs.doubao.com

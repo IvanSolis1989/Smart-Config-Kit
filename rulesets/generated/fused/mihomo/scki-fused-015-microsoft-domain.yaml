@@ -1,4 +1,6 @@
 payload:
+  - "+.flightsimulator.azureedge.net"
+  - "+.flightsimulator.com"
   - "login.live.com"
   - "g.live.com"
   - "+.officeapps.live.com"

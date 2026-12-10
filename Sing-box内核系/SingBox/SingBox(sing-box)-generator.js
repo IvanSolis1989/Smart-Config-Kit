@@ -8,9 +8,9 @@ const TRAFFIC_OPTIONS = getTrafficOptions();
 // SingBox Smart Full; minimum core: sing-box 1.14.3.
 // 20 regional + 33 business groups + one node selector; source graph stays authoritative.
 // Change history: Sing-box内核系/SingBox/CHANGELOG.md. Metadata belongs here, outside the core JSON schema.
-const VERSION = 'v6.0.24-sing.15';
-const BUILD = '2026-11-28';
-const BASELINE = 'Clash Party v6.0.24';
+const VERSION = 'v6.0.25-sing.16';
+const BUILD = '2026-12-10';
+const BASELINE = 'Clash Party v6.0.25';
 const RULE_SET_HTTP_CLIENT = 'rules-download';
 
 const SMART = {

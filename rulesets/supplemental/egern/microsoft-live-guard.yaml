@@ -9,6 +9,8 @@ domain_set:
   - "storage.live.com"
   - "onedrive.live.com"
 domain_suffix_set:
+  - "flightsimulator.azureedge.net"
+  - "flightsimulator.com"
   - "officeapps.live.com"
   - "edge.microsoft.com"
   - "ecs.office.com"

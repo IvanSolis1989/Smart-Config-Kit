@@ -17,10 +17,6 @@ host-suffix, papegames.com
 host-suffix, hypergryph.com
 host-suffix, gryphline.com
 host-suffix, lilith.com
-host-suffix, cm.steampowered.com
-host-suffix, steamchina.com
-host-suffix, steamcontent.com
-host-suffix, steamusercontent.com
 host, csgo.wmsj.cn
 host, dl.steam.clngaa.com
 host, dl.steam.ksyna.com
@@ -33,6 +29,10 @@ host, steampowered.com.8686c.com
 host, steamstatic.com.8686c.com
 host, wmsjsteam.com
 host, xz.pphimalayanrt.com
+host-suffix, cm.steampowered.com
+host-suffix, steamchina.com
+host-suffix, steamcontent.com
+host-suffix, steamusercontent.com
 host-suffix, counter-strike.cn
 host-suffix, counter-strike.com.cn
 host-suffix, csgo.com.cn

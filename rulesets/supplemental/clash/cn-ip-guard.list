@@ -1,0 +1,10 @@
+# These China Telecom (CHINANET-FJ) allocations are pinned locally after upstream
+# geoip:cn drift dropped them (MetaCubeX meta-rules-dat release 8461da7,
+# 2026-12-09, no longer lists either block). APNIC RDAP still records both as
+# country CN (1.0.1.0-1.0.1.255 and 1.0.2.0-1.0.3.255, CHINANET FUJIAN PROVINCE
+# NETWORK); RIPEstat currently reports the dropped prefixes unannounced, so the
+# narrower announced-route set does not cover this allocated CN space.
+# Keep them on the domestic IP policy so CN routing and pinned regression probes
+# survive upstream refreshes.
+IP-CIDR,1.0.1.0/24,no-resolve
+IP-CIDR,1.0.2.0/23,no-resolve

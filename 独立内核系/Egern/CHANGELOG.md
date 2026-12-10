@@ -9,6 +9,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.md) · [Repository documentation](../../docs/README.md)
 
+## v6.0.25-egern.19 (2026-12-10)
+
+- Regenerate from CMFA v6.0.25-cmfa.21 with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.
+- Renew the native rule-set revision for v6.0.25.
+
 ## v6.0.24-egern.18 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

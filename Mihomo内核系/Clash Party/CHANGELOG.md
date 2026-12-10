@@ -22,6 +22,11 @@
 
 - Accept Git's CRLF checkout in the shared artifact and Karing generation checks. Document the first explicit ZeroTier selection and the device cache lifecycle.
 
+## v6.0.25-dns.32 / v6.0.25-normal.32 (2026-12-10)
+
+- Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback, so upstream removal cannot reclassify them as international sites.
+- Renew the fused provider URLs and rule-set revision for v6.0.25; routing order and the pinned domestic IP guard remain unchanged.
+
 ## v6.0.24-dns.31 / v6.0.24-normal.31 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches. Remove the broad Fathom AI match while preserving its analytics block.

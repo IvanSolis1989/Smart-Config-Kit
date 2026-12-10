@@ -10,10 +10,10 @@ host-suffix, slack.com
 host-suffix, slackcertified.com
 host-suffix, slackdemo.com
 host-suffix, slackhq.com
+host, teams.events.data.microsoft.com
 host-suffix, teams.cdn.live.net
 host-suffix, teams.live.com
 host-suffix, teams.microsoft.com
-host, teams.events.data.microsoft.com
 host-suffix, webex.com
 host-suffix, wbx2.com
 host-suffix, ciscospark.com
@@ -39,12 +39,12 @@ host-suffix, bitbucket.org
 host-suffix, statuspage.io
 host-suffix, trello.com
 host-suffix, trellocdn.com
+host, http-inputs-notion.splunkcloud.com
 host-suffix, notion-static.com
 host-suffix, notion.com
 host-suffix, notion.new
 host-suffix, notion.site
 host-suffix, notion.so
-host, http-inputs-notion.splunkcloud.com
 host-suffix, teamviewer.com
 host-suffix, zoho.com
 host-suffix, zoho.com.au
@@ -78,9 +78,9 @@ host-suffix, zndsk.com
 host-suffix, zopim.com
 host-suffix, intercom.com
 host-suffix, intercomassets.com
-host, rs-cn.rustdesk.com
 host, rs-ny.rustdesk.com
 host, rs-sg.rustdesk.com
+host, rs-cn.rustdesk.com
 host-suffix, parsec.app
 ip-cidr, 139.220.243.27/32
 ip-cidr, 172.16.102.56/32

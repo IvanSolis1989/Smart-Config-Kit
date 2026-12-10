@@ -2,14 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain_suffix": [
-        "aiv-cdn.net",
-        "aiv-delivery.net",
-        "amazonvideo.com",
-        "media-amazon.com",
-        "primevideo.com",
-        "pv-cdn.net"
-      ],
       "domain": [
         "atv-ps.amazon.com",
         "avodmp4s3ww-a.akamaihd.net",
@@ -19,6 +11,14 @@
         "d27xxe7juh1us6.cloudfront.net",
         "dmqdd6hw24ucf.cloudfront.net",
         "fls-na.amazon.com"
+      ],
+      "domain_suffix": [
+        "aiv-cdn.net",
+        "aiv-delivery.net",
+        "amazonvideo.com",
+        "media-amazon.com",
+        "primevideo.com",
+        "pv-cdn.net"
       ],
       "domain_keyword": [
         "avoddashs"

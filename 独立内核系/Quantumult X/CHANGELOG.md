@@ -15,6 +15,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.25-QX.20 (2026-12-10)
+
+- Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback.
+- Renew the remote filter revision for v6.0.25.
+
 ## v6.0.24-QX.19 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

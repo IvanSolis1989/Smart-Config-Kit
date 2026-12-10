@@ -11,6 +11,11 @@
 
 > Native custom-routing artifacts follow the authoritative routing graph. See README and adapter manifest for platform differences.
 
+## v6.0.25-karing.8 (2026-12-10)
+
+- Regenerate the custom diversion rules from the v6.0.25 fused manifest with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.
+- Renew the remote rule-set revision; on-device Karing import remains a separate acceptance step.
+
 ## v6.0.24-karing.7 (2026-12-07)
 
 - The read-only generation check accepts Git's CRLF checkout while still detecting content changes and missing or extra assets. The manifest records the updated generator receipt.

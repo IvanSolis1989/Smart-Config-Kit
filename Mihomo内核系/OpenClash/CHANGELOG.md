@@ -18,6 +18,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.md) · [Documentation center](../../docs/README.md)
 
+## v6.0.25-oc-normal.24 / v6.0.25-oc-smart.25 (2026-12-10)
+
+- Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback in both scripts.
+- Renew the fused provider and rule revision for v6.0.25.
+
 ## v6.0.24-oc-normal.23 / v6.0.24-oc-smart.24 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

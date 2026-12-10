@@ -13,8 +13,6 @@ DOMAIN,mail.zoho.jp
 DOMAIN,mail.me.com
 DOMAIN-SUFFIX,fastmail.com
 DOMAIN-SUFFIX,fastmail.fm
-DOMAIN-SUFFIX,imap.yandex.com
-DOMAIN-SUFFIX,smtp.yandex.com
 DOMAIN,apple.imap.mail.yahoo.com
 DOMAIN,apple.smtp.mail.yahoo.com
 DOMAIN,imap.gmail.com
@@ -22,6 +20,8 @@ DOMAIN,outlook.office365.com
 DOMAIN,pop.gmail.com
 DOMAIN,smtp.gmail.com
 DOMAIN,smtp.office365.com
+DOMAIN-SUFFIX,imap.yandex.com
+DOMAIN-SUFFIX,smtp.yandex.com
 DOMAIN-SUFFIX,imgsmail.ru
 DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,mycdn.me

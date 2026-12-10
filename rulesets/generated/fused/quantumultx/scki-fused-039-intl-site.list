@@ -13,8 +13,6 @@ host, mail.zoho.jp
 host, mail.me.com
 host-suffix, fastmail.com
 host-suffix, fastmail.fm
-host-suffix, imap.yandex.com
-host-suffix, smtp.yandex.com
 host, apple.imap.mail.yahoo.com
 host, apple.smtp.mail.yahoo.com
 host, imap.gmail.com
@@ -22,6 +20,8 @@ host, outlook.office365.com
 host, pop.gmail.com
 host, smtp.gmail.com
 host, smtp.office365.com
+host-suffix, imap.yandex.com
+host-suffix, smtp.yandex.com
 host-suffix, imgsmail.ru
 host-suffix, mail.ru
 host-suffix, mycdn.me

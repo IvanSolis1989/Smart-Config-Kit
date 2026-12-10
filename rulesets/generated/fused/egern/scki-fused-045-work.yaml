@@ -2,9 +2,9 @@
 domain_set:
   - "teams.events.data.microsoft.com"
   - "http-inputs-notion.splunkcloud.com"
-  - "rs-cn.rustdesk.com"
   - "rs-ny.rustdesk.com"
   - "rs-sg.rustdesk.com"
+  - "rs-cn.rustdesk.com"
 domain_suffix_set:
   - "zoom.us"
   - "zoomgov.com"

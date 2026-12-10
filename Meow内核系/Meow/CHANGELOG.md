@@ -9,6 +9,11 @@
 
 [Usage](README.md) · [Support queue](../../docs/support-queue.md#meow) · [Documentation](../../docs/README.md)
 
+## v6.0.25-meow.10 (2026-12-10)
+
+- Regenerate the native YAML with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.
+- Renew the fused rule-set revision for v6.0.25.
+
 ## v6.0.24-meow.9 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

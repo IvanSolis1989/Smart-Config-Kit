@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T01:43:58.610Z",
+  "generated_at": "2026-12-10T07:30:45.389Z",
   "authority": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
-  "baseline_version": "v6.0.24",
-  "asset_revision": "v6.0.24",
-  "source_provider_count": 525,
-  "source_rule_count": 984,
-  "fused_provider_count": 149,
-  "fused_rule_count": 168,
+  "baseline_version": "v6.0.25",
+  "asset_revision": "v6.0.25",
+  "source_provider_count": 527,
+  "source_rule_count": 986,
+  "fused_provider_count": 148,
+  "fused_rule_count": 167,
   "inline_rule_count": 19,
   "segment_count": 81,
-  "generated_mrs_files": 107,
+  "generated_mrs_files": 106,
   "generated_srs_files": 78,
   "sing_box_binary": "sing-box.exe",
   "remote_asset_max_bytes": 18874368,
@@ -1087,6 +1087,7 @@
       "policy": "🎮 国外游戏",
       "source_rules": [
         "RULE-SET,steam-domain,🎮 国外游戏",
+        "RULE-SET,steam-ipcidr,🎮 国外游戏",
         "RULE-SET,steam-classical,🎮 国外游戏",
         "RULE-SET,epic,🎮 国外游戏",
         "RULE-SET,playstation,🎮 国外游戏",
@@ -1335,6 +1336,7 @@
         "DOMAIN-SUFFIX,upaiyun.com,🏠 国内网站",
         "DOMAIN-SUFFIX,zhimg.com,🏠 国内网站",
         "RULE-SET,cn,🏠 国内网站",
+        "RULE-SET,scki-cn-ip-guard,🏠 国内网站,no-resolve",
         "RULE-SET,cn-ip,🏠 国内网站,no-resolve",
         "DOMAIN-SUFFIX,alimama.com,🏠 国内网站",
         "DOMAIN-SUFFIX,zxtdjy.com,🏠 国内网站",
@@ -1479,14 +1481,14 @@
     }
   ],
   "optimization": {
-    "input": 765767,
-    "output": 581703,
-    "exactDuplicates": 100758,
-    "domainSubsumed": 69664,
-    "cidrSubsumed": 34,
+    "input": 793136,
+    "output": 600524,
+    "exactDuplicates": 100671,
+    "domainSubsumed": 78307,
+    "cidrSubsumed": 45,
     "normalized": 0,
-    "globalExactDuplicates": 13608,
-    "removed": 184064
+    "globalExactDuplicates": 13589,
+    "removed": 192612
   },
   "pruned_empty_segments": [
     "scki-fused-038-microsoft",
@@ -2661,25 +2663,25 @@
         }
       },
       "counts": {
-        "domain": 411631,
+        "domain": 436488,
         "ipcidr": 2,
         "ipcidr_no_resolve": 0,
         "residual": 38
       },
       "optimization": {
-        "input": 472861,
-        "output": 411671,
+        "input": 506064,
+        "output": 436528,
         "exactDuplicates": 48,
-        "domainSubsumed": 61123,
+        "domainSubsumed": 69469,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 61190,
+        "removed": 69536,
         "buckets": {
           "domain": {
-            "input": 472795,
-            "output": 411631,
+            "input": 505998,
+            "output": 436488,
             "exactDuplicates": 22,
-            "domainSubsumed": 61123,
+            "domainSubsumed": 69469,
             "cidrSubsumed": 0,
             "normalized": 0,
             "globalExactDuplicates": 19
@@ -2712,8 +2714,8 @@
         "globalExactDuplicates": 19
       },
       "target_counts": {
-        "mobile": 405338,
-        "sing_box": 405338
+        "mobile": 425414,
+        "sing_box": 425414
       },
       "target_ip_counts": {
         "mobile": 2,
@@ -2721,22 +2723,22 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 411677,
-          "output": 405338,
+          "input": 436528,
+          "output": 425414,
           "exactDuplicates": 0,
-          "domainSubsumed": 6333,
+          "domainSubsumed": 11114,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 6
+          "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 411677,
-          "output": 405338,
+          "input": 436528,
+          "output": 425414,
           "exactDuplicates": 0,
-          "domainSubsumed": 6333,
+          "domainSubsumed": 11114,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 6
+          "globalExactDuplicates": 0
         }
       }
     },
@@ -3277,14 +3279,14 @@
         }
       },
       "counts": {
-        "domain": 11,
+        "domain": 13,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 1
       },
       "optimization": {
-        "input": 13,
-        "output": 12,
+        "input": 15,
+        "output": 14,
         "exactDuplicates": 1,
         "domainSubsumed": 0,
         "cidrSubsumed": 0,
@@ -3292,8 +3294,8 @@
         "removed": 1,
         "buckets": {
           "domain": {
-            "input": 11,
-            "output": 11,
+            "input": 13,
+            "output": 13,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -3327,8 +3329,8 @@
         "globalExactDuplicates": 0
       },
       "target_counts": {
-        "mobile": 12,
-        "sing_box": 12
+        "mobile": 14,
+        "sing_box": 14
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -3336,8 +3338,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 12,
-          "output": 12,
+          "input": 14,
+          "output": 14,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -3345,8 +3347,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 12,
-          "output": 12,
+          "input": 14,
+          "output": 14,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -3411,28 +3413,28 @@
         }
       },
       "counts": {
-        "domain": 550,
+        "domain": 561,
         "ipcidr": 537,
         "ipcidr_no_resolve": 0,
         "residual": 269
       },
       "optimization": {
-        "input": 2357,
-        "output": 1356,
+        "input": 2366,
+        "output": 1367,
         "exactDuplicates": 85,
-        "domainSubsumed": 63,
+        "domainSubsumed": 66,
         "cidrSubsumed": 4,
         "normalized": 0,
-        "removed": 1001,
+        "removed": 999,
         "buckets": {
           "domain": {
-            "input": 1457,
-            "output": 550,
+            "input": 1466,
+            "output": 561,
             "exactDuplicates": 6,
-            "domainSubsumed": 63,
+            "domainSubsumed": 66,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 838
+            "globalExactDuplicates": 833
           },
           "ipcidr": {
             "input": 613,
@@ -3461,11 +3463,11 @@
             "globalExactDuplicates": 9
           }
         },
-        "globalExactDuplicates": 849
+        "globalExactDuplicates": 844
       },
       "target_counts": {
-        "mobile": 1318,
-        "sing_box": 1318
+        "mobile": 1328,
+        "sing_box": 1328
       },
       "target_ip_counts": {
         "mobile": 537,
@@ -3473,19 +3475,19 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 1356,
-          "output": 1318,
+          "input": 1367,
+          "output": 1328,
           "exactDuplicates": 0,
-          "domainSubsumed": 38,
+          "domainSubsumed": 39,
           "cidrSubsumed": 0,
           "normalized": 0,
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1356,
-          "output": 1318,
+          "input": 1367,
+          "output": 1328,
           "exactDuplicates": 0,
-          "domainSubsumed": 38,
+          "domainSubsumed": 39,
           "cidrSubsumed": 0,
           "normalized": 0,
           "globalExactDuplicates": 0
@@ -3670,14 +3672,14 @@
         }
       },
       "counts": {
-        "domain": 135,
+        "domain": 137,
         "ipcidr": 0,
         "ipcidr_no_resolve": 1,
         "residual": 83
       },
       "optimization": {
-        "input": 219,
-        "output": 219,
+        "input": 221,
+        "output": 221,
         "exactDuplicates": 0,
         "domainSubsumed": 0,
         "cidrSubsumed": 0,
@@ -3685,8 +3687,8 @@
         "removed": 0,
         "buckets": {
           "domain": {
-            "input": 135,
-            "output": 135,
+            "input": 137,
+            "output": 137,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -3720,8 +3722,8 @@
         "globalExactDuplicates": 0
       },
       "target_counts": {
-        "mobile": 235,
-        "sing_box": 235
+        "mobile": 237,
+        "sing_box": 237
       },
       "target_ip_counts": {
         "mobile": 18,
@@ -3729,8 +3731,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 236,
-          "output": 235,
+          "input": 238,
+          "output": 237,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 1,
@@ -3738,8 +3740,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 236,
-          "output": 235,
+          "input": 238,
+          "output": 237,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 1,
@@ -4279,28 +4281,28 @@
         }
       },
       "counts": {
-        "domain": 22,
+        "domain": 27,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 0
       },
       "optimization": {
-        "input": 25,
-        "output": 22,
+        "input": 31,
+        "output": 27,
         "exactDuplicates": 0,
         "domainSubsumed": 0,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 3,
+        "removed": 4,
         "buckets": {
           "domain": {
-            "input": 25,
-            "output": 22,
+            "input": 31,
+            "output": 27,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 3
+            "globalExactDuplicates": 4
           },
           "ipcidr": {
             "input": 0,
@@ -4327,11 +4329,11 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 3
+        "globalExactDuplicates": 4
       },
       "target_counts": {
-        "mobile": 22,
-        "sing_box": 22
+        "mobile": 27,
+        "sing_box": 27
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -4339,8 +4341,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 22,
-          "output": 22,
+          "input": 27,
+          "output": 27,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -4348,8 +4350,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 22,
-          "output": 22,
+          "input": 27,
+          "output": 27,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -4715,11 +4717,11 @@
       },
       "target_counts": {
         "mobile": 60,
-        "sing_box": 3827
+        "sing_box": 4553
       },
       "target_ip_counts": {
         "mobile": 4,
-        "sing_box": 3771
+        "sing_box": 4497
       },
       "target_optimization": {
         "mobile": {
@@ -4732,11 +4734,11 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 3874,
-          "output": 3827,
+          "input": 4613,
+          "output": 4553,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
-          "cidrSubsumed": 47,
+          "cidrSubsumed": 60,
           "normalized": 0,
           "globalExactDuplicates": 0
         }
@@ -5163,13 +5165,13 @@
         "residual": 1
       },
       "optimization": {
-        "input": 28,
+        "input": 29,
         "output": 28,
-        "exactDuplicates": 0,
+        "exactDuplicates": 1,
         "domainSubsumed": 0,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 0,
+        "removed": 1,
         "buckets": {
           "domain": {
             "input": 27,
@@ -5196,14 +5198,15 @@
             "normalized": 0
           },
           "residual": {
-            "input": 1,
+            "input": 2,
             "output": 1,
-            "exactDuplicates": 0,
+            "exactDuplicates": 1,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0
           }
-        }
+        },
+        "globalExactDuplicates": 0
       },
       "target_counts": {
         "mobile": 28,
@@ -5292,27 +5295,28 @@
         }
       },
       "counts": {
-        "domain": 786,
+        "domain": 787,
         "ipcidr": 26,
-        "ipcidr_no_resolve": 8495,
+        "ipcidr_no_resolve": 6788,
         "residual": 0
       },
       "optimization": {
-        "input": 9322,
-        "output": 9307,
-        "exactDuplicates": 0,
-        "domainSubsumed": 15,
+        "input": 7908,
+        "output": 7601,
+        "exactDuplicates": 13,
+        "domainSubsumed": 233,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 15,
+        "removed": 307,
         "buckets": {
           "domain": {
-            "input": 801,
-            "output": 786,
-            "exactDuplicates": 0,
-            "domainSubsumed": 15,
+            "input": 1094,
+            "output": 787,
+            "exactDuplicates": 13,
+            "domainSubsumed": 233,
             "cidrSubsumed": 0,
-            "normalized": 0
+            "normalized": 0,
+            "globalExactDuplicates": 61
           },
           "ipcidr": {
             "input": 26,
@@ -5323,8 +5327,8 @@
             "normalized": 0
           },
           "ipcidrNoResolve": {
-            "input": 8495,
-            "output": 8495,
+            "input": 6788,
+            "output": 6788,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -5338,20 +5342,21 @@
             "cidrSubsumed": 0,
             "normalized": 0
           }
-        }
+        },
+        "globalExactDuplicates": 61
       },
       "target_counts": {
-        "mobile": 9307,
-        "sing_box": 9281
+        "mobile": 7601,
+        "sing_box": 7575
       },
       "target_ip_counts": {
-        "mobile": 8521,
-        "sing_box": 8495
+        "mobile": 6814,
+        "sing_box": 6788
       },
       "target_optimization": {
         "mobile": {
-          "input": 9307,
-          "output": 9307,
+          "input": 7601,
+          "output": 7601,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -5359,8 +5364,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 9307,
-          "output": 9281,
+          "input": 7601,
+          "output": 7575,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 26,
@@ -5502,13 +5507,6 @@
           "file": "scki-fused-033-ai-domain.mrs",
           "source": "scki-fused-033-ai-domain.yaml"
         },
-        "ipcidr": {
-          "behavior": "ipcidr",
-          "format": "mrs",
-          "file": "scki-fused-033-ai-ipcidr.mrs",
-          "source": "scki-fused-033-ai-ipcidr.yaml",
-          "no_resolve": false
-        },
         "ipcidr_no_resolve": {
           "behavior": "ipcidr",
           "format": "mrs",
@@ -5555,44 +5553,44 @@
       },
       "counts": {
         "domain": 140,
-        "ipcidr": 2,
-        "ipcidr_no_resolve": 1,
+        "ipcidr": 0,
+        "ipcidr_no_resolve": 17,
         "residual": 31
       },
       "optimization": {
-        "input": 302,
-        "output": 174,
-        "exactDuplicates": 18,
-        "domainSubsumed": 35,
-        "cidrSubsumed": 0,
+        "input": 327,
+        "output": 188,
+        "exactDuplicates": 24,
+        "domainSubsumed": 44,
+        "cidrSubsumed": 10,
         "normalized": 0,
-        "removed": 128,
+        "removed": 139,
         "buckets": {
           "domain": {
-            "input": 233,
+            "input": 248,
             "output": 140,
-            "exactDuplicates": 2,
-            "domainSubsumed": 35,
+            "exactDuplicates": 8,
+            "domainSubsumed": 44,
             "cidrSubsumed": 0,
             "normalized": 0,
             "globalExactDuplicates": 56
           },
           "ipcidr": {
-            "input": 18,
-            "output": 2,
-            "exactDuplicates": 0,
-            "domainSubsumed": 0,
-            "cidrSubsumed": 0,
-            "normalized": 0,
-            "globalExactDuplicates": 16
-          },
-          "ipcidrNoResolve": {
-            "input": 1,
-            "output": 1,
+            "input": 0,
+            "output": 0,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0
+          },
+          "ipcidrNoResolve": {
+            "input": 29,
+            "output": 17,
+            "exactDuplicates": 0,
+            "domainSubsumed": 0,
+            "cidrSubsumed": 10,
+            "normalized": 0,
+            "globalExactDuplicates": 2
           },
           "residual": {
             "input": 50,
@@ -5604,20 +5602,20 @@
             "globalExactDuplicates": 3
           }
         },
-        "globalExactDuplicates": 75
+        "globalExactDuplicates": 61
       },
       "target_counts": {
-        "mobile": 111,
-        "sing_box": 109
+        "mobile": 125,
+        "sing_box": 125
       },
       "target_ip_counts": {
-        "mobile": 3,
-        "sing_box": 1
+        "mobile": 17,
+        "sing_box": 17
       },
       "target_optimization": {
         "mobile": {
-          "input": 174,
-          "output": 111,
+          "input": 188,
+          "output": 125,
           "exactDuplicates": 0,
           "domainSubsumed": 63,
           "cidrSubsumed": 0,
@@ -5625,13 +5623,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 174,
-          "output": 109,
+          "input": 188,
+          "output": 125,
           "exactDuplicates": 0,
           "domainSubsumed": 63,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 2
+          "globalExactDuplicates": 0
         }
       }
     },
@@ -5769,12 +5767,12 @@
           "file": "scki-fused-035-ai-domain.mrs",
           "source": "scki-fused-035-ai-domain.yaml"
         },
-        "ipcidr": {
+        "ipcidr_no_resolve": {
           "behavior": "ipcidr",
           "format": "mrs",
-          "file": "scki-fused-035-ai-ipcidr.mrs",
-          "source": "scki-fused-035-ai-ipcidr.yaml",
-          "no_resolve": false
+          "file": "scki-fused-035-ai-ipcidr-no-resolve.mrs",
+          "source": "scki-fused-035-ai-ipcidr-no-resolve.yaml",
+          "no_resolve": true
         },
         "residual": {
           "behavior": "classical",
@@ -5814,41 +5812,40 @@
         }
       },
       "counts": {
-        "domain": 131,
-        "ipcidr": 4,
-        "ipcidr_no_resolve": 0,
+        "domain": 180,
+        "ipcidr": 0,
+        "ipcidr_no_resolve": 6,
         "residual": 25
       },
       "optimization": {
-        "input": 261,
-        "output": 160,
+        "input": 318,
+        "output": 211,
         "exactDuplicates": 6,
-        "domainSubsumed": 6,
+        "domainSubsumed": 8,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 101,
+        "removed": 107,
         "buckets": {
           "domain": {
-            "input": 224,
-            "output": 131,
+            "input": 281,
+            "output": 180,
             "exactDuplicates": 1,
-            "domainSubsumed": 6,
+            "domainSubsumed": 8,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 86
+            "globalExactDuplicates": 92
           },
           "ipcidr": {
-            "input": 6,
-            "output": 4,
+            "input": 0,
+            "output": 0,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
-            "normalized": 0,
-            "globalExactDuplicates": 2
+            "normalized": 0
           },
           "ipcidrNoResolve": {
-            "input": 0,
-            "output": 0,
+            "input": 6,
+            "output": 6,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -5864,20 +5861,20 @@
             "globalExactDuplicates": 1
           }
         },
-        "globalExactDuplicates": 89
+        "globalExactDuplicates": 93
       },
       "target_counts": {
-        "mobile": 160,
-        "sing_box": 157
+        "mobile": 211,
+        "sing_box": 214
       },
       "target_ip_counts": {
-        "mobile": 7,
-        "sing_box": 4
+        "mobile": 9,
+        "sing_box": 12
       },
       "target_optimization": {
         "mobile": {
-          "input": 160,
-          "output": 160,
+          "input": 211,
+          "output": 211,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -5885,13 +5882,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1053,
-          "output": 157,
+          "input": 1124,
+          "output": 214,
           "exactDuplicates": 1,
           "domainSubsumed": 0,
-          "cidrSubsumed": 4,
+          "cidrSubsumed": 6,
           "normalized": 0,
-          "globalExactDuplicates": 891
+          "globalExactDuplicates": 903
         }
       }
     },
@@ -5950,18 +5947,18 @@
         "residual": 9
       },
       "optimization": {
-        "input": 358,
+        "input": 366,
         "output": 291,
-        "exactDuplicates": 58,
+        "exactDuplicates": 66,
         "domainSubsumed": 5,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 67,
+        "removed": 75,
         "buckets": {
           "domain": {
-            "input": 343,
+            "input": 351,
             "output": 282,
-            "exactDuplicates": 52,
+            "exactDuplicates": 60,
             "domainSubsumed": 5,
             "cidrSubsumed": 0,
             "normalized": 0,
@@ -6072,25 +6069,25 @@
         }
       },
       "counts": {
-        "domain": 537,
+        "domain": 541,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 8
       },
       "optimization": {
-        "input": 556,
-        "output": 545,
-        "exactDuplicates": 10,
-        "domainSubsumed": 0,
+        "input": 566,
+        "output": 549,
+        "exactDuplicates": 15,
+        "domainSubsumed": 1,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 11,
+        "removed": 17,
         "buckets": {
           "domain": {
-            "input": 541,
-            "output": 537,
-            "exactDuplicates": 3,
-            "domainSubsumed": 0,
+            "input": 551,
+            "output": 541,
+            "exactDuplicates": 8,
+            "domainSubsumed": 1,
             "cidrSubsumed": 0,
             "normalized": 0,
             "globalExactDuplicates": 1
@@ -6123,8 +6120,8 @@
         "globalExactDuplicates": 1
       },
       "target_counts": {
-        "mobile": 372,
-        "sing_box": 372
+        "mobile": 376,
+        "sing_box": 376
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -6132,8 +6129,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 545,
-          "output": 372,
+          "input": 549,
+          "output": 376,
           "exactDuplicates": 0,
           "domainSubsumed": 173,
           "cidrSubsumed": 0,
@@ -6141,8 +6138,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 545,
-          "output": 372,
+          "input": 549,
+          "output": 376,
           "exactDuplicates": 0,
           "domainSubsumed": 173,
           "cidrSubsumed": 0,
@@ -6601,28 +6598,28 @@
         }
       },
       "counts": {
-        "domain": 645,
+        "domain": 644,
         "ipcidr": 22,
-        "ipcidr_no_resolve": 222,
+        "ipcidr_no_resolve": 228,
         "residual": 4
       },
       "optimization": {
-        "input": 913,
-        "output": 893,
+        "input": 919,
+        "output": 898,
         "exactDuplicates": 6,
         "domainSubsumed": 0,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 20,
+        "removed": 21,
         "buckets": {
           "domain": {
             "input": 661,
-            "output": 645,
+            "output": 644,
             "exactDuplicates": 3,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 13
+            "globalExactDuplicates": 14
           },
           "ipcidr": {
             "input": 23,
@@ -6634,8 +6631,8 @@
             "globalExactDuplicates": 1
           },
           "ipcidrNoResolve": {
-            "input": 222,
-            "output": 222,
+            "input": 228,
+            "output": 228,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -6650,20 +6647,20 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 14
+        "globalExactDuplicates": 15
       },
       "target_counts": {
-        "mobile": 678,
-        "sing_box": 673
+        "mobile": 683,
+        "sing_box": 678
       },
       "target_ip_counts": {
-        "mobile": 245,
-        "sing_box": 240
+        "mobile": 251,
+        "sing_box": 246
       },
       "target_optimization": {
         "mobile": {
-          "input": 893,
-          "output": 678,
+          "input": 898,
+          "output": 683,
           "exactDuplicates": 0,
           "domainSubsumed": 215,
           "cidrSubsumed": 0,
@@ -6671,11 +6668,11 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1457,
-          "output": 673,
+          "input": 1446,
+          "output": 678,
           "exactDuplicates": 35,
           "domainSubsumed": 215,
-          "cidrSubsumed": 534,
+          "cidrSubsumed": 518,
           "normalized": 0,
           "globalExactDuplicates": 0
         }
@@ -6988,18 +6985,18 @@
         "residual": 6
       },
       "optimization": {
-        "input": 107,
+        "input": 108,
         "output": 97,
-        "exactDuplicates": 0,
+        "exactDuplicates": 1,
         "domainSubsumed": 2,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 10,
+        "removed": 11,
         "buckets": {
           "domain": {
-            "input": 91,
+            "input": 92,
             "output": 84,
-            "exactDuplicates": 0,
+            "exactDuplicates": 1,
             "domainSubsumed": 2,
             "cidrSubsumed": 0,
             "normalized": 0,
@@ -7350,14 +7347,14 @@
         }
       },
       "counts": {
-        "domain": 35,
+        "domain": 38,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 0
       },
       "optimization": {
-        "input": 37,
-        "output": 35,
+        "input": 40,
+        "output": 38,
         "exactDuplicates": 0,
         "domainSubsumed": 1,
         "cidrSubsumed": 0,
@@ -7365,8 +7362,8 @@
         "removed": 2,
         "buckets": {
           "domain": {
-            "input": 37,
-            "output": 35,
+            "input": 40,
+            "output": 38,
             "exactDuplicates": 0,
             "domainSubsumed": 1,
             "cidrSubsumed": 0,
@@ -7401,8 +7398,8 @@
         "globalExactDuplicates": 1
       },
       "target_counts": {
-        "mobile": 35,
-        "sing_box": 35
+        "mobile": 38,
+        "sing_box": 38
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -7410,8 +7407,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 35,
-          "output": 35,
+          "input": 38,
+          "output": 38,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -7419,8 +7416,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 35,
-          "output": 35,
+          "input": 38,
+          "output": 38,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -8468,12 +8465,12 @@
           "file": "scki-fused-057-stream-hk-domain.mrs",
           "source": "scki-fused-057-stream-hk-domain.yaml"
         },
-        "ipcidr": {
+        "ipcidr_no_resolve": {
           "behavior": "ipcidr",
           "format": "mrs",
-          "file": "scki-fused-057-stream-hk-ipcidr.mrs",
-          "source": "scki-fused-057-stream-hk-ipcidr.yaml",
-          "no_resolve": false
+          "file": "scki-fused-057-stream-hk-ipcidr-no-resolve.mrs",
+          "source": "scki-fused-057-stream-hk-ipcidr-no-resolve.yaml",
+          "no_resolve": true
         },
         "residual": {
           "behavior": "classical",
@@ -8514,13 +8511,13 @@
       },
       "counts": {
         "domain": 50,
-        "ipcidr": 12,
-        "ipcidr_no_resolve": 0,
+        "ipcidr": 0,
+        "ipcidr_no_resolve": 13,
         "residual": 2
       },
       "optimization": {
-        "input": 76,
-        "output": 64,
+        "input": 77,
+        "output": 65,
         "exactDuplicates": 4,
         "domainSubsumed": 2,
         "cidrSubsumed": 0,
@@ -8537,16 +8534,16 @@
             "globalExactDuplicates": 6
           },
           "ipcidr": {
-            "input": 12,
-            "output": 12,
+            "input": 0,
+            "output": 0,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0
           },
           "ipcidrNoResolve": {
-            "input": 0,
-            "output": 0,
+            "input": 13,
+            "output": 13,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -8564,17 +8561,17 @@
         "globalExactDuplicates": 6
       },
       "target_counts": {
-        "mobile": 63,
-        "sing_box": 63
+        "mobile": 64,
+        "sing_box": 64
       },
       "target_ip_counts": {
-        "mobile": 12,
-        "sing_box": 12
+        "mobile": 13,
+        "sing_box": 13
       },
       "target_optimization": {
         "mobile": {
-          "input": 64,
-          "output": 63,
+          "input": 65,
+          "output": 64,
           "exactDuplicates": 0,
           "domainSubsumed": 1,
           "cidrSubsumed": 0,
@@ -8582,8 +8579,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 64,
-          "output": 63,
+          "input": 65,
+          "output": 64,
           "exactDuplicates": 0,
           "domainSubsumed": 1,
           "cidrSubsumed": 0,
@@ -8904,14 +8901,14 @@
         }
       },
       "counts": {
-        "domain": 77,
+        "domain": 78,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 5
       },
       "optimization": {
-        "input": 110,
-        "output": 82,
+        "input": 111,
+        "output": 83,
         "exactDuplicates": 14,
         "domainSubsumed": 12,
         "cidrSubsumed": 0,
@@ -8919,8 +8916,8 @@
         "removed": 28,
         "buckets": {
           "domain": {
-            "input": 100,
-            "output": 77,
+            "input": 101,
+            "output": 78,
             "exactDuplicates": 9,
             "domainSubsumed": 12,
             "cidrSubsumed": 0,
@@ -8955,8 +8952,8 @@
         "globalExactDuplicates": 2
       },
       "target_counts": {
-        "mobile": 65,
-        "sing_box": 65
+        "mobile": 66,
+        "sing_box": 66
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -8964,8 +8961,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 82,
-          "output": 65,
+          "input": 83,
+          "output": 66,
           "exactDuplicates": 0,
           "domainSubsumed": 17,
           "cidrSubsumed": 0,
@@ -8973,8 +8970,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 82,
-          "output": 65,
+          "input": 83,
+          "output": 66,
           "exactDuplicates": 0,
           "domainSubsumed": 17,
           "cidrSubsumed": 0,
@@ -9419,28 +9416,28 @@
         }
       },
       "counts": {
-        "domain": 794,
+        "domain": 815,
         "ipcidr": 18,
         "ipcidr_no_resolve": 0,
         "residual": 5
       },
       "optimization": {
-        "input": 1150,
-        "output": 817,
-        "exactDuplicates": 187,
-        "domainSubsumed": 39,
+        "input": 1186,
+        "output": 838,
+        "exactDuplicates": 199,
+        "domainSubsumed": 41,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 333,
+        "removed": 348,
         "buckets": {
           "domain": {
-            "input": 1125,
-            "output": 794,
-            "exactDuplicates": 185,
-            "domainSubsumed": 39,
+            "input": 1161,
+            "output": 815,
+            "exactDuplicates": 197,
+            "domainSubsumed": 41,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 107
+            "globalExactDuplicates": 108
           },
           "ipcidr": {
             "input": 18,
@@ -9467,11 +9464,11 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 107
+        "globalExactDuplicates": 108
       },
       "target_counts": {
-        "mobile": 817,
-        "sing_box": 817
+        "mobile": 838,
+        "sing_box": 838
       },
       "target_ip_counts": {
         "mobile": 18,
@@ -9479,8 +9476,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 817,
-          "output": 817,
+          "input": 838,
+          "output": 838,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -9488,8 +9485,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 817,
-          "output": 817,
+          "input": 838,
+          "output": 838,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -9547,28 +9544,28 @@
         }
       },
       "counts": {
-        "domain": 511,
+        "domain": 510,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
         "residual": 52
       },
       "optimization": {
-        "input": 882,
-        "output": 563,
+        "input": 893,
+        "output": 562,
         "exactDuplicates": 72,
-        "domainSubsumed": 119,
+        "domainSubsumed": 130,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 319,
+        "removed": 331,
         "buckets": {
           "domain": {
-            "input": 778,
-            "output": 511,
+            "input": 789,
+            "output": 510,
             "exactDuplicates": 20,
-            "domainSubsumed": 119,
+            "domainSubsumed": 130,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 128
+            "globalExactDuplicates": 129
           },
           "ipcidr": {
             "input": 0,
@@ -9595,11 +9592,11 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 128
+        "globalExactDuplicates": 129
       },
       "target_counts": {
-        "mobile": 514,
-        "sing_box": 514
+        "mobile": 513,
+        "sing_box": 513
       },
       "target_ip_counts": {
         "mobile": 0,
@@ -9607,8 +9604,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 563,
-          "output": 514,
+          "input": 562,
+          "output": 513,
           "exactDuplicates": 0,
           "domainSubsumed": 49,
           "cidrSubsumed": 0,
@@ -9616,8 +9613,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 563,
-          "output": 514,
+          "input": 562,
+          "output": 513,
           "exactDuplicates": 0,
           "domainSubsumed": 49,
           "cidrSubsumed": 0,
@@ -9682,25 +9679,25 @@
         }
       },
       "counts": {
-        "domain": 1533,
+        "domain": 1392,
         "ipcidr": 1,
         "ipcidr_no_resolve": 0,
         "residual": 5
       },
       "optimization": {
-        "input": 2156,
-        "output": 1539,
-        "exactDuplicates": 298,
-        "domainSubsumed": 279,
+        "input": 2038,
+        "output": 1398,
+        "exactDuplicates": 302,
+        "domainSubsumed": 298,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 617,
+        "removed": 640,
         "buckets": {
           "domain": {
-            "input": 2149,
-            "output": 1533,
-            "exactDuplicates": 297,
-            "domainSubsumed": 279,
+            "input": 2031,
+            "output": 1392,
+            "exactDuplicates": 301,
+            "domainSubsumed": 298,
             "cidrSubsumed": 0,
             "normalized": 0,
             "globalExactDuplicates": 40
@@ -9733,8 +9730,8 @@
         "globalExactDuplicates": 40
       },
       "target_counts": {
-        "mobile": 1539,
-        "sing_box": 1539
+        "mobile": 1398,
+        "sing_box": 1398
       },
       "target_ip_counts": {
         "mobile": 1,
@@ -9742,8 +9739,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 1539,
-          "output": 1539,
+          "input": 1398,
+          "output": 1398,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -9751,8 +9748,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1539,
-          "output": 1539,
+          "input": 1398,
+          "output": 1398,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -9823,18 +9820,18 @@
         "residual": 33
       },
       "optimization": {
-        "input": 1242,
+        "input": 1248,
         "output": 1132,
-        "exactDuplicates": 8,
+        "exactDuplicates": 14,
         "domainSubsumed": 42,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 110,
+        "removed": 116,
         "buckets": {
           "domain": {
-            "input": 1175,
+            "input": 1181,
             "output": 1070,
-            "exactDuplicates": 3,
+            "exactDuplicates": 9,
             "domainSubsumed": 42,
             "cidrSubsumed": 0,
             "normalized": 0,
@@ -9952,33 +9949,33 @@
         }
       },
       "counts": {
-        "domain": 240,
+        "domain": 241,
         "ipcidr": 58,
         "ipcidr_no_resolve": 0,
         "residual": 4
       },
       "optimization": {
-        "input": 555,
-        "output": 302,
-        "exactDuplicates": 245,
+        "input": 563,
+        "output": 303,
+        "exactDuplicates": 253,
         "domainSubsumed": 5,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 253,
+        "removed": 260,
         "buckets": {
           "domain": {
             "input": 489,
-            "output": 240,
+            "output": 241,
             "exactDuplicates": 241,
             "domainSubsumed": 5,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 3
+            "globalExactDuplicates": 2
           },
           "ipcidr": {
-            "input": 58,
+            "input": 66,
             "output": 58,
-            "exactDuplicates": 0,
+            "exactDuplicates": 8,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0
@@ -10000,11 +9997,11 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 3
+        "globalExactDuplicates": 2
       },
       "target_counts": {
-        "mobile": 273,
-        "sing_box": 273
+        "mobile": 274,
+        "sing_box": 274
       },
       "target_ip_counts": {
         "mobile": 58,
@@ -10012,8 +10009,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 302,
-          "output": 273,
+          "input": 303,
+          "output": 274,
           "exactDuplicates": 0,
           "domainSubsumed": 29,
           "cidrSubsumed": 0,
@@ -10021,8 +10018,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 302,
-          "output": 273,
+          "input": 303,
+          "output": 274,
           "exactDuplicates": 0,
           "domainSubsumed": 29,
           "cidrSubsumed": 0,
@@ -10042,12 +10039,12 @@
           "file": "scki-fused-069-gfw-domain.mrs",
           "source": "scki-fused-069-gfw-domain.yaml"
         },
-        "ipcidr": {
+        "ipcidr_no_resolve": {
           "behavior": "ipcidr",
           "format": "mrs",
-          "file": "scki-fused-069-gfw-ipcidr.mrs",
-          "source": "scki-fused-069-gfw-ipcidr.yaml",
-          "no_resolve": false
+          "file": "scki-fused-069-gfw-ipcidr-no-resolve.mrs",
+          "source": "scki-fused-069-gfw-ipcidr-no-resolve.yaml",
+          "no_resolve": true
         },
         "residual": {
           "behavior": "classical",
@@ -10087,45 +10084,45 @@
         }
       },
       "counts": {
-        "domain": 5816,
-        "ipcidr": 15,
-        "ipcidr_no_resolve": 0,
+        "domain": 5855,
+        "ipcidr": 0,
+        "ipcidr_no_resolve": 43,
         "residual": 16
       },
       "optimization": {
-        "input": 15318,
-        "output": 5847,
-        "exactDuplicates": 7814,
-        "domainSubsumed": 817,
-        "cidrSubsumed": 0,
+        "input": 15504,
+        "output": 5914,
+        "exactDuplicates": 7944,
+        "domainSubsumed": 826,
+        "cidrSubsumed": 1,
         "normalized": 0,
-        "removed": 9471,
+        "removed": 9590,
         "buckets": {
           "domain": {
-            "input": 15216,
-            "output": 5816,
-            "exactDuplicates": 7790,
-            "domainSubsumed": 817,
+            "input": 15400,
+            "output": 5855,
+            "exactDuplicates": 7919,
+            "domainSubsumed": 826,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 793
+            "globalExactDuplicates": 800
           },
           "ipcidr": {
-            "input": 56,
-            "output": 15,
-            "exactDuplicates": 0,
-            "domainSubsumed": 0,
-            "cidrSubsumed": 0,
-            "normalized": 0,
-            "globalExactDuplicates": 41
-          },
-          "ipcidrNoResolve": {
             "input": 0,
             "output": 0,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0
+          },
+          "ipcidrNoResolve": {
+            "input": 58,
+            "output": 43,
+            "exactDuplicates": 1,
+            "domainSubsumed": 0,
+            "cidrSubsumed": 1,
+            "normalized": 0,
+            "globalExactDuplicates": 13
           },
           "residual": {
             "input": 46,
@@ -10137,20 +10134,20 @@
             "globalExactDuplicates": 6
           }
         },
-        "globalExactDuplicates": 840
+        "globalExactDuplicates": 819
       },
       "target_counts": {
-        "mobile": 5763,
-        "sing_box": 5754
+        "mobile": 5830,
+        "sing_box": 5793
       },
       "target_ip_counts": {
-        "mobile": 15,
+        "mobile": 43,
         "sing_box": 6
       },
       "target_optimization": {
         "mobile": {
-          "input": 5847,
-          "output": 5763,
+          "input": 5914,
+          "output": 5830,
           "exactDuplicates": 0,
           "domainSubsumed": 84,
           "cidrSubsumed": 0,
@@ -10158,13 +10155,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 5847,
-          "output": 5754,
+          "input": 5914,
+          "output": 5793,
           "exactDuplicates": 0,
           "domainSubsumed": 84,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 9
+          "globalExactDuplicates": 37
         }
       }
     },
@@ -10294,7 +10291,7 @@
     {
       "id": "scki-fused-071-game-intl",
       "policy": "🎮 国外游戏",
-      "source_rules": 20,
+      "source_rules": 21,
       "files": {
         "domain": {
           "behavior": "domain",
@@ -10347,32 +10344,32 @@
         }
       },
       "counts": {
-        "domain": 1163,
-        "ipcidr": 46,
+        "domain": 1128,
+        "ipcidr": 58,
         "ipcidr_no_resolve": 0,
         "residual": 3
       },
       "optimization": {
-        "input": 1829,
-        "output": 1212,
-        "exactDuplicates": 471,
+        "input": 1802,
+        "output": 1189,
+        "exactDuplicates": 475,
         "domainSubsumed": 47,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 617,
+        "removed": 613,
         "buckets": {
           "domain": {
-            "input": 1777,
-            "output": 1163,
-            "exactDuplicates": 468,
+            "input": 1738,
+            "output": 1128,
+            "exactDuplicates": 472,
             "domainSubsumed": 47,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 99
+            "globalExactDuplicates": 91
           },
           "ipcidr": {
-            "input": 46,
-            "output": 46,
+            "input": 58,
+            "output": 58,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
@@ -10395,20 +10392,20 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 99
+        "globalExactDuplicates": 91
       },
       "target_counts": {
-        "mobile": 1209,
-        "sing_box": 1209
+        "mobile": 1186,
+        "sing_box": 1186
       },
       "target_ip_counts": {
-        "mobile": 46,
-        "sing_box": 46
+        "mobile": 58,
+        "sing_box": 58
       },
       "target_optimization": {
         "mobile": {
-          "input": 1212,
-          "output": 1209,
+          "input": 1189,
+          "output": 1186,
           "exactDuplicates": 0,
           "domainSubsumed": 3,
           "cidrSubsumed": 0,
@@ -10416,8 +10413,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1212,
-          "output": 1209,
+          "input": 1189,
+          "output": 1186,
           "exactDuplicates": 0,
           "domainSubsumed": 3,
           "cidrSubsumed": 0,
@@ -10482,37 +10479,37 @@
         }
       },
       "counts": {
-        "domain": 388,
-        "ipcidr": 42,
+        "domain": 389,
+        "ipcidr": 44,
         "ipcidr_no_resolve": 0,
         "residual": 106
       },
       "optimization": {
-        "input": 763,
-        "output": 536,
-        "exactDuplicates": 108,
+        "input": 765,
+        "output": 539,
+        "exactDuplicates": 110,
         "domainSubsumed": 8,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 227,
+        "removed": 226,
         "buckets": {
           "domain": {
-            "input": 498,
-            "output": 388,
-            "exactDuplicates": 3,
+            "input": 500,
+            "output": 389,
+            "exactDuplicates": 5,
             "domainSubsumed": 8,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 99
+            "globalExactDuplicates": 98
           },
           "ipcidr": {
             "input": 53,
-            "output": 42,
+            "output": 44,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 11
+            "globalExactDuplicates": 9
           },
           "ipcidrNoResolve": {
             "input": 0,
@@ -10532,20 +10529,20 @@
             "globalExactDuplicates": 1
           }
         },
-        "globalExactDuplicates": 111
+        "globalExactDuplicates": 108
       },
       "target_counts": {
-        "mobile": 486,
-        "sing_box": 486
+        "mobile": 489,
+        "sing_box": 487
       },
       "target_ip_counts": {
-        "mobile": 42,
+        "mobile": 44,
         "sing_box": 42
       },
       "target_optimization": {
         "mobile": {
-          "input": 536,
-          "output": 486,
+          "input": 539,
+          "output": 489,
           "exactDuplicates": 0,
           "domainSubsumed": 50,
           "cidrSubsumed": 0,
@@ -10553,13 +10550,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 536,
-          "output": 486,
+          "input": 539,
+          "output": 487,
           "exactDuplicates": 0,
           "domainSubsumed": 50,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 0
+          "globalExactDuplicates": 2
         }
       }
     },
@@ -10741,33 +10738,33 @@
         }
       },
       "counts": {
-        "domain": 2484,
+        "domain": 2482,
         "ipcidr": 708,
         "ipcidr_no_resolve": 0,
         "residual": 11
       },
       "optimization": {
-        "input": 3377,
-        "output": 3203,
-        "exactDuplicates": 50,
+        "input": 3378,
+        "output": 3201,
+        "exactDuplicates": 51,
         "domainSubsumed": 27,
         "cidrSubsumed": 1,
         "normalized": 0,
-        "removed": 174,
+        "removed": 177,
         "buckets": {
           "domain": {
             "input": 2621,
-            "output": 2484,
+            "output": 2482,
             "exactDuplicates": 40,
             "domainSubsumed": 27,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 70
+            "globalExactDuplicates": 72
           },
           "ipcidr": {
-            "input": 733,
+            "input": 734,
             "output": 708,
-            "exactDuplicates": 0,
+            "exactDuplicates": 1,
             "domainSubsumed": 0,
             "cidrSubsumed": 1,
             "normalized": 0,
@@ -10791,11 +10788,11 @@
             "globalExactDuplicates": 2
           }
         },
-        "globalExactDuplicates": 96
+        "globalExactDuplicates": 98
       },
       "target_counts": {
-        "mobile": 3187,
-        "sing_box": 3187
+        "mobile": 3185,
+        "sing_box": 3185
       },
       "target_ip_counts": {
         "mobile": 708,
@@ -10803,8 +10800,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 3203,
-          "output": 3187,
+          "input": 3201,
+          "output": 3185,
           "exactDuplicates": 0,
           "domainSubsumed": 16,
           "cidrSubsumed": 0,
@@ -10812,8 +10809,8 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 3203,
-          "output": 3187,
+          "input": 3201,
+          "output": 3185,
           "exactDuplicates": 0,
           "domainSubsumed": 16,
           "cidrSubsumed": 0,
@@ -10825,7 +10822,7 @@
     {
       "id": "scki-fused-075-cn-site",
       "policy": "🏠 国内网站",
-      "source_rules": 15,
+      "source_rules": 16,
       "files": {
         "domain": {
           "behavior": "domain",
@@ -10873,28 +10870,28 @@
         }
       },
       "counts": {
-        "domain": 115894,
+        "domain": 115566,
         "ipcidr": 0,
-        "ipcidr_no_resolve": 9609,
+        "ipcidr_no_resolve": 5402,
         "residual": 0
       },
       "optimization": {
-        "input": 218426,
-        "output": 125503,
-        "exactDuplicates": 91090,
+        "input": 213577,
+        "output": 120968,
+        "exactDuplicates": 90801,
         "domainSubsumed": 5,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 92923,
+        "removed": 92609,
         "buckets": {
           "domain": {
-            "input": 208817,
-            "output": 115894,
-            "exactDuplicates": 91090,
+            "input": 208173,
+            "output": 115566,
+            "exactDuplicates": 90801,
             "domainSubsumed": 5,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 1828
+            "globalExactDuplicates": 1801
           },
           "ipcidr": {
             "input": 0,
@@ -10905,12 +10902,13 @@
             "normalized": 0
           },
           "ipcidrNoResolve": {
-            "input": 9609,
-            "output": 9609,
+            "input": 5404,
+            "output": 5402,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
-            "normalized": 0
+            "normalized": 0,
+            "globalExactDuplicates": 2
           },
           "residual": {
             "input": 0,
@@ -10921,20 +10919,20 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 1828
+        "globalExactDuplicates": 1803
       },
       "target_counts": {
-        "mobile": 125503,
-        "sing_box": 125499
+        "mobile": 120968,
+        "sing_box": 120962
       },
       "target_ip_counts": {
-        "mobile": 9609,
-        "sing_box": 9605
+        "mobile": 5402,
+        "sing_box": 5396
       },
       "target_optimization": {
         "mobile": {
-          "input": 125503,
-          "output": 125503,
+          "input": 120968,
+          "output": 120968,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
@@ -10942,13 +10940,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 125503,
-          "output": 125499,
+          "input": 120968,
+          "output": 120962,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 4
+          "globalExactDuplicates": 6
         }
       }
     },
@@ -11192,13 +11190,13 @@
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 9616,
+          "input": 5409,
           "output": 7,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 9609
+          "globalExactDuplicates": 5402
         }
       }
     },
@@ -11265,28 +11263,28 @@
         }
       },
       "counts": {
-        "domain": 11544,
+        "domain": 11612,
         "ipcidr": 43,
-        "ipcidr_no_resolve": 1085,
+        "ipcidr_no_resolve": 1198,
         "residual": 248
       },
       "optimization": {
-        "input": 28968,
-        "output": 12920,
-        "exactDuplicates": 109,
-        "domainSubsumed": 6970,
+        "input": 29156,
+        "output": 13101,
+        "exactDuplicates": 110,
+        "domainSubsumed": 6993,
         "cidrSubsumed": 0,
         "normalized": 0,
-        "removed": 16048,
+        "removed": 16055,
         "buckets": {
           "domain": {
-            "input": 27542,
-            "output": 11544,
-            "exactDuplicates": 106,
-            "domainSubsumed": 6970,
+            "input": 27615,
+            "output": 11612,
+            "exactDuplicates": 107,
+            "domainSubsumed": 6993,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 8922
+            "globalExactDuplicates": 8903
           },
           "ipcidr": {
             "input": 43,
@@ -11297,13 +11295,13 @@
             "normalized": 0
           },
           "ipcidrNoResolve": {
-            "input": 1132,
-            "output": 1085,
+            "input": 1247,
+            "output": 1198,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "cidrSubsumed": 0,
             "normalized": 0,
-            "globalExactDuplicates": 47
+            "globalExactDuplicates": 49
           },
           "residual": {
             "input": 251,
@@ -11314,34 +11312,34 @@
             "normalized": 0
           }
         },
-        "globalExactDuplicates": 8969
+        "globalExactDuplicates": 8952
       },
       "target_counts": {
-        "mobile": 12919,
-        "sing_box": 957082
+        "mobile": 13100,
+        "sing_box": 961497
       },
       "target_ip_counts": {
-        "mobile": 1375,
-        "sing_box": 945538
+        "mobile": 1488,
+        "sing_box": 949885
       },
       "target_optimization": {
         "mobile": {
-          "input": 13745,
-          "output": 12919,
-          "exactDuplicates": 826,
+          "input": 14003,
+          "output": 13100,
+          "exactDuplicates": 903,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
           "globalExactDuplicates": 0
         },
         "sing_box": {
-          "input": 1052727,
-          "output": 957082,
-          "exactDuplicates": 1208,
+          "input": 1073522,
+          "output": 961497,
+          "exactDuplicates": 1329,
           "domainSubsumed": 0,
-          "cidrSubsumed": 92695,
+          "cidrSubsumed": 109063,
           "normalized": 0,
-          "globalExactDuplicates": 1742
+          "globalExactDuplicates": 1633
         }
       }
     },
@@ -11627,22 +11625,22 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 138,
+          "input": 144,
           "output": 0,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 138
+          "globalExactDuplicates": 144
         },
         "sing_box": {
-          "input": 138,
+          "input": 144,
           "output": 0,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 138
+          "globalExactDuplicates": 144
         }
       }
     },
@@ -11717,22 +11715,22 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 8495,
+          "input": 6788,
           "output": 0,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 8495
+          "globalExactDuplicates": 6788
         },
         "sing_box": {
-          "input": 8495,
+          "input": 6788,
           "output": 0,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "cidrSubsumed": 0,
           "normalized": 0,
-          "globalExactDuplicates": 8495
+          "globalExactDuplicates": 6788
         }
       }
     }
@@ -11758,8 +11756,8 @@
     "AND,((PROCESS-NAME,Code Helper (Plugin)),(DOMAIN,api.github.com)),🤖 AI 服务",
     "MATCH,🐟 漏网之鱼"
   ],
-  "traffic_source_fingerprint": "4594fc2e206ceec53b2e5bf38a550e717b61798d8bea9c630b397d772b15def0",
-  "payload_fingerprint": "619078a3978574fd576b02ccb86b740a1a919433ee1dbc898e95a002896521bc",
+  "traffic_source_fingerprint": "b2f8db8f8bfdcae77da04462ef6060e27cae580642bbc4e502550b06b82b072f",
+  "payload_fingerprint": "0f9263d8d8586ae91c038b7919c2987063f6916c6cbb7c9ba47ef81926896a8b",
   "generated_passwall_files": 78,
   "generated_xray_rules": 98,
   "generated_xray_fused_segments": 78,
@@ -11767,27 +11765,27 @@
     "schema_version": 1,
     "source_ledger": {
       "path": "rulesets/generated/source-ledger.json",
-      "sha256": "5c2d2320c49222dc98b6e4d1b364d2314fcb921d0513240ad4e37735c4eb28bd",
+      "sha256": "ffc2bbc76e66e085a33b5c6c13512218b042737fe41dd111516ef4a7cee032df",
       "mode": "partial-sync",
-      "raw_provider_count": 401,
-      "normalized_provider_count": 525
+      "raw_provider_count": 402,
+      "normalized_provider_count": 527
     },
     "adfp_exceptions": {
       "path": "rulesets/generated/adfp-exceptions.json",
-      "sha256": "247fa6166cac31726b8a90b1ee680f437d19991db5f25e807c021c8d4482aaab",
+      "sha256": "8d40fec7f6051267fd0c9ea418cab948b28f9b20166592b443ed8bddcb40c031",
       "registry_sha256": "214bacf8b574f4c431373880af0adc8a7e6b1e256abde496b439a07f3c313601",
       "records": 41
     },
     "claude_service_dependencies": {
       "path": "rulesets/generated/claude-service-dependencies.json",
-      "sha256": "dd181b4c3b751d81df4598dbc305e6ad46a9f6db2cbdfd580b8ea29a66e7f77c",
+      "sha256": "b68492c01bf65e149b03aaaab191fb9f128fed29847eb2df8fe5a82dd339f9b7",
       "inventory": {
         "path": "rulesets/source/claude-service-dependencies.json",
         "sha256": "1c83dac359a22e495170fda36ea5724e693d5bce05f496dbbb01c1daeff9de1a",
         "bytes": 29286,
         "text_normalization": "LF"
       },
-      "semantic_identity": "b8ac3f9a4b316ce272f65907a23b4ff5b24cc1cbbb83a2b272862d006dae5d88",
+      "semantic_identity": "3f9b859930541657594e8b486b3a61db23b13f3ead21b8239e68d74b25ccbc3b",
       "coverage": {
         "ok": true,
         "scope": "finite-domain-projection-only",
@@ -11797,11 +11795,10 @@
     },
     "semantic_diff": {
       "path": "rulesets/generated/semantic-diff.json",
-      "sha256": "8265ba6c733c74f07e820eaa34049923594eb572b379b832ab67eeffba5494e2",
-      "bytes": 71494,
+      "sha256": "1a3e4a18656175e4e9d06aa6bf22db9d8ce38dd3c04d5207f2971f9ad6b1514f",
+      "bytes": 4790345,
       "text_normalization": "LF",
-      "after_identity": "b8ac3f9a4b316ce272f65907a23b4ff5b24cc1cbbb83a2b272862d006dae5d88"
+      "after_identity": "3f9b859930541657594e8b486b3a61db23b13f3ead21b8239e68d74b25ccbc3b"
     }
-  },
-  "supplemental_patch_receipt": "rulesets/generated/supplemental-patch.json"
+  }
 }

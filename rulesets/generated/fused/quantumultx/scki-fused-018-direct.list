@@ -6,6 +6,8 @@ host, www.asusrouter.com
 host, oasisauth.h3c.com
 host, routerlogin.com
 host, www.routerlogin.com
+host, localhost.weixin.qq.com
+host, localhost.work.weixin.qq.com
 host, tplogin.cn
 host, miwifi.com
 host, www.miwifi.com

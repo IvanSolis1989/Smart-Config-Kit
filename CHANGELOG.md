@@ -16,6 +16,12 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.25 (2026-12-10)
+
+- Anchor Flight Simulator service domains in the Microsoft live guard so the shared `azureedge.net` CDN fallback cannot reclassify them as international sites after upstream provider drift. See the [routing change](Mihomo内核系/Clash%20Party/CHANGELOG.md#v6025-dns32--v6025-normal32-2026-12-10).
+- Pin China Telecom Fujian `1.0.1.0/24` and `1.0.2.0/23` in the domestic IP guard after upstream `geoip:cn` dropped these allocated CN blocks.
+- Regenerate fused assets and every client revision for v6.0.25.
+
 ## Windows checkout and client documentation (2026-12-07)
 
 - Accept Git's CRLF checkout in the artifact, capability matrix and [Karing generation checks](Sing-box内核系/Karing/CHANGELOG.md#v6024-karing7-2026-12-07).

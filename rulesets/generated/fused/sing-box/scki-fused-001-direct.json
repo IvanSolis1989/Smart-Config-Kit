@@ -6,6 +6,11 @@
         "login.nvidia.cn",
         "dns.weixin.qq.com",
         "dns.weixin.qq.com.cn",
+        "szlong.weixin.qq.com",
+        "hklong.weixin.qq.com",
+        "hkshort.weixin.qq.com",
+        "static.dingtalk.com",
+        "mcs.doubao.com",
         "drpf-g10.proxima.nie.netease.com",
         "sigma-performance-g10.proxima.nie.netease.com",
         "i.mi.com",
@@ -20,12 +25,7 @@
         "crl3.digicert.com",
         "crl4.digicert.com",
         "ocsp.digicert.com",
-        "ocsp.sectigo.com",
-        "szlong.weixin.qq.com",
-        "hklong.weixin.qq.com",
-        "hkshort.weixin.qq.com",
-        "static.dingtalk.com",
-        "mcs.doubao.com"
+        "ocsp.sectigo.com"
       ],
       "domain_suffix": [
         "account.xiaomi.com",

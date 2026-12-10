@@ -3,7 +3,6 @@ host, audio4-ak-spotify-com.akamaized.net
 host, cdn-spotify-experiments.conductrics.com
 host, heads-ak-spotify-com.akamaized.net
 host, heads4-ak-spotify-com.akamaized.net
-host, spotify.com.edgesuite.net
 host, spotify.map.fastly.net
 host, spotify.map.fastlylb.net
 host-suffix, byspotify.com
@@ -23,6 +22,7 @@ host-suffix, spotifyforbrands.com
 host-suffix, spotifyforvendors.com
 host-suffix, spotifyjobs.com
 host-suffix, tospotify.com
+host-suffix, spotify.com.edgesuite.net
 host-suffix, p-cdn.us
 host-suffix, sndcdn.com
 host-suffix, soundcloud.com
@@ -36,6 +36,8 @@ host-suffix, wimpmusic.com
 host-suffix, deezer.com
 host-suffix, dzcdn.net
 host-suffix, overcast.fm
+host, last.us11.list-manage.com
+host, lastfm-img2.akamaized.net
 host-suffix, audioscrobbler.com
 host-suffix, bbfc1.tk
 host-suffix, bc9oa.tk
@@ -65,8 +67,6 @@ host-suffix, rfnva.tk
 host-suffix, rmohl.tk
 host-suffix, tnjqk.tk
 host-suffix, wznka.tk
-host, last.us11.list-manage.com
-host, lastfm-img2.akamaized.net
 host-suffix, cobeuz.fr
 host-suffix, cobuz.fr
 host-suffix, cobuzz.fr

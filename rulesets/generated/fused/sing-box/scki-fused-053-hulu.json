@@ -2,6 +2,9 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "live-mediashield-ava-hulustream-com.akamaized.net"
+      ],
       "domain_suffix": [
         "112263.com",
         "assetshuluimcom-a.akamaihd.net",
@@ -60,9 +63,6 @@
         "thehulubraintrust.com",
         "wwwhuluplus.com",
         "yb.uncn.jp"
-      ],
-      "domain": [
-        "live-mediashield-ava-hulustream-com.akamaized.net"
       ]
     },
     {

@@ -1,4 +1,9 @@
 # These Microsoft service domains are otherwise captured by broad AI live.com rules.
+# First-party Microsoft endpoints on shared CDN tenancy are anchored here so the
+# generic azureedge.net fallback cannot reclassify them after upstream drift.
+# Microsoft Flight Simulator service and content-download endpoints.
+DOMAIN-SUFFIX,flightsimulator.azureedge.net
+DOMAIN-SUFFIX,flightsimulator.com
 DOMAIN,login.live.com
 DOMAIN,g.live.com
 DOMAIN-SUFFIX,officeapps.live.com

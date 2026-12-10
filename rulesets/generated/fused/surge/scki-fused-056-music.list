@@ -3,7 +3,6 @@ DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,heads4-ak-spotify-com.akamaized.net
-DOMAIN,spotify.com.edgesuite.net
 DOMAIN,spotify.map.fastly.net
 DOMAIN,spotify.map.fastlylb.net
 DOMAIN-SUFFIX,byspotify.com
@@ -23,6 +22,7 @@ DOMAIN-SUFFIX,spotifyforbrands.com
 DOMAIN-SUFFIX,spotifyforvendors.com
 DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,tospotify.com
+DOMAIN-SUFFIX,spotify.com.edgesuite.net
 DOMAIN-SUFFIX,p-cdn.us
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
@@ -36,6 +36,8 @@ DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dzcdn.net
 DOMAIN-SUFFIX,overcast.fm
+DOMAIN,last.us11.list-manage.com
+DOMAIN,lastfm-img2.akamaized.net
 DOMAIN-SUFFIX,audioscrobbler.com
 DOMAIN-SUFFIX,bbfc1.tk
 DOMAIN-SUFFIX,bc9oa.tk
@@ -65,8 +67,6 @@ DOMAIN-SUFFIX,rfnva.tk
 DOMAIN-SUFFIX,rmohl.tk
 DOMAIN-SUFFIX,tnjqk.tk
 DOMAIN-SUFFIX,wznka.tk
-DOMAIN,last.us11.list-manage.com
-DOMAIN,lastfm-img2.akamaized.net
 DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
 DOMAIN-SUFFIX,cobuzz.fr

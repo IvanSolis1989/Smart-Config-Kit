@@ -16,6 +16,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.25-v2n.15 (2026-12-10)
+
+- Flatten the v6.0.25 fused sing-box rules with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.
+- Renew the routing revision metadata.
+
 ## v6.0.24-v2n.14 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.

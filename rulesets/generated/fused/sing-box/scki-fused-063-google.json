@@ -2,6 +2,9 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "scholar.google.com"
+      ],
       "domain_suffix": [
         "1lib.cloud",
         "1lib.domains",
@@ -233,9 +236,6 @@
         "zlibcdn.com",
         "zlibcdn2.com",
         "zotero.org"
-      ],
-      "domain": [
-        "scholar.google.com"
       ]
     }
   ]

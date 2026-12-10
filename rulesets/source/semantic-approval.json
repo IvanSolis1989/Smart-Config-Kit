@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "beforeIdentity": "1b09ee2233c56f3cc1de5216d5bb243e0572a65c8b4799cf6affe8f09026b4a0",
-  "afterIdentity": "b8ac3f9a4b316ce272f65907a23b4ff5b24cc1cbbb83a2b272862d006dae5d88",
-  "reviewedChangeDigest": "73e275983ec4cd7580d282148c91d0d69ac0cfcb2af3cd058b2946041b4145e6",
-  "reviewedEvidenceDigest": "6345bbbad4f2857d67fb7671905d893ec7535c486c0c853579c0e5225cb23f0a",
-  "acknowledgedUndecidableDigest": "d6cead32f03a69353c3bc6d9f1a141c85e97e3012f198fd37a5d057ec7db9777",
-  "baselineRef": "010ebff48f7e5215b78b55cab14d9cc99e2d6e3f",
-  "reason": "Reviewed for the maintainer-authorized v6.0.24 publication. Move the exact Copilot origin-tracker host ahead of advertising and narrow the Dola, ByteDance and Fathom AI matches. Official sing-box 1.13.14 and 1.14.6 verified all seven static witnesses in both the baseline and candidate using the generated TCP routing order and all 78 local SRS assets. Two origin-tracker lookalikes stay in Tools, three former AI matches fall through to FINAL, and two boundary lookalikes stay at FINAL. Both cores rejected all seven inputs against the isolated RE2 blocker and matched the positive control. The bounded static projection retains its original seven unknown values. Native verification receipt SHA-256: ba3c4eb5587442a64dc8f0eebc1bc8b154506ef95c623274f70ccbe78b7574ff. Mihomo v1.19.32 independently agreed on all seven baseline and candidate results with 149 native providers and 168 ordered rules, and reproduced the isolated RE2 control. Mihomo native receipt SHA-256: 26fbd39fabb8060967d315e43bf5884dc7757114bc80a5f0052ae51889941e39."
+  "beforeIdentity": "b8ac3f9a4b316ce272f65907a23b4ff5b24cc1cbbb83a2b272862d006dae5d88",
+  "afterIdentity": "3f9b859930541657594e8b486b3a61db23b13f3ead21b8239e68d74b25ccbc3b",
+  "reviewedChangeDigest": "fc637165bb853208f6507c240c418256861094c1219ed6562dfeabd652539d26",
+  "reviewedEvidenceDigest": "7db7ec442f3c5c3f3981d6463bb5aa5874119c62e7930be27f15d42499d49353",
+  "acknowledgedUndecidableDigest": "decf8115f5bf85ce4ada410177436c127cc32840e65dbc324f23e2ba9981c1c9",
+  "acknowledgeTruncation": true,
+  "baselineRef": "aefb06b3bdf62c6cb2786226b77ddaf8a5bceb7d",
+  "reason": "Reviewed for the maintainer-authorized v6.0.25 publication. The delta contains the scheduled MetaCubeX sync exercised by the weekly workflow plus two local guard anchors: Microsoft Flight Simulator service domains are pinned ahead of the shared azureedge.net CDN fallback, and the CHINANET-FJ 1.0.1.0/24 and 1.0.2.0/23 blocks dropped by upstream geoip:cn drift are pinned to the domestic IP policy. The bounded domain-projection report records 64 changed providers, 401 route changes and 649 undecidable witnesses; truncation and unknown witnesses are acknowledged, not converted into match conclusions. Focused verification: domestic-route-regression 16/16 keeps flightsimulator.azureedge.net and flightsimulator.com on Microsoft while foo.azureedge.net and notflightsimulator.azureedge.net remain international; official sing-box 1.13 and 1.14 passed 8/8 schema tests including 1.0.1.1 and 240e::1 cn-ip matches and 1.0.0.255 and 2606:4700:4700::1111 non-matches; JS overwrite, strict artifact contracts (2326 checks), PROCESS-NAME, asset-size and ADFP validations passed."
 }

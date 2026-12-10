@@ -9,6 +9,8 @@ domain_set:
   - "oasisauth.h3c.com"
   - "routerlogin.com"
   - "www.routerlogin.com"
+  - "localhost.weixin.qq.com"
+  - "localhost.work.weixin.qq.com"
   - "tplogin.cn"
   - "miwifi.com"
   - "www.miwifi.com"

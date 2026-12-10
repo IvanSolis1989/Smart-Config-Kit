@@ -1,3 +1,4 @@
+host, scholar.google.com
 host-suffix, 1lib.cloud
 host-suffix, 1lib.domains
 host-suffix, 1lib.education
@@ -228,4 +229,3 @@ host-suffix, zlib.life
 host-suffix, zlibcdn.com
 host-suffix, zlibcdn2.com
 host-suffix, zotero.org
-host, scholar.google.com

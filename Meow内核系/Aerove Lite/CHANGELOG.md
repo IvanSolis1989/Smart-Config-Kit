@@ -11,6 +11,11 @@
 
 [Core family](../README.md) · [Support queue](../../docs/support-queue.md#aerove-lite-meow)
 
+## v6.0.25-meow.14 (2026-12-10)
+
+- Rebuild the partitioned AEROVE rule assets with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.
+- Renew the fused asset revision for v6.0.25.
+
 ## v6.0.24-meow.13 (2026-11-28)
 
 - Use the exact Copilot public-code detection hostname before the advertising rule. Limit Dola and ByteDance AI routing to service-specific matches.
