@@ -13,6 +13,12 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.md) · [Repository documentation](../../docs/README.md)
 
+## v6.0.26-stash.22 (2026-12-11)
+
+- 继承 CMFA 的新规则顺序：私有网段直连位于首位，内网与 mDNS 流量不再进入广告规则集。
+- 继承 `scki-httpdns-guard` 以及 fake-ip 白名单新增的运营商认证域名与 `lancache.steamcontent.com`。
+- Stash 生成器按 Wiki 白名单剔除 `size-limit` 等未确认字段，其余结构与 CMFA 保持一致。
+
 ## v6.0.25-stash.21 (2026-12-10)
 
 - Regenerate from CMFA v6.0.25-cmfa.21 with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

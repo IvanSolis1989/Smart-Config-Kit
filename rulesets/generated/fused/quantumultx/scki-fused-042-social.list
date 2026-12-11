@@ -564,7 +564,6 @@ ip6-cidr, 2a03:2887:ff22::/47, no-resolve
 ip6-cidr, 2a03:2887:ff27::/48, no-resolve
 ip6-cidr, 2a03:2887:ff28::/46, no-resolve
 ip6-cidr, 2a03:2887:ff2e::/47, no-resolve
-ip6-cidr, 2a03:2887:ff30::/48, no-resolve
 ip6-cidr, 2a03:2887:ff33::/48, no-resolve
 ip6-cidr, 2a03:2887:ff37::/48, no-resolve
 ip6-cidr, 2a03:2887:ff38::/46, no-resolve

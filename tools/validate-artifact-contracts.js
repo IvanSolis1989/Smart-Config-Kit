@@ -180,6 +180,7 @@ const PASSWALL_CN_GAME_REQUIRED = [
   'domain:wanmei.com',
   'domain:battlenet.com.cn',
 ];
+const PRE_AD_NEUTRAL_PROVIDERS = new Set(['scki-local-direct', 'scki-local-direct-domain', 'scki-local-direct-ipcidr']);
 const SINGBOX_BUSINESS_ORDER = [
   '🤖 AI 服务',
   '💰 加密货币',
@@ -2051,7 +2052,8 @@ function validateJsonProducts(record, baselineVersion) {
   const firstDnsAdSegment = CURRENT_FUSED.segments.find(segment => segment.policy === '🛑 广告拦截' && segment.files.sing_box);
   const adSourceIndex = CURRENT_FUSED.source_segments.findIndex(segment => segment.id === firstDnsAdSegment?.id);
   const precedingAdExceptions = adSourceIndex < 0 ? [] : CURRENT_FUSED.source_segments.slice(0, adSourceIndex)
-    .filter(segment => segment.source_rules.length && segment.source_rules.every(rule => rule.startsWith('RULE-SET,scki-adfp-')))
+    .filter(segment => segment.source_rules.length && segment.source_rules.every(rule => rule.startsWith('RULE-SET,scki-adfp-')
+      || (rule.startsWith('RULE-SET,') && PRE_AD_NEUTRAL_PROVIDERS.has(rule.split(',')[1]))))
     .map(segment => segment.id);
   const expectedDnsHead = [
     { rule_set: ['geosite-private'], action: 'route', server: 'dns_direct' },

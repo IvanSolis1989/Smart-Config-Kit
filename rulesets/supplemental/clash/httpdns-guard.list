@@ -1,0 +1,7 @@
+# v6.0.26 HTTPDNS guard: keep application DNS on the client resolver stack.
+# Generic DOMAIN-KEYWORD,httpdns and the ad providers already cover most vendor
+# hosts. WeChat endpoints stay intentionally reachable through scki-adfp-direct
+# (see rulesets/supplemental/clash/adfp-direct.list), so this set adds only
+# endpoints that no earlier rule covers.
+DOMAIN,dns2.q2cdn.com
+DOMAIN-KEYWORD,httpsdns

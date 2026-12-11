@@ -16,6 +16,15 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.26 (2026-12-11)
+
+- ★ FIX#LAN-FIRST：本地/私有网段直连基线前移到全部业务规则之前，局域网、NAS、打印机与 mDNS 流量不再经过广告/威胁情报规则集，也不会触发无谓 DNS 解析。
+- ★ FIX#HTTPDNS-GUARD：新增 `scki-httpdns-guard`，补齐 `dns2.q2cdn.com` 与 `httpsdns` 变体；微信 `dns.weixin.qq.com`/`aedns.weixin.qq.com` 仍由既有规则处理（v6.0.14 显式放行与 `blockhttpdnsplus` 拦截），不重复声明。
+- ★ FAKEIP-REALIP：fake-ip 白名单补充运营商登录/短信认证域名与 Steam 局域网缓存。
+- ★ PROVIDER-SIZE-LIMIT：Mihomo 系 `rule-providers` 增加 12 MiB `size-limit`，上游资产被替换为异常大文件时快速失败。
+- 静态语义分析器按官方语义处理 `no-resolve`：仅有域名、未解析 IP 时判定不匹配，修正 ADFP 首命中探针与 Sing-box DNS 广告例外的分段约束。
+- 全端同步再生：CMFA / Clash Party / OpenClash / FlClash / Stash / Egern / Shadowrocket / Surge / Loon / Quantumult X / Sing-box / v2rayN / Passwall / Passwall2 / Karing / Meow。
+
 ## v6.0.25 (2026-12-10)
 
 - Anchor Flight Simulator service domains in the Microsoft live guard so the shared `azureedge.net` CDN fallback cannot reclassify them as international sites after upstream provider drift. See the [routing change](Mihomo内核系/Clash%20Party/CHANGELOG.md#v6025-dns32--v6025-normal32-2026-12-10).

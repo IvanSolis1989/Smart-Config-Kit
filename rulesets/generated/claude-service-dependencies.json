@@ -81,9 +81,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -93,7 +103,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -103,7 +113,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -113,7 +123,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -123,7 +133,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -132,7 +142,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -141,7 +151,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -150,7 +160,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -159,7 +169,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -168,20 +178,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -383,9 +383,19 @@
             "unknownBlockerCount": 27,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -395,7 +405,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -405,7 +415,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -415,7 +425,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -425,7 +435,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -434,7 +444,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -443,7 +453,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -452,7 +462,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -461,7 +471,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -470,20 +480,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -725,9 +725,19 @@
             "unknownBlockerCount": 27,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -737,7 +747,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -747,7 +757,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -757,7 +767,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -767,7 +777,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -776,7 +786,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -785,7 +795,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -794,7 +804,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -803,7 +813,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -812,20 +822,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -1068,9 +1068,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -1080,7 +1090,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -1090,7 +1100,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -1100,7 +1110,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -1110,7 +1120,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1119,7 +1129,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1128,7 +1138,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1137,7 +1147,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1146,7 +1156,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1155,20 +1165,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -1328,7 +1328,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,a-api.anthropic.com",
               "entryIndex": 3,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
@@ -1337,7 +1337,7 @@
             "hit": {
               "entry": "DOMAIN,a-api.anthropic.com",
               "entryIndex": 3,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
@@ -1356,28 +1356,31 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,a-api.anthropic.com",
               "entryIndex": 3,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
               "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
             },
-            "hit": {
-              "entry": "DOMAIN,a-api.anthropic.com",
-              "entryIndex": 3,
-              "index": 3,
-              "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
-              "policy": "🤖 AI 服务",
-              "provider": "scki-fused-004-ai-domain",
-              "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-            },
+            "hit": null,
             "mode": "full",
             "overlapCount": 0,
             "overlaps": [],
-            "policy": "🤖 AI 服务",
-            "status": "match",
-            "unknownBlockerCount": 0,
-            "unknownBlockers": []
+            "policy": null,
+            "status": "unknown",
+            "unknownBlockerCount": 1,
+            "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              }
+            ]
           },
           "host": "a-api.anthropic.com",
           "witness_kind": "documented-or-candidate-host"
@@ -1423,7 +1426,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,a-cdn.anthropic.com",
               "entryIndex": 4,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
@@ -1432,7 +1435,7 @@
             "hit": {
               "entry": "DOMAIN,a-cdn.anthropic.com",
               "entryIndex": 4,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
@@ -1451,28 +1454,31 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,a-cdn.anthropic.com",
               "entryIndex": 4,
-              "index": 3,
+              "index": 4,
               "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-004-ai-domain",
               "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
             },
-            "hit": {
-              "entry": "DOMAIN,a-cdn.anthropic.com",
-              "entryIndex": 4,
-              "index": 3,
-              "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
-              "policy": "🤖 AI 服务",
-              "provider": "scki-fused-004-ai-domain",
-              "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-            },
+            "hit": null,
             "mode": "full",
             "overlapCount": 0,
             "overlaps": [],
-            "policy": "🤖 AI 服务",
-            "status": "match",
-            "unknownBlockerCount": 0,
-            "unknownBlockers": []
+            "policy": null,
+            "status": "unknown",
+            "unknownBlockerCount": 1,
+            "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              }
+            ]
           },
           "host": "a-cdn.anthropic.com",
           "witness_kind": "documented-or-candidate-host"
@@ -1561,9 +1567,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -1573,7 +1589,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -1583,7 +1599,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -1593,7 +1609,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -1603,7 +1619,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1612,7 +1628,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1621,7 +1637,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1630,7 +1646,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1639,7 +1655,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1648,20 +1664,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -1863,9 +1869,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -1875,7 +1891,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -1885,7 +1901,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -1895,7 +1911,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -1905,7 +1921,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1914,7 +1930,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1923,7 +1939,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1932,7 +1948,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1941,7 +1957,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -1950,20 +1966,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -2165,9 +2171,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -2177,7 +2193,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -2187,7 +2203,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -2197,7 +2213,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -2207,7 +2223,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2216,7 +2232,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2225,7 +2241,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2234,7 +2250,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2243,7 +2259,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2252,20 +2268,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -2467,9 +2473,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -2479,7 +2495,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -2489,7 +2505,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -2499,7 +2515,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -2509,7 +2525,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2518,7 +2534,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2527,7 +2543,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2536,7 +2552,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2545,7 +2561,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2554,20 +2570,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -2769,9 +2775,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -2781,7 +2797,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -2791,7 +2807,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -2801,7 +2817,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -2811,7 +2827,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2820,7 +2836,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2829,7 +2845,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2838,7 +2854,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2847,7 +2863,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -2856,20 +2872,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -3071,9 +3077,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -3083,7 +3099,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -3093,7 +3109,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -3103,7 +3119,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -3113,7 +3129,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3122,7 +3138,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3131,7 +3147,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3140,7 +3156,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3149,7 +3165,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3158,20 +3174,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -3373,9 +3379,19 @@
             "unknownBlockerCount": 28,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -3385,7 +3401,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -3395,7 +3411,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -3405,7 +3421,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -3415,7 +3431,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3424,7 +3440,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3433,7 +3449,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3442,7 +3458,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3451,7 +3467,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3460,20 +3476,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -3725,9 +3731,19 @@
             "unknownBlockerCount": 27,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -3737,7 +3753,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -3747,7 +3763,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -3757,7 +3773,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -3767,7 +3783,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3776,7 +3792,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3785,7 +3801,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3794,7 +3810,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3803,7 +3819,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -3812,20 +3828,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -4033,9 +4039,19 @@
             "unknownBlockerCount": 27,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -4045,7 +4061,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -4055,7 +4071,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -4065,7 +4081,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -4075,7 +4091,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4084,7 +4100,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4093,7 +4109,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4102,7 +4118,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4111,7 +4127,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4120,20 +4136,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -4376,9 +4382,19 @@
             "unknownBlockerCount": 27,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -4388,7 +4404,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -4398,7 +4414,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -4408,7 +4424,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -4418,7 +4434,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4427,7 +4443,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4436,7 +4452,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4445,7 +4461,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4454,7 +4470,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4463,20 +4479,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -4718,9 +4724,19 @@
             "unknownBlockerCount": 28,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -4730,7 +4746,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -4740,7 +4756,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -4750,7 +4766,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -4760,7 +4776,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4769,7 +4785,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4778,7 +4794,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4787,7 +4803,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4796,7 +4812,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -4805,20 +4821,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -5070,9 +5076,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -5082,7 +5098,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -5092,7 +5108,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -5102,7 +5118,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -5112,7 +5128,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5121,7 +5137,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5130,7 +5146,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5139,7 +5155,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5148,7 +5164,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5157,20 +5173,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -5374,9 +5380,19 @@
             "unknownBlockerCount": 25,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -5386,7 +5402,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -5396,7 +5412,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -5406,7 +5422,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -5416,7 +5432,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5425,7 +5441,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5434,7 +5450,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5443,7 +5459,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5452,7 +5468,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5461,20 +5477,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -5699,9 +5705,19 @@
             "unknownBlockerCount": 28,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -5711,7 +5727,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -5721,7 +5737,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -5731,7 +5747,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -5741,7 +5757,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5750,7 +5766,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5759,7 +5775,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5768,7 +5784,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5777,7 +5793,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -5786,20 +5802,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -6009,8 +6015,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357022,
-              "index": 11,
+              "entryIndex": 357394,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6018,8 +6024,8 @@
             },
             "hit": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357022,
-              "index": 11,
+              "entryIndex": 357394,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6037,8 +6043,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357022,
-              "index": 11,
+              "entryIndex": 357394,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6050,12 +6056,22 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 2,
+            "unknownBlockerCount": 3,
             "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
               {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -6065,7 +6081,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -6159,9 +6175,19 @@
             "unknownBlockerCount": 23,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -6171,7 +6197,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -6181,7 +6207,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -6191,7 +6217,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -6201,7 +6227,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6210,7 +6236,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6219,7 +6245,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6228,7 +6254,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6237,7 +6263,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6246,20 +6272,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -6460,9 +6476,19 @@
             "unknownBlockerCount": 29,
             "unknownBlockers": [
               {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
+              {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -6472,7 +6498,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -6482,7 +6508,7 @@
               {
                 "entry": "IP-CIDR,157.148.47.204/32",
                 "entryIndex": 0,
-                "index": 12,
+                "index": 13,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
@@ -6492,7 +6518,7 @@
               {
                 "entry": "IP-CIDR,0.0.0.0/24",
                 "entryIndex": 0,
-                "index": 21,
+                "index": 22,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-016-ad-ipcidr",
@@ -6502,7 +6528,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
                 "entryIndex": null,
-                "index": 24,
+                "index": 25,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "📹 YouTube",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6511,7 +6537,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
                 "entryIndex": null,
-                "index": 25,
+                "index": 26,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🔍 Google 服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6520,7 +6546,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
                 "entryIndex": null,
-                "index": 26,
+                "index": 27,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "Ⓜ️ 微软服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6529,7 +6555,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
                 "entryIndex": null,
-                "index": 27,
+                "index": 28,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "🍎 苹果服务",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6538,7 +6564,7 @@
               {
                 "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
                 "entryIndex": null,
-                "index": 28,
+                "index": 29,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
@@ -6547,20 +6573,10 @@
               {
                 "entry": "DST-PORT,7680,REJECT",
                 "entryIndex": null,
-                "index": 29,
+                "index": 30,
                 "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
                 "policy": "REJECT",
                 "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,172.90.1.130/32,no-resolve",
-                "entryIndex": 0,
-                "index": 31,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-ipcidr-no-resolve.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-ipcidr-no-resolve",
-                "reason": "destination IP or DNS resolution outcome missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               },
               {
@@ -6777,8 +6793,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90542,
-              "index": 11,
+              "entryIndex": 90541,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6786,8 +6802,8 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90542,
-              "index": 11,
+              "entryIndex": 90541,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6805,8 +6821,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90542,
-              "index": 11,
+              "entryIndex": 90541,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6818,12 +6834,22 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 2,
+            "unknownBlockerCount": 3,
             "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
               {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -6833,7 +6859,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -6884,7 +6910,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
               "entryIndex": 8391,
-              "index": 11,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6893,7 +6919,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
               "entryIndex": 8391,
-              "index": 11,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6912,7 +6938,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
               "entryIndex": 8391,
-              "index": 11,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6924,12 +6950,22 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 2,
+            "unknownBlockerCount": 3,
             "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
               {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -6939,7 +6975,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -6989,8 +7025,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77803,
-              "index": 11,
+              "entryIndex": 77802,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -6998,8 +7034,8 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77803,
-              "index": 11,
+              "entryIndex": 77802,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -7017,8 +7053,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77803,
-              "index": 11,
+              "entryIndex": 77802,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -7030,12 +7066,22 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 2,
+            "unknownBlockerCount": 3,
             "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
               {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -7045,7 +7091,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -7095,8 +7141,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82026,
-              "index": 11,
+              "entryIndex": 82025,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -7104,8 +7150,8 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82026,
-              "index": 11,
+              "entryIndex": 82025,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -7123,8 +7169,8 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82026,
-              "index": 11,
+              "entryIndex": 82025,
+              "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
               "provider": "scki-fused-010-ad-domain",
@@ -7136,12 +7182,22 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 2,
+            "unknownBlockerCount": 3,
             "unknownBlockers": [
+              {
+                "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
+                "entryIndex": 0,
+                "index": 1,
+                "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.yaml",
+                "policy": "DIRECT",
+                "provider": "scki-fused-001-direct-ipcidr-no-resolve",
+                "reason": "destination IP or DNS resolution outcome missing",
+                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
+              },
               {
                 "entry": "PROCESS-NAME,Lemon8",
                 "entryIndex": 0,
-                "index": 8,
+                "index": 9,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
                 "policy": "📱 社交媒体",
                 "provider": "scki-fused-008-social-residual",
@@ -7151,7 +7207,7 @@
               {
                 "entry": "PROCESS-NAME,TikTok",
                 "entryIndex": 0,
-                "index": 10,
+                "index": 11,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
                 "policy": "🎵 TikTok",
                 "provider": "scki-fused-009-tiktok-residual",
@@ -7185,10 +7241,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "748db62543148366efd17fd94a9bc397dd196b4a2ad0cc18b58592db4dfc354f",
+  "report_identity": "eacf9cfd04b633c6ccec1bf2933f9ce927ba51f323f682abc1d5a099b687e6cc",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "3f9b859930541657594e8b486b3a61db23b13f3ead21b8239e68d74b25ccbc3b",
+  "semantic_identity": "07a12796f14887350efd719499169643b7fe8109ab8903ec5a6841ae4b06f7c5",
   "sources": [
     {
       "authority": "anthropic",
@@ -7267,7 +7323,7 @@
     "domain_projection_unknown_count": 0,
     "enforced_domain_projection_unknown_count": 0,
     "entries": 26,
-    "full_static_unknown_count": 25,
+    "full_static_unknown_count": 27,
     "optional_blocked_count": 1,
     "pending": 6,
     "policy_gap_count": 0,

@@ -9,6 +9,13 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.md) · [Repository documentation](../../docs/README.md)
 
+## v6.0.26-egern.20 (2026-12-11)
+
+- ★ FIX#LAN-FIRST：本地直连规则集前移；`local-direct` 新增 RFC1918/回环/CGNAT/组播/IPv6 ULA 网段并生成 `no_resolve: true`。
+- ★ FIX#HTTPDNS-GUARD：新增 `scki-httpdns-guard` 原生规则集（`domain_set` + `domain_keyword_set`）。
+- 规则优化器允许单标签域名（`localhost`），不再把合法域名误判为缺失取值的规则类型。
+- 全量原生规则集按 v6.0.26 重新生成（142 个原生规则集，154 条 rules）。
+
 ## v6.0.25-egern.19 (2026-12-10)
 
 - Regenerate from CMFA v6.0.25-cmfa.21 with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

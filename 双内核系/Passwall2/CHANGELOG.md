@@ -15,6 +15,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.26-pw2.17 (2026-12-11)
+
+- 重新生成 78 条 fused `.srs` shunt rule；私有网段直连前移，新增 HTTPDNS 拦截。
+- 与 Passwall 共用规则语法，仍需 `sing-box` + `_shunt` 后端。
+
 ## v6.0.25-pw2.16 (2026-12-10)
 
 - Renew the fused SRS shunt rules with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

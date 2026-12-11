@@ -9,6 +9,11 @@
 
 [Usage](README.md) · [Support queue](../../docs/support-queue.md#meow) · [Documentation](../../docs/README.md)
 
+## v6.0.26-meow.15 (2026-12-11)
+
+- Meow JS 与原生 YAML 同步再生，私有网段直连前移，新增 HTTPDNS 拦截。
+- AEROVE 资源按 v6.0.26 重新分片，148 个来源、6 个分片，谓词并集校验通过。
+
 ## v6.0.25-meow.10 (2026-12-10)
 
 - Regenerate the native YAML with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_graph_version": "v6.0.25",
+  "source_graph_version": "v6.0.26",
   "registry_sha256": "214bacf8b574f4c431373880af0adc8a7e6b1e256abde496b439a07f3c313601",
   "total_records": 41,
   "coverage": {
@@ -10,12 +10,12 @@
     "scki-adfp-ai": 6
   },
   "ordered_provider_indices": {
-    "scki-adfp-direct": 0,
-    "scki-adfp-intl-site": 1,
-    "scki-adfp-payments": 2,
-    "scki-adfp-ai": 3
+    "scki-adfp-direct": 1,
+    "scki-adfp-intl-site": 2,
+    "scki-adfp-payments": 3,
+    "scki-adfp-ai": 4
   },
-  "anti_ad_index": 9,
+  "anti_ad_index": 10,
   "scope": "Registered payload coverage, matching boundaries and static early first-match probes; no live-client claim.",
   "registry": {
     "path": "rulesets/source/adfp-exceptions.json",
@@ -52,261 +52,313 @@
   "probes": [
     {
       "host": "static.dingtalk.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "issue-203-dingtalk-static"
     },
     {
       "host": "mcs.doubao.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "issue-203-doubao-mcs"
     },
     {
       "host": "a-api.anthropic.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "claude-desktop-a-api"
     },
     {
       "host": "a-cdn.anthropic.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "claude-desktop-a-cdn"
     },
     {
       "host": "origin-tracker.githubusercontent.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "github-copilot-origin-tracker"
     },
     {
       "host": "login.nvidia.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "nvidia-cn-login"
     },
     {
       "host": "dns.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-httpdns-primary"
     },
     {
       "host": "dns.weixin.qq.com.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-httpdns-cn"
     },
     {
       "host": "drpf-g10.proxima.nie.netease.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "netease-game-drpf"
     },
     {
       "host": "sigma-performance-g10.proxima.nie.netease.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "netease-game-sigma"
     },
     {
       "host": "account.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-account"
     },
     {
       "host": "login.account.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-account"
     },
     {
       "host": "passport.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-passport"
     },
     {
       "host": "api.passport.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-passport"
     },
     {
       "host": "micloud.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-micloud"
     },
     {
       "host": "api.micloud.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-micloud"
     },
     {
       "host": "i.mi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-cloud-entry"
     },
     {
       "host": "auth.be.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-auth-be"
     },
     {
       "host": "idm.api.io.mi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-identity-api"
     },
     {
       "host": "api.installer.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-installer-api"
     },
     {
       "host": "flash.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-flash-service"
     },
     {
       "host": "mazu.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-mazu-service"
     },
     {
       "host": "ccc.sys.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-system-service"
     },
     {
       "host": "register.xmpush.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-push-registration"
     },
     {
       "host": "jpush.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-cn"
     },
     {
       "host": "push.jpush.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-cn"
     },
     {
       "host": "jpush.io",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-io"
     },
     {
       "host": "api.jpush.io",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-io"
     },
     {
       "host": "msg.umeng.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "umeng-message"
     },
     {
       "host": "getui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-com"
     },
     {
       "host": "sdk.getui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-com"
     },
     {
       "host": "getui.net",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-net"
     },
     {
       "host": "sdk.getui.net",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-net"
     },
     {
       "host": "gepush.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "gepush-com"
     },
     {
       "host": "sdk.gepush.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "gepush-com"
     },
     {
       "host": "cloudflarestorage.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "cloudflare-r2-storage"
     },
     {
       "host": "bucket.r2.cloudflarestorage.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "cloudflare-r2-storage"
     },
     {
       "host": "paddle.com",
+      "resolution": "unresolved",
       "expected_policy": "🏦 金融支付",
       "exception_id": "paddle-payments"
     },
     {
       "host": "analytics.paddle.com",
+      "resolution": "unresolved",
       "expected_policy": "🏦 金融支付",
       "exception_id": "paddle-payments"
     },
     {
       "host": "browser-intake-datadoghq.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-datadog-telemetry"
     },
     {
       "host": "o33249.ingest.sentry.io",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-sentry-telemetry-eu"
     },
     {
       "host": "o33249.ingest.us.sentry.io",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-sentry-telemetry-us"
     },
     {
       "host": "crl3.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-crl3-digicert-com"
     },
     {
       "host": "crl4.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-crl4-digicert-com"
     },
     {
       "host": "ocsp.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-ocsp-digicert-com"
     },
     {
       "host": "ocsp.sectigo.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-ocsp-sectigo-com"
     },
     {
       "host": "mail.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-mail-live-com"
     },
     {
       "host": "outlook.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-outlook-live-com"
     },
     {
       "host": "child.outlook.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-outlook-live-com"
     },
     {
       "host": "szlong.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-szlong"
     },
     {
       "host": "hklong.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-hklong"
     },
     {
       "host": "hkshort.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-hkshort"
     }
@@ -314,6 +366,7 @@
   "ordered_positive_probes": [
     {
       "host": "static.dingtalk.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "issue-203-dingtalk-static",
       "mode": "full-static",
@@ -323,7 +376,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,static.dingtalk.com",
-        "entryIndex": 6,
+        "entryIndex": 15,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -331,6 +384,7 @@
     },
     {
       "host": "mcs.doubao.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "issue-203-doubao-mcs",
       "mode": "full-static",
@@ -340,7 +394,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,mcs.doubao.com",
-        "entryIndex": 7,
+        "entryIndex": 16,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -348,6 +402,7 @@
     },
     {
       "host": "a-api.anthropic.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "claude-desktop-a-api",
       "mode": "full-static",
@@ -358,13 +413,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,a-api.anthropic.com",
         "entryIndex": 3,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "a-cdn.anthropic.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "claude-desktop-a-cdn",
       "mode": "full-static",
@@ -375,13 +431,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,a-cdn.anthropic.com",
         "entryIndex": 4,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "origin-tracker.githubusercontent.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "github-copilot-origin-tracker",
       "mode": "full-static",
@@ -392,13 +449,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,origin-tracker.githubusercontent.com",
         "entryIndex": 5,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "login.nvidia.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "nvidia-cn-login",
       "mode": "full-static",
@@ -408,7 +466,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,login.nvidia.cn",
-        "entryIndex": 0,
+        "entryIndex": 9,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -416,6 +474,7 @@
     },
     {
       "host": "dns.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-httpdns-primary",
       "mode": "full-static",
@@ -425,7 +484,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,dns.weixin.qq.com",
-        "entryIndex": 1,
+        "entryIndex": 10,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -433,6 +492,7 @@
     },
     {
       "host": "dns.weixin.qq.com.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-httpdns-cn",
       "mode": "full-static",
@@ -442,7 +502,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,dns.weixin.qq.com.cn",
-        "entryIndex": 2,
+        "entryIndex": 11,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -450,6 +510,7 @@
     },
     {
       "host": "drpf-g10.proxima.nie.netease.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "netease-game-drpf",
       "mode": "full-static",
@@ -459,7 +520,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,drpf-g10.proxima.nie.netease.com",
-        "entryIndex": 8,
+        "entryIndex": 17,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -467,6 +528,7 @@
     },
     {
       "host": "sigma-performance-g10.proxima.nie.netease.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "netease-game-sigma",
       "mode": "full-static",
@@ -476,7 +538,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,sigma-performance-g10.proxima.nie.netease.com",
-        "entryIndex": 9,
+        "entryIndex": 18,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -484,6 +546,7 @@
     },
     {
       "host": "account.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-account",
       "mode": "full-static",
@@ -493,7 +556,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,account.xiaomi.com",
-        "entryIndex": 10,
+        "entryIndex": 19,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -501,6 +564,7 @@
     },
     {
       "host": "login.account.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-account",
       "mode": "full-static",
@@ -510,7 +574,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,account.xiaomi.com",
-        "entryIndex": 10,
+        "entryIndex": 19,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -518,6 +582,7 @@
     },
     {
       "host": "passport.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-passport",
       "mode": "full-static",
@@ -527,7 +592,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,passport.xiaomi.com",
-        "entryIndex": 11,
+        "entryIndex": 20,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -535,6 +600,7 @@
     },
     {
       "host": "api.passport.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-passport",
       "mode": "full-static",
@@ -544,7 +610,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,passport.xiaomi.com",
-        "entryIndex": 11,
+        "entryIndex": 20,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -552,6 +618,7 @@
     },
     {
       "host": "micloud.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-micloud",
       "mode": "full-static",
@@ -561,7 +628,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,micloud.xiaomi.com",
-        "entryIndex": 12,
+        "entryIndex": 21,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -569,6 +636,7 @@
     },
     {
       "host": "api.micloud.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-micloud",
       "mode": "full-static",
@@ -578,7 +646,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,micloud.xiaomi.com",
-        "entryIndex": 12,
+        "entryIndex": 21,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -586,6 +654,7 @@
     },
     {
       "host": "i.mi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-cloud-entry",
       "mode": "full-static",
@@ -595,7 +664,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,i.mi.com",
-        "entryIndex": 13,
+        "entryIndex": 22,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -603,6 +672,7 @@
     },
     {
       "host": "auth.be.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-auth-be",
       "mode": "full-static",
@@ -612,7 +682,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,auth.be.sec.miui.com",
-        "entryIndex": 14,
+        "entryIndex": 23,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -620,6 +690,7 @@
     },
     {
       "host": "idm.api.io.mi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-identity-api",
       "mode": "full-static",
@@ -629,7 +700,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,idm.api.io.mi.com",
-        "entryIndex": 15,
+        "entryIndex": 24,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -637,6 +708,7 @@
     },
     {
       "host": "api.installer.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-installer-api",
       "mode": "full-static",
@@ -646,7 +718,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,api.installer.xiaomi.com",
-        "entryIndex": 16,
+        "entryIndex": 25,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -654,6 +726,7 @@
     },
     {
       "host": "flash.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-flash-service",
       "mode": "full-static",
@@ -663,7 +736,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,flash.sec.miui.com",
-        "entryIndex": 17,
+        "entryIndex": 26,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -671,6 +744,7 @@
     },
     {
       "host": "mazu.sec.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-mazu-service",
       "mode": "full-static",
@@ -680,7 +754,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,mazu.sec.miui.com",
-        "entryIndex": 18,
+        "entryIndex": 27,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -688,6 +762,7 @@
     },
     {
       "host": "ccc.sys.miui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "miui-system-service",
       "mode": "full-static",
@@ -697,7 +772,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ccc.sys.miui.com",
-        "entryIndex": 19,
+        "entryIndex": 28,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -705,6 +780,7 @@
     },
     {
       "host": "register.xmpush.xiaomi.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "xiaomi-push-registration",
       "mode": "full-static",
@@ -714,7 +790,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,register.xmpush.xiaomi.com",
-        "entryIndex": 20,
+        "entryIndex": 29,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -722,6 +798,7 @@
     },
     {
       "host": "jpush.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-cn",
       "mode": "full-static",
@@ -731,7 +808,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.cn",
-        "entryIndex": 21,
+        "entryIndex": 30,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -739,6 +816,7 @@
     },
     {
       "host": "push.jpush.cn",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-cn",
       "mode": "full-static",
@@ -748,7 +826,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.cn",
-        "entryIndex": 21,
+        "entryIndex": 30,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -756,6 +834,7 @@
     },
     {
       "host": "jpush.io",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-io",
       "mode": "full-static",
@@ -765,7 +844,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.io",
-        "entryIndex": 22,
+        "entryIndex": 31,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -773,6 +852,7 @@
     },
     {
       "host": "api.jpush.io",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "jpush-io",
       "mode": "full-static",
@@ -782,7 +862,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.io",
-        "entryIndex": 22,
+        "entryIndex": 31,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -790,6 +870,7 @@
     },
     {
       "host": "msg.umeng.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "umeng-message",
       "mode": "full-static",
@@ -799,7 +880,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,msg.umeng.com",
-        "entryIndex": 23,
+        "entryIndex": 32,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -807,6 +888,7 @@
     },
     {
       "host": "getui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-com",
       "mode": "full-static",
@@ -816,7 +898,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.com",
-        "entryIndex": 24,
+        "entryIndex": 33,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -824,6 +906,7 @@
     },
     {
       "host": "sdk.getui.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-com",
       "mode": "full-static",
@@ -833,7 +916,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.com",
-        "entryIndex": 24,
+        "entryIndex": 33,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -841,6 +924,7 @@
     },
     {
       "host": "getui.net",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-net",
       "mode": "full-static",
@@ -850,7 +934,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.net",
-        "entryIndex": 25,
+        "entryIndex": 34,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -858,6 +942,7 @@
     },
     {
       "host": "sdk.getui.net",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "getui-net",
       "mode": "full-static",
@@ -867,7 +952,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.net",
-        "entryIndex": 25,
+        "entryIndex": 34,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -875,6 +960,7 @@
     },
     {
       "host": "gepush.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "gepush-com",
       "mode": "full-static",
@@ -884,7 +970,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,gepush.com",
-        "entryIndex": 26,
+        "entryIndex": 35,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -892,6 +978,7 @@
     },
     {
       "host": "sdk.gepush.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "gepush-com",
       "mode": "full-static",
@@ -901,7 +988,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,gepush.com",
-        "entryIndex": 26,
+        "entryIndex": 35,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -909,6 +996,7 @@
     },
     {
       "host": "cloudflarestorage.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "cloudflare-r2-storage",
       "mode": "full-static",
@@ -919,13 +1007,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.yaml",
         "entry": "DOMAIN-SUFFIX,cloudflarestorage.com",
         "entryIndex": 0,
-        "index": 1,
+        "index": 2,
         "policy": "🌐 国外网站",
         "provider": "scki-fused-002-intl-site-domain"
       }
     },
     {
       "host": "bucket.r2.cloudflarestorage.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "cloudflare-r2-storage",
       "mode": "full-static",
@@ -936,13 +1025,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.yaml",
         "entry": "DOMAIN-SUFFIX,cloudflarestorage.com",
         "entryIndex": 0,
-        "index": 1,
+        "index": 2,
         "policy": "🌐 国外网站",
         "provider": "scki-fused-002-intl-site-domain"
       }
     },
     {
       "host": "paddle.com",
+      "resolution": "unresolved",
       "expected_policy": "🏦 金融支付",
       "exception_id": "paddle-payments",
       "mode": "full-static",
@@ -953,13 +1043,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.yaml",
         "entry": "DOMAIN-SUFFIX,paddle.com",
         "entryIndex": 0,
-        "index": 2,
+        "index": 3,
         "policy": "🏦 金融支付",
         "provider": "scki-fused-003-payments-domain"
       }
     },
     {
       "host": "analytics.paddle.com",
+      "resolution": "unresolved",
       "expected_policy": "🏦 金融支付",
       "exception_id": "paddle-payments",
       "mode": "full-static",
@@ -970,13 +1061,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.yaml",
         "entry": "DOMAIN-SUFFIX,paddle.com",
         "entryIndex": 0,
-        "index": 2,
+        "index": 3,
         "policy": "🏦 金融支付",
         "provider": "scki-fused-003-payments-domain"
       }
     },
     {
       "host": "browser-intake-datadoghq.com",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-datadog-telemetry",
       "mode": "full-static",
@@ -987,13 +1079,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,browser-intake-datadoghq.com",
         "entryIndex": 0,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "o33249.ingest.sentry.io",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-sentry-telemetry-eu",
       "mode": "full-static",
@@ -1004,13 +1097,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,o33249.ingest.sentry.io",
         "entryIndex": 1,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "o33249.ingest.us.sentry.io",
+      "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "chatgpt-sentry-telemetry-us",
       "mode": "full-static",
@@ -1021,13 +1115,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN,o33249.ingest.us.sentry.io",
         "entryIndex": 2,
-        "index": 3,
+        "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"
       }
     },
     {
       "host": "crl3.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-crl3-digicert-com",
       "mode": "full-static",
@@ -1037,7 +1132,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,crl3.digicert.com",
-        "entryIndex": 27,
+        "entryIndex": 36,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1045,6 +1140,7 @@
     },
     {
       "host": "crl4.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-crl4-digicert-com",
       "mode": "full-static",
@@ -1054,7 +1150,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,crl4.digicert.com",
-        "entryIndex": 28,
+        "entryIndex": 37,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1062,6 +1158,7 @@
     },
     {
       "host": "ocsp.digicert.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-ocsp-digicert-com",
       "mode": "full-static",
@@ -1071,7 +1168,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ocsp.digicert.com",
-        "entryIndex": 29,
+        "entryIndex": 38,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1079,6 +1176,7 @@
     },
     {
       "host": "ocsp.sectigo.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "routing-audit-ocsp-sectigo-com",
       "mode": "full-static",
@@ -1088,7 +1186,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ocsp.sectigo.com",
-        "entryIndex": 30,
+        "entryIndex": 39,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1096,6 +1194,7 @@
     },
     {
       "host": "mail.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-mail-live-com",
       "mode": "full-static",
@@ -1106,13 +1205,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.yaml",
         "entry": "DOMAIN,mail.live.com",
         "entryIndex": 1,
-        "index": 1,
+        "index": 2,
         "policy": "🌐 国外网站",
         "provider": "scki-fused-002-intl-site-domain"
       }
     },
     {
       "host": "outlook.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-outlook-live-com",
       "mode": "full-static",
@@ -1123,13 +1223,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.yaml",
         "entry": "DOMAIN-SUFFIX,outlook.live.com",
         "entryIndex": 2,
-        "index": 1,
+        "index": 2,
         "policy": "🌐 国外网站",
         "provider": "scki-fused-002-intl-site-domain"
       }
     },
     {
       "host": "child.outlook.live.com",
+      "resolution": "unresolved",
       "expected_policy": "🌐 国外网站",
       "exception_id": "routing-audit-outlook-live-com",
       "mode": "full-static",
@@ -1140,13 +1241,14 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.yaml",
         "entry": "DOMAIN-SUFFIX,outlook.live.com",
         "entryIndex": 2,
-        "index": 1,
+        "index": 2,
         "policy": "🌐 国外网站",
         "provider": "scki-fused-002-intl-site-domain"
       }
     },
     {
       "host": "szlong.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-szlong",
       "mode": "full-static",
@@ -1156,7 +1258,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,szlong.weixin.qq.com",
-        "entryIndex": 3,
+        "entryIndex": 12,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1164,6 +1266,7 @@
     },
     {
       "host": "hklong.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-hklong",
       "mode": "full-static",
@@ -1173,7 +1276,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,hklong.weixin.qq.com",
-        "entryIndex": 4,
+        "entryIndex": 13,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1181,6 +1284,7 @@
     },
     {
       "host": "hkshort.weixin.qq.com",
+      "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-hkshort",
       "mode": "full-static",
@@ -1190,7 +1294,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,hkshort.weixin.qq.com",
-        "entryIndex": 5,
+        "entryIndex": 14,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"

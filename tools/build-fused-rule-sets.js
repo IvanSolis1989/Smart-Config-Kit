@@ -71,6 +71,9 @@ const fusedSources = createFusedSourceLoader({
 });
 // jsDelivr rejects files at 20 MB. Keep a 2 MiB buffer for all client-facing text assets.
 const MAX_REMOTE_RULE_SET_BYTES = 18 * 1024 * 1024;
+// mihomo >= v1.19.0 rule-providers.size-limit. Fused assets are currently <= 4 MiB;
+// a 12 MiB ceiling still fails closed if an upstream asset is replaced by a runaway file.
+const FUSED_PROVIDER_SIZE_LIMIT = 12 * 1024 * 1024;
 
 const DOMAIN_TYPES = new Set(['DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-REGEX', 'DOMAIN-WILDCARD']);
 const IPCIDR_TYPES = new Set(['IP-CIDR', 'IP-CIDR6']);
@@ -1179,7 +1182,14 @@ function buildMihomoProvidersAndRules(segments, baseProviders, passthroughProvid
       rules.push(`RULE-SET,${id},${segment.policy}`);
     }
   }
+  applyProviderSizeLimit(providers);
   return { providers, rules };
+}
+
+function applyProviderSizeLimit(providers) {
+  for (const provider of Object.values(providers)) {
+    if (provider && provider.type === 'http') provider['size-limit'] = FUSED_PROVIDER_SIZE_LIMIT;
+  }
 }
 
 function mainRuleTarget(rule) {
@@ -1282,6 +1292,7 @@ function renderYamlProvider(id, provider) {
   lines.push(`    url: ${yamlQuote(provider.url)}`);
   lines.push(`    path: ${yamlQuote(provider.path || `./ruleset/${id}.yaml`)}`);
   if (provider.interval) lines.push(`    interval: ${provider.interval}`);
+  if (provider['size-limit']) lines.push(`    size-limit: ${provider['size-limit']}`);
   if (provider.proxy) lines.push(`    proxy: ${yamlQuote(provider.proxy)}`);
   return lines.join('\n');
 }

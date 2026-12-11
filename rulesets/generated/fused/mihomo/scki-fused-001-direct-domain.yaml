@@ -1,4 +1,13 @@
 payload:
+  - "localhost"
+  - "+.lan"
+  - "+.local"
+  - "+.home.arpa"
+  - "ip.cip.cc"
+  - "+.chiphell.com"
+  - "+.iwipwedabay.com"
+  - "+.itwdb.com"
+  - "+.cdn.weixin.qq.com"
   - "login.nvidia.cn"
   - "dns.weixin.qq.com"
   - "dns.weixin.qq.com.cn"

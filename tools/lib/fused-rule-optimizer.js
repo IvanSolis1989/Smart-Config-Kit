@@ -179,7 +179,7 @@ function canonicalizeEntry(entry) {
     if (text.startsWith('*.')) return `DOMAIN-SUFFIX,${normalizeDomain(text.slice(2))}`;
     if (text.startsWith('.')) return `DOMAIN-SUFFIX,${normalizeDomain(text.slice(1))}`;
     if (text.includes('*')) return `DOMAIN-WILDCARD,${normalizeDomain(text)}`;
-    if (/^[A-Za-z][A-Za-z0-9 -]*$/.test(text) && !text.includes('.')) {
+    if (/^[A-Za-z][A-Za-z0-9 -]*$/.test(text) && !text.includes('.') && VALUE_TYPES.has(text.toUpperCase().replace(/\s+/g, ''))) {
       throw new Error(`${text.toUpperCase().replace(/\s+/g, '')} requires a value`);
     }
     return `DOMAIN,${normalizeDomain(text)}`;

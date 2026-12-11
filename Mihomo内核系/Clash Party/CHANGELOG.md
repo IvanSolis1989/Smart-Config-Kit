@@ -22,6 +22,13 @@
 
 - Accept Git's CRLF checkout in the shared artifact and Karing generation checks. Document the first explicit ZeroTier selection and the device cache lifecycle.
 
+## v6.0.26-dns.33 / v6.0.26-normal.33 (2026-12-11)
+
+- ★ FIX#LAN-FIRST：`scki-local-direct` 前移到 `rules` 首位，并补齐 RFC1918/回环/链路本地/CGNAT/组播与 IPv6 ULA 网段（全部 `no-resolve`）以及 `.lan/.local/.home.arpa`，局域网请求不再先扫 8 组 guard/广告规则集。
+- ★ FIX#HTTPDNS-GUARD：新增 `scki-httpdns-guard` 补充规则集，补齐 `dns2.q2cdn.com` 与 `httpsdns` 关键字；微信 HTTPDNS 保持 v6.0.14 的显式放行不变。
+- fake-ip-filter 增加运营商认证域名与 `lancache.steamcontent.com`。
+- 148 个融合 rule-provider 增加 `size-limit: 12582912`。
+
 ## v6.0.25-dns.32 / v6.0.25-normal.32 (2026-12-10)
 
 - Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback, so upstream removal cannot reclassify them as international sites.

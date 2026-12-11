@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "mode": "full-sync",
-  "provider_count": 402,
+  "provider_count": 403,
   "stats": {
-    "input_receipts": 367,
+    "input_receipts": 368,
     "unknown_provenance": 35,
     "pinned_commits": 337,
-    "output_receipts": 469
+    "output_receipts": 471
   },
   "providers": [
     {
@@ -44442,8 +44442,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "d38682c5721ea9d9261ec46012424d504b688670fecc3f353dcc517395d1bead",
-          "bytes": 563
+          "sha256": "5534691ea7061a0b498e255a14d8913041bf88412c18b7d98902461fb1d94c69",
+          "bytes": 635
         },
         "source": {
           "id": "scki",
@@ -45644,6 +45644,201 @@
       }
     },
     {
+      "id": "scki-httpdns-guard",
+      "requested_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/httpdns-guard.list",
+      "source_provider_id": "scki-httpdns-guard",
+      "origin_provider_id": "scki-httpdns-guard",
+      "source_requested_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/httpdns-guard.list",
+      "behavior": "classical",
+      "format": "text",
+      "identity": {
+        "id": "scki",
+        "kind": "local",
+        "repository_url": "https://github.com/IvanSolis1989/Smart-Config-Kit",
+        "requested_ref": "main",
+        "source_path": "rulesets/supplemental/clash/httpdns-guard.list",
+        "declaration": "rulesets/source/upstream-sources.json#scki",
+        "license": {
+          "status": "unknown",
+          "spdx": null,
+          "declaration_url": "https://github.com/IvanSolis1989/Smart-Config-Kit",
+          "note": "Local supplemental identity; do not infer third-party asset rights from repository identity."
+        },
+        "resolved_commit": null,
+        "version_state": "local-content-addressed"
+      },
+      "input_receipt": {
+        "schema_version": 1,
+        "requested_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/httpdns-guard.list",
+        "effective_url": null,
+        "local_path": "rulesets/supplemental/clash/httpdns-guard.list",
+        "input_kind": "original-source",
+        "acquisition": "local-file",
+        "verification": "content-sha256",
+        "content_normalization": "LF",
+        "content": {
+          "sha256": "029768048c53d0f9e62506a891479b2729a653b94ffb2c5b9995fbf1e1580ada",
+          "bytes": 399
+        },
+        "source": {
+          "id": "scki",
+          "kind": "local",
+          "repository_url": "https://github.com/IvanSolis1989/Smart-Config-Kit",
+          "requested_ref": "main",
+          "source_path": "rulesets/supplemental/clash/httpdns-guard.list",
+          "declaration": "rulesets/source/upstream-sources.json#scki",
+          "license": {
+            "status": "unknown",
+            "spdx": null,
+            "declaration_url": "https://github.com/IvanSolis1989/Smart-Config-Kit",
+            "note": "Local supplemental identity; do not infer third-party asset rights from repository identity."
+          },
+          "resolved_commit": null,
+          "version_state": "local-content-addressed"
+        }
+      },
+      "provenance_state": "local-content-addressed",
+      "conversion": {
+        "status": "partial",
+        "type_counts": {
+          "domain": 2
+        },
+        "reason": null,
+        "outputs": [
+          {
+            "behavior": "domain",
+            "file": "scki-httpdns-guard-domain.mrs",
+            "entries": 1,
+            "output_receipt": {
+              "schema_version": 1,
+              "requested_url": null,
+              "effective_url": null,
+              "local_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-domain.mrs",
+              "input_kind": "generated-output",
+              "acquisition": "local-file",
+              "verification": "content-sha256",
+              "content_normalization": "raw-bytes",
+              "content": {
+                "sha256": "4dda3c7c7a49c2a4f021ccdc8b2232d9819cb651ba218935be54bd47bea2aac7",
+                "bytes": 55
+              },
+              "source": {
+                "id": "repository-local",
+                "kind": "local",
+                "repository_url": null,
+                "requested_ref": null,
+                "source_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-domain.mrs",
+                "declaration": null,
+                "license": {
+                  "status": "unknown",
+                  "spdx": null,
+                  "declaration_url": null,
+                  "note": "No license evidence registered."
+                },
+                "resolved_commit": null,
+                "version_state": "local-content-addressed"
+              }
+            },
+            "receipt": {
+              "schema_version": 1,
+              "requested_url": null,
+              "effective_url": null,
+              "local_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-domain.mrs",
+              "input_kind": "generated-output",
+              "acquisition": "local-file",
+              "verification": "content-sha256",
+              "content_normalization": "raw-bytes",
+              "content": {
+                "sha256": "4dda3c7c7a49c2a4f021ccdc8b2232d9819cb651ba218935be54bd47bea2aac7",
+                "bytes": 55
+              },
+              "source": {
+                "id": "repository-local",
+                "kind": "local",
+                "repository_url": null,
+                "requested_ref": null,
+                "source_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-domain.mrs",
+                "declaration": null,
+                "license": {
+                  "status": "unknown",
+                  "spdx": null,
+                  "declaration_url": null,
+                  "note": "No license evidence registered."
+                },
+                "resolved_commit": null,
+                "version_state": "local-content-addressed"
+              }
+            }
+          },
+          {
+            "behavior": "classical",
+            "file": "scki-httpdns-guard-classical.yaml",
+            "entries": 1,
+            "output_receipt": {
+              "schema_version": 1,
+              "requested_url": null,
+              "effective_url": null,
+              "local_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-classical.yaml",
+              "input_kind": "generated-output",
+              "acquisition": "local-file",
+              "verification": "content-sha256",
+              "content_normalization": "LF",
+              "content": {
+                "sha256": "d1190a884dca5a8aa197c89c8ce4a5af3ce6bd6dd9e83229dd83f3d6e25967b5",
+                "bytes": 39
+              },
+              "source": {
+                "id": "repository-local",
+                "kind": "local",
+                "repository_url": null,
+                "requested_ref": null,
+                "source_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-classical.yaml",
+                "declaration": null,
+                "license": {
+                  "status": "unknown",
+                  "spdx": null,
+                  "declaration_url": null,
+                  "note": "No license evidence registered."
+                },
+                "resolved_commit": null,
+                "version_state": "local-content-addressed"
+              }
+            },
+            "receipt": {
+              "schema_version": 1,
+              "requested_url": null,
+              "effective_url": null,
+              "local_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-classical.yaml",
+              "input_kind": "generated-output",
+              "acquisition": "local-file",
+              "verification": "content-sha256",
+              "content_normalization": "LF",
+              "content": {
+                "sha256": "d1190a884dca5a8aa197c89c8ce4a5af3ce6bd6dd9e83229dd83f3d6e25967b5",
+                "bytes": 39
+              },
+              "source": {
+                "id": "repository-local",
+                "kind": "local",
+                "repository_url": null,
+                "requested_ref": null,
+                "source_path": "rulesets/generated/mihomo-mrs/scki-httpdns-guard-classical.yaml",
+                "declaration": null,
+                "license": {
+                  "status": "unknown",
+                  "spdx": null,
+                  "declaration_url": null,
+                  "note": "No license evidence registered."
+                },
+                "resolved_commit": null,
+                "version_state": "local-content-addressed"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "scki-intl-site-guard",
       "requested_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/intl-site-guard.list",
       "source_provider_id": "scki-intl-site-guard",
@@ -45807,8 +46002,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "d5898a131e4e00ceeecbadcb7d38f46e18c87352d18c97185b964f782d224485",
-          "bytes": 165
+          "sha256": "3d583ac33dcd3c9cc6b4b0d8cd3153d14ece1eeb6e794dc7d199b7a90c45dfd7",
+          "bytes": 800
         },
         "source": {
           "id": "scki",
@@ -45831,15 +46026,15 @@
       "conversion": {
         "status": "split",
         "type_counts": {
-          "ipcidr": 1,
-          "domain": 5
+          "ipcidr": 12,
+          "domain": 9
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-local-direct-domain.mrs",
-            "entries": 5,
+            "entries": 9,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45850,8 +46045,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "e57fc003914dabdeab8f298ad45d6e6afc584f745aa8b0a2e16a8c70d52f5c88",
-                "bytes": 120
+                "sha256": "81178bcd7899dc64b6668f49ac7e1dcbafc79bc73ea2a5c6a6413d8ee87938ed",
+                "bytes": 157
               },
               "source": {
                 "id": "repository-local",
@@ -45880,8 +46075,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "e57fc003914dabdeab8f298ad45d6e6afc584f745aa8b0a2e16a8c70d52f5c88",
-                "bytes": 120
+                "sha256": "81178bcd7899dc64b6668f49ac7e1dcbafc79bc73ea2a5c6a6413d8ee87938ed",
+                "bytes": 157
               },
               "source": {
                 "id": "repository-local",
@@ -45904,7 +46099,7 @@
           {
             "behavior": "ipcidr",
             "file": "scki-local-direct-ipcidr.mrs",
-            "entries": 1,
+            "entries": 12,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45915,8 +46110,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "4dcd5213906d267121d495b04c44c4a1b425e9e07b0fa78c5fcb04f9972dd4ea",
-                "bytes": 51
+                "sha256": "50d8194b932b8e410639600bfaba227d9822f223c27733c961f8501faa184ec9",
+                "bytes": 138
               },
               "source": {
                 "id": "repository-local",
@@ -45945,8 +46140,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "4dcd5213906d267121d495b04c44c4a1b425e9e07b0fa78c5fcb04f9972dd4ea",
-                "bytes": 51
+                "sha256": "50d8194b932b8e410639600bfaba227d9822f223c27733c961f8501faa184ec9",
+                "bytes": 138
               },
               "source": {
                 "id": "repository-local",
@@ -49412,8 +49607,8 @@
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
-          "sha256": "73da8250874313f309ce93847b78bbdf449a3ef37556926432b0b53296d8be92",
-          "bytes": 2892326
+          "sha256": "7551f145cbe1bed9a8d26ae0c364b1f8d275bb6c7b4f5856a851a8ad268e4c42",
+          "bytes": 2885725
         },
         "source": {
           "id": "sukka-service",
@@ -49448,14 +49643,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 129070
+          "domain": 129322
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "sukka-phishing.mrs",
-            "entries": 129070,
+            "entries": 129322,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -49466,8 +49661,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "9f02acb7fff0201eff44711b6263027db28e623a629eceff99ba422dc7e670c0",
-                "bytes": 1202450
+                "sha256": "9534eae1281d6545fb4fc03eb4d95dbedf965170391f55611b30ca395e8a28c8",
+                "bytes": 1196332
               },
               "source": {
                 "id": "repository-local",
@@ -49496,8 +49691,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "9f02acb7fff0201eff44711b6263027db28e623a629eceff99ba422dc7e670c0",
-                "bytes": 1202450
+                "sha256": "9534eae1281d6545fb4fc03eb4d95dbedf965170391f55611b30ca395e8a28c8",
+                "bytes": 1196332
               },
               "source": {
                 "id": "repository-local",
@@ -56646,13 +56841,13 @@
           "data_license_status": "component-review-required",
           "note": "Frozen MIT LICENSE bytes inspected; imported feeds may have separate terms."
         },
-        "resolved_commit": "4a0fe43bf35ec182e14f66f85c4da284c88d1530",
+        "resolved_commit": "2f1264242ae8906ff826494be3f0581346605c10",
         "version_state": "pinned-commit"
       },
       "input_receipt": {
         "schema_version": 1,
         "requested_url": "https://fastly.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/coding.yaml",
-        "effective_url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/4a0fe43bf35ec182e14f66f85c4da284c88d1530/rules/clash/coding.yaml",
+        "effective_url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/2f1264242ae8906ff826494be3f0581346605c10/rules/clash/coding.yaml",
         "local_path": null,
         "input_kind": "original-source",
         "acquisition": "downloaded",
@@ -56680,7 +56875,7 @@
             "data_license_status": "component-review-required",
             "note": "Frozen MIT LICENSE bytes inspected; imported feeds may have separate terms."
           },
-          "resolved_commit": "4a0fe43bf35ec182e14f66f85c4da284c88d1530",
+          "resolved_commit": "2f1264242ae8906ff826494be3f0581346605c10",
           "version_state": "pinned-commit"
         }
       },

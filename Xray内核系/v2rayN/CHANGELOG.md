@@ -16,6 +16,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.26-v2n.16 (2026-12-11)
+
+- 从 `Sing-box(sing-box)-full.json` 重新展平 98 条 Xray RuleObject；私有网段直连前移，新增 HTTPDNS 拦截。
+- 仍只保留 proxy / direct / block 三出站。
+
 ## v6.0.25-v2n.15 (2026-12-10)
 
 - Flatten the v6.0.25 fused sing-box rules with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

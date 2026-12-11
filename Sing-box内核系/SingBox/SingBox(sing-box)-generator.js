@@ -8,9 +8,9 @@ const TRAFFIC_OPTIONS = getTrafficOptions();
 // SingBox Smart Full; minimum core: sing-box 1.14.3.
 // 20 regional + 33 business groups + one node selector; source graph stays authoritative.
 // Change history: Sing-box内核系/SingBox/CHANGELOG.md. Metadata belongs here, outside the core JSON schema.
-const VERSION = 'v6.0.25-sing.16';
-const BUILD = '2026-12-10';
-const BASELINE = 'Clash Party v6.0.25';
+const VERSION = 'v6.0.26-sing.17';
+const BUILD = '2026-12-11';
+const BASELINE = 'Clash Party v6.0.26';
 const RULE_SET_HTTP_CLIENT = 'rules-download';
 
 const SMART = {
@@ -555,10 +555,19 @@ if (!adFusedRuleSet) throw new Error('missing fused ad rule set for Sing-box DNS
 const adSourceIndex = fusedManifest.source_segments.findIndex((segment) => segment.id === adFusedRuleSet.id);
 if (adSourceIndex < 0) throw new Error('missing source segment for Sing-box DNS rejection');
 const isAdException = (rule) => rule.startsWith('RULE-SET,scki-adfp-');
+// LOCAL-DIRECT is an explicit, tiny allowlist (LAN + selected direct hosts) that
+// must stay resolvable. It shares the leading DIRECT segment with ADFP by design,
+// so the segment is still a valid pre-ad DNS exception; no broad list may join it.
+const preAdNeutralProviders = new Set(['scki-local-direct', 'scki-local-direct-domain', 'scki-local-direct-ipcidr']);
+const isNeutralPreAdRule = (rule) => {
+  const parts = String(rule).split(',');
+  return parts[0] === 'RULE-SET' && preAdNeutralProviders.has(parts[1]);
+};
 const dnsAdExceptions = [];
 for (const segment of fusedManifest.source_segments.slice(0, adSourceIndex)) {
   if (!segment.source_rules.some(isAdException)) continue;
-  if (!segment.source_rules.every(isAdException) || !availableRuleSets.has(segment.id)) {
+  if (!segment.source_rules.every((rule) => isAdException(rule) || isNeutralPreAdRule(rule))
+      || !availableRuleSets.has(segment.id)) {
     throw new Error(`cannot preserve exact Sing-box DNS ad exceptions from fused segment: ${segment.id}`);
   }
   dnsAdExceptions.push(segment.id);

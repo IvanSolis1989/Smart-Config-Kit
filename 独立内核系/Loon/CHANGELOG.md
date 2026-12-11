@@ -13,6 +13,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.26-Loon.18 (2026-12-11)
+
+- 融合规则集前移私有网段直连，新增 `scki-httpdns-guard`；`[Remote Rule]` 与本地 `[Rule]` 同步刷新。
+- 22 区域 url-test 组与 33 业务组保持不变。
+
 ## v6.0.25-Loon.17 (2026-12-10)
 
 - Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback.

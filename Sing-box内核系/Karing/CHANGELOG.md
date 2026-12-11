@@ -11,6 +11,11 @@
 
 > Native custom-routing artifacts follow the authoritative routing graph. See README and adapter manifest for platform differences.
 
+## v6.0.26-karing.9 (2026-12-11)
+
+- 重新生成 97 条分流规则与 19 个来源资产，私有网段直连前移，新增 `scki-httpdns-guard`。
+- 节点组、DNS 与最终默认动作仍由 Karing App 设置。
+
 ## v6.0.25-karing.8 (2026-12-10)
 
 - Regenerate the custom diversion rules from the v6.0.25 fused manifest with the Flight Simulator Microsoft anchors and the pinned domestic IP guard.

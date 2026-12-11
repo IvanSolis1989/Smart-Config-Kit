@@ -14,6 +14,13 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.26-sing.17 (2026-12-11)
+
+- Evaluate the local/private baseline before every ad and business rule set; LAN, NAS, printer and mDNS traffic no longer walks the remote guard rule sets or triggers DNS.
+- Add the `scki-httpdns-guard` pre-route guard for `dns2.q2cdn.com` and `httpsdns` variants; WeChat HTTPDNS keeps its existing explicit direct exception.
+- Keep the leading DIRECT segment usable as a DNS ad exception while it also carries the tiny local-direct allowlist.
+- Renew the fused rule-set revision for v6.0.26.
+
 ## v6.0.25-sing.16 (2026-12-10)
 
 - Route the Flight Simulator service domains to Microsoft services before the shared `azureedge.net` CDN fallback in both profiles.

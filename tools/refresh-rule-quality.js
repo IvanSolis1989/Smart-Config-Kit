@@ -124,14 +124,14 @@ function prepareQualityArtifacts({ sourceReceipts = {}, sourceReads = null, requ
   exceptionReport.scope = 'Registered payload coverage, matching boundaries and static early first-match probes; no live-client claim.';
   exceptionReport.registry = fileRecord('rulesets/source/adfp-exceptions.json');
   exceptionReport.payloads = ['direct', 'intl-site', 'payments', 'ai'].map(name => fileRecord(`rulesets/supplemental/clash/adfp-${name}.list`));
-  exceptionReport.probes = exceptionRegistry.records.flatMap(record => record.positive_examples.map(host => ({ host, expected_policy: record.target_policy, exception_id: record.id })));
+  exceptionReport.probes = exceptionRegistry.records.flatMap(record => record.positive_examples.map(host => ({ host, resolution: 'unresolved', expected_policy: record.target_policy, exception_id: record.id })));
   const { loadRepository, firstMatch } = require('./lib/ordered-rule-semantics');
   const current = loadRepository({ root: ROOT });
   const claudeInventory = JSON.parse(fs.readFileSync(path.join(ROOT, 'rulesets/source/claude-service-dependencies.json'), 'utf8'));
   const claudeReport = buildClaudeReport(claudeInventory, current);
   const claudeText = serializeClaudeReport(claudeReport);
   exceptionReport.ordered_positive_probes = exceptionReport.probes.map(probe => {
-    const route = firstMatch(current, { host: probe.host }, { mode: 'full' });
+    const route = firstMatch(current, { host: probe.host, resolution: 'unresolved' }, { mode: 'full' });
     if (route.status !== 'match' || route.policy !== probe.expected_policy) {
       throw new Error(`ADFP first-match probe failed: ${probe.exception_id}/${probe.host} expected ${probe.expected_policy}, got ${route.status}/${route.policy}`);
     }

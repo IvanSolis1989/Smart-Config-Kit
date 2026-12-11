@@ -15,6 +15,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.26-QX.21 (2026-12-11)
+
+- 融合规则集前移私有网段直连，新增 `scki-httpdns-guard`；`[filter_remote]` 与 `[filter_local]` 同步刷新。
+- 22 区域 `url-latency-benchmark` 组与 33 业务 `static` 组保持不变。
+
 ## v6.0.25-QX.20 (2026-12-10)
 
 - Anchor the Flight Simulator service domains in the Microsoft live guard before the shared `azureedge.net` CDN fallback.

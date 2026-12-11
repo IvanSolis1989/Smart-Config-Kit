@@ -2,11 +2,27 @@
 # Source: rulesets/supplemental/clash/local-direct.list
 no_resolve: true
 domain_set:
+  - "localhost"
   - "ip.cip.cc"
 domain_suffix_set:
+  - "lan"
+  - "local"
+  - "home.arpa"
   - "chiphell.com"
   - "iwipwedabay.com"
   - "itwdb.com"
   - "cdn.weixin.qq.com"
 ip_cidr_set:
+  - "0.0.0.0/8"
+  - "10.0.0.0/8"
+  - "100.64.0.0/10"
+  - "127.0.0.0/8"
+  - "169.254.0.0/16"
+  - "172.16.0.0/12"
+  - "192.168.0.0/16"
+  - "224.0.0.0/4"
   - "172.90.1.130/32"
+ip_cidr6_set:
+  - "::1/128"
+  - "fc00::/7"
+  - "fe80::/10"

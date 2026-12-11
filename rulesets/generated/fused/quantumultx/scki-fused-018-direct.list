@@ -18,11 +18,8 @@ host-suffix, example
 host-suffix, invalid
 host-suffix, localhost
 host-suffix, test
-host-suffix, local
-host-suffix, lan
 host-suffix, router.ctc
 host-suffix, my.router
-host-suffix, home.arpa
 host-suffix, zte.home
 host-suffix, tplinkwifi.net
 host-suffix, tendawifi.com
@@ -130,26 +127,9 @@ host-suffix, kis.v2.scr.kaspersky-labs.com
 host-suffix, 255.255.255.255.in-addr.arpa
 host-suffix, 8.b.d.0.1.0.0.2.ip6.arpa
 host-suffix, 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
-host, ip.cip.cc
-host-suffix, chiphell.com
-host-suffix, iwipwedabay.com
-host-suffix, itwdb.com
-host-suffix, cdn.weixin.qq.com
-ip-cidr, 172.90.1.130/32, no-resolve
-ip-cidr, 0.0.0.0/8, no-resolve
-ip-cidr, 10.0.0.0/8, no-resolve
-ip-cidr, 100.64.0.0/10, no-resolve
-ip-cidr, 127.0.0.0/8, no-resolve
-ip-cidr, 169.254.0.0/16, no-resolve
-ip-cidr, 172.16.0.0/12, no-resolve
 ip-cidr, 192.0.0.0/24, no-resolve
 ip-cidr, 192.0.2.0/24, no-resolve
-ip-cidr, 192.168.0.0/16, no-resolve
 ip-cidr, 198.18.0.0/15, no-resolve
 ip-cidr, 198.51.100.0/24, no-resolve
 ip-cidr, 203.0.113.0/24, no-resolve
-ip-cidr, 224.0.0.0/4, no-resolve
 ip-cidr, 240.0.0.0/4, no-resolve
-ip6-cidr, ::1/128, no-resolve
-ip6-cidr, fc00::/7, no-resolve
-ip6-cidr, fe80::/10, no-resolve

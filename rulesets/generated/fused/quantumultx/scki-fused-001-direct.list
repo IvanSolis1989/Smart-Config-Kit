@@ -1,3 +1,12 @@
+host, localhost
+host-suffix, lan
+host-suffix, local
+host-suffix, home.arpa
+host, ip.cip.cc
+host-suffix, chiphell.com
+host-suffix, iwipwedabay.com
+host-suffix, itwdb.com
+host-suffix, cdn.weixin.qq.com
 host, login.nvidia.cn
 host, dns.weixin.qq.com
 host, dns.weixin.qq.com.cn
@@ -29,3 +38,15 @@ host, crl3.digicert.com
 host, crl4.digicert.com
 host, ocsp.digicert.com
 host, ocsp.sectigo.com
+ip-cidr, 0.0.0.0/8, no-resolve
+ip-cidr, 10.0.0.0/8, no-resolve
+ip-cidr, 100.64.0.0/10, no-resolve
+ip-cidr, 127.0.0.0/8, no-resolve
+ip-cidr, 169.254.0.0/16, no-resolve
+ip-cidr, 172.16.0.0/12, no-resolve
+ip-cidr, 192.168.0.0/16, no-resolve
+ip-cidr, 224.0.0.0/4, no-resolve
+ip6-cidr, ::1/128, no-resolve
+ip6-cidr, fc00::/7, no-resolve
+ip6-cidr, fe80::/10, no-resolve
+ip-cidr, 172.90.1.130/32, no-resolve
