@@ -3,6 +3,7 @@
 [English](REFERENCE-shadowrocket.md) | **简体中文**
 
 
+> 复核于 2026-12-15：Shadowrocket 正式版为 2.2.93（2026-10-29），2026-11-27 记录的 TestFlight 为 2.2.94（3516）。官方帮助站 help.shadowrocket.net 仍无法读取，因此 `IP-ASN`、`RULE-SET` 级别的 `no-resolve` 与新语法仍未验证。保留既有参考中的 IP-CIDR/GEOIP 行级 `no-resolve`；生成的配置继续使用扁平远程 RULE-SET 行，不添加新选项。
 > 2026-10-28 范围核对：本次仅变更现有 RULE-SET 的 FCM 目标策略，沿用当前格式与平台边界。旧 help.shadowrocket.net 本次仍无法读取；不将其作为新的官方兼容性证据，不新增字段或最低版本声明。DNS、fake-IP 与其他推送不变；静态合同通过不能代替 App 验收。
 
 > 更新于 2026-10-19（上次专题摘要 2026-05-31）：官方发布metadata和已取得的正文见[苹果客户端复核](../../docs/upstream/2026-10-19/apple/report.md)，下载状态及哈希见[缓存收据](../../docs/upstream/2026-10-19/apple/manifest.json)。

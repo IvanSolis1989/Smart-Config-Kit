@@ -3,6 +3,7 @@
 [English](REFERENCE-AEROVE-Lite.md) | **简体中文**
 
 
+> 复核于 2026-12-15：2026-10-24 固定的第三方 Aerove 接口快照仍属历史证据，未找到公开的官方单资源预算文档。AEROVE Lite 的单资源预算投影由本仓库生成器验证（147 个来源、6 个分片、精确谓词并集）。meow-rs v0.31.x 的变化适用于原生 Meow 基线，不适用于本 AEROVE Lite 适配器。
 > 记录日期：2026-10-24。以下保留当时读取的接口固定快照，属于历史证据，不代表后续接线或当前生产状态。
 
 [使用说明](README.md) · [内核家族入口](../README.md) · [官方核心依据](../Meow/REFERENCE-meow-rs.md) · [支持队列](../../docs/support-queue.md#aerove-lite-meow)

@@ -4,6 +4,7 @@
 
 
 
+> 复核于 2026-12-15：GitHub 稳定版为 v1.2.28.3100（2026-12-13），发布说明仅列 Naive/TLS/xhttp h3/udp_over_tcp 修复，仓库 2026-12-01 以来提交为 update/i18n，无分流 schema 变更。自定义导入 action 仍为 direct/block/urltest/currentSelected，v1.2.28 是否修复 Issue #196 的远程规则集注册缺口尚未验证。Karing 适配继续把业务组投影到 App 当前选择节点；ClashMi 当前为 v1.0.34.2003。未启用新字段。
 > 更新于 2026-11-28（上次复核 2026-11-09）。GitHub 稳定版为 11 月 19 日发布的 [1.2.26.2934](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934)，[美国 App Store](https://apps.apple.com/us/app/karing/id6472431552) 于 11 月 25 日上架同一版本。GitHub [1.2.27.3001](https://github.com/KaringX/karing/releases/tag/v1.2.27.3001) 是预发布，涉及 iOS TUN 重连及 ECH 解析修复。官方指向 [Karing sing-box fork](https://github.com/KaringX/sing-box)，公开发布页未给出各安装包所用的内核提交。
 
 > 更新于 2026-11-09：为 Issue #196 复核官方 main `accbdfc05a999eaa3526aadb0aea994b3eafb7f5`（2026-11-05，源码 1.2.26+2922）及最后公开的自定义导入实现。当前导入实现仍未公开，不能声称 1.2.25.2802 已由 JSON 修复。

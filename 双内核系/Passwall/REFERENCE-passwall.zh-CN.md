@@ -4,6 +4,7 @@
 
 
 
+> 复核于 2026-12-15：Passwall 最新版本为 26.12.13-1（2026-12-13），`shunt_rules.lua` 自 2026-12-01 无提交。分流语法仍接受纯字符串/`domain:`/`full:`/`regexp:`/`geosite:`/`rule-set:local|remote:` 与 IP/CIDR/`geoip:`/`rule-set:local|remote:`；fused `.srs` 规则要求 sing-box 后端且 `protocol=_shunt`，Xray 不解析 SRS。生成的 apply 脚本保持后端预检与生成规则集不变。
 > 更新于 2026-11-28。本次核对 26.11.23-1、订阅节点 DNS 和实际分流后端。
 
 <a id="current-review"></a>

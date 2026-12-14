@@ -6,6 +6,7 @@
 
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
+> Reviewed 2026-12-15: Quantumult X 1.8.1 (2026-10-07) is current; 1.8.0 requires iOS 15+. The official sample still documents `[filter_remote]` tag/force-policy/enabled/inserted-resource/require-devices and `ip-asn` local rules; `force-remote` and `no-resolve` in `filter_remote` remain unverified and are not used. `server-tag-regex` applies only to static/available/round-robin policies. Existing lowercase fused lists and the `filter, filter` running-mode trigger are retained.
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. The [official sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf) was reviewed; existing filter_remote tag/force-policy and local-rule policies were retained. DNS, fake-IP, sniffing, other push traffic, and node groups did not change. No fields, minimum versions, or real-device success claims were added.
 
 > Updated 2026-10-19 (previous topic summary 2026-05-31): the official sample was pinned to a Git commit and its actual text saved. Versions, decisions, and validation gaps are in the [Apple-client review](../../docs/upstream/2026-10-19/apple/report.md) and [cache receipts](../../docs/upstream/2026-10-19/apple/manifest.json).

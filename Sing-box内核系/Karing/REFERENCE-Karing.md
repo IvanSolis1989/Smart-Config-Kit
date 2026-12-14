@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: GitHub stable is v1.2.28.3100 (2026-12-13); its release notes only list Naive/TLS/xhttp h3/udp_over_tcp fixes, and the repository commits since 2026-12-01 are updates/i18n with no diversion schema change. The custom-import action set remains direct/block/urltest/currentSelected, and whether v1.2.28 fixes the Issue #196 remote rule-set registration gap is unverified. The Karing adapter continues to project business groups to the App-selected node; ClashMi v1.0.34.2003 is current. No new field was enabled.
 > Reviewed on 2026-11-28 (previous review 2026-11-09). GitHub stable is [1.2.26.2934](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934), released on November 19. The [US App Store](https://apps.apple.com/us/app/karing/id6472431552) lists the same build, published there on November 25. GitHub prerelease [1.2.27.3001](https://github.com/KaringX/karing/releases/tag/v1.2.27.3001) adds iOS TUN reconnection and ECH parsing fixes. The app identifies its core as the [Karing sing-box fork](https://github.com/KaringX/sing-box). The public release does not identify the exact core commit used in each packaged app.
 
 > Updated on 2026-11-09: Issue #196 was reviewed against official main `accbdfc05a999eaa3526aadb0aea994b3eafb7f5` (2026-11-05, source version 1.2.26+2922) and the last public custom-import implementation. The current importer remains unpublished; a JSON fix for 1.2.25.2802 cannot be claimed.

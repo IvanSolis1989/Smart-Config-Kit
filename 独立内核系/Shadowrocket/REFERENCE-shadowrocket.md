@@ -6,6 +6,7 @@
 
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
+> Reviewed 2026-12-15: Shadowrocket 2.2.93 (2026-10-29) is the stable App Store release; TestFlight 2.2.94 (3516) was noted on 2026-11-27. The official help site help.shadowrocket.net remained unreadable, so `IP-ASN`, `RULE-SET`-level `no-resolve` and new syntax remain unverified. Per-line `no-resolve` for IP-CIDR/GEOIP is retained from the existing reference; the generated profile keeps flattened remote RULE-SET lines without new options.
 > Scope review on 2026-10-28: this change only retargets FCM in existing RULE-SET entries, retaining current formats and platform boundaries. The old help.shadowrocket.net site remained inaccessible; it is not new official compatibility evidence. No fields or minimum versions were added. DNS, fake-IP, and other push services are unchanged; static contract success does not replace app acceptance.
 
 > Updated 2026-10-19 (previous topic summary 2026-05-31): official release metadata and retrieved text are in the [Apple-client review](../../docs/upstream/2026-10-19/apple/report.md); download status and hashes are in the [cache receipts](../../docs/upstream/2026-10-19/apple/manifest.json).

@@ -4,6 +4,7 @@
 **English** | [简体中文](REFERENCE-AEROVE-Lite.zh-CN.md)
 
 
+> Reviewed 2026-12-15: the pinned third-party Aerove interface snapshots from 2026-10-24 remain historical evidence; no public official single-resource budget document was found. The repository AEROVE Lite budget projection is verified by its own generators (147 sources, 6 shards, exact predicate union). meow-rs v0.31.x changes apply to the native Meow baseline, not to this AEROVE Lite adapter.
 > Recorded on 2026-10-24. The pinned interface snapshots below preserve what was read then. They are historical evidence, not proof of later integration or current production state.
 
 [Usage](README.md) · [Core family](../README.md) · [Official core evidence](../Meow/REFERENCE-meow-rs.md) · [Support queue](../../docs/support-queue.md#aerove-lite-meow)

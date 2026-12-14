@@ -3,6 +3,7 @@
 [English](REFERENCE-quantumultx.md) | **简体中文**
 
 
+> 复核于 2026-12-15：Quantumult X 当前为 1.8.1（2026-10-07），1.8.0 起要求 iOS 15+。官方样例仍记录 `[filter_remote]` 的 tag/force-policy/enabled/inserted-resource/require-devices 与本地 `ip-asn` 规则；`filter_remote` 的 `force-remote` 与 `no-resolve` 仍未验证且未使用。静默模式的 `server-tag-regex` 仅对 static/available/round-robin 策略生效。继续保留现有小写融合列表与 `filter, filter` 运行模式触发。
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [官方 sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)，沿用现有 filter_remote 的 tag/force-policy 与本地规则策略。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。
 
 > 更新于 2026-10-19（上次专题摘要 2026-05-31）：官方示例已按Git commit固定并保存实际正文；版本、取舍与验证缺口见[苹果客户端复核](../../docs/upstream/2026-10-19/apple/report.md)及[缓存收据](../../docs/upstream/2026-10-19/apple/manifest.json)。

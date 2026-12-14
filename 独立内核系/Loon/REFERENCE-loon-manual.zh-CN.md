@@ -3,6 +3,7 @@
 [English](REFERENCE-loon-manual.md) | **简体中文**
 
 
+> 复核于 2026-12-15：Loon 当前为 3.5.3（2026-10-30）。官方规则文档仍列出带 `no-resolve` 的 `IP-ASN`，并要求远程规则写在 `[Remote Rule]`；本地参考仍未验证 `RULE-SET` 的精确参数集与 `PROCESS-NAME` 支持。生成的 Loon 配置沿用现有远程规则与本地策略语法，不新增字段或最低版本声明。
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [Loon 订阅规则](https://nsloon.app/docs/Rule/sub_rule/)，沿用远程规则后的既有策略引用。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。
 
 > 更新于 2026-10-19（上次专题摘要 2026-05-31）：当前官方站由 App Store 开发者链接确认，正文及release metadata已缓存；详见[苹果客户端复核](../../docs/upstream/2026-10-19/apple/report.md)和[缓存收据](../../docs/upstream/2026-10-19/apple/manifest.json)。

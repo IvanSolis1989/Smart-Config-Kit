@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: Egern 2.22.0 (2026-12-11) is current. Release notes report that ASN rules no longer match organization names starting with AS, rule sets accept rule-provider format, and Smart policy groups were reworked. Egern still has no Clash-style PROCESS-NAME rule type, so the two desktop process exceptions remain a platform exception; the generated native YAML rule sets stay on the existing schema and do not consume Mihomo MRS.
 > Updated on 2026-11-28 (previous review 2026-10-28). Verified the Apple storefront and the official policy group, routing rule, and DNS references.
 
 > Reviewed on 2026-10-28: only GoogleFCM moved from downloads/updates to Google services. [Egern Rules](https://egernapp.com/docs/configuration/rules/) was rechecked; existing native targets and ordered matching were retained without introducing Mihomo MRS. DNS, fake-IP, sniffing, other push services, and node groups were unchanged. No fields, minimum versions, or device-pass claims were added.

@@ -4,6 +4,7 @@
 
 
 
+> 复核于 2026-12-15：Egern 当前为 2.22.0（2026-12-11）。发布说明称 ASN 规则不再误匹配以 AS 开头的组织名、规则集支持 rule-provider 格式、Smart 策略组重构。Egern 仍没有 Clash 风格的 PROCESS-NAME 规则类型，两条桌面进程规则继续属于平台例外；生成的 Egern 原生 YAML 规则集保持现有 schema，不消费 Mihomo MRS。
 > 更新于 2026-11-28（上次复核 2026-10-28）。核对 Apple 商店，以及现行策略组、分流规则和 DNS 文档。
 
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [Egern Rules](https://egernapp.com/docs/configuration/rules/)，沿用原生规则的既有目标和按序匹配语义，不引入 Mihomo MRS。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。

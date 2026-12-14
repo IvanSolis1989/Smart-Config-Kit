@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: the latest Passwall2 release is 26.12.1-1 (2026-12-01); the shunt rule syntax and sing-box-only SRS backend requirement are unchanged from the 2026-11-28 review. No new field or rule type changes the generated Passwall2 profile.
 > Updated on 2026-11-28. The current review covers 26.11.23-1 and the subscription DNS and shunt backends used by that release.
 
 <a id="current-review"></a>

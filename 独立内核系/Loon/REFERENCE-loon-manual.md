@@ -6,6 +6,7 @@
 
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
+> Reviewed 2026-12-15: Loon 3.5.3 (2026-10-30) is current. Official rule documentation still lists `IP-ASN` with `no-resolve` and requires remote rules in `[Remote Rule]`; the exact `RULE-SET` option set and `PROCESS-NAME` support remain unverified in the local reference. The generated Loon profile keeps its existing remote-rule and local-policy syntax; no new field or minimum version is claimed.
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. [Loon subscribed rules](https://nsloon.app/docs/Rule/sub_rule/) were reviewed; existing policy references after remote rules were retained. DNS, fake-IP, sniffing, other push traffic, and node groups were unchanged. No fields, minimum versions, or real-device success claims were added.
 
 > Updated 2026-10-19 (previous topic summary 2026-05-31): the current official site was confirmed through the App Store developer link. Text and release metadata were cached; see the [Apple-client review](../../docs/upstream/2026-10-19/apple/report.md) and [cache receipts](../../docs/upstream/2026-10-19/apple/manifest.json).

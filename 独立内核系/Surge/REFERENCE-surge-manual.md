@@ -6,6 +6,7 @@
 
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
+> Reviewed 2026-12-15: Surge iOS 6 / 6.1 is the current release line (exact build not published on the official page). The RULE-SET line officially supports `no-resolve`, `extended-matching`, `pre-matching` (REJECT-family policy only) and `update-interval`; the 1,000,000-entry limit was removed for iOS 6.0.0+/Mac 6.11.0+. Surge 6.1 adds ECH, reality-mldsa65-verify, Linked Profiles and Web Dashboard. Legacy `doh-server` is rewritten to `encrypted-dns-server`; there is no `[DNS]` section. This repository keeps its existing RULE-SET lines and enables none of the new options by default.
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. [Surge rules](https://manual.nssurge.com/rule.html) were reviewed; existing RULE-SET targets were retained without new rule types. DNS, fake-IP, sniffing, other push traffic, and node groups were unchanged. No new fields, minimum versions, or device-success claims were added.
 
 > Updated 2026-10-20 (previous retrieval 2026-10-19): for Issue #190, official [Advanced DNS](https://manual.nssurge.com/dns/advanced.html) and [General](https://manual.nssurge.com/profile/general.html#tun-excluded-routes) were reread to document VIF/Fake IP interception constraints. Old `others/misc-options.html` returned 404; use General for those options.
