@@ -11,13 +11,13 @@
     "Mihomo内核系/FlClash/FlClash(mihomo).js": "addc53cf96fd9ca11aeb57b2f73513df2e879b79dbd9092dbf7acd6bfc89fc80",
     "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "0a9b7881b72aaf1c94033e11f4c1e7c8dad75f479b7c9d7fad8f4086fef280c5",
     "rulesets/source/routing-graph.js": "40d86ec39f339e03d376c4de696ab8117a7b2335b3f24165243ac807f10e8601",
-    "rulesets/generated/fused/manifest.json": "59e42ae1c242503c7b1aa5053ebc61fae36e40525bd8f4a6767ecb1a32a8661b",
+    "rulesets/generated/fused/manifest.json": "278ff0eb1c4c11364dc45f877f7754ec8399d8e25f48d707c5bf224af096d99e",
     "tools/generate-meow.js": "4b7d4c0fedafa51f119d46c04818493fa769322acf2a0f279b91327cdcd65c2f",
     "tools/lib/meow-native-profile.js": "41a027ba125409aaf9dfe14eb8423adba5d01f7d64f3fb1f125b7dba41f937ed",
     "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",
     "tools/lib/aerove-rule-projection.js": "3ced72d0842c47cce7fcf19acab930e45bfc5018c619f92df768e8ab7c6b2c4b",
     "tools/generate-aerove-rule-assets.js": "1aa8e7baeca8ba4924d4fccf89db6dc3b46721d5f9cb813fa7851663e08d3c14",
-    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "a67eb548431704a5f4f3aab456d3a50bf38d79c00a0b5331a501f37024d3cda4"
+    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "fa0075bc5ec0078f920b4c016095a97052c62324ee50e4c4c000768a0815d65d"
   },
   "output": {
     "path": "Meow内核系/Aerove Lite/AeroveLite(meow).js",
