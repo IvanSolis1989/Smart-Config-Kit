@@ -8,3 +8,7 @@ cache.db
 
 # 本机Cloudflare账户缓存与部署状态
 .wrangler/
+
+# CodeGraph local index (per-checkout, never commit)
+.codegraph/
+.codegraph-wsl/
