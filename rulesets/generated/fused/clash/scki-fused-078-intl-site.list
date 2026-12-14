@@ -1321,7 +1321,6 @@ DOMAIN-SUFFIX,autodesk-services.com
 DOMAIN-SUFFIX,autodesk-support.com
 DOMAIN-SUFFIX,autodesk-university.com
 DOMAIN-SUFFIX,autodesk-usability.com
-DOMAIN-SUFFIX,autodesk.com
 DOMAIN-SUFFIX,autodesk.dev
 DOMAIN-SUFFIX,autodesk.net
 DOMAIN-SUFFIX,autodesk123d.com
@@ -2645,7 +2644,6 @@ DOMAIN-SUFFIX,clinical-videos.com
 DOMAIN-SUFFIX,clinicalkey.com
 DOMAIN-SUFFIX,clip16.com
 DOMAIN-SUFFIX,clipcake.com
-DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,cliphayho.com
 DOMAIN-SUFFIX,cliphunter.com
 DOMAIN-SUFFIX,clipsaoyai.com
@@ -3038,8 +3036,6 @@ DOMAIN-SUFFIX,deepfreeze.com
 DOMAIN-SUFFIX,deepfreeze.net
 DOMAIN-SUFFIX,deepfreeze.tech
 DOMAIN-SUFFIX,deepl.com
-DOMAIN-SUFFIX,deepwiki.com
-DOMAIN-SUFFIX,deepwiki.org
 DOMAIN-SUFFIX,definefetish.com
 DOMAIN-SUFFIX,del.com
 DOMAIN-SUFFIX,delcam-ams.com
@@ -8823,7 +8819,6 @@ DOMAIN-SUFFIX,pp6.info
 DOMAIN-SUFFIX,ppb-mod.buzz
 DOMAIN-SUFFIX,ppe.lawyer
 DOMAIN-SUFFIX,pplah.com
-DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,ppnnpp.com
 DOMAIN-SUFFIX,ppp91.cc
 DOMAIN-SUFFIX,practicalbusinessskills.com
@@ -11394,9 +11389,14 @@ DOMAIN-SUFFIX,www.zensur.freerk.com
 DOMAIN-SUFFIX,affinity.api.serifservices.com
 DOMAIN-SUFFIX,cftest5.cn
 DOMAIN-SUFFIX,cftest6.cn
+DOMAIN-SUFFIX,hk
+DOMAIN-SUFFIX,jp
+DOMAIN-SUFFIX,tw
+DOMAIN-SUFFIX,kr
 DOMAIN-SUFFIX,kp
 DOMAIN-SUFFIX,mn
 DOMAIN-SUFFIX,mo
+DOMAIN-SUFFIX,sg
 DOMAIN-SUFFIX,th
 DOMAIN-SUFFIX,id
 DOMAIN-SUFFIX,vn
@@ -11437,6 +11437,8 @@ DOMAIN-SUFFIX,bh
 DOMAIN-SUFFIX,ps
 DOMAIN-SUFFIX,az
 DOMAIN-SUFFIX,ge
+DOMAIN-SUFFIX,us
+DOMAIN-SUFFIX,ca
 DOMAIN-SUFFIX,mil
 DOMAIN-SUFFIX,gov
 DOMAIN-SUFFIX,edu
@@ -11483,6 +11485,7 @@ DOMAIN-SUFFIX,fk
 DOMAIN-SUFFIX,ve
 DOMAIN-SUFFIX,bo
 DOMAIN-SUFFIX,pe
+DOMAIN-SUFFIX,eu
 DOMAIN-SUFFIX,gb
 DOMAIN-SUFFIX,fr
 DOMAIN-SUFFIX,de

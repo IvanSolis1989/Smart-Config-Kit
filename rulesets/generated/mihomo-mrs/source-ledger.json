@@ -6,7 +6,7 @@
     "input_receipts": 368,
     "unknown_provenance": 35,
     "pinned_commits": 337,
-    "output_receipts": 471
+    "output_receipts": 470
   },
   "providers": [
     {
@@ -10008,7 +10008,7 @@
       },
       "provenance_state": "pinned-commit",
       "conversion": {
-        "status": "partial",
+        "status": "converted",
         "type_counts": {
           "domain": 63
         },
@@ -10016,27 +10016,27 @@
         "outputs": [
           {
             "behavior": "domain",
-            "file": "acc-microsoftapps-domain.mrs",
-            "entries": 11,
+            "file": "acc-microsoftapps.mrs",
+            "entries": 63,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
               "effective_url": null,
-              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-domain.mrs",
+              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps.mrs",
               "input_kind": "generated-output",
               "acquisition": "local-file",
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b4ae999c061e1b895d34a6d2c732c64796c4b7886a3394d27110d89a5e7f026a",
-                "bytes": 183
+                "sha256": "d2807d42210c579252e7cf2d1f106e136990b875f40eaf709100fb009a965752",
+                "bytes": 702
               },
               "source": {
                 "id": "repository-local",
                 "kind": "local",
                 "repository_url": null,
                 "requested_ref": null,
-                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-domain.mrs",
+                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps.mrs",
                 "declaration": null,
                 "license": {
                   "status": "unknown",
@@ -10052,86 +10052,21 @@
               "schema_version": 1,
               "requested_url": null,
               "effective_url": null,
-              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-domain.mrs",
+              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps.mrs",
               "input_kind": "generated-output",
               "acquisition": "local-file",
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b4ae999c061e1b895d34a6d2c732c64796c4b7886a3394d27110d89a5e7f026a",
-                "bytes": 183
+                "sha256": "d2807d42210c579252e7cf2d1f106e136990b875f40eaf709100fb009a965752",
+                "bytes": 702
               },
               "source": {
                 "id": "repository-local",
                 "kind": "local",
                 "repository_url": null,
                 "requested_ref": null,
-                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-domain.mrs",
-                "declaration": null,
-                "license": {
-                  "status": "unknown",
-                  "spdx": null,
-                  "declaration_url": null,
-                  "note": "No license evidence registered."
-                },
-                "resolved_commit": null,
-                "version_state": "local-content-addressed"
-              }
-            }
-          },
-          {
-            "behavior": "classical",
-            "file": "acc-microsoftapps-classical.yaml",
-            "entries": 52,
-            "output_receipt": {
-              "schema_version": 1,
-              "requested_url": null,
-              "effective_url": null,
-              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-classical.yaml",
-              "input_kind": "generated-output",
-              "acquisition": "local-file",
-              "verification": "content-sha256",
-              "content_normalization": "LF",
-              "content": {
-                "sha256": "c7719ed7e48e88145cd6e049455797928bbac89abe7303a0239fc8fabea4dd61",
-                "bytes": 1944
-              },
-              "source": {
-                "id": "repository-local",
-                "kind": "local",
-                "repository_url": null,
-                "requested_ref": null,
-                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-classical.yaml",
-                "declaration": null,
-                "license": {
-                  "status": "unknown",
-                  "spdx": null,
-                  "declaration_url": null,
-                  "note": "No license evidence registered."
-                },
-                "resolved_commit": null,
-                "version_state": "local-content-addressed"
-              }
-            },
-            "receipt": {
-              "schema_version": 1,
-              "requested_url": null,
-              "effective_url": null,
-              "local_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-classical.yaml",
-              "input_kind": "generated-output",
-              "acquisition": "local-file",
-              "verification": "content-sha256",
-              "content_normalization": "LF",
-              "content": {
-                "sha256": "c7719ed7e48e88145cd6e049455797928bbac89abe7303a0239fc8fabea4dd61",
-                "bytes": 1944
-              },
-              "source": {
-                "id": "repository-local",
-                "kind": "local",
-                "repository_url": null,
-                "requested_ref": null,
-                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps-classical.yaml",
+                "source_path": "rulesets/generated/mihomo-mrs/acc-microsoftapps.mrs",
                 "declaration": null,
                 "license": {
                   "status": "unknown",
@@ -10567,7 +10502,7 @@
           {
             "behavior": "domain",
             "file": "acc-prerepaireasyprivacy-domain.mrs",
-            "entries": 28,
+            "entries": 38,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -10578,8 +10513,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6185571ea15a3e0e5543ccb83bc79436a6cb6947684be3ef63deb6f1420aff18",
-                "bytes": 355
+                "sha256": "7efa309599c242b25908fff4eea4b1fbb4744c6a575033fc1ed496ccbfe213ab",
+                "bytes": 459
               },
               "source": {
                 "id": "repository-local",
@@ -10608,8 +10543,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6185571ea15a3e0e5543ccb83bc79436a6cb6947684be3ef63deb6f1420aff18",
-                "bytes": 355
+                "sha256": "7efa309599c242b25908fff4eea4b1fbb4744c6a575033fc1ed496ccbfe213ab",
+                "bytes": 459
               },
               "source": {
                 "id": "repository-local",
@@ -10632,7 +10567,7 @@
           {
             "behavior": "classical",
             "file": "acc-prerepaireasyprivacy-classical.yaml",
-            "entries": 21,
+            "entries": 11,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -10643,8 +10578,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "5e510ff189f37fb2c79438074e6f3c6f5065150e3e5368c6ae1fd614a3fd5d7e",
-                "bytes": 1656
+                "sha256": "f58a473ed3cec2410656a71cacb5319dbce0196b7fe3843fe3dc92ff7de2408e",
+                "bytes": 866
               },
               "source": {
                 "id": "repository-local",
@@ -10673,8 +10608,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "5e510ff189f37fb2c79438074e6f3c6f5065150e3e5368c6ae1fd614a3fd5d7e",
-                "bytes": 1656
+                "sha256": "f58a473ed3cec2410656a71cacb5319dbce0196b7fe3843fe3dc92ff7de2408e",
+                "bytes": 866
               },
               "source": {
                 "id": "repository-local",
@@ -23651,7 +23586,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 6,
+          "domain": 5,
           "PROCESS-NAME": 28
         },
         "reason": null,
@@ -23724,7 +23659,7 @@
           {
             "behavior": "classical",
             "file": "download-classical.yaml",
-            "entries": 33,
+            "entries": 32,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -23735,8 +23670,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "8979c51b09d8edd490581ae053ae07fd29917e5ea8a07ce892c6350e8a8f6140",
-                "bytes": 1031
+                "sha256": "1c826bc5f085598122e919ba7e8aef0f26110409928f378ec1bdb4d0b169aece",
+                "bytes": 1002
               },
               "source": {
                 "id": "repository-local",
@@ -23765,8 +23700,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "8979c51b09d8edd490581ae053ae07fd29917e5ea8a07ce892c6350e8a8f6140",
-                "bytes": 1031
+                "sha256": "1c826bc5f085598122e919ba7e8aef0f26110409928f378ec1bdb4d0b169aece",
+                "bytes": 1002
               },
               "source": {
                 "id": "repository-local",
@@ -43596,8 +43531,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "83562994f5f9cdfb37d0a02a94fb19adf1209e2845f7a4260e8050120eb8f43f",
-          "bytes": 651
+          "sha256": "2134c1acc26a81e332066b3396e262cd2f202c68a06fbf46d82bfc76f3c9fd56",
+          "bytes": 749
         },
         "source": {
           "id": "scki",
@@ -43620,14 +43555,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 12
+          "domain": 13
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-adfp-ai.mrs",
-            "entries": 12,
+            "entries": 13,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -43638,8 +43573,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "7759913308bfd69789f44529d83f06748e344664356a79f5dc925c4d43c023c0",
-                "bytes": 239
+                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
+                "bytes": 249
               },
               "source": {
                 "id": "repository-local",
@@ -43668,8 +43603,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "7759913308bfd69789f44529d83f06748e344664356a79f5dc925c4d43c023c0",
-                "bytes": 239
+                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
+                "bytes": 249
               },
               "source": {
                 "id": "repository-local",
@@ -44116,8 +44051,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "f4e9b990d9badcb2e7cf7ce8dadfab318e491584f9072265a81ba366caa9257c",
-          "bytes": 681
+          "sha256": "212d232edf41902722f193fac35e8846d4b665cdbbff1a39f26438e8c6e600af",
+          "bytes": 1474
         },
         "source": {
           "id": "scki",
@@ -44140,14 +44075,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 27
+          "domain": 53
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-ai-supplement.mrs",
-            "entries": 27,
+            "entries": 53,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -44158,8 +44093,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "768b28a4d04c6561eeb7464e16d242625c305e89ca76ac5c9cac262a40e86e05",
-                "bytes": 312
+                "sha256": "65ce595e275f99c91afcda2d67a46f316e5c6184d3521009f9e156f9f0e29527",
+                "bytes": 541
               },
               "source": {
                 "id": "repository-local",
@@ -44188,8 +44123,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "768b28a4d04c6561eeb7464e16d242625c305e89ca76ac5c9cac262a40e86e05",
-                "bytes": 312
+                "sha256": "65ce595e275f99c91afcda2d67a46f316e5c6184d3521009f9e156f9f0e29527",
+                "bytes": 541
               },
               "source": {
                 "id": "repository-local",
@@ -44702,8 +44637,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "c0037b91c15c9687cf967924dd88d65821f3e5af419027998632d013b0d4766d",
-          "bytes": 142
+          "sha256": "a8c57928845e60ea340e3dc5a51ecff724ccbe2eace8b0854ff9d2108aed4b83",
+          "bytes": 364
         },
         "source": {
           "id": "scki",
@@ -44726,14 +44661,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 5
+          "domain": 8
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-cnsite-guard.mrs",
-            "entries": 5,
+            "entries": 8,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -44744,8 +44679,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "786fe5a41621999a5157f23e2c9d305360f72d87d36579c29e67510afc9a4023",
-                "bytes": 133
+                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
+                "bytes": 161
               },
               "source": {
                 "id": "repository-local",
@@ -44774,8 +44709,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "786fe5a41621999a5157f23e2c9d305360f72d87d36579c29e67510afc9a4023",
-                "bytes": 133
+                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
+                "bytes": 161
               },
               "source": {
                 "id": "repository-local",
@@ -45872,8 +45807,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4b957889d10d148056967251be64907fc390608908a46ad442ce6ff2596139ba",
-          "bytes": 343
+          "sha256": "6eb3004467227c137c204911d0d650b2d778d5be08f96a617035b47632a6ce91",
+          "bytes": 528
         },
         "source": {
           "id": "scki",
@@ -45896,14 +45831,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 2
+          "domain": 3
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-intl-site-guard.mrs",
-            "entries": 2,
+            "entries": 3,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45914,8 +45849,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "93a6d73629e9012dff851ade5c9088f11a09f815919c5bf02257028bc976a546",
-                "bytes": 93
+                "sha256": "f3d1c65e72c13a4ae15ea699cfa3f54f013f133b750a801ba43172febab62dae",
+                "bytes": 106
               },
               "source": {
                 "id": "repository-local",
@@ -45944,8 +45879,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "93a6d73629e9012dff851ade5c9088f11a09f815919c5bf02257028bc976a546",
-                "bytes": 93
+                "sha256": "f3d1c65e72c13a4ae15ea699cfa3f54f013f133b750a801ba43172febab62dae",
+                "bytes": 106
               },
               "source": {
                 "id": "repository-local",
@@ -46002,8 +45937,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "3d583ac33dcd3c9cc6b4b0d8cd3153d14ece1eeb6e794dc7d199b7a90c45dfd7",
-          "bytes": 800
+          "sha256": "4b26b9ff666c59c878b7996ecefa9b30ce561fe4317af10806f4f572e99a54ac",
+          "bytes": 1082
         },
         "source": {
           "id": "scki",
@@ -46027,14 +45962,14 @@
         "status": "split",
         "type_counts": {
           "ipcidr": 12,
-          "domain": 9
+          "domain": 14
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-local-direct-domain.mrs",
-            "entries": 9,
+            "entries": 14,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -46045,8 +45980,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "81178bcd7899dc64b6668f49ac7e1dcbafc79bc73ea2a5c6a6413d8ee87938ed",
-                "bytes": 157
+                "sha256": "f46679b8e58957008668f8b604e0d1f4e5620c96804533070f3caa05be99e5b0",
+                "bytes": 257
               },
               "source": {
                 "id": "repository-local",
@@ -46075,8 +46010,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "81178bcd7899dc64b6668f49ac7e1dcbafc79bc73ea2a5c6a6413d8ee87938ed",
-                "bytes": 157
+                "sha256": "f46679b8e58957008668f8b604e0d1f4e5620c96804533070f3caa05be99e5b0",
+                "bytes": 257
               },
               "source": {
                 "id": "repository-local",
@@ -46392,8 +46327,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "0617d433130245f783ce6fce8aa5663c409200fb4c8850c4559dc2941a2a8439",
-          "bytes": 792
+          "sha256": "9a1f12dfe4a12c972cd4d2779b23fe0e85df27ddbfbce6fbeb37ceab87cf23c9",
+          "bytes": 1098
         },
         "source": {
           "id": "scki",
@@ -46416,14 +46351,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 14
+          "domain": 20
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-microsoft-live-guard-domain.mrs",
-            "entries": 13,
+            "entries": 19,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -46434,8 +46369,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "7af58203d6298876bddfe6a9b44ffc458990ec1595cf643d23084dd3a8639375",
-                "bytes": 205
+                "sha256": "e4399a12743ccddeabecb640c2e53f3159cfde553f47cf85f39dd0e558c9aa20",
+                "bytes": 263
               },
               "source": {
                 "id": "repository-local",
@@ -46464,8 +46399,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "7af58203d6298876bddfe6a9b44ffc458990ec1595cf643d23084dd3a8639375",
-                "bytes": 205
+                "sha256": "e4399a12743ccddeabecb640c2e53f3159cfde553f47cf85f39dd0e558c9aa20",
+                "bytes": 263
               },
               "source": {
                 "id": "repository-local",
@@ -46587,8 +46522,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "eb6dafb355e91da35a35e881dc03a5b16b2042f458a1f09141f154f2a317127c",
-          "bytes": 156
+          "sha256": "21d072fac16ca6ed9d16730d7bc16bda8a5137d656f959af2d21e9f08d9dec7b",
+          "bytes": 572
         },
         "source": {
           "id": "scki",
@@ -46612,14 +46547,14 @@
         "status": "partial",
         "type_counts": {
           "PROCESS-NAME": 1,
-          "domain": 2
+          "domain": 11
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-social-guard-domain.mrs",
-            "entries": 2,
+            "entries": 11,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -46630,8 +46565,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "fbf4b297be68bc5434fc94d642246993c40c13c0c6ddf250a57fb9936a8da7a9",
-                "bytes": 77
+                "sha256": "65a6b2e4da7b11b687adeff257a3c36fb3c10d578bc6e888a2e8602d8dd6e830",
+                "bytes": 201
               },
               "source": {
                 "id": "repository-local",
@@ -46660,8 +46595,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "fbf4b297be68bc5434fc94d642246993c40c13c0c6ddf250a57fb9936a8da7a9",
-                "bytes": 77
+                "sha256": "65a6b2e4da7b11b687adeff257a3c36fb3c10d578bc6e888a2e8602d8dd6e830",
+                "bytes": 201
               },
               "source": {
                 "id": "repository-local",
@@ -46913,8 +46848,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "481fffe214dc73ea2ebd0970349b143db334ec4b574a6d6041b3952a3980f809",
-          "bytes": 586
+          "sha256": "6080fcd36e1a30b17edc10fe7ceab575d254bc675e2d53620f295cc847fb2a1c",
+          "bytes": 1453
         },
         "source": {
           "id": "scki",
@@ -46937,14 +46872,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 9
+          "domain": 35
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-tools-guard.mrs",
-            "entries": 9,
+            "entries": 35,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -46955,8 +46890,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "a6f9eb187e1407506c867776b7f288e429589a22a6d2884a3ca5d0118b335fb0",
-                "bytes": 177
+                "sha256": "469accb32170cb569a148756d3c02152e5fd7a3df4211e7947d0ba53928d397d",
+                "bytes": 423
               },
               "source": {
                 "id": "repository-local",
@@ -46985,8 +46920,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "a6f9eb187e1407506c867776b7f288e429589a22a6d2884a3ca5d0118b335fb0",
-                "bytes": 177
+                "sha256": "469accb32170cb569a148756d3c02152e5fd7a3df4211e7947d0ba53928d397d",
+                "bytes": 423
               },
               "source": {
                 "id": "repository-local",
@@ -49607,8 +49542,8 @@
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
-          "sha256": "944c90b8ec7782f7c44147ec97245c795bece1115ff79f58098cfc3c413d584e",
-          "bytes": 2870926
+          "sha256": "544bdfce4daf301e0107f469dc08ce7e666d4f149e226c70b2bb7be87bc669e6",
+          "bytes": 2870808
         },
         "source": {
           "id": "sukka-service",
@@ -49643,14 +49578,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 128198
+          "domain": 128108
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "sukka-phishing.mrs",
-            "entries": 128198,
+            "entries": 128108,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -49661,8 +49596,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "be84a585891cc4306cf4e728c4f80855a94faf3807abc861030740a924cb5abd",
-                "bytes": 1192199
+                "sha256": "b8408373b08767dd3e1ff0773c554f8abe03061b360a2c77ba8d595954721d71",
+                "bytes": 1192976
               },
               "source": {
                 "id": "repository-local",
@@ -49691,8 +49626,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "be84a585891cc4306cf4e728c4f80855a94faf3807abc861030740a924cb5abd",
-                "bytes": 1192199
+                "sha256": "b8408373b08767dd3e1ff0773c554f8abe03061b360a2c77ba8d595954721d71",
+                "bytes": 1192976
               },
               "source": {
                 "id": "repository-local",
@@ -50129,7 +50064,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 226,
+          "domain": 225,
           "PROCESS-NAME": 10,
           "ipcidr": 28
         },
@@ -50268,7 +50203,7 @@
           {
             "behavior": "classical",
             "file": "szkane-ai-classical.yaml",
-            "entries": 25,
+            "entries": 24,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -50279,8 +50214,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "a29bc090c58461ddf95034cef5e7d80d88f50dc0977f5cd21d4bc44e4fc3a332",
-                "bytes": 835
+                "sha256": "f4fb6f16224a4c108ca099f9004c56ab3326f2b8887d4866bcf2ac087db6f1f4",
+                "bytes": 809
               },
               "source": {
                 "id": "repository-local",
@@ -50309,8 +50244,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "a29bc090c58461ddf95034cef5e7d80d88f50dc0977f5cd21d4bc44e4fc3a332",
-                "bytes": 835
+                "sha256": "f4fb6f16224a4c108ca099f9004c56ab3326f2b8887d4866bcf2ac087db6f1f4",
+                "bytes": 809
               },
               "source": {
                 "id": "repository-local",
@@ -51625,7 +51560,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 6475,
+          "domain": 6463,
           "ipcidr": 58
         },
         "reason": null,
@@ -51633,7 +51568,7 @@
           {
             "behavior": "domain",
             "file": "szkane-proxygfw-domain.mrs",
-            "entries": 6452,
+            "entries": 6440,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -51644,8 +51579,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "0b8fd60cc1a4fbff42941b2e7bc892afb2418ce8139cc6f52077caa8f5288b5b",
-                "bytes": 47275
+                "sha256": "4662bffbadb5da52048bafe4f22c02d99208f801a0ae570d8062a0a066f3fc95",
+                "bytes": 47250
               },
               "source": {
                 "id": "repository-local",
@@ -51674,8 +51609,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "0b8fd60cc1a4fbff42941b2e7bc892afb2418ce8139cc6f52077caa8f5288b5b",
-                "bytes": 47275
+                "sha256": "4662bffbadb5da52048bafe4f22c02d99208f801a0ae570d8062a0a066f3fc95",
+                "bytes": 47250
               },
               "source": {
                 "id": "repository-local",

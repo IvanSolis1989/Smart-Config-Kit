@@ -2461,8 +2461,6 @@ DOMAIN-SUFFIX,wbimg.com
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN,tiebac.baidu.com
 DOMAIN-SUFFIX,douban.com
-DOMAIN-SUFFIX,guide-acs.taobao.com
-DOMAIN-SUFFIX,amdc.m.taobao.com
 DOMAIN,dns.alidns.com
 IP-CIDR,101.224.0.0/13
 IP-CIDR,103.5.34.153/32

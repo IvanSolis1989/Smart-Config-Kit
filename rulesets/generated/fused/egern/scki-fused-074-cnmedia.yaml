@@ -2465,8 +2465,6 @@ domain_suffix_set:
   - "wbimg.com"
   - "zhihu.com"
   - "douban.com"
-  - "guide-acs.taobao.com"
-  - "amdc.m.taobao.com"
 domain_keyword_set:
   - "tencentvideo"
   - "qiyi"

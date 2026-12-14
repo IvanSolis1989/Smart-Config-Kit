@@ -1,3 +1,12 @@
 DOMAIN-SUFFIX,lemon8cdn.com
 DOMAIN-SUFFIX,lemon8-app.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,platform.twitter.com
+DOMAIN-SUFFIX,guilded.gg
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreonusercontent.com
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com
+DOMAIN-SUFFIX,ko-fi.com
+DOMAIN-SUFFIX,fantia.jp
 PROCESS-NAME,Lemon8

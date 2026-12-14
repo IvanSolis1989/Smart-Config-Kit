@@ -366,6 +366,15 @@ host-suffix, caisse-epargne.fr
 host-suffix, banquepopulaire.fr
 host-suffix, cic.fr
 host-suffix, ws-eu.pusher.com
+host-suffix, chime.com
+host-suffix, affirm.com
+host-suffix, robinhood.com
+host-suffix, webull.com
+host-suffix, fidelity.com
+host-suffix, vanguard.com
+host-suffix, etrade.com
+host-suffix, merrilledge.com
+host-suffix, interactivebrokers.com
 host-keyword, paypal
 host-keyword, stripe
 host-keyword, zellepay

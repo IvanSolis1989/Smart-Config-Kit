@@ -3,3 +3,6 @@ DOMAIN,client.relay.crisp.chat
 # v6.0.27 CA-GUARD: IdenTrust serves OCSP/CRL for Let's Encrypt and other CAs and
 # arrived via the Copilot list; certificate checks belong with the other CA sets.
 DOMAIN-SUFFIX,identrust.com
+# v6.0.28 INTL-GUARD: CBS News is a news site, not an AI-service endpoint; it
+# arrived through the szkane AI list and otherwise falls through to the GFW set.
+DOMAIN-SUFFIX,cbsnews.com

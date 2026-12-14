@@ -10,4 +10,32 @@ DOMAIN-SUFFIX,yahoo.co.jp
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,uservoice.com
+# v6.0.28 TOOLS-GUARD: shared desktop software, developer study services, cloud
+# storage and password managers that broad ad/GFW/download keywords captured.
+DOMAIN-SUFFIX,autodesk.com
+DOMAIN-SUFFIX,thunderbird.net
+DOMAIN-SUFFIX,thunderbird.com
+DOMAIN-SUFFIX,dropbox.com
+DOMAIN-SUFFIX,mega.nz
+DOMAIN-SUFFIX,box.com
+DOMAIN-SUFFIX,pcloud.com
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,dashlane.com
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,whatismyipaddress.com
+DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,w3schools.com
+DOMAIN-SUFFIX,leetcode.com
+DOMAIN-SUFFIX,hackerrank.com
+DOMAIN-SUFFIX,atcoder.jp
+DOMAIN-SUFFIX,devdocs.io
+DOMAIN-SUFFIX,conda-forge.org
+DOMAIN-SUFFIX,ovhcloud.com
+DOMAIN-SUFFIX,todoist.com
+DOMAIN-SUFFIX,insomnia.rest
+DOMAIN-SUFFIX,sync.com
+DOMAIN-SUFFIX,jellyfin.org
+DOMAIN-SUFFIX,emby.media

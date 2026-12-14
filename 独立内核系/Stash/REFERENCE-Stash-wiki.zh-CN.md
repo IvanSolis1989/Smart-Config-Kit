@@ -4,6 +4,7 @@
 
 
 
+> 复核于 2026-12-15：Stash 5.1.0 已转为稳定版并提供原生 smart 组，5.2.0 为 beta。生成的 url-test 配置不受规则或 DNS 语法变化影响；REJECT-NO-DROP、REJECT-TINYGIF 与 no-track 仍按 5.1+ 备注保留，未启用。
 > 更新于 2026-11-28（上次复核 2026-10-28）。核对 Apple 商店、Mac 更新源，以及现行 DNS、策略组、规则和 HTTP API 文档。
 
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [Stash 规则类型](https://stash.wiki/rules/rule-types)，沿用规则目标策略和现有 domain/ipcidr 规则集格式。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。

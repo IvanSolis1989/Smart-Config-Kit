@@ -379,6 +379,7 @@ DOMAIN-SUFFIX,sensorynetworks.com
 DOMAIN-SUFFIX,siport.com
 DOMAIN-SUFFIX,smart-edge.com
 DOMAIN-SUFFIX,theintelstore.com
+DOMAIN-SUFFIX,thunderbolttechnology.net
 DOMAIN-SUFFIX,trustedanalytics.com
 DOMAIN-SUFFIX,trustedanalytics.net
 DOMAIN-SUFFIX,vokevr.com
@@ -1096,7 +1097,6 @@ IP-CIDR6,2001:4430:6000::/36
 IP-CIDR6,2001:4430:f::/48
 IP-CIDR6,2406:5900::/32
 DOMAIN-KEYWORD,aria2
-DOMAIN-KEYWORD,thunder
 DOMAIN-KEYWORD,xlliveud
 DOMAIN-KEYWORD,xunlei
 DOMAIN-KEYWORD,yunpan

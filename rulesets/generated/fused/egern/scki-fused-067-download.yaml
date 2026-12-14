@@ -382,6 +382,7 @@ domain_suffix_set:
   - "siport.com"
   - "smart-edge.com"
   - "theintelstore.com"
+  - "thunderbolttechnology.net"
   - "trustedanalytics.com"
   - "trustedanalytics.net"
   - "vokevr.com"
@@ -1071,7 +1072,6 @@ domain_suffix_set:
   - "download.zotero.org"
 domain_keyword_set:
   - "aria2"
-  - "thunder"
   - "xlliveud"
   - "xunlei"
   - "yunpan"

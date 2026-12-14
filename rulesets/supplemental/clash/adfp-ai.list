@@ -14,3 +14,5 @@ DOMAIN-SUFFIX,luma.ai
 DOMAIN-SUFFIX,pika.art
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,leonardo.ai
+# v6.0.28 AI-GUARD: Genspark is an AI service captured by the ad feeds.
+DOMAIN-SUFFIX,genspark.ai

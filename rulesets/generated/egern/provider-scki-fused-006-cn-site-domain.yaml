@@ -5,5 +5,8 @@ domain_suffix_set:
   - "bootcss.com"
   - "copilot.tencent.com"
   - "deepseek.com"
+  - "hexun.com"
   - "linuxdo.org"
+  - "qanything.ai"
   - "staticfile.org"
+  - "variflight.com"

@@ -1415,6 +1415,38 @@
         "negative_examples_match": false,
         "positive_examples_match": true
       }
+    },
+    {
+      "id": "v6028-genspark",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,genspark.ai",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Genspark is a current-generation AI search/agent service. First-party site reviewed 2026-12-15; the ad/privacy feeds captured the apex before the AI rules, so the domain is pinned to the AI policy ahead of anti-ad.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.28 routing and provider-normalization exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,genspark.ai",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "genspark.ai",
+        "www.genspark.ai"
+      ],
+      "negative_examples": [
+        "genspark.ai.example",
+        "notgenspark.ai"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
     }
   ]
 }

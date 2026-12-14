@@ -22,3 +22,10 @@ DOMAIN-SUFFIX,chiphell.com
 DOMAIN-SUFFIX,iwipwedabay.com
 DOMAIN-SUFFIX,itwdb.com
 DOMAIN-SUFFIX,cdn.weixin.qq.com
+# v6.0.28 PANEL-DIRECT: local proxy dashboards and panels must stay reachable even
+# when the selected proxy or rule providers are down.
+DOMAIN,yacd.metacubex.one
+DOMAIN,metacubexd.pages.dev
+DOMAIN,dash.sing-box.app
+DOMAIN,sing-box-dashboard.sagernet.org
+DOMAIN,metacubex.github.io

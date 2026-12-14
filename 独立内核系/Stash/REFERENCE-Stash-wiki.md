@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: Stash 5.1.0 is now the stable release with the native smart group, and 5.2.0 is beta. No rule or DNS syntax change affects the generated url-test profiles; REJECT-NO-DROP, REJECT-TINYGIF and no-track remain 5.1+ notes and are not enabled.
 > Updated on 2026-11-28 (previous review 2026-10-28). Verified the current Apple storefront, Mac update feed, and official DNS, policy group, rule, and HTTP API references.
 
 > Reviewed on 2026-10-28: only GoogleFCM moved from downloads/updates to Google services. [Stash rule types](https://stash.wiki/rules/rule-types) was rechecked; rule targets and existing domain/ipcidr formats were retained. DNS, fake-IP, sniffing, other push services, and node groups were unchanged; no fields, minimum versions, or device-pass claims were added.

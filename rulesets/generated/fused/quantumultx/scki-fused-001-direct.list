@@ -7,6 +7,11 @@ host-suffix, chiphell.com
 host-suffix, iwipwedabay.com
 host-suffix, itwdb.com
 host-suffix, cdn.weixin.qq.com
+host, yacd.metacubex.one
+host, metacubexd.pages.dev
+host, dash.sing-box.app
+host, sing-box-dashboard.sagernet.org
+host, metacubex.github.io
 host, login.nvidia.cn
 host, dns.weixin.qq.com
 host, dns.weixin.qq.com.cn

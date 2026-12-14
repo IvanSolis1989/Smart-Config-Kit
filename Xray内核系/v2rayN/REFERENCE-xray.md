@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: v2rayN stable remains 7.25.6 and Xray-core v26.11.9. The 8.0.x prerelease changes routing rule conditions to AND semantics; the generated stable Xray routing rules are unchanged.
 > Updated on 2026-11-28. This review covers app import, native Xray routing, and the Hysteria 2 outbound.
 
 <a id="current-review"></a>

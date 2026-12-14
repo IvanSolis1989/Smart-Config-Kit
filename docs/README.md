@@ -53,6 +53,7 @@ Choose a path from configuration selection and complete import instructions to r
 - [Mihomo connection evidence](mihomo-connection-evidence.md) for bounded local observation of rule matches and outbound chains.
 - [Blackmatrix7 source resilience](research/2026-11-28-blackmatrix7-source-resilience.md) for the provider inventory and a Claude replacement pilot.
 - [Deep routing research (2026-12-14)](research/2026-12-14-deep-routing-research.md): upstream-repository survey, client versions, adopted and rejected v6.0.27 changes.
+- [Routing re-audit (2026-12-15)](research/2026-12-15-routing-reaudit.md): provider-normalization fixes, shared-infra guards and v6.0.28 evidence.
 - [Release batches](release-batch.md): generated artifacts, versions, and release checks.
 - [Official references and historical reviews](archive/README.md): client references, dated upstream checks, and original topic-validation records.
 - [AI issue replies](ai-issue-responder.md) · [Notifications](telegram.md) · [Changelog](../CHANGELOG.md)

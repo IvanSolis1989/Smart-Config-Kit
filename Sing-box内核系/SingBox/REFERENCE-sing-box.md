@@ -5,6 +5,7 @@
 
 
 
+> Reviewed 2026-12-15: stable remains 1.14.9. The 1.15.0-beta.1 prerelease adds IKEv2 endpoints/DNS server, and the 1.15 migration marks the TUN stack deprecated (removal 1.17) and DNS address-filter fields deprecated. 1.14 artifacts are unchanged: the Full profile keeps named http_client, action sniff, and evaluate/match_response; the 1.13 variant keeps download_detour.
 > Reviewed on 2026-11-28 (previous review 2026-10-28). The official current stable is 1.14.6 and the 1.15 prerelease changes the default TUN stack. See the version-specific checks and client boundaries below.
 
 <a id="compatibility-review-2026-11-28"></a>

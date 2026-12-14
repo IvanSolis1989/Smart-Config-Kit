@@ -72,7 +72,7 @@
     {
       "english": "Sing-box内核系/SingBox/README.md",
       "chinese": "Sing-box内核系/SingBox/README.zh-CN.md",
-      "english_sha256": "ddf798579340cbf9c2808fbc909e15dbd26c26a04812d77e0a03c43273f28fd5",
+      "english_sha256": "39fe8fc9e8ac12f46c850baf83c37e3480df8fc23357d60ddc01b2c7f393e28b",
       "chinese_sha256": "ed09f1ace1ac68568f06d235dc77b1809c8d2e94b1ba47030a2888a1b8069cf2"
     },
     {
@@ -114,8 +114,8 @@
     {
       "english": "docs/README.md",
       "chinese": "docs/README.zh-CN.md",
-      "english_sha256": "049eda61c840e2874d06017adfceed5a558037224fcc8c3008d46501f012bbab",
-      "chinese_sha256": "df24d170c051795e24caf78301172e5f609009e80fd3bac259f39925e7045602"
+      "english_sha256": "a1fdbe0ac8373743e705deb9f6a42e4245456804c9b4d3f6d8fbc023fd4e5c9b",
+      "chinese_sha256": "ed39d0f8276ae468254f4f135307387f481bf4dfcc182fadd6fc3e6a45324a5c"
     },
     {
       "english": "docs/archive/README.md",
@@ -144,8 +144,8 @@
     {
       "english": "rulesets/supplemental/README.md",
       "chinese": "rulesets/supplemental/README.zh-CN.md",
-      "english_sha256": "222f7f4bdda8a65b4956042b1ed3e4de7be977bbf199bb7724e03658f7221ef4",
-      "chinese_sha256": "88bfcb9f6b4ed2e83db2ca6f66d808dda5103da0348386718fe6f29260a346cd"
+      "english_sha256": "c7bc6b89244243179b4b7e6f37b8afd73e5774f7d538d16d8d90642fc33af2da",
+      "chinese_sha256": "27d685c53b21fb2b82fa6a0f8917147166688c6527627c61e55f491516094e75"
     },
     {
       "english": "tools/README.md",

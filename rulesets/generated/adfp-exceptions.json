@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "source_graph_version": "v6.0.27",
-  "registry_sha256": "1288345afc26cb6976cb44756ede10fa33d33d95e6a1fdfb9422e78d2c3161e5",
-  "total_records": 48,
+  "source_graph_version": "v6.0.28",
+  "registry_sha256": "995a5594574d294f068dda6a97613f31cdc42d0b3100a667865f195c01b117af",
+  "total_records": 49,
   "coverage": {
     "scki-adfp-direct": 31,
     "scki-adfp-intl-site": 3,
     "scki-adfp-payments": 2,
-    "scki-adfp-ai": 12
+    "scki-adfp-ai": 13
   },
   "ordered_provider_indices": {
     "scki-adfp-direct": 1,
@@ -19,8 +19,8 @@
   "scope": "Registered payload coverage, matching boundaries and static early first-match probes; no live-client claim.",
   "registry": {
     "path": "rulesets/source/adfp-exceptions.json",
-    "sha256": "1288345afc26cb6976cb44756ede10fa33d33d95e6a1fdfb9422e78d2c3161e5",
-    "bytes": 50715,
+    "sha256": "995a5594574d294f068dda6a97613f31cdc42d0b3100a667865f195c01b117af",
+    "bytes": 51808,
     "text_normalization": "LF"
   },
   "payloads": [
@@ -44,8 +44,8 @@
     },
     {
       "path": "rulesets/supplemental/clash/adfp-ai.list",
-      "sha256": "83562994f5f9cdfb37d0a02a94fb19adf1209e2845f7a4260e8050120eb8f43f",
-      "bytes": 651,
+      "sha256": "2134c1acc26a81e332066b3396e262cd2f202c68a06fbf46d82bfc76f3c9fd56",
+      "bytes": 749,
       "text_normalization": "LF"
     }
   ],
@@ -445,6 +445,18 @@
       "resolution": "unresolved",
       "expected_policy": "🤖 AI 服务",
       "exception_id": "v6027-leonardo"
+    },
+    {
+      "host": "genspark.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6028-genspark"
+    },
+    {
+      "host": "www.genspark.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6028-genspark"
     }
   ],
   "ordered_positive_probes": [
@@ -460,7 +472,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,static.dingtalk.com",
-        "entryIndex": 15,
+        "entryIndex": 20,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -478,7 +490,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,mcs.doubao.com",
-        "entryIndex": 16,
+        "entryIndex": 21,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -550,7 +562,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,login.nvidia.cn",
-        "entryIndex": 9,
+        "entryIndex": 14,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -568,7 +580,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,dns.weixin.qq.com",
-        "entryIndex": 10,
+        "entryIndex": 15,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -586,7 +598,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,dns.weixin.qq.com.cn",
-        "entryIndex": 11,
+        "entryIndex": 16,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -604,7 +616,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,drpf-g10.proxima.nie.netease.com",
-        "entryIndex": 17,
+        "entryIndex": 22,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -622,7 +634,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,sigma-performance-g10.proxima.nie.netease.com",
-        "entryIndex": 18,
+        "entryIndex": 23,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -640,7 +652,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,account.xiaomi.com",
-        "entryIndex": 19,
+        "entryIndex": 24,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -658,7 +670,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,account.xiaomi.com",
-        "entryIndex": 19,
+        "entryIndex": 24,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -676,7 +688,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,passport.xiaomi.com",
-        "entryIndex": 20,
+        "entryIndex": 25,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -694,7 +706,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,passport.xiaomi.com",
-        "entryIndex": 20,
+        "entryIndex": 25,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -712,7 +724,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,micloud.xiaomi.com",
-        "entryIndex": 21,
+        "entryIndex": 26,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -730,7 +742,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,micloud.xiaomi.com",
-        "entryIndex": 21,
+        "entryIndex": 26,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -748,7 +760,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,i.mi.com",
-        "entryIndex": 22,
+        "entryIndex": 27,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -766,7 +778,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,auth.be.sec.miui.com",
-        "entryIndex": 23,
+        "entryIndex": 28,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -784,7 +796,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,idm.api.io.mi.com",
-        "entryIndex": 24,
+        "entryIndex": 29,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -802,7 +814,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,api.installer.xiaomi.com",
-        "entryIndex": 25,
+        "entryIndex": 30,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -820,7 +832,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,flash.sec.miui.com",
-        "entryIndex": 26,
+        "entryIndex": 31,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -838,7 +850,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,mazu.sec.miui.com",
-        "entryIndex": 27,
+        "entryIndex": 32,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -856,7 +868,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ccc.sys.miui.com",
-        "entryIndex": 28,
+        "entryIndex": 33,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -874,7 +886,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,register.xmpush.xiaomi.com",
-        "entryIndex": 29,
+        "entryIndex": 34,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -892,7 +904,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.cn",
-        "entryIndex": 30,
+        "entryIndex": 35,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -910,7 +922,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.cn",
-        "entryIndex": 30,
+        "entryIndex": 35,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -928,7 +940,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.io",
-        "entryIndex": 31,
+        "entryIndex": 36,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -946,7 +958,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,jpush.io",
-        "entryIndex": 31,
+        "entryIndex": 36,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -964,7 +976,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,msg.umeng.com",
-        "entryIndex": 32,
+        "entryIndex": 37,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -982,7 +994,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.com",
-        "entryIndex": 33,
+        "entryIndex": 38,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1000,7 +1012,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.com",
-        "entryIndex": 33,
+        "entryIndex": 38,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1018,7 +1030,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.net",
-        "entryIndex": 34,
+        "entryIndex": 39,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1036,7 +1048,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,getui.net",
-        "entryIndex": 34,
+        "entryIndex": 39,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1054,7 +1066,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,gepush.com",
-        "entryIndex": 35,
+        "entryIndex": 40,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1072,7 +1084,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN-SUFFIX,gepush.com",
-        "entryIndex": 35,
+        "entryIndex": 40,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1216,7 +1228,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,crl3.digicert.com",
-        "entryIndex": 36,
+        "entryIndex": 41,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1234,7 +1246,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,crl4.digicert.com",
-        "entryIndex": 37,
+        "entryIndex": 42,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1252,7 +1264,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ocsp.digicert.com",
-        "entryIndex": 38,
+        "entryIndex": 43,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1270,7 +1282,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,ocsp.sectigo.com",
-        "entryIndex": 39,
+        "entryIndex": 44,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1342,7 +1354,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,szlong.weixin.qq.com",
-        "entryIndex": 12,
+        "entryIndex": 17,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1360,7 +1372,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,hklong.weixin.qq.com",
-        "entryIndex": 13,
+        "entryIndex": 18,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1378,7 +1390,7 @@
         "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
         "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
         "entry": "DOMAIN,hkshort.weixin.qq.com",
-        "entryIndex": 14,
+        "entryIndex": 19,
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
@@ -1631,6 +1643,42 @@
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
         "entry": "DOMAIN-SUFFIX,leonardo.ai",
         "entryIndex": 11,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "genspark.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6028-genspark",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,genspark.ai",
+        "entryIndex": 12,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "www.genspark.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6028-genspark",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,genspark.ai",
+        "entryIndex": 12,
         "index": 4,
         "policy": "🤖 AI 服务",
         "provider": "scki-fused-004-ai-domain"

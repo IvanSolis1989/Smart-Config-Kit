@@ -2,3 +2,14 @@
 PROCESS-NAME,Lemon8
 DOMAIN-SUFFIX,lemon8cdn.com
 DOMAIN-SUFFIX,lemon8-app.com
+# v6.0.28 SOCIAL-GUARD: shared social infrastructure and creator platforms that
+# the szkane AI list or the GFW feed captured ahead of their own business rules.
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,platform.twitter.com
+DOMAIN-SUFFIX,guilded.gg
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreonusercontent.com
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com
+DOMAIN-SUFFIX,ko-fi.com
+DOMAIN-SUFFIX,fantia.jp

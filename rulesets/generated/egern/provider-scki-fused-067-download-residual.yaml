@@ -4,7 +4,6 @@
 # Skipped unsupported source rule types: PROCESS-NAME
 domain_keyword_set:
   - "aria2"
-  - "thunder"
   - "xlliveud"
   - "xunlei"
   - "yunpan"

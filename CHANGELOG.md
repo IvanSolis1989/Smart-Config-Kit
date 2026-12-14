@@ -16,6 +16,13 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.28 (2026-12-15)
+- ★ GFW-NORMALIZE：从 szkane/geosite/loyalsoldier GFW 清单剔除  整国后缀与 Steam/Roblox 顶级域；Nintendo 等 .jp 游戏回归国外游戏，Steam/Roblox 锚定到游戏组。
+- ★ KEYWORD-FIX：Accademia MicrosoftAPPs/PreRepairEasyPrivacy 类域名关键词转后缀（ 不再吞 、 不再吞 ）；移除 / 裸关键词，修复 Thunderbird、Thunderstore、War Thunder 与 Bing 误吞。
+- ★ SHARED-GUARD：微软共享后缀、共享社交/CDN 与创作者平台、国内站点、共享 SaaS、本地代理面板（直连）分别归位。
+- ★ AI-2026-12：HeyGen、Synthesia、Udio、Kling、Black Forest Labs、Perplexity 子域、Lovart 等入 AI； 作为 adfp-ai 例外登记。
+- ★ FINANCE-CRYPTO-GAME：美国券商/银行、Web3 基础设施、长尾流媒体与游戏发行商补全；全端同步再生 v6.0.28。
+- 研究记录见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.27 (2026-12-14)
 - ★ YT-API-GUARD：`youtubei.googleapis.com`、`youtube.googleapis.com`、`youtubeembeddedplayer.googleapis.com`、`youtube-ui.l.google.com`、`wide-youtube.l.google.com`、`yt3.googleusercontent.com` 前置到 `scki-youtube-guard`，YouTube API 与缩略图不再被更早的 Google provider 吞掉；被清空的 YouTube 融合段已剪除。
 - ★ AI-2026：`elevenlabs.io`、`lumalabs.ai`、`luma.ai`、`pika.art`、`ideogram.ai`、`leonardo.ai` 以首方站点依据写入 `scki-adfp-ai`，避免落入国际兜底或 `geosite gfw`。

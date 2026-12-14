@@ -15,5 +15,11 @@ domain_suffix_set:
   - "edge.microsoft.com"
   - "ecs.office.com"
   - "smartscreen.microsoft.com"
+  - "live.com"
+  - "windows.net"
+  - "msn.com"
+  - "virtualearth.net"
+  - "azurewebsites.net"
+  - "msftoffers.com"
 domain_keyword_set:
   - "onedriveclucprod"

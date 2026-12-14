@@ -5,7 +5,6 @@ payload:
   - "DOMAIN-KEYWORD,anthropic"
   - "DOMAIN-KEYWORD,claude"
   - "DOMAIN-KEYWORD,grok"
-  - "DOMAIN-KEYWORD,bing"
   - "DOMAIN-KEYWORD,edgeassetservice"
   - "DOMAIN-KEYWORD,gmail"
   - "DOMAIN-KEYWORD,google"

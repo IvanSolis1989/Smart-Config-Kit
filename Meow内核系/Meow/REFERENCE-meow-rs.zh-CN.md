@@ -3,6 +3,7 @@
 [English](REFERENCE-meow-rs.md) | **简体中文**
 
 
+> 复核于 2026-12-15：上游 meow-rs 最新为 v0.31.2。v0.31.0 新增 dns.respect-rules 并把严格路由校验设为默认；v0.31.1 放宽不可达域载荷处理；v0.31.2 新增 nameserver-policy-exclusive。生成的 Meow 与 AEROVE 产物保持现有兼容基线，未启用新字段。
 > 更新于 2026-11-28（上次核对 2026-10-28）：复核 Android v1.0.11、iOS/tvOS v2.0.0 的实际隧道装配和上游 v0.30.0，生成 YAML 继续使用现有兼容基线。
 
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [官方 meow-rs README](https://github.com/meow-rs/meow-rs)，沿用既有 Clash 风格路由投影，不扩大 App/core 兼容或真机验收声明。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。

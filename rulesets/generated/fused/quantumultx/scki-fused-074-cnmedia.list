@@ -2461,8 +2461,6 @@ host-suffix, wbimg.com
 host-suffix, zhihu.com
 host, tiebac.baidu.com
 host-suffix, douban.com
-host-suffix, guide-acs.taobao.com
-host-suffix, amdc.m.taobao.com
 host, dns.alidns.com
 ip-cidr, 101.224.0.0/13
 ip-cidr, 103.5.34.153/32

@@ -4,9 +4,18 @@
 domain_set:
   - "aurora-customization-usw2.lithium.com"
 domain_suffix_set:
+  - "1drv.ms"
   - "azureedge.us"
   - "copilot-stg.com"
+  - "microsoft-com.akamaized.net"
   - "microsoft.com.edgesuite.net"
+  - "microsoftonline-p.net"
+  - "microsoftusercontent.com"
   - "mlccdnprod.azureedge.net"
+  - "msauthimages.net"
+  - "msftidentity.com"
   - "msftstatic.com"
+  - "msn-com.akamaized.net"
+  - "onmicrosoft.com"
   - "otelrules.azureedge.net"
+  - "phonefactor.net"

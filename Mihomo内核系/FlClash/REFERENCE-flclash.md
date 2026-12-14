@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-flclash.zh-CN.md)
 
+> Reviewed 2026-12-15: stable remains v0.9.5. The v0.9.6-pre.3+1 / pre.4 prereleases run Concord and allow omitting rule-provider behavior/format and mixing domains with IPs in one rule set; the generated profiles keep explicit behavior/format and the stable baseline.
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Reviewed 2026-11-28. [Stable v0.9.5](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) ships the [FlClash Mihomo fork at `fea2926`](https://github.com/MetaCubeX/mihomo/compare/v1.19.34...chen08209:fea29264f541cba170bb8b7dda84697aa1dbcc3b), based on v1.19.34 plus thirteen commits. [RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1) ships Concord in a separate prerelease package. Review its [native compatibility contract](https://github.com/Vialibrex/concord/blob/4d5893409d1aff1b7e068510190080052398dac1/docs/compatibility.md) separately.

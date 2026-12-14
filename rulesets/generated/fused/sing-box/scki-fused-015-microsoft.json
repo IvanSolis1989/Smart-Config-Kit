@@ -5,19 +5,15 @@
       "domain_suffix": [
         "flightsimulator.azureedge.net",
         "flightsimulator.com",
-        "officeapps.live.com",
         "edge.microsoft.com",
         "ecs.office.com",
-        "smartscreen.microsoft.com"
-      ],
-      "domain": [
-        "login.live.com",
-        "g.live.com",
-        "assets.msn.com",
-        "api.msn.com",
-        "ntp.msn.com",
-        "storage.live.com",
-        "onedrive.live.com"
+        "smartscreen.microsoft.com",
+        "live.com",
+        "windows.net",
+        "msn.com",
+        "virtualearth.net",
+        "azurewebsites.net",
+        "msftoffers.com"
       ],
       "domain_keyword": [
         "onedriveclucprod"

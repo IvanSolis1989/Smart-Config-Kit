@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "beforeIdentity": "07a12796f14887350efd719499169643b7fe8109ab8903ec5a6841ae4b06f7c5",
-  "afterIdentity": "b679ef5bdf67e54f877e9603212fa96305ba4edb3458f963237d1cb13cf8b95e",
-  "reviewedChangeDigest": "14b454264ff16e1fcce7e57e81a8944b651c3b025c345f8d2740e74f0b143c45",
-  "reviewedEvidenceDigest": "5b43cf5a5032e2c2e1de7d5473cfb8aba0e0fea8b3d3031f5af47562bce59454",
-  "acknowledgedUndecidableDigest": "8f6375c9dd78e9db0f94a7d2a5adf3456f9ece0d221f049db54d5ddb37021714",
+  "beforeIdentity": "b679ef5bdf67e54f877e9603212fa96305ba4edb3458f963237d1cb13cf8b95e",
+  "afterIdentity": "bf7295d59dda839e6d116da49303f741aed1677416771d3778f9655a403589aa",
+  "reviewedChangeDigest": "e361427e5937871fb5724c86d464b5075ad6ad7f8e1928e0e60c9ce87e24ddb5",
+  "reviewedEvidenceDigest": "6d159194aff0e6f3eba02e2c2e797943b3f8538531ce8a6bff279de3b64ab08a",
+  "acknowledgedUndecidableDigest": "3a4bef0c5640f7ec78362b349d15a0cfd02dddf41e15e4b9234121a06b8e3e07",
   "acknowledgeTruncation": true,
-  "baselineRef": "dece1c2182367551f1ce7801ec05c64cf0ef41bd",
-  "reason": "Reviewed for the maintainer-authorized v6.0.27 publication. Changes: (1) YouTube InnerTube/thumbnail hosts pinned in scki-youtube-guard so they no longer leave through the earlier google provider; the emptied scki-fused-049-youtube segment is pruned; (2) seven routing-classification exceptions added to scki-adfp-ai/scki-adfp-payments with first-party evidence records (ElevenLabs, Luma, Pika, Ideogram, Leonardo, stripe.com); (3) shared SaaS suffixes Auth0/Algolia/Intercom/LaunchDarkly moved to scki-tools-guard and IdenTrust to scki-intl-site-guard; (4) long-tail streaming/game hosts pinned (MUBI, HIDIVE, Shudder, Criterion, KKBOX, Valorant). The bounded domain-projection report records 20 changed providers, 19236 entry changes, 442 route changes and 689 undecidable witnesses; truncation and unknown witnesses are acknowledged, not converted into match conclusions. Focused verification: stripe.com now first-matches the payments guard; youtubei.googleapis.com first-matches the YouTube guard; elevenlabs.io first-matches the AI guard; strict artifact contracts, JS overwrites, PROCESS-NAME, asset-size, ADFP registry and Karing checks pass."
+  "baselineRef": "063a5b3e10c9c28e16bec6d139f8d93af528de67",
+  "reason": "Reviewed for the maintainer-authorized v6.0.28 publication. Provider normalization drops the szkane/geosite/loyalsoldier GFW whole-country ccTLD suffixes (eu hk jp kr sg tw us ca) and Steam/Roblox apexes; Accademia MicrosoftAPPs and PreRepairEasyPrivacy domain-like keywords become suffixes (padding/policy-aware); szkane-ai drops bing and Download drops thunder. Guards add local proxy dashboards (DIRECT), Microsoft shared suffixes, shared social/CDN and creator platforms, domestic sites, shared SaaS, long-tail AI, and missing finance/crypto/stream/game domains; genspark.ai is an adfp-ai record with a registry record. The bounded domain-projection report records 30 changed providers, 13137 entry changes, 444 route changes and 688 undecidable witnesses; truncation and unknown witnesses are acknowledged, not converted into match conclusions. Probe verification after rebuild confirmed autodesk.com->Tools, pplive/yiqioffice->CN media, steam/roblox/nintendo/thunderstore/warthunder->Games, thunderbird/w3schools/dropbox->Tools, live.com/windows.net->Microsoft, cbsnews->intl, genspark/heygen/pplx->AI, dashboards->DIRECT. Strict artifact contracts (2326 checks), JS overwrites, Karing, ADFP registry, PROCESS-NAME and asset-size checks pass."
 }

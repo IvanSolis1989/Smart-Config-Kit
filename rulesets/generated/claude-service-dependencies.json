@@ -5336,7 +5336,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,googleapis.com",
-              "entryIndex": 293,
+              "entryIndex": 295,
               "index": 59,
               "path": "rulesets/generated/fused/mihomo/scki-fused-031-google-domain.yaml",
               "policy": "🔍 Google 服务",
@@ -5345,7 +5345,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,googleapis.com",
-              "entryIndex": 293,
+              "entryIndex": 295,
               "index": 59,
               "path": "rulesets/generated/fused/mihomo/scki-fused-031-google-domain.yaml",
               "policy": "🔍 Google 服务",
@@ -5364,7 +5364,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,googleapis.com",
-              "entryIndex": 293,
+              "entryIndex": 295,
               "index": 59,
               "path": "rulesets/generated/fused/mihomo/scki-fused-031-google-domain.yaml",
               "policy": "🔍 Google 服务",
@@ -6015,7 +6015,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 354002,
+              "entryIndex": 355485,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6024,7 +6024,7 @@
             },
             "hit": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 354002,
+              "entryIndex": 355485,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6043,7 +6043,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 354002,
+              "entryIndex": 355485,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6567,7 +6567,7 @@
               },
               {
                 "entry": "PROCESS-NAME,LM Studio",
-                "entryIndex": 12,
+                "entryIndex": 11,
                 "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
                 "policy": "🤖 AI 服务",
@@ -6619,7 +6619,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 91476,
+              "entryIndex": 90155,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6628,7 +6628,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 91476,
+              "entryIndex": 90155,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6647,7 +6647,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 91476,
+              "entryIndex": 90155,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6735,7 +6735,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8474,
+              "entryIndex": 8411,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6744,7 +6744,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8474,
+              "entryIndex": 8411,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6763,7 +6763,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8474,
+              "entryIndex": 8411,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6851,7 +6851,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 78628,
+              "entryIndex": 77498,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6860,7 +6860,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 78628,
+              "entryIndex": 77498,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6879,7 +6879,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 78628,
+              "entryIndex": 77498,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6967,7 +6967,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82879,
+              "entryIndex": 81701,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6976,7 +6976,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82879,
+              "entryIndex": 81701,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6995,7 +6995,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82879,
+              "entryIndex": 81701,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7067,10 +7067,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "9ae787c1d368f4b32226dedf3f8da6a6f0ac2172fbc769d28cfb83768b981b41",
+  "report_identity": "f166d9cc06003fc65e0c065f930199694069a6dbbebad67c4acd8f665a02390f",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "b679ef5bdf67e54f877e9603212fa96305ba4edb3458f963237d1cb13cf8b95e",
+  "semantic_identity": "bf7295d59dda839e6d116da49303f741aed1677416771d3778f9655a403589aa",
   "sources": [
     {
       "authority": "anthropic",

@@ -379,6 +379,7 @@ host-suffix, sensorynetworks.com
 host-suffix, siport.com
 host-suffix, smart-edge.com
 host-suffix, theintelstore.com
+host-suffix, thunderbolttechnology.net
 host-suffix, trustedanalytics.com
 host-suffix, trustedanalytics.net
 host-suffix, vokevr.com
@@ -1096,7 +1097,6 @@ ip6-cidr, 2001:4430:6000::/36
 ip6-cidr, 2001:4430:f::/48
 ip6-cidr, 2406:5900::/32
 host-keyword, aria2
-host-keyword, thunder
 host-keyword, xlliveud
 host-keyword, xunlei
 host-keyword, yunpan

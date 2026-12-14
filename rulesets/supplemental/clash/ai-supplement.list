@@ -25,3 +25,31 @@ DOMAIN-SUFFIX,fireworks.ai
 DOMAIN-SUFFIX,modal.com
 DOMAIN-SUFFIX,modal.run
 DOMAIN-SUFFIX,runpod.io
+# v6.0.28 AI-GUARD: current-generation AI services that were uncovered or had
+# drifted into the GFW/international catch-alls.
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,bfl.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,anyscale.com
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,voyageai.com
+DOMAIN-SUFFIX,phind.com
+DOMAIN-SUFFIX,aider.chat
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,synthesia.io
+DOMAIN-SUFFIX,descript.com
+DOMAIN-SUFFIX,otter.ai
+DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,tome.app
+DOMAIN-SUFFIX,copy.ai
+DOMAIN-SUFFIX,writesonic.com
+DOMAIN-SUFFIX,quillbot.com
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,deepwiki.com
+DOMAIN-SUFFIX,deepwiki.org
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,lovart.ai
+DOMAIN,gateway.ai.cloudflare.com

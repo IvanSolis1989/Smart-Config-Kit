@@ -17,3 +17,11 @@ DOMAIN,storage.live.com
 DOMAIN,onedrive.live.com
 # OneDrive uses numbered Azure Blob hosts; scope the keyword to its logged cluster.
 DOMAIN-KEYWORD,onedriveclucprod
+# v6.0.28 MS-GUARD: Microsoft consumer/Azure suffixes that the szkane AI list
+# captured. The microsoft provider only runs after the AI block.
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,windows.net
+DOMAIN-SUFFIX,msn.com
+DOMAIN-SUFFIX,virtualearth.net
+DOMAIN-SUFFIX,azurewebsites.net
+DOMAIN-SUFFIX,msftoffers.com

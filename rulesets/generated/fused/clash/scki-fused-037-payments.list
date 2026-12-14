@@ -366,6 +366,15 @@ DOMAIN-SUFFIX,caisse-epargne.fr
 DOMAIN-SUFFIX,banquepopulaire.fr
 DOMAIN-SUFFIX,cic.fr
 DOMAIN-SUFFIX,ws-eu.pusher.com
+DOMAIN-SUFFIX,chime.com
+DOMAIN-SUFFIX,affirm.com
+DOMAIN-SUFFIX,robinhood.com
+DOMAIN-SUFFIX,webull.com
+DOMAIN-SUFFIX,fidelity.com
+DOMAIN-SUFFIX,vanguard.com
+DOMAIN-SUFFIX,etrade.com
+DOMAIN-SUFFIX,merrilledge.com
+DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-KEYWORD,paypal
 DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,zellepay

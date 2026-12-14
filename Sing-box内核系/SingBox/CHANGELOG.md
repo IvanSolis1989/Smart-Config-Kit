@@ -14,6 +14,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.28-sing.19 (2026-12-15)
+- Regenerate the Full and 1.13 profiles for the v6.0.28 routing baseline (81 segments, 147 fused providers) and the routing re-audit update.
+- Provider normalization drops GFW ccTLD suffixes and the Steam/Roblox apexes, converts Microsoft/PreRepair domain-like keywords to suffixes, and removes the broad thunder/bing keywords that misrouted games, Thunderbird and news sites.
+- New guards route local proxy dashboards to DIRECT, AI services (including HeyGen, Synthesia, Perplexity subdomains, Lovart), social/creator platforms, tools/storage and Microsoft suffixes to their business groups.
 ## v6.0.27-sing.18 (2026-12-14)
 - Pin the YouTube InnerTube and thumbnail hosts in `scki-youtube-guard` so they no longer leave through the earlier Google provider; the pruned `scki-fused-049-youtube` segment disappears from the rule-set list.
 - Add the `scki-adfp-ai` AI-service routing exceptions (ElevenLabs, Luma, Pika, Ideogram, Leonardo) and `scki-adfp-payments` `stripe.com` protection ahead of the broad AI block.

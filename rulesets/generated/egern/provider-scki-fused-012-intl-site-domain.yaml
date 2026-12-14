@@ -4,4 +4,5 @@
 domain_set:
   - "client.relay.crisp.chat"
 domain_suffix_set:
+  - "cbsnews.com"
   - "identrust.com"

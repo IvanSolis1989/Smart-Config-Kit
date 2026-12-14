@@ -232,7 +232,19 @@
         "cetus.zone",
         "naviprotocol.io",
         "llama.fi",
-        "suilend.fi"
+        "suilend.fi",
+        "bybit.eu",
+        "bybit.kz",
+        "solscan.io",
+        "infura.io",
+        "blur.io",
+        "magiceden.io",
+        "dune.com",
+        "alchemy.com",
+        "quicknode.com",
+        "moralis.io",
+        "ens.domains",
+        "rabby.io"
       ],
       "domain": [
         "token-api.metaswap.codefi.network",

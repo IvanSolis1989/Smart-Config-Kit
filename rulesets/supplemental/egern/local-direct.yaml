@@ -4,6 +4,11 @@ no_resolve: true
 domain_set:
   - "localhost"
   - "ip.cip.cc"
+  - "yacd.metacubex.one"
+  - "metacubexd.pages.dev"
+  - "dash.sing-box.app"
+  - "sing-box-dashboard.sagernet.org"
+  - "metacubex.github.io"
 domain_suffix_set:
   - "lan"
   - "local"

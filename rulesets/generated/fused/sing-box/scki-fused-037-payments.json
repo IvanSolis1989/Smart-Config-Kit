@@ -366,7 +366,16 @@
         "caisse-epargne.fr",
         "banquepopulaire.fr",
         "cic.fr",
-        "ws-eu.pusher.com"
+        "ws-eu.pusher.com",
+        "chime.com",
+        "affirm.com",
+        "robinhood.com",
+        "webull.com",
+        "fidelity.com",
+        "vanguard.com",
+        "etrade.com",
+        "merrilledge.com",
+        "interactivebrokers.com"
       ],
       "domain": [
         "uk.hsbc.com",

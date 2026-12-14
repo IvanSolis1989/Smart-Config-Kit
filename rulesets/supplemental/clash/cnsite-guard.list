@@ -3,3 +3,8 @@ DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,linuxdo.org
 DOMAIN-SUFFIX,bootcss.com
 DOMAIN-SUFFIX,staticfile.org
+# v6.0.28 CN-GUARD: domestic sites captured by the szkane AI block.
+DOMAIN-SUFFIX,hexun.com
+DOMAIN-SUFFIX,variflight.com
+# Youdao QAnything is a domestic service; keep it on the domestic policy.
+DOMAIN-SUFFIX,qanything.ai

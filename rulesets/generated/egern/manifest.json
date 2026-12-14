@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "generator": "tools/generate-egern-from-cmfa.js",
-  "asset_revision": "v6.0.27",
+  "asset_revision": "v6.0.28",
   "source": {
-    "cmfa_sha256": "a425fef93b0c828b140a00d1ce13fd4427f877fc55a100fbcdaea7b32cb66b18",
-    "routing_graph_sha256": "347a20cdd3f4e97e73fa0a686a0252ad5ea5b2239e32bb3271e5303c17471cf0",
+    "cmfa_sha256": "0a9b7881b72aaf1c94033e11f4c1e7c8dad75f479b7c9d7fad8f4086fef280c5",
+    "routing_graph_sha256": "40d86ec39f339e03d376c4de696ab8117a7b2335b3f24165243ac807f10e8601",
     "cmfa_provider_count": 147,
     "cmfa_rule_count": 166
   },
   "rendered": {
-    "profile_sha256": "c2f90437ef403ae7d9fc325b7b983bc89520530a03168d454af279cc08730b09",
+    "profile_sha256": "952ce1ee1088021782d5eb97589bc7dc0605dc4853e81072b63b7f394e59aeba",
     "rule_count": 154,
     "rule_set_ref_count": 137,
     "native_rule_set_count": 142,
-    "source_entry_count": 603126,
+    "source_entry_count": 605091,
     "dedup_removed": 118921,
     "global_exact_duplicates_removed": 118376,
     "empty_asset_count": 10
@@ -27,8 +27,8 @@
       },
       {
         "file": "geosite-cn.yaml",
-        "bytes": 2090148,
-        "sha256": "21412fe34b34699d56dce36ffdd635c7befb1a12ee43e368906663a927714b46"
+        "bytes": 2090060,
+        "sha256": "d5db011d82765122368031345733bc698dd8d3e2b0159e3434ccf3598f9d2f3a"
       },
       {
         "file": "geosite-google.yaml",
@@ -37,8 +37,8 @@
       },
       {
         "file": "geosite-microsoft.yaml",
-        "bytes": 14365,
-        "sha256": "9e7839016cfff12d6c54c6316365ec427bcede5870e64b17c9ad3dd744efd2e9"
+        "bytes": 14271,
+        "sha256": "29196f3e51ca4f052b05631113a78349349e1fce3e8a1ad6e23c77b15cdd77cc"
       },
       {
         "file": "geosite-youtube.yaml",
@@ -47,8 +47,8 @@
       },
       {
         "file": "provider-scki-fused-001-direct-domain.yaml",
-        "bytes": 1197,
-        "sha256": "41861ffaf5b8d368307b42826a5e96c68bf72f77d88cce874e1cb5724858cb32"
+        "bytes": 1337,
+        "sha256": "7561da5ec3d89bb8b85664d88b870135a5e4d14ef5ef17a709d69115a535bdeb"
       },
       {
         "file": "provider-scki-fused-001-direct-ipcidr-no-resolve.yaml",
@@ -67,8 +67,8 @@
       },
       {
         "file": "provider-scki-fused-004-ai-domain.yaml",
-        "bytes": 569,
-        "sha256": "d9aed31d4f907733172eefa5541780b8d8289b6025028a81edd78dcd9680bdfb"
+        "bytes": 587,
+        "sha256": "f204ee67a1b70a8cb558bca02eda6a094187765216c96d5c32cf7d8b1b96e6a9"
       },
       {
         "file": "provider-scki-fused-005-cnmedia-domain.yaml",
@@ -77,8 +77,8 @@
       },
       {
         "file": "provider-scki-fused-006-cn-site-domain.yaml",
-        "bytes": 373,
-        "sha256": "46eb4eaebbc1b53f5f883fe556245e5a8f729bca1c62ff8c06def89256dfde04"
+        "bytes": 429,
+        "sha256": "10b84d93db9983acd79af38de4c1a274c8c6994ce786f6b51493daeac8ca16cf"
       },
       {
         "file": "provider-scki-fused-007-stream-jpkr-domain.yaml",
@@ -87,8 +87,8 @@
       },
       {
         "file": "provider-scki-fused-008-social-domain.yaml",
-        "bytes": 310,
-        "sha256": "b66aaa78189bc4bcf09e5d6272326e2eaf8f34453829a876db5d785ebf7053de"
+        "bytes": 493,
+        "sha256": "6bc2227ecc7c286100b969340d67c2acb0b867f91475d068a233ad0a0df6e69d"
       },
       {
         "file": "provider-scki-fused-009-tiktok-domain.yaml",
@@ -97,8 +97,8 @@
       },
       {
         "file": "provider-scki-fused-010-ad-domain.yaml",
-        "bytes": 11304756,
-        "sha256": "75ccd1176b39f0ea4e8373d81291dd131e605f05b5b80d138fda739a385c58eb"
+        "bytes": 11349730,
+        "sha256": "31fbe411bc40aa5df1c9f221d82d44f8a19b0ec74cf90dcd45b69f5965c6687d"
       },
       {
         "file": "provider-scki-fused-010-ad-ipcidr.yaml",
@@ -107,18 +107,18 @@
       },
       {
         "file": "provider-scki-fused-010-ad-residual.yaml",
-        "bytes": 931,
-        "sha256": "ade62e643b0d8e3c8e7e2c7f3c6e2e99612f882cab07eeddd53c5723a5162dca"
+        "bytes": 669,
+        "sha256": "04a0ce00292acbd87979c47c21830858c7ad108ce847820f22391afb44e4c5a7"
       },
       {
         "file": "provider-scki-fused-011-tools-domain.yaml",
-        "bytes": 445,
-        "sha256": "2a6c4912d392a78d8eb476c27c7703d629c2eb029ebbb4979eff8902bad52090"
+        "bytes": 946,
+        "sha256": "9a8a27f1e27e52851584608225486a5070d28a69ab62b748fceb4a5153016203"
       },
       {
         "file": "provider-scki-fused-012-intl-site-domain.yaml",
-        "bytes": 337,
-        "sha256": "920efc20778e6f824745c60af772a8b595359da6214979f3858d390e263ed76d"
+        "bytes": 355,
+        "sha256": "0647fc83b11a3ec7da3d4fff4ee06d9ba0c371c90bcf7c520158a9be4d77c00e"
       },
       {
         "file": "provider-scki-fused-013-ai-domain.yaml",
@@ -132,8 +132,8 @@
       },
       {
         "file": "provider-scki-fused-015-microsoft-domain.yaml",
-        "bytes": 595,
-        "sha256": "e4da062939009d70457a1fd4fa7500a72be947fc55021ebddeafb9e2157cf611"
+        "bytes": 530,
+        "sha256": "8765220f460492fdc7c0a787f52564c71f29936cd1424e9ec6a5c00da2341323"
       },
       {
         "file": "provider-scki-fused-015-microsoft-residual.yaml",
@@ -142,8 +142,8 @@
       },
       {
         "file": "provider-scki-fused-016-ad-domain.yaml",
-        "bytes": 14115,
-        "sha256": "707aef5e8f0d33dc591723369c99bc7a8713dfa4eb46e4d56674e71e6e3c8725"
+        "bytes": 14097,
+        "sha256": "592c5356b251a562a7e45c355980bb953034c9288db444bf1be0941c809f2bc9"
       },
       {
         "file": "provider-scki-fused-016-ad-ipcidr.yaml",
@@ -202,8 +202,8 @@
       },
       {
         "file": "provider-scki-fused-026-ai-domain.yaml",
-        "bytes": 1372,
-        "sha256": "6750547d33ccb4218e9b68d25bef1301e5d85ad30b01a6c8a0df7d9b8e707c58"
+        "bytes": 1854,
+        "sha256": "0a8dc02b7b48ebd3467b99b71ad2adecf4c1571b028b6e9342152042873babf2"
       },
       {
         "file": "provider-scki-fused-026-ai-ipcidr.yaml",
@@ -262,8 +262,8 @@
       },
       {
         "file": "provider-scki-fused-033-ai-domain.yaml",
-        "bytes": 3602,
-        "sha256": "a9070f9daf7a2206cb44d2437758dca60c5561c3eda3b31a5514d3237d101069"
+        "bytes": 3497,
+        "sha256": "967150dfccd27dfcfb574a14864942615e00e7bb6857aae504e9b4645be505af"
       },
       {
         "file": "provider-scki-fused-033-ai-ipcidr-no-resolve.yaml",
@@ -272,8 +272,8 @@
       },
       {
         "file": "provider-scki-fused-033-ai-residual.yaml",
-        "bytes": 504,
-        "sha256": "6fb9654ea55b746c3192e2a1bc858007849ce07a2fd74cc25b933c5ba8676db5"
+        "bytes": 493,
+        "sha256": "11a9fe755acb4c05228ed30843631dabb68cdb376b95c0172b6e140fef24e8f6"
       },
       {
         "file": "provider-scki-fused-034-google-domain.yaml",
@@ -297,8 +297,8 @@
       },
       {
         "file": "provider-scki-fused-036-crypto-domain.yaml",
-        "bytes": 5535,
-        "sha256": "e2ca81ce66324b467426c4ec160e584a83f1eaf38e85d166cb0ccd9e6a1a1d36"
+        "bytes": 5734,
+        "sha256": "85dd648ff7948007d552d4a073defbdad69585052c853de0b79f46451ec85842"
       },
       {
         "file": "provider-scki-fused-036-crypto-residual.yaml",
@@ -307,13 +307,18 @@
       },
       {
         "file": "provider-scki-fused-037-payments-domain.yaml",
-        "bytes": 11237,
-        "sha256": "4f1912fa5b3c704c5557d244afb700ac3eb1fac1e02b60ddc23ae6a51a45db7b"
+        "bytes": 11413,
+        "sha256": "ecade3bf81171784528624064448535809e4011eb3e7ed52f5382d6e261a07d9"
       },
       {
         "file": "provider-scki-fused-037-payments-residual.yaml",
         "bytes": 396,
         "sha256": "675256c8ad83736d44e5dbfb4453148cb89e25e2790e74f7d7947c5c169f6079"
+      },
+      {
+        "file": "provider-scki-fused-038-microsoft-domain.yaml",
+        "bytes": 351,
+        "sha256": "9d999ab4a81357a649d6691c847c2032b02180fb71434e167383a7d1fa8252ca"
       },
       {
         "file": "provider-scki-fused-039-intl-site-domain.yaml",
@@ -507,8 +512,8 @@
       },
       {
         "file": "provider-scki-fused-061-stream-other-domain.yaml",
-        "bytes": 11470,
-        "sha256": "2a52919038219f1871a36105f7c4769e30129109b82249807c2ccba35600404e"
+        "bytes": 11542,
+        "sha256": "5bfc61a499690bfbd3da7bc8a52fdd15b56c5ca2411d73e900267e06c4473133"
       },
       {
         "file": "provider-scki-fused-061-stream-other-ipcidr.yaml",
@@ -547,13 +552,8 @@
       },
       {
         "file": "provider-scki-fused-065-microsoft-domain.yaml",
-        "bytes": 488,
-        "sha256": "b8de0bf1df2c892be27480e7070f621b62ae8b875265c778ffb0ab75bea66ee8"
-      },
-      {
-        "file": "provider-scki-fused-065-microsoft-residual.yaml",
-        "bytes": 1383,
-        "sha256": "c73395d06e7c164afc3fc5e3c77e9880318f16e08d1ce5bfbdc8be332316b9b5"
+        "bytes": 713,
+        "sha256": "667d9f4d9d5a6ba082c3a62a9fa15d35abb2683ad1c656f13dbd5b1eb8114fb3"
       },
       {
         "file": "provider-scki-fused-066-apple-domain.yaml",
@@ -572,8 +572,8 @@
       },
       {
         "file": "provider-scki-fused-067-download-domain.yaml",
-        "bytes": 24286,
-        "sha256": "568344ff817dc353d8c5b6031518e0cc7034f233c97ce770706a294c67da33c4"
+        "bytes": 24264,
+        "sha256": "b4cd2f9a2bc68600331ce6ace29679e4e180a125499992a410d785502687420e"
       },
       {
         "file": "provider-scki-fused-067-download-ipcidr.yaml",
@@ -582,8 +582,8 @@
       },
       {
         "file": "provider-scki-fused-067-download-residual.yaml",
-        "bytes": 399,
-        "sha256": "78447bf864aaea4b399a7ef43d505b04a8158f020a8156542bf95b31a8656011"
+        "bytes": 385,
+        "sha256": "52b0be13f7c8a5138e649c19dc6c49746f4440686b7f68056c5e602ded646123"
       },
       {
         "file": "provider-scki-fused-068-tracker-domain.yaml",
@@ -602,8 +602,8 @@
       },
       {
         "file": "provider-scki-fused-069-gfw-domain.yaml",
-        "bytes": 113800,
-        "sha256": "63582ebbc8f2a07f71f87c6a4019ab14db2ba97b05f759ef5e27fcf830310a63"
+        "bytes": 123889,
+        "sha256": "cf424126277eb5bd188863cb038a533ed85a5650485ff01da352e2c6acdba8be"
       },
       {
         "file": "provider-scki-fused-069-gfw-ipcidr-no-resolve.yaml",
@@ -622,8 +622,8 @@
       },
       {
         "file": "provider-scki-fused-071-game-intl-domain.yaml",
-        "bytes": 22151,
-        "sha256": "ec837e9b6fd174afa43e08f826c456572005cb33d8e33b02222690e2908e1006"
+        "bytes": 22324,
+        "sha256": "3526fd5f55b0e24bd74df5aeff7c78272918239dfb31e8ea6bb888d8112e4330"
       },
       {
         "file": "provider-scki-fused-071-game-intl-ipcidr.yaml",
@@ -637,8 +637,8 @@
       },
       {
         "file": "provider-scki-fused-072-intl-site-domain.yaml",
-        "bytes": 8508,
-        "sha256": "b5dabb9e9658278dc701b212d371b7cf89423adec58f1475ded0e8a9d4d6765d"
+        "bytes": 8486,
+        "sha256": "53edfbae884be97f17f59adf9b09a2f8204d502a10ba6431557266a25ae2884a"
       },
       {
         "file": "provider-scki-fused-072-intl-site-ipcidr.yaml",
@@ -657,8 +657,8 @@
       },
       {
         "file": "provider-scki-fused-074-cnmedia-domain.yaml",
-        "bytes": 32990,
-        "sha256": "0e3cb67101d4aa92319771413f67f6338b59a8cf2dba5a6c5b7cc9c76dd9962c"
+        "bytes": 32939,
+        "sha256": "6d975e8a3a029d5a73c855ad6df3c8e3699b7da117a5270e72f83e3051593b97"
       },
       {
         "file": "provider-scki-fused-074-cnmedia-ipcidr.yaml",
@@ -697,8 +697,8 @@
       },
       {
         "file": "provider-scki-fused-078-intl-site-domain.yaml",
-        "bytes": 241312,
-        "sha256": "68c9f177c70dc6a23f9d1ceca4628e0876b1ed2286bd06a2c6ffaac1131bc62e"
+        "bytes": 241295,
+        "sha256": "1ad58aa5eb5b7602b164d20e8fb3a1b2982235133d764dfa7d276a186002566a"
       },
       {
         "file": "provider-scki-fused-078-intl-site-ipcidr-no-resolve.yaml",
@@ -791,6 +791,7 @@
       "provider-scki-fused-036-crypto-residual.yaml",
       "provider-scki-fused-037-payments-domain.yaml",
       "provider-scki-fused-037-payments-residual.yaml",
+      "provider-scki-fused-038-microsoft-domain.yaml",
       "provider-scki-fused-039-intl-site-domain.yaml",
       "provider-scki-fused-040-direct-domain.yaml",
       "provider-scki-fused-041-im-domain.yaml",
@@ -838,7 +839,6 @@
       "provider-scki-fused-064-tools-ipcidr.yaml",
       "provider-scki-fused-064-tools-residual.yaml",
       "provider-scki-fused-065-microsoft-domain.yaml",
-      "provider-scki-fused-065-microsoft-residual.yaml",
       "provider-scki-fused-066-apple-domain.yaml",
       "provider-scki-fused-066-apple-ipcidr.yaml",
       "provider-scki-fused-066-apple-residual.yaml",

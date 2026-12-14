@@ -1321,7 +1321,6 @@ host-suffix, autodesk-services.com
 host-suffix, autodesk-support.com
 host-suffix, autodesk-university.com
 host-suffix, autodesk-usability.com
-host-suffix, autodesk.com
 host-suffix, autodesk.dev
 host-suffix, autodesk.net
 host-suffix, autodesk123d.com
@@ -2645,7 +2644,6 @@ host-suffix, clinical-videos.com
 host-suffix, clinicalkey.com
 host-suffix, clip16.com
 host-suffix, clipcake.com
-host-suffix, clipdrop.co
 host-suffix, cliphayho.com
 host-suffix, cliphunter.com
 host-suffix, clipsaoyai.com
@@ -3038,8 +3036,6 @@ host-suffix, deepfreeze.com
 host-suffix, deepfreeze.net
 host-suffix, deepfreeze.tech
 host-suffix, deepl.com
-host-suffix, deepwiki.com
-host-suffix, deepwiki.org
 host-suffix, definefetish.com
 host-suffix, del.com
 host-suffix, delcam-ams.com
@@ -8823,7 +8819,6 @@ host-suffix, pp6.info
 host-suffix, ppb-mod.buzz
 host-suffix, ppe.lawyer
 host-suffix, pplah.com
-host-suffix, pplx.ai
 host-suffix, ppnnpp.com
 host-suffix, ppp91.cc
 host-suffix, practicalbusinessskills.com
@@ -11394,9 +11389,14 @@ host-suffix, www.zensur.freerk.com
 host-suffix, affinity.api.serifservices.com
 host-suffix, cftest5.cn
 host-suffix, cftest6.cn
+host-suffix, hk
+host-suffix, jp
+host-suffix, tw
+host-suffix, kr
 host-suffix, kp
 host-suffix, mn
 host-suffix, mo
+host-suffix, sg
 host-suffix, th
 host-suffix, id
 host-suffix, vn
@@ -11437,6 +11437,8 @@ host-suffix, bh
 host-suffix, ps
 host-suffix, az
 host-suffix, ge
+host-suffix, us
+host-suffix, ca
 host-suffix, mil
 host-suffix, gov
 host-suffix, edu
@@ -11483,6 +11485,7 @@ host-suffix, fk
 host-suffix, ve
 host-suffix, bo
 host-suffix, pe
+host-suffix, eu
 host-suffix, gb
 host-suffix, fr
 host-suffix, de

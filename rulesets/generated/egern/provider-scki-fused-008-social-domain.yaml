@@ -2,5 +2,14 @@
 # Source id: provider-scki-fused-008-social-domain
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-domain.yaml
 domain_suffix_set:
+  - "facebook.net"
+  - "fantia.jp"
+  - "guilded.gg"
+  - "ko-fi.com"
   - "lemon8-app.com"
   - "lemon8cdn.com"
+  - "patreon.com"
+  - "patreonusercontent.com"
+  - "platform.twitter.com"
+  - "substack.com"
+  - "substackcdn.com"
