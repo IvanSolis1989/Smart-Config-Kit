@@ -15,15 +15,15 @@
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 56 个策略组。[策略组参考](https://manual.nssurge.com/policy-groups/overview.html)
 
-> 配置：`Surge.conf` · **v6.0.22-Surge.17**（Build 2026-11-27）
-> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.22 分流基线。
+> 配置：`Surge.conf` · **v6.0.29-Surge.24**（Build 2026-12-15）
+> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.29 分流基线。
 
 <a id="before-start"></a>
 
 
 ## 开始前
 
-准备 Surge、可用的机场订阅 URL 和下方配置直链。截至 2026-11-28，美国 App Store 的 Surge 正式版为 6.0.1，要求 iOS/iPadOS 17 或更新版本。原生 Mac 正式版为 6.12.0 build 12880。[iOS App Store](https://apps.apple.com/us/app/surge-6/id1442620678) · [Mac 发行说明](https://nssurge.com/support/mac/release-notes/)
+准备 Surge、可用的机场订阅 URL 和下方配置直链。截至 2026-12-15，官方发布页为 Surge iOS 6.1（系统要求以 App Store 为准，Mac 当前版本见发行说明）。官方 RULE-SET 文档支持 `no-resolve`、`extended-matching`、`pre-matching` 与 `update-interval`；本配置保持现有 RULE-SET 写法，默认不启用这些选项。[iOS App Store](https://apps.apple.com/us/app/surge-6/id1442620678) · [Mac 发行说明](https://nssurge.com/support/mac/release-notes/)
 
 - iOS 从 App Store 安装 Surge，Mac 从 [Surge 官网](https://nssurge.com/)获取；授权与价格以官方页面为准。
 - 本仓库 `.conf` 不包含可用机场节点；`RULE-SET` 需要联网下载。

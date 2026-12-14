@@ -15,7 +15,7 @@ Choose the core before the file. Mihomo / sing-box use complete configurations; 
 
 [Choose core/file](#before-start) · [Download](#download) · [A: mihomo](#2-路径-amihomo-核心) · [B: sing-box](#3-路径-bsing-box-核心) · [C: Xray](#4-路径-cxray-核心-fallback) · [Troubleshooting](#faq) · [Advanced](#advanced)
 
-> Xray routing version: `v6.0.21-v2n.11` · Build: 2026-10-28 · Baseline: Clash Party v6.0.21. See [CHANGELOG](CHANGELOG.md).
+> Xray routing version: `v6.0.29-v2n.19` · Build: 2026-12-15 · Baseline: Clash Party v6.0.29. See [CHANGELOG](CHANGELOG.md).
 
 <a id="before-start"></a>
 <a id="1-先选核心"></a>
@@ -141,7 +141,7 @@ All three require real connections, final configuration and logs. Follow the [ru
 
 ### App versions and routing import
 
-With stable v2rayN 7.25.6 or prerelease 8.0.2, import the rule array in the routing settings. The app manages multiple `CustomOutbound` entries in 8.0.2. After importing, check the actual core version, rule order, and `proxy`, `direct`, and `block` exits. Native Xray uses `ruleTag` for logging and the v2rayN editor uses `remarks` for labels. [Official versions and fields](REFERENCE-xray.md#current-review)
+With stable v2rayN 7.25.6 or prerelease 8.0.5 (as of 2026-12-15), import the rule array in the routing settings. The 8.0.x prerelease changes routing condition semantics to AND; stable 7.25.6 rules are unchanged, and the app manages multiple `CustomOutbound` entries. After importing, check the actual core version, rule order, and `proxy`, `direct`, and `block` exits. Native Xray uses `ruleTag` for logging and the v2rayN editor uses `remarks` for labels. [Official versions and fields](REFERENCE-xray.md#current-review)
 
 ### Happ users
 

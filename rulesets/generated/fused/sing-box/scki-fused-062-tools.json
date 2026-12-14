@@ -3,7 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "bing.com",
         "bing.com.cn",
+        "bing.net",
         "bingagencyawards.com",
         "bingapistatistics.com",
         "bingsandbox.com",

@@ -25,7 +25,7 @@
 
 ## 开始前：准备客户端与订阅
 
-官方正式版 v2.11.37 内置 Mihomo v1.19.34（`0455d0d`）。11 月 18 日的预发布版与正式版使用同一核心，并调整了开启私网绕过时的 VPN 热点路由。日常导入可选正式版。若依赖热点转发，请分别用手机与热点客户端验证。 [正式版](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) · [核心依赖](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/856/files) · [预发布版热点修复](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864)
+官方正式版为 v2.11.38（2026-12-12）：发布说明修复开启私网绕过时的 VPN 热点路由（#864）并更新依赖（#863）；内置核心版本以已安装 App 显示为准。日常导入可选正式版，若依赖热点转发，请分别用手机与热点客户端验证。[正式版](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38)
 
 准备 Android 设备、CMFA APK、Mihomo 节点订阅与本目录 YAML。使用已验收的 **Mihomo v1.19.29 或更新核心**。
 
@@ -180,7 +180,7 @@ ClashMi App 首页菜单 → **我的配置** → 右上角 **＋** → 选择�
 
 #### 与 CMFA 行为一致的部分
 
-复用 55 代理组（22 区域 + 33 业务）、168 主规则和 149 个融合 provider；区域组为 url-test。实际 DNS、嗅探和规则加载取决于 App 覆写及内置核心。
+复用 55 代理组（22 区域 + 33 业务）、167 主规则和 148 个融合 provider；区域组为 url-test。实际 DNS、嗅探和规则加载取决于 App 覆写及内置核心。
 
 
 #### ClashMi 专属差异（官方 [FAQ](https://clashmi.app/guide/faq) 声明；本 YAML 均已规避）

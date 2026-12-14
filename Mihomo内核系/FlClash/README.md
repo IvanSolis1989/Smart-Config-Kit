@@ -22,7 +22,7 @@ In **🌍 全球节点**, choose **♻️ 全球自动** to select automatically
 
 ## Before you start: version and subscription
 
-These steps cover the [official stable FlClash v0.9.5](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) and earlier Mihomo-based releases that support JS. The stable build uses the FlClash fork of Mihomo. For [FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1), use the separate [Concord compatibility reference](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) to check the profile and core features you need.
+These steps cover the [official stable FlClash v0.9.5](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) (still current as of 2026-12-15) and earlier Mihomo-based releases that support JS. The v0.9.6-pre.3+1 / pre.4 prereleases move to the Concord core and allow omitting provider behavior/format and mixing domains with IPs in one rule set; they remain outside this stable guide. The stable build uses the FlClash fork of Mihomo. For [FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1), use the separate [Concord compatibility reference](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) to check the profile and core features you need.
 
 You need **FlClash ≥ v0.8.85**, a Mihomo node subscription and this directory's JS. Get the client from the [official repository](https://github.com/Vialibrex/FlClash), then choose the procedure for your [interface version](#ui-version).
 

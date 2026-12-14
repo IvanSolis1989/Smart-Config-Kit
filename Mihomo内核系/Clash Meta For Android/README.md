@@ -23,7 +23,7 @@ Import native Mihomo YAML on Android. ClashMi can reuse the same file. Enter you
 
 ## Before you start: client and subscription
 
-The official stable app v2.11.37 ships Mihomo v1.19.34 at `0455d0d`. The November 18 prerelease uses the same core and changes App behavior for VPN hotspot traffic with private-network bypass enabled. Use the stable app for routine imports. Test both the handset and a hotspot peer if that scenario matters to you. [Stable release](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) · [Core dependency](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/856/files) · [Prerelease hotspot change](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864)
+The official stable app is v2.11.38 (2026-12-12). Its release notes fix VPN hotspot routing with private-network bypass enabled (#864) and update dependencies (#863); check the bundled core version shown by the installed App. Use the stable app for routine imports, and test both the handset and a hotspot peer if hotspot routing matters. [Stable release](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38)
 
 Prepare an Android device, CMFA APK, Mihomo node subscription and this directory's YAML. Use the validated **Mihomo v1.19.29 baseline or a newer compatible core**.
 
@@ -178,7 +178,7 @@ Save and enable. This YAML has no `tun` section; configure required TUN/VPN sett
 
 #### Shared behavior with CMFA
 
-Reuses 55 groups (22 regional + 33 service), 168 main rules and 149 fused providers. Regions use url-test. Effective DNS, sniffing and rule loading depend on application overrides and bundled core.
+Reuses 55 groups (22 regional + 33 service), 167 main rules and 148 fused providers. Regions use url-test. Effective DNS, sniffing and rule loading depend on application overrides and bundled core.
 
 #### ClashMi-specific differences
 

@@ -3,7 +3,6 @@
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml
 domain_keyword_set:
   - ".analytics.com"
-  - "17track"
   - "analytics"
   - "api-dns"
   - "api.dns"
@@ -12,7 +11,6 @@ domain_keyword_set:
   - "app-log"
   - "applog"
   - "chanct"
-  - "dmallcdn"
   - "dns-api"
   - "dns.api"
   - "dnsapi"

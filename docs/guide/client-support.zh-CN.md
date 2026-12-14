@@ -31,9 +31,9 @@
 | Stash | [Stash](../../独立内核系/Stash/README.md)：从 CMFA 裁剪生成，保持 Clash Premium 兼容。 |
 | Karing | [Karing](../../Sing-box内核系/Karing/README.zh-CN.md)：按源顺序适配 direct / block / currentSelected；节点组、DNS 与默认动作在 App 设置。 |
 | sing-box / Hiddify / HomeProxy | [sing-box](../../Sing-box内核系/SingBox/README.md)：按实际 1.14 / 1.13 内核选择；GUI 完整配置边界须另验。 |
-| v2rayN Xray | [v2rayN](../../Xray内核系/v2rayN/README.md)：77 个非空 fused SRS 资产展平为 97 项 Xray 路由规则。 |
+| v2rayN Xray | [v2rayN](../../Xray内核系/v2rayN/README.md)：78 个非空 fused SRS 资产展平为 98 项 Xray 路由规则。 |
 | 其他 Apple 客户端 | [Egern](../../独立内核系/Egern/README.md) / [Shadowrocket](../../独立内核系/Shadowrocket/README.md) / [Surge](../../独立内核系/Surge/README.md) / [Loon](../../独立内核系/Loon/README.md) / [Quantumult X](../../独立内核系/Quantumult%20X/README.md)：分别使用各 App 原生语法。 |
-| OpenWrt | 优先 [OpenClash](../../Mihomo内核系/OpenClash/README.md)；[Passwall](../../双内核系/Passwall/README.md) / [Passwall2](../../双内核系/Passwall2/README.md) 为降级参考，77 条 fused SRS 仅用于 sing-box 分流后端。 |
+| OpenWrt | 优先 [OpenClash](../../Mihomo内核系/OpenClash/README.md)；[Passwall](../../双内核系/Passwall/README.md) / [Passwall2](../../双内核系/Passwall2/README.md) 为降级参考，78 条 fused SRS 仅用于 sing-box 分流后端。 |
 
 ## <a id="protocols"></a>协议支持矩阵
 

@@ -38,7 +38,7 @@ MetaCubeX Alpha 不等于 Smart。两份脚本规则、DNS 与业务组相同，
 
 ### Clash Party（原 Mihomo Party）
 
-当前正式版 Clash Party v2.0.5 的 Windows x64 发行构建包含 Mihomo v1.19.34、MetaCubeX Alpha `100ff73` 和 vernesong Smart `6a80483`。选择脚本前先确认 App 当前启用的内核。 [官方发布说明](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) · [发行构建日志](https://github.com/mihomo-party-org/clash-party/actions/runs/44671895631/job/136074584497)
+当前正式版 Clash Party v2.0.5（2026-11-20）的 Windows x64 发行构建包含 Mihomo v1.19.34、MetaCubeX Alpha `100ff73` 和 vernesong Smart `6a80483`；上游 Mihomo v1.19.35（2026-12-12）新增 `dns.fake-ip-disable-mapping`，本脚本不启用该字段。选择脚本前先确认 App 当前启用的内核。 [官方发布说明](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) · [发行构建日志](https://github.com/mihomo-party-org/clash-party/actions/runs/44671895631/job/136074584497)
 
 - 开源地址：https://github.com/mihomo-party-org/clash-party/releases
 - 支持 Windows / macOS (Intel + Apple Silicon) / Linux (deb/rpm/AppImage)
@@ -152,7 +152,7 @@ Smart 与 Normal 二选一，按所用内核选择；两者均为 JS 覆写脚�
 
 1. **代理组**：检查全球选择器、ZeroTier 设备选择器和预期的区域组与业务组。Smart 区域组用 `smart`，Normal 用 `url-test`。候选节点应与区域相符。
 2. **连接记录**：分别访问 AI、Netflix、国内流媒体，核对实际规则、业务组和出站。进阶部分说明按服务需求验证出口的方法，以实际组名和连接结果为准。
-3. **规则**：默认完整配置包含 168 条基线规则、4 条 ZeroTier 设备规则和 149 个融合 rule-providers。ZeroTier 选择器默认 `PASS`，继续按普通规则匹配。开启浏览器 UDP 保护或裁剪业务后，规则数量可能变化。
+3. **规则**：默认完整配置包含 167 条基线规则、4 条 ZeroTier 设备规则和 148 个融合 rule-providers。ZeroTier 选择器默认 `PASS`，继续按普通规则匹配。开启浏览器 UDP 保护或裁剪业务后，规则数量可能变化。
 4. **日志与 DNS**：无解析错误或规则集加载失败；最终 DNS 包含脚本 DoH 与 blacklist 模式。完整清单见专题页的[导入后验证](../../docs/guide/dns-and-verification.zh-CN.md#verification)。
 
 <a id="七常见问题"></a>
@@ -173,7 +173,7 @@ Smart 与 Normal 二选一，按所用内核选择；两者均为 JS 覆写脚�
 
 ### Q2：首次连接特别慢？
 
-- 首次需下载 **149 个融合 rule-providers**（Mihomo 优先 `.mrs`），体积显著低于展开源规则；
+- 首次需下载 **148 个融合 rule-providers**（Mihomo 优先 `.mrs`），体积显著低于展开源规则；
 - 建议在 WiFi 环境下完成首次下载。
 
 ### Q3：如何升级到新版本？

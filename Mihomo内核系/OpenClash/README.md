@@ -23,7 +23,7 @@ Deploy a Shell override for an existing node subscription on OpenWrt to generate
 
 ## Before you start: identify the core and back up
 
-Check the OpenClash plug-in version and its selected core separately in LuCI. The GitHub stable release is v0.48.002. The dev workflow built 0.48.016, with an optional package build that includes the Meta core. A normal install can fetch a separate core. Select the script below using the router's active core. [Stable release](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev build](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
+Check the OpenClash plug-in version and its selected core separately in LuCI. The GitHub stable release is v0.48.002 (checked 2026-12-15). The dev workflow built 0.48.016, with an optional package build that includes the Meta core. A normal install can fetch a separate core. Select the script below using the router's active core. [Stable release](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev build](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
 
 Install the plugin from [official OpenClash](https://github.com/vernesong/OpenClash). Prepare a Mihomo node subscription accessible from the router. Back up existing plugin settings and custom scripts; merge any existing custom logic before deployment.
 
@@ -169,7 +169,7 @@ The OpenClash dev fix for MagicDNS handles router DNS interception and the nativ
 
 ### Q1: Can I use these rules without a Smart core?
 
-Yes. Use `OpenClash(mihomo).sh`. Coverage is identical to Smart: 149 fused providers / 168 rules, from 525 source providers / 984 rules.
+Yes. Use `OpenClash(mihomo).sh`. Coverage is identical to Smart: 148 fused providers / 167 rules, from 528 source providers / 1029 rules.
 
 ### Q2: Must I rebuild configuration when upgrading to Smart?
 
@@ -209,7 +209,7 @@ Use filesystem deployment (§3.4): back up, upload `.sh` as `/etc/openclash/cust
 | Core | vernesong/mihomo Smart branch | MetaCubeX/mihomo stable (not Smart) |
 | Regional groups | `type: smart` | `type: url-test` |
 | LightGBM | Supported (`uselightgbm: true`) | Unsupported |
-| Coverage | 149 fused providers / 168 rules (source 525 / 984) | 149 fused providers / 168 rules (source 525 / 984) |
+| Coverage | 148 fused providers / 167 rules (source 528 / 1029) | 148 fused providers / 167 rules (source 528 / 1029) |
 | Service groups | 33 | 33 |
 | Regional groups | 22 | 22 |
 | DNS / Sniffer / Rule-Providers | Identical | Identical |

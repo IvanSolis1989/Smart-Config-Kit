@@ -17,7 +17,7 @@ Apply same-source fused SRS to sing-box shunt nodes on OpenWrt. Back up UCI firs
 
 [Preparation](#before-start) · [Files](#files) · [Script import](#3-推荐导入方式) · [Manual import](#4-手工导入方式) · [Import verification](#verification) · [Troubleshooting](#faq) · [Advanced reference](#advanced)
 
-> Configuration version: `v6.0.21-pw.12` · Build：2026-10-28 · Routing baseline: Clash Party v6.0.21 History: [CHANGELOG](CHANGELOG.md)。
+> Configuration version: `v6.0.29-pw.20` · Build: 2026-12-15 · Routing baseline: Clash Party v6.0.29. History: [CHANGELOG](CHANGELOG.md).
 
 <a id="before-start"></a>
 <a id="-规则下载链接"></a>
@@ -98,7 +98,7 @@ Without SSH, add shunt rules individually inside a **sing-box shunt node** in Lu
 
 The sing-box backends in Passwall / Passwall2 support `rule-set:remote:` / `rule-set:local:`. Xray filters out these references; Passwall2 can also generate broad rules missing domain/IP conditions. Do not pass SRS references to Xray or paste Clash prefixes such as `DOMAIN-SUFFIX,`.
 
-Copy each generated URL in full. Passwall 26.11.23-1 checks the suffix of the complete URL when selecting the binary format. The generated `&format=.srs` preserves that suffix while `scki` identifies the asset revision.
+Copy each generated URL in full. Passwall 26.12.13-1 (as of 2026-12-15) checks the suffix of the complete URL when selecting the binary format. The generated `&format=.srs` preserves that suffix while `scki` identifies the asset revision.
 
 <a id="verification"></a>
 
@@ -154,7 +154,7 @@ Rules are maintained only in the source graph and fusion pipeline, not expanded 
 
 | Capability | Passwall fallback | OpenClash / Clash Party |
 | --- | --- | --- |
-| Fused rule order | 78 nonempty shunt rules | 168 Mihomo main rules |
+| Fused rule order | 78 nonempty shunt rules | 167 Mihomo main rules |
 | Remote rule sets | sing-box `.srs` | Mihomo `.mrs` / residual YAML |
 | Nested policy groups | Unsupported | Supported |
 | Automatic latency testing | Configure nodes or load balancing yourself | Regional url-test / Smart supported |

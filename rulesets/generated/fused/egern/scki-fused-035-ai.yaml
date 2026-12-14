@@ -203,7 +203,6 @@ domain_suffix_set:
   - "zed.dev"
 domain_keyword_set:
   - "datadog"
-  - "sentry"
   - "sift"
   - "chatgpt-async-webps-prod"
 domain_regex_set:

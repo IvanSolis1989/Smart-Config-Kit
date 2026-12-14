@@ -15,7 +15,7 @@ Complete same-source sing-box configuration with 20 regional groups, 33 service 
 
 [Preparation](#before-start) · [Import](#import) · [Hiddify](#hiddify) · [v2rayN](#v2rayn) · [HomeProxy](#homeproxy) · [Troubleshooting](#faq) · [Advanced](#advanced)
 
-> Version: `v6.0.28-sing.19` · Build: 2026-12-15 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.28. See [CHANGELOG](CHANGELOG.md).
+> Version: `v6.0.29-sing.20` · Build: 2026-12-15 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.29. See [CHANGELOG](CHANGELOG.md).
 
 Private names keep their direct DNS route. The primary advertising rule rejects matches before the ordinary DNS lookup, with the same early service exceptions used by routing.
 
@@ -85,7 +85,7 @@ To retain the source routing, use an official sing-box client with complete JSON
 
 ## v2rayN
 
-Load the matching JSON through a **custom configuration server** and check the actual sing-box version. v2rayN 7.25.6 declares support limited to sing-box 1.14; 1.15 alpha is outside that release's supported range. [Official release notes](https://github.com/2dust/v2rayN/releases/tag/7.25.6)
+Load the matching JSON through a **custom configuration server** and check the actual sing-box version. v2rayN 7.25.6 declares support limited to sing-box 1.14; 1.15.0-beta.1 (2026-12-12) is outside that release's supported range. Stable is 1.14.9; the 1.15 migration marks the TUN stack deprecated (removal 1.17). [Official release notes](https://github.com/2dust/v2rayN/releases/tag/7.25.6)
 
 For the Xray core, use this repository's [v2rayN Xray routing](../../Xray%E5%86%85%E6%A0%B8%E7%B3%BB/v2rayN/README.md). Native Xray routing cannot directly consume sing-box `.srs`.
 
@@ -131,7 +131,7 @@ Official references: [DNS HTTPS server](https://sing-box.sagernet.org/configurat
 
 ### Other clients and verification boundaries
 
-The [official 1.14.6 release](https://github.com/SagerNet/sing-box/releases/tag/v1.14.6) provides Android APKs, macOS installers, jailbreak iOS packages and Windows/Linux desktop clients. On Apple platforms the current App Store app is **sing-box MT**. Export existing profiles before moving from the old app or upgrading a macOS standalone install to the new developer account. On Linux, the desktop package is now `sfl` and installs separately from the CLI. App Store, Play Store and F-Droid versions follow their own channels. [Android](https://sing-box.sagernet.org/clients/android/) · [Apple](https://sing-box.sagernet.org/clients/apple/) · [Desktop](https://sing-box.sagernet.org/clients/desktop/) · [macOS migration](https://sing-box.sagernet.org/migration/#migrate-the-macos-standalone-client-data)
+The [official 1.14.9 release](https://github.com/SagerNet/sing-box/releases/tag/v1.14.9) provides Android APKs, macOS installers, jailbreak iOS packages and Windows/Linux desktop clients. On Apple platforms the current App Store app is **sing-box MT**. Export existing profiles before moving from the old app or upgrading a macOS standalone install to the new developer account. On Linux, the desktop package is now `sfl` and installs separately from the CLI. App Store, Play Store and F-Droid versions follow their own channels. [Android](https://sing-box.sagernet.org/clients/android/) · [Apple](https://sing-box.sagernet.org/clients/apple/) · [Desktop](https://sing-box.sagernet.org/clients/desktop/) · [macOS migration](https://sing-box.sagernet.org/migration/#migrate-the-macos-standalone-client-data)
 
 Complete configurations must still match actual core version and import conditions. Karing, NekoBox and other applications' conversion, overrides and UI behavior were not verified in this review. Using sing-box does not prove unchanged full-JSON import works.
 

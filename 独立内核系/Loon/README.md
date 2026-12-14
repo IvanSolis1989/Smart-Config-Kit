@@ -15,15 +15,15 @@ Use native Loon configuration for same-source routing rules. Add node subscripti
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 56 groups. [Policy group reference](https://nsloon.app/docs/Policy/policygroup/)
 
-> Configuration: `Loon.conf` · **v6.0.22-Loon.14**(Build 2026-11-27)
-> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following the Clash Party v6.0.22 routing baseline.
+> Configuration: `Loon.conf` · **v6.0.29-Loon.21** (Build 2026-12-15)
+> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following the Clash Party v6.0.29 routing baseline.
 
 <a id="before-start"></a>
 
 
 ## Before you start
 
-Prepare Loon, your provider subscription URL and the configuration URL below. As of 2026-11-28, the US App Store lists Loon 3.5.3 for iOS 15 or later. The standalone Loon for Mac has a separate alpha channel. [App Store](https://apps.apple.com/us/app/loon/id1373567447) · [Mac release notes](https://nsloon.app/Loon4Mac/changelog.html)
+Prepare Loon, your provider subscription URL and the configuration URL below. As of 2026-12-15, the US App Store lists Loon 3.5.3 for iOS 15 or later. The standalone Loon for Mac has a separate alpha channel. [App Store](https://apps.apple.com/us/app/loon/id1373567447) · [Mac release notes](https://nsloon.app/Loon4Mac/changelog.html)
 
 - Install from the [App Store](https://apps.apple.com/app/loon/id1373567447); allow adding a VPN configuration on first connection.
 - The `.conf` provides routing, not provider nodes. `[Remote Rule]` requires network downloads.

@@ -39,3 +39,5 @@ DOMAIN-SUFFIX,insomnia.rest
 DOMAIN-SUFFIX,sync.com
 DOMAIN-SUFFIX,jellyfin.org
 DOMAIN-SUFFIX,emby.media
+# v6.0.29: Qualtrics is a survey SaaS that the Intel provider misrouted to downloads.
+DOMAIN-SUFFIX,qualtrics.com

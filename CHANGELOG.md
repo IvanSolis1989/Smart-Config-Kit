@@ -16,6 +16,12 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.29 (2026-12-15)
+- ★ PREREPAIR-DIRECT：从广告 provider `acc-prerepaireasyprivacy` 移出 Step 1 直连修正 28 条（`msftncsi.com`、`msftconnecttest.com`、`i4.cn`、`byteimg.com`、ByteGecko、淘宝/360/百度/qchannel/sc.com/17track/dmallcdn/todesk/aqara 等）到 `scki-local-direct`；`click.redditmail.com` 归社交守卫。
+- ★ BING-GOOGLE：从 `szkane-ai` 移除 Bing 后缀，Bing 搜索归工具组 `bing` provider（Copilot 主机仍走 AI）；新增内联 `DOMAIN-KEYWORD,google`，Google 国家域名归 Google 组。
+- ★ KEYWORD-CLEANUP：移除 `sentry`/`okx` 裸关键词，修复 `certsentry.com`、`gimokxo.org` 误吞；`qualtrics.com` 归工具组。
+- 同步刷新全部客户端 README 与 REFERENCE 的版本/特性说明（2026-12-15 复核），全端重生成 v6.0.29。
+- 研究记录见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.28 (2026-12-15)
 - ★ GFW-NORMALIZE：从 szkane/geosite/loyalsoldier GFW 清单剔除  整国后缀与 Steam/Roblox 顶级域；Nintendo 等 .jp 游戏回归国外游戏，Steam/Roblox 锚定到游戏组。
 - ★ KEYWORD-FIX：Accademia MicrosoftAPPs/PreRepairEasyPrivacy 类域名关键词转后缀（ 不再吞 、 不再吞 ）；移除 / 裸关键词，修复 Thunderbird、Thunderstore、War Thunder 与 Bing 误吞。

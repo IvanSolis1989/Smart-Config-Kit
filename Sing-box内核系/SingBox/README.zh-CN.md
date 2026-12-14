@@ -17,7 +17,7 @@
 
 [开始前](#before-start) · [分步导入](#import) · [Hiddify](#hiddify) · [v2rayN](#v2rayn) · [HomeProxy](#homeproxy) · [常见问题](#faq) · [进阶参考](#advanced)
 
-> 配置版本：`v6.0.26-sing.17` · Build：2026-12-11 · 规则基线：`rulesets/source/routing-graph.js` v6.0.26。历史见 [CHANGELOG](CHANGELOG.md)。
+> 配置版本：`v6.0.29-sing.20` · Build：2026-12-15 · 规则基线：`rulesets/source/routing-graph.js` v6.0.29。历史见 [CHANGELOG](CHANGELOG.md)。
 
 私有域名继续使用直连 DNS。主广告规则在普通 DNS 查询前拒绝匹配项，并沿用分流规则中优先匹配的业务例外。
 
@@ -88,7 +88,7 @@ https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Sing-box%E
 
 ## v2rayN
 
-使用**自定义配置服务器**加载对应 JSON，并核对所用 sing-box 核心版本。v2rayN 7.25.6 声明支持并限制在 sing-box 1.14 系列；1.15 alpha 不在该版本支持范围。[官方发布说明](https://github.com/2dust/v2rayN/releases/tag/7.25.6)
+使用**自定义配置服务器**加载对应 JSON，并核对所用 sing-box 核心版本。v2rayN 7.25.6 声明支持并限制在 sing-box 1.14 系列；1.15.0-beta.1（2026-12-12）不在该版本支持范围。稳定版为 1.14.9，1.15 迁移页将 TUN stack 标为弃用（1.17 移除）。[官方发布说明](https://github.com/2dust/v2rayN/releases/tag/7.25.6)
 
 选择 Xray 核心时使用本仓库 [v2rayN Xray 路由](../../Xray%E5%86%85%E6%A0%B8%E7%B3%BB/v2rayN/README.zh-CN.md)。Xray 原生路由不能直接消费 sing-box `.srs`。
 
@@ -136,7 +136,7 @@ TUN 使用 `172.19.0.1/30`、`auto_route`、`strict_route` 和 `stack: mixed`。
 
 ### 其他客户端与验证边界
 
-[官方 1.14.6 发布页](https://github.com/SagerNet/sing-box/releases/tag/v1.14.6) 提供 Android APK、macOS 安装包、越狱版 iOS 安装包，以及 Windows/Linux 桌面客户端。Apple 商店当前产品为 **sing-box MT**。从旧 App 或使用旧开发者账号的 macOS 独立版迁移前，先导出现有配置。Linux 桌面安装包现名为 `sfl`，与 CLI 分开安装。App Store、Play Store 和 F-Droid 的版本各按实际渠道核对。[Android](https://sing-box.sagernet.org/clients/android/) · [Apple](https://sing-box.sagernet.org/clients/apple/) · [桌面客户端](https://sing-box.sagernet.org/clients/desktop/) · [macOS 迁移](https://sing-box.sagernet.org/migration/#migrate-the-macos-standalone-client-data)
+[官方 1.14.9 发布页](https://github.com/SagerNet/sing-box/releases/tag/v1.14.9) 提供 Android APK、macOS 安装包、越狱版 iOS 安装包，以及 Windows/Linux 桌面客户端。Apple 商店当前产品为 **sing-box MT**。从旧 App 或使用旧开发者账号的 macOS 独立版迁移前，先导出现有配置。Linux 桌面安装包现名为 `sfl`，与 CLI 分开安装。App Store、Play Store 和 F-Droid 的版本各按实际渠道核对。[Android](https://sing-box.sagernet.org/clients/android/) · [Apple](https://sing-box.sagernet.org/clients/apple/) · [桌面客户端](https://sing-box.sagernet.org/clients/desktop/) · [macOS 迁移](https://sing-box.sagernet.org/migration/#migrate-the-macos-standalone-client-data)
 
 完整配置仍需满足实际内核版本与导入条件。Karing、NekoBox 等应用的转换、覆盖和 UI 行为未在本次验证，不能仅凭采用 sing-box 内核认定完整 JSON 可原样导入。
 

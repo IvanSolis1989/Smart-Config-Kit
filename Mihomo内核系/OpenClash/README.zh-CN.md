@@ -25,7 +25,7 @@
 
 ## 开始前：确认内核并备份
 
-在 LuCI 分别查看 OpenClash 插件版本和当前内核。GitHub 正式版为 v0.48.002，dev 工作流已构建 0.48.016。dev 支持在构建时选择把 Meta 内核装进插件包，普通安装仍可单独获取内核。按路由器当前选用的内核选择下方脚本。 [正式版](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev 构建](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
+在 LuCI 分别查看 OpenClash 插件版本和当前内核。截至 2026-12-15，GitHub 正式版仍为 v0.48.002，dev 工作流已构建 0.48.016。dev 支持在构建时选择把 Meta 内核装进插件包，普通安装仍可单独获取内核。按路由器当前选用的内核选择下方脚本。 [正式版](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev 构建](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
 
 先按 [OpenClash 官方入口](https://github.com/vernesong/OpenClash)安装插件，准备路由器可访问的 Mihomo 节点订阅。备份现有插件设置和自定义脚本；已有逻辑先合并再部署。
 
@@ -165,7 +165,7 @@ OpenClash 的 dev 修复处理路由器 DNS 接管，内置 Tailscale 模块提�
 
 ### Q1：我现在不是 Smart 内核，还能用这套规则吗？
 
-可以。直接用 `OpenClash(mihomo).sh` 即可，规则覆盖（149 融合 providers / 168 rules；源 525 providers / 984 rules）与 Smart 版完全一致。
+可以。直接用 `OpenClash(mihomo).sh` 即可，规则覆盖（148 融合 providers / 167 rules；源 528 providers / 1029 rules）与 Smart 版完全一致。
 
 ### Q2：我后面升级到 Smart 内核，要重做配置吗？
 
@@ -206,7 +206,7 @@ OpenClash 的 dev 修复处理路由器 DNS 接管，内置 Tailscale 模块提�
 | 适用内核 | vernesong/mihomo Smart 分支 | MetaCubeX/mihomo 稳定内核（非 Smart） |
 | 区域组类型 | `type: smart` | `type: url-test` |
 | LightGBM | 支持（`uselightgbm: true`） | 不支持 |
-| 规则覆盖 | 149 融合 providers / 168 rules（源 525 / 984） | 149 融合 providers / 168 rules（源 525 / 984） |
+| 规则覆盖 | 148 融合 providers / 167 rules（源 528 / 1029） | 148 融合 providers / 167 rules（源 528 / 1029） |
 | 业务组数量 | 33 | 33 |
 | 区域组数量 | 22 | 22 |
 | DNS / Sniffer / Rule-Providers | 完全一致 | 完全一致 |

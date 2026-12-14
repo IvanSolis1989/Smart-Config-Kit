@@ -15,15 +15,15 @@
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 56 个策略组。[策略组参考](https://help.shadowrocket.net/)本次复核时历史帮助站不可访问，采用仓库已有 select 语法，仍需设备导入验收。
 
-> 配置：`Shadowrocket.conf` · **v6.0.22-SR.15**（Build 2026-11-27）
-> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.22 分流基线。
+> 配置：`Shadowrocket.conf` · **v6.0.29-SR.22**（Build 2026-12-15）
+> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.29 分流基线。
 
 <a id="before-start"></a>
 
 
 ## 开始前
 
-准备 Shadowrocket、机场订阅 URL 和下方配置直链。截至 2026-11-28，美国 App Store 的正式版为 2.2.93，要求 iOS 13 或更新版本。其他平台要求见[官方商店](https://apps.apple.com/us/app/shadowrocket/id932747118)。
+准备 Shadowrocket、机场订阅 URL 和下方配置直链。截至 2026-12-15，美国 App Store 的正式版仍为 2.2.93（2026-11-27 记录 TestFlight 2.2.94），要求 iOS 13 或更新版本。其他平台要求见[官方商店](https://apps.apple.com/us/app/shadowrocket/id932747118)。
 
 - 从 [App Store](https://apps.apple.com/app/shadowrocket/id932747118)安装应用；首次连接需允许添加 VPN 配置。
 - 机场订阅是节点列表 URL，本仓库 `.conf` 是分流配置，不包含可用节点。

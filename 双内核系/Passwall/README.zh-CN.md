@@ -17,7 +17,7 @@
 
 [开始前](#before-start) · [文件选择](#files) · [脚本导入](#3-推荐导入方式) · [手工导入](#4-手工导入方式) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
 
-> 配置版本：`v6.0.21-pw.12` · Build：2026-10-28 · 规则基线：Clash Party v6.0.21。历史见 [CHANGELOG](CHANGELOG.md)。
+> 配置版本：`v6.0.29-pw.20` · Build：2026-12-15 · 规则基线：Clash Party v6.0.29。历史见 [CHANGELOG](CHANGELOG.md)。
 
 <a id="before-start"></a>
 <a id="-规则下载链接"></a>
@@ -98,7 +98,7 @@ sh 'Passwall(xray+sing-box)-apply.sh' --append
 
 Passwall / Passwall2 的 sing-box 后端支持 `rule-set:remote:` / `rule-set:local:`。Xray 后端会过滤这些引用；Passwall2 还可能生成缺失域名/IP 条件的宽匹配规则。不要将 SRS 引用交给 Xray，也不要粘贴 Clash 的 `DOMAIN-SUFFIX,` 等前缀。
 
-复制生成的完整 URL。Passwall 26.11.23-1 用完整 URL 的末尾判断规则集格式。生成地址以 `&format=.srs` 结尾，`scki` 参数标识资产修订版。
+复制生成的完整 URL。Passwall 26.12.13-1 用完整 URL 的末尾判断规则集格式。生成地址以 `&format=.srs` 结尾，`scki` 参数标识资产修订版。
 
 <a id="verification"></a>
 
@@ -154,7 +154,7 @@ rule-set:remote:https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit
 
 | 能力 | Passwall fallback | OpenClash / Clash Party |
 | --- | --- | --- |
-| fused 规则顺序 | 78 条非空 shunt rule | 168 条 Mihomo 主规则 |
+| fused 规则顺序 | 78 条非空 shunt rule | 167 条 Mihomo 主规则 |
 | 远程规则集 | sing-box `.srs` | Mihomo `.mrs` / residual YAML |
 | 策略组嵌套 | 不支持 | 支持 |
 | 自动测速 | 由你配置节点或负载均衡 | 支持区域组 url-test / Smart |

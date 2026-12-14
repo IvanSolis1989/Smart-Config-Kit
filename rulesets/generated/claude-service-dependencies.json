@@ -340,7 +340,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -349,7 +349,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -368,7 +368,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -682,7 +682,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -691,7 +691,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -710,7 +710,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claude.com",
               "entryIndex": 2,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -3336,7 +3336,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -3345,7 +3345,7 @@
             "hit": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -3364,7 +3364,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -3635,7 +3635,7 @@
               {
                 "entry": "IP-CIDR,64.233.177.188/32,no-resolve",
                 "entryIndex": 0,
-                "index": 66,
+                "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.yaml",
                 "policy": "🤖 AI 服务",
                 "provider": "scki-fused-033-ai-ipcidr-no-resolve",
@@ -3688,7 +3688,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -3697,7 +3697,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -3716,7 +3716,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -3996,7 +3996,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4005,7 +4005,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4024,7 +4024,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4339,7 +4339,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4348,7 +4348,7 @@
             "hit": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4367,7 +4367,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,claudeusercontent.com",
               "entryIndex": 3,
-              "index": 65,
+              "index": 66,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-domain",
@@ -4681,7 +4681,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -4690,7 +4690,7 @@
             "hit": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -4709,7 +4709,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
               "entryIndex": 4,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -4980,7 +4980,7 @@
               {
                 "entry": "IP-CIDR,64.233.177.188/32,no-resolve",
                 "entryIndex": 0,
-                "index": 66,
+                "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.yaml",
                 "policy": "🤖 AI 服务",
                 "provider": "scki-fused-033-ai-ipcidr-no-resolve",
@@ -5662,7 +5662,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
               "entryIndex": 2,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -5671,7 +5671,7 @@
             "hit": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
               "entryIndex": 2,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -5690,7 +5690,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
               "entryIndex": 2,
-              "index": 67,
+              "index": 68,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-033-ai-residual",
@@ -5961,7 +5961,7 @@
               {
                 "entry": "IP-CIDR,64.233.177.188/32,no-resolve",
                 "entryIndex": 0,
-                "index": 66,
+                "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.yaml",
                 "policy": "🤖 AI 服务",
                 "provider": "scki-fused-033-ai-ipcidr-no-resolve",
@@ -6015,7 +6015,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355485,
+              "entryIndex": 355667,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6024,7 +6024,7 @@
             },
             "hit": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355485,
+              "entryIndex": 355667,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6043,7 +6043,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355485,
+              "entryIndex": 355667,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6259,7 +6259,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,cdn.growthbook.io",
               "entryIndex": 49,
-              "index": 69,
+              "index": 70,
               "path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-035-ai-domain",
@@ -6268,7 +6268,7 @@
             "hit": {
               "entry": "DOMAIN,cdn.growthbook.io",
               "entryIndex": 49,
-              "index": 69,
+              "index": 70,
               "path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-035-ai-domain",
@@ -6287,7 +6287,7 @@
             "firstDecidableMatch": {
               "entry": "DOMAIN,cdn.growthbook.io",
               "entryIndex": 49,
-              "index": 69,
+              "index": 70,
               "path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.yaml",
               "policy": "🤖 AI 服务",
               "provider": "scki-fused-035-ai-domain",
@@ -6558,7 +6558,7 @@
               {
                 "entry": "IP-CIDR,64.233.177.188/32,no-resolve",
                 "entryIndex": 0,
-                "index": 66,
+                "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.yaml",
                 "policy": "🤖 AI 服务",
                 "provider": "scki-fused-033-ai-ipcidr-no-resolve",
@@ -6567,8 +6567,8 @@
               },
               {
                 "entry": "PROCESS-NAME,LM Studio",
-                "entryIndex": 11,
-                "index": 67,
+                "entryIndex": 9,
+                "index": 68,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
                 "policy": "🤖 AI 服务",
                 "provider": "scki-fused-033-ai-residual",
@@ -6619,7 +6619,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90155,
+              "entryIndex": 90154,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6628,7 +6628,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90155,
+              "entryIndex": 90154,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6647,7 +6647,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90155,
+              "entryIndex": 90154,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6851,7 +6851,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77498,
+              "entryIndex": 77496,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6860,7 +6860,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77498,
+              "entryIndex": 77496,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6879,7 +6879,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77498,
+              "entryIndex": 77496,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6967,7 +6967,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 81701,
+              "entryIndex": 81699,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6976,7 +6976,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 81701,
+              "entryIndex": 81699,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6995,7 +6995,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 81701,
+              "entryIndex": 81699,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7067,10 +7067,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "f166d9cc06003fc65e0c065f930199694069a6dbbebad67c4acd8f665a02390f",
+  "report_identity": "3d673f3328cbbfd781927e7ad63e5d5646af9db657584b8ff7ee38a51a0293a9",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "bf7295d59dda839e6d116da49303f741aed1677416771d3778f9655a403589aa",
+  "semantic_identity": "8d3f7723fa1ebcad654fbc4c5e982ef7c34343a500fa6c4b42fa047982c207cb",
   "sources": [
     {
       "authority": "anthropic",

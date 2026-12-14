@@ -15,14 +15,14 @@ Service-based routing, exit selection and ad-blocking configuration. Add configu
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 56 groups. [Policy group reference](https://help.shadowrocket.net/) The historical help endpoint was unavailable during review, so this uses the existing select syntax and requires device verification.
 
-> File: `Shadowrocket.conf` · **v6.0.22-SR.15** (Build 2026-11-27)
-> 22 regional groups (11 all-node + 11 residential) and 33 service groups; Clash Party v6.0.22 routing baseline.
+> File: `Shadowrocket.conf` · **v6.0.29-SR.22** (Build 2026-12-15)
+> 22 regional groups (11 all-node + 11 residential) and 33 service groups; Clash Party v6.0.29 routing baseline.
 
 <a id="before-start"></a>
 
 ## Before you start
 
-Prepare Shadowrocket, your provider subscription URL and the configuration URL below. As of 2026-11-28, the US App Store lists Shadowrocket 2.2.93 for iOS 13 or later. See the [official store](https://apps.apple.com/us/app/shadowrocket/id932747118) for other platforms.
+Prepare Shadowrocket, your provider subscription URL and the configuration URL below. As of 2026-12-15, the US App Store lists Shadowrocket 2.2.93 for iOS 13 or later; TestFlight 2.2.94 was noted on 2026-11-27. See the [official store](https://apps.apple.com/us/app/shadowrocket/id932747118) for other platforms.
 
 - Install from the [App Store](https://apps.apple.com/app/shadowrocket/id932747118); allow VPN configuration on first connection.
 - A provider subscription URL lists nodes. This repository's `.conf` contains routing and no working nodes.

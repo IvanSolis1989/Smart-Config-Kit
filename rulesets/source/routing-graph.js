@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.28';
+const SOURCE_GRAPH_VERSION = 'v6.0.29';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -273,6 +273,8 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
     dropDomainKeywords: ['apple', 'digicert.com', 'entrust.net', 'sectigo.com', 'edgesuite.net'],
   },
   'vpsdance-ai-coding': {
+    // The bare `sentry` keyword matched unrelated hosts such as certsentry.com.
+    dropDomainKeywords: ['sentry'],
     dropEntriesExact: [
       '+.byteoversea.com', 'DOMAIN-SUFFIX,byteoversea.com',
       '+.awsstatic.com', 'DOMAIN-SUFFIX,awsstatic.com',
@@ -285,9 +287,19 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
       '+.usefathom.com', 'DOMAIN-SUFFIX,usefathom.com',
       ...DESKTOP_AI_PROCESS_RULES,
     ],
-    // Keep explicit Copilot/Bing endpoints. Bare keywords catch unrelated hostnames
-    // (for example akbing.com and bing400.com for `bing`).
-    dropDomainKeywords: ['copilot', 'bing'],
+    // Copilot-specific hosts stay in the earlier copilot provider. Plain Bing
+    // search belongs to the dedicated bing provider in Tools; the generic
+    // google/goog keywords crossed into Google country domains.
+    dropDomainSuffixes: [
+      'bing.com', 'bing.net', 'bingapis.com', 'bingstatic.com', 'binginternal.com',
+      'staging-bing-int.com', 'bing.com.cn',
+    ],
+    dropDomainKeywords: ['copilot', 'bing', 'google', 'goog'],
+  },
+  'szkane-web3': {
+    // okx.com stays covered by its explicit suffix; the bare keyword matched
+    // unrelated hosts such as gimokxo.org.
+    dropDomainKeywords: ['okx'],
   },
   'acc-kwai': {
     dropEntriesExact: ['+.akamai.net', 'DOMAIN-SUFFIX,akamai.net'],
@@ -310,14 +322,25 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
     ],
   },
   'acc-prerepaireasyprivacy': {
-    // Dotted keywords were substring matches: `todesk.com` swallowed autodesk.com
-    // and `aqara.com` matched unrelated lookalikes. Keep only the dot-prefixed
-    // analytics keyword as a substring; the rest are real domain suffixes.
-    domainKeywordSuffixes: [
-      'cdn-tos-ncdn.bytegecko.com', 'dcd-cdn-tos.bytegecko.com', 'webcast-cdn-tos.bytegecko.com',
-      'webcast-cdn-tos-ncdn.bytegecko.com', 'todesk.com', 'aqara.com', 'mairuan.com', 'piaohua.com',
-      'guide-acs.taobao.com', 'amdc.m.taobao.com',
+    // Step 1 entries carry DIRECT (or belong to the Step 1 direct-correction
+    // block); they are pinned in scki-local-direct and must not be routed to the
+    // ad policy this provider is bound to. Step 3 REJECT-DROP entries remain.
+    dropEntriesExact: [
+      'DOMAIN-SUFFIX,msftconnecttest.com', 'DOMAIN-SUFFIX,msftncsi.com',
+      'DOMAIN,sso.e.qq.com', 'DOMAIN,adnet.qq.com', 'DOMAIN-SUFFIX,bsrv.qq.com',
+      'DOMAIN-SUFFIX,event.toggle.qq.com', 'DOMAIN-SUFFIX,appsupport.qq.com',
+      'DOMAIN-SUFFIX,ios-pclog.i4.cn', 'DOMAIN-SUFFIX,pclog.i4.cn', 'DOMAIN-SUFFIX,i4.cn',
+      'DOMAIN-SUFFIX,byteimg.com',
+      'DOMAIN-KEYWORD,cdn-tos-ncdn.bytegecko.com', 'DOMAIN-KEYWORD,dcd-cdn-tos.bytegecko.com',
+      'DOMAIN-KEYWORD,webcast-cdn-tos.bytegecko.com', 'DOMAIN-KEYWORD,webcast-cdn-tos-ncdn.bytegecko.com',
+      'DOMAIN,click.simba.taobao.com', 'DOMAIN-SUFFIX,p.s.360.cn', 'DOMAIN,ufosdk.baidu.com',
+      'DOMAIN-SUFFIX,qchannel01.cn', 'DOMAIN-SUFFIX,qchannel02.cn', 'DOMAIN-SUFFIX,qchannel03.cn',
+      'DOMAIN,svc2.sc.com', 'DOMAIN-KEYWORD,17track', 'DOMAIN-KEYWORD,dmallcdn',
+      'DOMAIN-KEYWORD,todesk.com', 'DOMAIN-KEYWORD,aqara.com', 'DOMAIN-KEYWORD,mairuan.com',
+      'DOMAIN-KEYWORD,piaohua.com',
     ],
+    // Step 3 statistics endpoints are domain-like keywords converted to suffixes.
+    domainKeywordSuffixes: ['guide-acs.taobao.com', 'amdc.m.taobao.com'],
   },
   'download': {
     // The generic `thunder` keyword captured Thunderbird, Thunderstore, War Thunder
@@ -384,10 +407,19 @@ function normalizeMihomoMrsProviderEntries(id, entries) {
   const suffixes = new Set((override.domainKeywordSuffixes || []).map((value) => value.toLowerCase()))
   const dropped = new Set((override.dropDomainKeywords || []).map((value) => value.toLowerCase()))
   const droppedEntries = new Set((override.dropEntriesExact || []).map((value) => value.split(',').map((part) => part.trim().toLowerCase()).join(',')))
+  const droppedSuffixes = new Set((override.dropDomainSuffixes || []).map((value) => value.toLowerCase()))
   const output = []
   for (const entry of entries) {
-    const entryKey = String(entry).split(',').map((part) => part.trim().toLowerCase()).join(',')
-    if (droppedEntries.has(entryKey)) continue
+    const entryParts = String(entry).split(',').map((part) => part.trim().toLowerCase()).filter(Boolean)
+    const entryKey = entryParts.join(',')
+    const entryPair = entryParts.slice(0, 2).join(',')
+    // Match the type/value pair too, so entries with an embedded policy column
+    // (`DOMAIN,host,DIRECT`) can be dropped by their canonical two-part key.
+    if (droppedEntries.has(entryKey) || (entryParts.length > 2 && droppedEntries.has(entryPair))) continue
+    const entryType = entryParts[0] ? entryParts[0].toUpperCase().replace(/\s+/g, '') : ''
+    const entryValue = entryParts[1] || ''
+    if ((entryType === 'DOMAIN' || entryType === 'DOMAIN-SUFFIX') && entryValue
+      && droppedSuffixes.size && [...droppedSuffixes].some((suffix) => entryValue === suffix || entryValue.endsWith(`.${suffix}`))) continue
     const match = String(entry).trim().match(/^DOMAIN-KEYWORD\s*,\s*([^,\s]+)\s*(?:,.*)?$/i)
     if (!match) {
       output.push(entry)
@@ -1470,6 +1502,8 @@ function injectRules(config, quicPolicy) {
     // ── Google 基础服务（兜底：MetaCubeX geosite:google 覆盖 google.com/co.*/com.*）──
     `RULE-SET,google,${BIZ.GOOGLE}`,
     `RULE-SET,google-ip,${BIZ.GOOGLE},no-resolve`,
+    // v6.0.29: keep Google country domains missed by the google provider on Google.
+    `DOMAIN-KEYWORD,google,${BIZ.GOOGLE}`,
     // api.github.com is shared by ordinary GitHub API traffic and VS Code Copilot.
     // Keep the AI route process-scoped; every other client falls through to Tools.
     `AND,((PROCESS-NAME,Code Helper),(DOMAIN,api.github.com)),${BIZ.AI}`,

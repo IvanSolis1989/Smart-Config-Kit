@@ -31,7 +31,7 @@
 
 本仓库不提供节点或订阅。模板中的 `proxy-providers.Subscribe.url` 是不可用的占位地址，先替换为自己的 Clash 格式节点订阅。原文件不能直接启动，也不能将仓库模板 URL 当成个人可运行配置。
 
-官方 Android GitHub v1.0.11 内嵌 meow-rs v0.29.0。iOS/tvOS App Store 2.0 内嵌 v0.21.2，新增 Apple TV 配置同步和定时刷新。按实际安装渠道和版本使用对应说明，详见 [REFERENCE](REFERENCE-meow-rs.zh-CN.md)。
+本仓库当前生成 v6.0.29-meow.17（Build 2026-12-15，基线 v6.0.29）；上游 meow-rs 最新为 v0.31.2（2026-12-13）。官方 Android GitHub v1.0.11 内嵌 meow-rs v0.29.0。iOS/tvOS App Store 2.0 内嵌 v0.21.2，新增 Apple TV 配置同步和定时刷新。按实际安装渠道和版本使用对应说明，详见 [REFERENCE](REFERENCE-meow-rs.zh-CN.md)。
 
 ## 导入步骤
 
@@ -48,7 +48,7 @@
 
 模板只监听 127.0.0.1，不启用 TUN 或外部控制器。DNS 投影到原生字段，省略固定核心未声明的 Mihomo 扩展。规则顺序、下载代理、no-resolve、MRS 与逻辑规则保持同源。
 
-此前的 55 组模板使用官方 v0.26.1 发布二进制在核对归档 SHA-256 后实际运行 -t，149 个本地真实规则资产、168 条规则、55 个组和实际 Geo 数据均通过，无警告或错误。节点是合成样例，没有启动代理流量；此检查不证明生产 HTTP 下载出站或真实出口。
+此前的 55 组模板使用官方 v0.26.1 发布二进制在核对归档 SHA-256 后实际运行 -t，149 个本地真实规则资产、168 条规则、55 个组和实际 Geo 数据均通过，无警告或错误。当前 v6.0.29 产物为 148 个融合 provider、167 条规则。节点是合成样例，没有启动代理流量；此检查不证明生产 HTTP 下载出站或真实出口。
 
 各 App 的完整导入、资源更新、宿主装配和真实连接仍见[支持队列](../../docs/support-queue.zh-CN.md#meow-official-apps)。不能以核心校验替代 App 验收。
 

@@ -15,8 +15,8 @@ An importable Egern profile with 22 native smart regional groups and 33 service 
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes using Egern smart. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 57 groups including the existing node selector. [Policy group reference](https://egernapp.com/docs/configuration/policy_groups/)
 
-> Configuration: `Egern.yaml` · **v6.0.22-egern.16**(Build 2026-11-27)
-> 22 native smart regional groups + 33 service groups, following the Clash Party v6.0.22 routing baseline.
+> Configuration: `Egern.yaml` · **v6.0.29-egern.23** (Build 2026-12-15)
+> 22 native smart regional groups + 33 service groups, following the Clash Party v6.0.29 routing baseline.
 
 <a id="before-start"></a>
 
@@ -24,7 +24,7 @@ Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or resid
 ## Before you start
 
 - Prepare Egern, your provider subscription URL and the template. This configuration contains no working nodes.
-- As reviewed on 2026-10-19, stable 2.20.0 requires iOS 16+. Check other device compatibility in the [official store](https://apps.apple.com/app/egern/id1616105820).
+- As reviewed on 2026-12-15, stable Egern is 2.22.0 (2026-12-11; ASN rules no longer match organization names beginning with AS, rule sets accept rule-provider format, Smart groups reworked). Check device compatibility in the [official store](https://apps.apple.com/app/egern/id1616105820).
 - Egern `smart` uses its own adaptive logic, not Mihomo Smart / LightGBM. This configuration uses native `rule_set`; Mihomo compatibility does not establish `.mrs` support.
 
 <a id="download"></a>
@@ -77,7 +77,7 @@ Refresh Subscribe and confirm node and remote `rule_set` downloads complete. If 
 
 The 22 native `smart` regional groups filter by node names; 33 service groups choose upstreams. Inspect expanded Subscribe nodes, then regional members. See [routing policy](../../docs/guide/routing-policy.md) for selection.
 
-The compatible `external` subscription syntax is retained. Version 2.20.0 supports `urls` directly on basic groups, but this configuration does not currently need that migration.
+The compatible `external` subscription syntax is retained. Version 2.20.0 and later (currently 2.22.0) support `urls` directly on basic groups, but this configuration does not currently need that migration.
 
 ### DNS and platform boundaries
 

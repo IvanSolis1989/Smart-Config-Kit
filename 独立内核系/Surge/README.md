@@ -15,14 +15,14 @@ Native routing configuration for Surge iOS and Surge Mac. Import configuration a
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 56 groups. [Policy group reference](https://manual.nssurge.com/policy-groups/overview.html)
 
-> File: `Surge.conf` · **v6.0.22-Surge.17** (Build 2026-11-27)
-> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following Clash Party v6.0.22 routing.
+> File: `Surge.conf` · **v6.0.29-Surge.24** (Build 2026-12-15)
+> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following Clash Party v6.0.29 routing.
 
 <a id="before-start"></a>
 
 ## Before you start
 
-Prepare Surge, a working provider subscription URL and the configuration URL below. As of 2026-11-28, the US App Store lists Surge 6.0.1 for iOS/iPadOS 17 or later. The native Mac release is 6.12.0 build 12880. [iOS App Store](https://apps.apple.com/us/app/surge-6/id1442620678) · [Mac release notes](https://nssurge.com/support/mac/release-notes/)
+Prepare Surge, a working provider subscription URL and the configuration URL below. As of 2026-12-15, the official release page lists Surge iOS 6.1 (check the App Store for OS requirements and the Mac release notes for the current Mac build). Official RULE-SET documentation covers `no-resolve`, `extended-matching`, `pre-matching` and `update-interval`; this configuration keeps its existing RULE-SET lines and enables none of those options by default. [iOS App Store](https://apps.apple.com/us/app/surge-6/id1442620678) · [Mac release notes](https://nssurge.com/support/mac/release-notes/)
 
 - Install Surge from the App Store on iOS or get Mac builds from [Surge](https://nssurge.com/). Official pages determine licensing and pricing.
 - This repository's `.conf` contains no working provider nodes. RULE-SET assets require network downloads.

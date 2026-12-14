@@ -38,6 +38,7 @@
         "kucoin.com",
         "liquid.com",
         "okex.com",
+        "okx.com",
         "pancakeswap.finance",
         "poloniex.com",
         "sushi.com",
@@ -77,6 +78,9 @@
         "hecoview.com",
         "bitderiv.com",
         "hecochain.com",
+        "okx-dns.com",
+        "okx-dns1.com",
+        "okx-dns2.com",
         "wallet.okex.org",
         "asproex.com",
         "asproexapi.com",
@@ -254,7 +258,6 @@
         "binance",
         "bitget",
         "huobi",
-        "okx",
         "metamask",
         "moonpay"
       ]

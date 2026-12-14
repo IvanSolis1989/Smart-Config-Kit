@@ -1,6 +1,4 @@
 payload:
-  - "DOMAIN-KEYWORD, 17track                                        , DIRECT"
-  - "DOMAIN-KEYWORD, dmallcdn                                       , DIRECT"
   - "DOMAIN-KEYWORD, .analytics.com"
   - "DOMAIN-KEYWORD, app-analytics                                  , REJECT-DROP"
   - "DOMAIN-KEYWORD, analytics.                                     , REJECT-DROP"

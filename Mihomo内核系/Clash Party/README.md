@@ -36,7 +36,7 @@ MetaCubeX Alpha is not Smart. Both scripts share rules, DNS and service groups, 
 
 ### Clash Party (formerly Mihomo Party)
 
-The stable channel includes Clash Party v2.0.5. The Windows x64 release build includes Mihomo v1.19.34, MetaCubeX Alpha `100ff73`, and vernesong Smart `6a80483`. Check which core is active before choosing the script. [Official release](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) · [Release build log](https://github.com/mihomo-party-org/clash-party/actions/runs/44671895631/job/136074584497)
+The stable channel includes Clash Party v2.0.5 (2026-11-20). The Windows x64 release build includes Mihomo v1.19.34, MetaCubeX Alpha `100ff73`, and vernesong Smart `6a80483`; upstream Mihomo v1.19.35 (2026-12-12) adds `dns.fake-ip-disable-mapping`, which this script does not enable. Check which core is active before choosing the script. [Official release](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5) · [Release build log](https://github.com/mihomo-party-org/clash-party/actions/runs/44671895631/job/136074584497)
 
 - Releases: https://github.com/mihomo-party-org/clash-party/releases
 - Windows / macOS (Intel + Apple Silicon) / Linux (deb/rpm/AppImage).
@@ -145,7 +145,7 @@ Switch to the associated subscription and connect. Initial rule/model downloads 
 
 1. **Groups:** check the global selector, the ZeroTier device selector and the expected regional and service groups. Smart regions use `smart`, and Normal uses `url-test`. Candidate nodes should match regions.
 2. **Connections:** access AI, Netflix and China-streaming services separately; verify actual rules, service groups and outbounds. The advanced section describes how to verify exits against service requirements; actual group names and connection results are authoritative.
-3. **Rules:** the default full profile contains 168 baseline rules plus four ZeroTier device rules and uses 149 fused rule-providers. The ZeroTier selector defaults to `PASS`, which continues through the ordinary rules. Browser UDP protection and service filtering can change the count.
+3. **Rules:** the default full profile contains 167 baseline rules plus four ZeroTier device rules and uses 148 fused rule-providers. The ZeroTier selector defaults to `PASS`, which continues through the ordinary rules. Browser UDP protection and service filtering can change the count.
 4. **Logs and DNS:** no parser or rule-set loading errors. Final DNS includes script DoH and blacklist mode. See the full [post-import checklist](../../docs/guide/dns-and-verification.md#verification).
 
 <a id="七常见问题"></a>
@@ -165,7 +165,7 @@ Default rules route common STUN/TURN ports directly for NAT discovery; TUN captu
 
 ### Q2: First connection is very slow?
 
-The initial download includes **149 fused rule-providers**, preferring `.mrs` on Mihomo, substantially smaller than expanded source rules. Complete initial downloads on Wi-Fi where possible.
+The initial download includes **148 fused rule-providers**, preferring `.mrs` on Mihomo, substantially smaller than expanded source rules. Complete initial downloads on Wi-Fi where possible.
 
 ### Q3: How do I upgrade?
 

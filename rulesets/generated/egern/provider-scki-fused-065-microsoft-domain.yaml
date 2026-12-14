@@ -6,6 +6,7 @@ domain_set:
 domain_suffix_set:
   - "1drv.ms"
   - "azureedge.us"
+  - "bingstatic.com"
   - "copilot-stg.com"
   - "microsoft-com.akamaized.net"
   - "microsoft.com.edgesuite.net"

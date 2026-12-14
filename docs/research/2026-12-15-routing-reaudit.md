@@ -91,3 +91,36 @@ New releases recorded in REFERENCE notes without changing artifact baselines:
   `thunderbird.net/w3schools.com/dropbox.com → 工具与服务`,
   `live.com/windows.net → 微软服务`, `cbsnews.com → 国外网站`,
   `genspark.ai/heygen.com/pplx.ai → AI 服务`, dashboard hosts → DIRECT.
+
+## v6.0.29 follow-up (top-domain audit, 2026-12-15)
+
+A probe of the OpenDNS top-10,000 domains against the v6.0.28 corpus exposed one
+systemic bug and several single-domain misroutes:
+
+- **PreRepairEasyPrivacy direct block was treated as ads.** The provider is bound
+  to the ad policy, but its Step 1 block carries `DIRECT` corrections (and one
+  policy-less entry) for `msftncsi.com`, `msftconnecttest.com`, Tencent
+  ad-platform developer hosts, `i4.cn`, `byteimg.com`, ByteGecko CDNs, taobao
+  `click.simba`, `p.s.360.cn`, `ufosdk.baidu.com`, `qchannel0*.cn`, `svc2.sc.com`,
+  `17track`, `dmallcdn`, `todesk.com`, `aqara.com`, `mairuan.com` and
+  `piaohua.com`. All 28 entries moved to `scki-local-direct` (DIRECT before ads)
+  and were dropped from the ad provider; `click.redditmail.com` moved to the
+  social guard. The provider normalizer now matches type/value pairs so entries
+  with embedded policy columns can be filtered.
+- **Bing search went to AI.** `szkane-ai` carried the whole Bing domain block;
+  Bing suffixes are now dropped from that provider while Copilot-specific hosts
+  remain in the earlier copilot provider, so `bing.com` reaches the `bing`
+  provider in Tools (148 fused providers / 167 rules after this change).
+- **Google country domains went to AI.** `googlehosted.com`, `googlepages.com`
+  and `google.co.hu` matched szkane-ai's bare `google` keyword. The keyword was
+  dropped there and replaced with an inline `DOMAIN-KEYWORD,google` rule in the
+  Google section so previously uncovered Google domains stay on Google.
+- **Keyword overreach** `sentry` (vpsdance-ai-coding) captured `certsentry.com`;
+  `okx` (szkane-web3) captured `gimokxo.org`. Both bare keywords are dropped;
+  `okx.com` remains covered by its explicit suffix.
+- **Qualtrics** (`qualtrics.com`) was misrouted to Downloads by the Intel
+  provider; pinned in the tools guard.
+
+All artifacts, REFERENCE files and README files were regenerated or refreshed
+for v6.0.29; all 17 client README pairs now show the current artifact version
+`v6.0.29-*`, Build `2026-12-15` and the 2026-12-15 client version notes.

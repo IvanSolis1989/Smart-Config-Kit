@@ -15,8 +15,8 @@
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，沿用 Egern 原生 smart，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 57 个策略组（含原有节点选择入口）。[策略组参考](https://egernapp.com/docs/configuration/policy_groups/)
 
-> 配置：`Egern.yaml` · **v6.0.22-egern.16**（Build 2026-11-27）
-> 22 原生 smart 区域组 + 33 业务组；跟随 Clash Party v6.0.22 分流基线。
+> 配置：`Egern.yaml` · **v6.0.29-egern.23**（Build 2026-12-15）
+> 22 原生 smart 区域组 + 33 业务组；跟随 Clash Party v6.0.29 分流基线。
 
 <a id="before-start"></a>
 
@@ -24,7 +24,7 @@
 ## 开始前
 
 - 准备 Egern、机场订阅 URL 与上方模板；本配置不含可用节点。
-- 截至 2026-10-19，稳定版 2.20.0 要求 iOS 16+；其他设备兼容性以[官方商店](https://apps.apple.com/app/egern/id1616105820)为准。
+- 截至 2026-12-15，Egern 正式版为 2.22.0（2026-12-11；ASN 规则不再误匹配以 AS 开头的组织名，规则集支持 rule-provider 格式，Smart 策略组重构）；设备兼容性以[官方商店](https://apps.apple.com/app/egern/id1616105820)为准。
 - Egern `smart` 使用自身自适应逻辑，不是 Mihomo Smart / LightGBM；本配置使用原生 `rule_set`，不能据 Mihomo 兼容性推断支持 `.mrs`。
 
 <a id="download"></a>
@@ -77,7 +77,7 @@ Lite / Custom 的业务组按所选方案裁剪；下方组数量为 Full 基线
 
 22 个原生 `smart` 区域组按节点名称筛选，33 个业务组选择上游。检查 Subscribe 实际展开的节点，再检查区域组成员；策略选择参考[分流策略](../../docs/guide/routing-policy.zh-CN.md)。
 
-当前保留兼容的 `external` 订阅写法。2.20.0 支持基本组直接附 `urls`，本配置暂无迁移需要。
+当前保留兼容的 `external` 订阅写法。2.20.0 起（当前 2.22.0）支持基本组直接附 `urls`，本配置暂无迁移需要。
 
 ### DNS 与平台边界
 

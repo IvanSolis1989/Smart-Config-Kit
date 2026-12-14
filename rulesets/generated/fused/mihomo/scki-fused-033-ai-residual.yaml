@@ -7,8 +7,6 @@ payload:
   - "DOMAIN-KEYWORD,grok"
   - "DOMAIN-KEYWORD,edgeassetservice"
   - "DOMAIN-KEYWORD,gmail"
-  - "DOMAIN-KEYWORD,google"
-  - "DOMAIN-KEYWORD,goog"
   - "DOMAIN-KEYWORD,antigravity"
   - "PROCESS-NAME,LM Studio"
   - "PROCESS-NAME,grok"

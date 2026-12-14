@@ -14,6 +14,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.29-sing.20 (2026-12-15)
+- Move Accademia PreRepairEasyPrivacy Step 1 DIRECT corrections (msftncsi.com, msftconnecttest.com, i4.cn, byteimg.com, ByteGecko, taobao/360/baidu/qchannel/sc.com/17track/dmallcdn/todesk/aqara hosts) out of the ad provider into local-direct; click.redditmail.com joins the social guard.
+- Drop Bing suffixes from szkane-ai so Bing search reaches the Tools bing provider while Copilot hosts stay AI; add an inline DOMAIN-KEYWORD,google rule for Google country domains.
+- Drop the bare sentry and okx keywords (AI-coding/Web3) and pin qualtrics.com to Tools; regenerate the fused v6.0.29 revision and this artifact. See the [routing re-audit](../../docs/research/2026-12-15-routing-reaudit.md).
 ## v6.0.28-sing.19 (2026-12-15)
 - Regenerate the Full and 1.13 profiles for the v6.0.28 routing baseline (81 segments, 147 fused providers) and the routing re-audit update.
 - Provider normalization drops GFW ccTLD suffixes and the Steam/Roblox apexes, converts Microsoft/PreRepair domain-like keywords to suffixes, and removes the broad thunder/bing keywords that misrouted games, Thunderbird and news sites.

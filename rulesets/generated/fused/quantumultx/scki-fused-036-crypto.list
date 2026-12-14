@@ -33,6 +33,7 @@ host-suffix, kraken.com
 host-suffix, kucoin.com
 host-suffix, liquid.com
 host-suffix, okex.com
+host-suffix, okx.com
 host-suffix, pancakeswap.finance
 host-suffix, poloniex.com
 host-suffix, sushi.com
@@ -72,6 +73,9 @@ host-suffix, heco-scan.com
 host-suffix, hecoview.com
 host-suffix, bitderiv.com
 host-suffix, hecochain.com
+host-suffix, okx-dns.com
+host-suffix, okx-dns1.com
+host-suffix, okx-dns2.com
 host-suffix, wallet.okex.org
 host-suffix, asproex.com
 host-suffix, asproexapi.com
@@ -245,6 +249,5 @@ host-suffix, rabby.io
 host-keyword, binance
 host-keyword, bitget
 host-keyword, huobi
-host-keyword, okx
 host-keyword, metamask
 host-keyword, moonpay

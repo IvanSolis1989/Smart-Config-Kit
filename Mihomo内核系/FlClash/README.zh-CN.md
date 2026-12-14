@@ -23,7 +23,7 @@
 
 ## 开始前：确认版本与节点订阅
 
-本指南用于 [FlClash v0.9.5 正式版](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) 和支持 JS 的旧版 Mihomo 系 App。正式版内置 FlClash 的 Mihomo 分支。[FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1) 使用 Concord 内核，请按独立的 [Concord 兼容文档](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) 核对要用的配置和内核功能。
+本指南用于 [FlClash v0.9.5 正式版](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5)（截至 2026-12-15 仍为当前正式版）和支持 JS 的旧版 Mihomo 系 App。v0.9.6-pre.3+1 / pre.4 预发布改用 Concord 内核，并允许省略 provider 的 behavior/format、单规则集混合域名与 IP；仍以正式版为准。正式版内置 FlClash 的 Mihomo 分支。[FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1) 使用 Concord 内核，请按独立的 [Concord 兼容文档](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) 核对要用的配置和内核功能。
 
 需要 **FlClash ≥ v0.8.85**、Mihomo 节点订阅及本目录 JS。[官方仓库](https://github.com/Vialibrex/FlClash)提供客户端；按下方[界面版本](#ui-version)选择操作路径。
 

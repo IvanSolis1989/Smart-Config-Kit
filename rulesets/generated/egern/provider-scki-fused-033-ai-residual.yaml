@@ -11,7 +11,5 @@ domain_keyword_set:
   - "datadoghq"
   - "edgeassetservice"
   - "gmail"
-  - "goog"
-  - "google"
   - "grok"
   - "openai"

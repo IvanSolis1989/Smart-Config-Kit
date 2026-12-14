@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:09:14.207Z",
+  "generated_at": "2026-12-14T22:49:34.131Z",
   "source": "rulesets/source/routing-graph.js raw provider graph before Mihomo MRS normalization",
   "mihomo_bin": "41c6bb95874d4975a4438e7afbebbb148cfc3167bf81d421a7243ceb9a338962-mihomo.exe",
   "output_dir": "rulesets/generated/mihomo-mrs",
@@ -15504,15 +15504,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/tools-guard.list",
-      "source_entry_count": 35,
+      "source_entry_count": 36,
       "type_counts": {
-        "domain": 35
+        "domain": 36
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-tools-guard.mrs",
-          "entries": 35,
+          "entries": 36,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15523,8 +15523,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "469accb32170cb569a148756d3c02152e5fd7a3df4211e7947d0ba53928d397d",
-              "bytes": 423
+              "sha256": "8b9415f83cddb2f302289da917db063b2cf0d118200954d427fc6a8bd000174c",
+              "bytes": 434
             },
             "source": {
               "id": "repository-local",
@@ -15555,8 +15555,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "6080fcd36e1a30b17edc10fe7ceab575d254bc675e2d53620f295cc847fb2a1c",
-          "bytes": 1453
+          "sha256": "0424b57ee135ad71106fbf1a83769c0108f5e45637a162b4fa2ecc03a9a89dc6",
+          "bytes": 1567
         },
         "source": {
           "id": "scki",
@@ -16637,15 +16637,15 @@
       "source_behavior": "domain",
       "source_format": "text",
       "source_url": "https://ruleset.skk.moe/Clash/domainset/reject_phishing.txt",
-      "source_entry_count": 128108,
+      "source_entry_count": 128275,
       "type_counts": {
-        "domain": 128108
+        "domain": 128275
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "sukka-phishing.mrs",
-          "entries": 128108,
+          "entries": 128275,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -16656,8 +16656,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "b8408373b08767dd3e1ff0773c554f8abe03061b360a2c77ba8d595954721d71",
-              "bytes": 1192976
+              "sha256": "daf93851fd9d84fffaed39ca9dd22b4c98ae2cc6704d440f024216eed516c825",
+              "bytes": 1187247
             },
             "source": {
               "id": "repository-local",
@@ -16688,8 +16688,8 @@
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
-          "sha256": "544bdfce4daf301e0107f469dc08ce7e666d4f149e226c70b2bb7be87bc669e6",
-          "bytes": 2870808
+          "sha256": "429894a90758c87bc9b248f540efb19f9c6c3ffed5aebd0e145efad2ef1c0f70",
+          "bytes": 2862847
         },
         "source": {
           "id": "sukka-service",
@@ -22438,16 +22438,16 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/local-direct.list",
-      "source_entry_count": 26,
+      "source_entry_count": 54,
       "type_counts": {
         "ipcidr": 12,
-        "domain": 14
+        "domain": 42
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-local-direct-domain.mrs",
-          "entries": 14,
+          "entries": 42,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -22458,8 +22458,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "f46679b8e58957008668f8b604e0d1f4e5620c96804533070f3caa05be99e5b0",
-              "bytes": 257
+              "sha256": "1572f23c2784d6ca532ced2b2f5939f85f7cceb74638c366baa875b16eaaf483",
+              "bytes": 534
             },
             "source": {
               "id": "repository-local",
@@ -22525,8 +22525,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4b26b9ff666c59c878b7996ecefa9b30ce561fe4317af10806f4f572e99a54ac",
-          "bytes": 1082
+          "sha256": "a69767800bb71d3c3b6502706cb6fd8fe53e6285039c372f816d50b27370c6de",
+          "bytes": 2036
         },
         "source": {
           "id": "scki",
@@ -24460,13 +24460,13 @@
       "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/PreRepairEasyPrivacy/PreRepairEasyPrivacy.yaml",
       "source_entry_count": 49,
       "type_counts": {
-        "domain": 49
+        "domain": 21
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "acc-prerepaireasyprivacy-domain.mrs",
-          "entries": 38,
+          "entries": 12,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -24477,8 +24477,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "7efa309599c242b25908fff4eea4b1fbb4744c6a575033fc1ed496ccbfe213ab",
-              "bytes": 459
+              "sha256": "46731c45c0cad1029fae2db89b7409b94215c7dd20270eb1b5379eee21094744",
+              "bytes": 202
             },
             "source": {
               "id": "repository-local",
@@ -24502,7 +24502,7 @@
       "residual": {
         "behavior": "classical",
         "file": "acc-prerepaireasyprivacy-classical.yaml",
-        "entries": 11,
+        "entries": 9,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -24513,8 +24513,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "f58a473ed3cec2410656a71cacb5319dbce0196b7fe3843fe3dc92ff7de2408e",
-            "bytes": 866
+            "sha256": "141dbebd1b98d021aedfe31f29086d00086178215603afe52ca1467a1f053eea",
+            "bytes": 710
           },
           "source": {
             "id": "repository-local",
@@ -30123,16 +30123,16 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/social-guard.list",
-      "source_entry_count": 12,
+      "source_entry_count": 13,
       "type_counts": {
         "PROCESS-NAME": 1,
-        "domain": 11
+        "domain": 12
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-social-guard-domain.mrs",
-          "entries": 11,
+          "entries": 12,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -30143,8 +30143,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "65a6b2e4da7b11b687adeff257a3c36fb3c10d578bc6e888a2e8602d8dd6e830",
-              "bytes": 201
+              "sha256": "288d2637441bd8ac0ce9087b416de80bca74b3c94702cd1ade590e73872f05f6",
+              "bytes": 216
             },
             "source": {
               "id": "repository-local",
@@ -30210,8 +30210,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "21d072fac16ca6ed9d16730d7bc16bda8a5137d656f959af2d21e9f08d9dec7b",
-          "bytes": 572
+          "sha256": "ccdea58cee89d80f3fb8fca8b079198600be4a33f614eeada52fbb756bf77690",
+          "bytes": 686
         },
         "source": {
           "id": "scki",
@@ -30508,7 +30508,7 @@
       "source_url": "https://fastly.jsdelivr.net/gh/szkane/ClashRuleSet@main/Clash/Ruleset/AiDomain.list",
       "source_entry_count": 270,
       "type_counts": {
-        "domain": 225,
+        "domain": 184,
         "PROCESS-NAME": 10,
         "ipcidr": 28
       },
@@ -30516,7 +30516,7 @@
         {
           "behavior": "domain",
           "file": "szkane-ai-domain.mrs",
-          "entries": 211,
+          "entries": 172,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -30527,8 +30527,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "30c1ba7bd497bbd4681ce284198fce4d3edab047a62ff6729ea53f75bce23397",
-              "bytes": 2057
+              "sha256": "73f4d790bac0a125bc16a3b3df7b1a31f0e1b6e024fd0e13e0ae053c88ab5304",
+              "bytes": 1738
             },
             "source": {
               "id": "repository-local",
@@ -30587,7 +30587,7 @@
       "residual": {
         "behavior": "classical",
         "file": "szkane-ai-classical.yaml",
-        "entries": 24,
+        "entries": 22,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -30598,8 +30598,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "f4fb6f16224a4c108ca099f9004c56ab3326f2b8887d4866bcf2ac087db6f1f4",
-            "bytes": 809
+            "sha256": "f962247fc47d95dc869e6ed4cff1d27817f7fd2efd070fe75d9bcb0651619f00",
+            "bytes": 755
           },
           "source": {
             "id": "repository-local",
@@ -31428,7 +31428,7 @@
       "source_url": "https://fastly.jsdelivr.net/gh/szkane/ClashRuleSet@main/Clash/Web3.list",
       "source_entry_count": 298,
       "type_counts": {
-        "domain": 295,
+        "domain": 294,
         "PROCESS-NAME": 3
       },
       "generated": [
@@ -31471,7 +31471,7 @@
       "residual": {
         "behavior": "classical",
         "file": "szkane-web3-classical.yaml",
-        "entries": 9,
+        "entries": 8,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -31482,8 +31482,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "77b645f0f1df3fa753b35f94e4488bf65cf95c329af31b7482cb918e535e3b35",
-            "bytes": 265
+            "sha256": "69acd154e85ca4e167a0a18f462e3029449eccb4f50a5202abcd1af59874c1bc",
+            "bytes": 240
           },
           "source": {
             "id": "repository-local",
@@ -32053,7 +32053,7 @@
       "source_url": "https://fastly.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/coding.yaml",
       "source_entry_count": 324,
       "type_counts": {
-        "domain": 290,
+        "domain": 289,
         "PROCESS-NAME": 16,
         "ipcidr": 6,
         "IP-ASN": 3
@@ -32133,7 +32133,7 @@
       "residual": {
         "behavior": "classical",
         "file": "vpsdance-ai-coding-classical.yaml",
-        "entries": 25,
+        "entries": 24,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -32144,8 +32144,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "6791e5d7fdd68b932b2d78bd5ac13634c660e1a50e9412191ab8f18a3eca2752",
-            "bytes": 805
+            "sha256": "470680a597d304099313a09d46e15944fb2fa217ba0b765f938344df7804e1bc",
+            "bytes": 777
           },
           "source": {
             "id": "repository-local",

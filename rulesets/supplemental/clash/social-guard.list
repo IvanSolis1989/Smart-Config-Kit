@@ -13,3 +13,5 @@ DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,substackcdn.com
 DOMAIN-SUFFIX,ko-fi.com
 DOMAIN-SUFFIX,fantia.jp
+# v6.0.29: Reddit email-link redirector was sitting in the PreRepair ad block.
+DOMAIN-SUFFIX,click.redditmail.com

@@ -1,6 +1,5 @@
 payload:
   - "DOMAIN-KEYWORD,datadog"
-  - "DOMAIN-KEYWORD,sentry"
   - "DOMAIN-KEYWORD,sift"
   - "DOMAIN-KEYWORD,chatgpt-async-webps-prod"
   - "DOMAIN-REGEX,^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"

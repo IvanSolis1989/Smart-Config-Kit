@@ -48,3 +48,15 @@ mihomo 1.19.35、Clash Party 2.0.5、CMFA 2.11.38、OpenClash 0.48.002、FlClash
 - `node tools/validate-process-name-direct.js`、`validate-generated-remote-asset-size.js`、`validate-readme-locales.js` 通过。
 - 有序规则语义差分已在 `rulesets/source/semantic-approval.json` 中记录有界审批，并显式确认不可判定与截断限制。
 - 重建后探针验证：`autodesk.com → 工具与服务`、`pplive.com/yiqioffice.com → 国内流媒体`、`steampowered.com/roblox.com/nintendo.co.jp/thunderstore.io/warthunder.com → 国外游戏`、`thunderbird.net/w3schools.com/dropbox.com → 工具与服务`、`live.com/windows.net → 微软服务`、`cbsnews.com → 国外网站`、`genspark.ai/heygen.com/pplx.ai → AI 服务`、面板主机 → DIRECT。
+
+## v6.0.29 补充（Top 域名审计，2026-12-15）
+
+对 OpenDNS 前 10,000 域名探测 v6.0.28 语料后，发现一处系统性缺陷与若干单域错分：
+
+- **PreRepairEasyPrivacy 的直连修正被当作广告拦截。** 该 provider 绑定广告策略，但其 Step 1 块包含 `DIRECT` 修正（以及一条无策略行）：`msftncsi.com`、`msftconnecttest.com`、腾讯广告平台开发者主机、`i4.cn`、`byteimg.com`、ByteGecko CDN、淘宝 `click.simba`、`p.s.360.cn`、`ufosdk.baidu.com`、`qchannel0*.cn`、`svc2.sc.com`、`17track`、`dmallcdn`、`todesk.com`、`aqara.com`、`mairuan.com`、`piaohua.com`。28 条全部移入 `scki-local-direct`（广告前 DIRECT）并从广告 provider 剔除；`click.redditmail.com` 移入社交守卫。归一化器现按 type/value 对匹配，可过滤带内嵌策略列的条目。
+- **Bing 搜索被 AI 吞掉。** `szkane-ai` 含整套 Bing 域名；现从该 provider 剔除 Bing 后缀，Copilot 专属主机仍由更早的 copilot provider 命中，`bing.com` 归入工具组的 `bing` provider（本变更后融合 148 providers / 167 rules）。
+- **Google 国家域名被 AI 吞掉。** `googlehosted.com`、`googlepages.com`、`google.co.hu` 命中 szkane-ai 的裸 `google` 关键词。现移除该关键词并在 Google 区块加入内联 `DOMAIN-KEYWORD,google` 规则，未覆盖的 Google 域名仍归 Google 组。
+- **关键词过宽：** `sentry`（vpsdance-ai-coding）误吞 `certsentry.com`；`okx`（szkane-web3）误吞 `gimokxo.org`。两者均已移除；`okx.com` 仍由显式后缀覆盖。
+- **Qualtrics**（`qualtrics.com`）被 Intel provider 误送下载更新，现锚定到工具守卫。
+
+v6.0.29 已重新生成全部产物并刷新 REFERENCE 与 README；17 组客户端 README 现均标注当前产物版本 `v6.0.29-*`、Build `2026-12-15` 及 2026-12-15 客户端版本说明。

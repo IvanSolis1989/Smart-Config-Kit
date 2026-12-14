@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kucoin.com
 DOMAIN-SUFFIX,liquid.com
 DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,pancakeswap.finance
 DOMAIN-SUFFIX,poloniex.com
 DOMAIN-SUFFIX,sushi.com
@@ -72,6 +73,9 @@ DOMAIN-SUFFIX,heco-scan.com
 DOMAIN-SUFFIX,hecoview.com
 DOMAIN-SUFFIX,bitderiv.com
 DOMAIN-SUFFIX,hecochain.com
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
 DOMAIN-SUFFIX,wallet.okex.org
 DOMAIN-SUFFIX,asproex.com
 DOMAIN-SUFFIX,asproexapi.com
@@ -245,6 +249,5 @@ DOMAIN-SUFFIX,rabby.io
 DOMAIN-KEYWORD,binance
 DOMAIN-KEYWORD,bitget
 DOMAIN-KEYWORD,huobi
-DOMAIN-KEYWORD,okx
 DOMAIN-KEYWORD,metamask
 DOMAIN-KEYWORD,moonpay

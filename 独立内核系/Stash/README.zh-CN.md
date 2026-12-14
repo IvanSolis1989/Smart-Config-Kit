@@ -13,7 +13,7 @@ Stash iOS / macOS / tvOS 使用的 YAML 配置。先在本地副本替换节点�
 
 [开始前](#before-start) · [获取配置](#download) · [顺序导入](#import) · [必要设置](#settings) · [验收](#verification) · [常见问题](#faq) · [进阶与参考](#reference)
 
-> 配置：`Stash.yaml` · **v6.0.22-stash.18**（Build 2026-11-27）
+> 配置：`Stash.yaml` · **v6.0.29-stash.25**（Build 2026-12-15）
 > 由 CMFA 生成，22 个自动地区/家宽组 + 1 个全球入口 + 33 业务组；不支持 Mihomo Smart / LightGBM。
 
 <a id="before-start"></a>
@@ -25,7 +25,7 @@ Stash iOS / macOS / tvOS 使用的 YAML 配置。先在本地副本替换节点�
 ## 开始前
 
 - 准备已安装的 Stash 和机场提供的 Stash / Clash 兼容节点订阅 URL；本模板中的地址是占位符。
-- 截至 2026-10-19，稳定版 iOS 3.6.4 要求 iOS 16+，Mac 4.3.3 要求 macOS 12.4+；字段最初支持版本不能据此推断。
+- 截至 2026-12-15，Stash 5.1.0 为正式版（5.1+ 新增 `REJECT-NO-DROP`、`REJECT-TINYGIF`、`no-track` 等规则类型；5.2.0 为 beta），系统要求以 App Store 为准。本生成配置继续使用原生 `url-test` 组，未启用新规则类型。
 - 本配置由 CMFA 裁剪生成，使用原生 `url-test`，不提供 Mihomo Smart / LightGBM。
 
 <a id="download"></a>
