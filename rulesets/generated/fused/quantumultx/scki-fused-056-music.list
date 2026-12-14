@@ -98,5 +98,6 @@ host-suffix, qobuz.us
 host-suffix, quobuz.com
 host-suffix, quobuz.fr
 host-suffix, static-qobuz.com
+host-suffix, kkbox.com
 ip-cidr, 52.211.1.180/32
 ip-cidr, 99.81.97.56/32

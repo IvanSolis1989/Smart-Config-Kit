@@ -102,6 +102,10 @@ host-suffix, twitch-ext.rootonline.de
 host-suffix, twitch.tv
 host-suffix, twitchcdn.net
 host-suffix, twitchsvc.net
+host-suffix, mubi.com
+host-suffix, hidive.com
+host-suffix, shudder.com
+host-suffix, criterionchannel.com
 host-suffix, crunchyroll.com
 host-suffix, vrv.co
 host-suffix, pluto.tv

@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generator": "tools/generate-egern-from-cmfa.js",
-  "asset_revision": "v6.0.26",
+  "asset_revision": "v6.0.27",
   "source": {
-    "cmfa_sha256": "2d57bb2803b4ce96138270fb9e140bd0dd503c1cf46a7e7e9c6ea70db1af0815",
-    "routing_graph_sha256": "b6a6b7de3f25c80e18ac571820aeda2e27689a4dac4ec2f642f9786fe248b157",
-    "cmfa_provider_count": 148,
-    "cmfa_rule_count": 167
+    "cmfa_sha256": "a425fef93b0c828b140a00d1ce13fd4427f877fc55a100fbcdaea7b32cb66b18",
+    "routing_graph_sha256": "347a20cdd3f4e97e73fa0a686a0252ad5ea5b2239e32bb3271e5303c17471cf0",
+    "cmfa_provider_count": 147,
+    "cmfa_rule_count": 166
   },
   "rendered": {
-    "profile_sha256": "32ab4cd56109ecf1ab929875b2263c188d4965333a1ae0c3994bfe4991869570",
+    "profile_sha256": "c2f90437ef403ae7d9fc325b7b983bc89520530a03168d454af279cc08730b09",
     "rule_count": 154,
     "rule_set_ref_count": 137,
     "native_rule_set_count": 142,
-    "source_entry_count": 606480,
+    "source_entry_count": 603126,
     "dedup_removed": 118921,
     "global_exact_duplicates_removed": 118376,
-    "empty_asset_count": 11
+    "empty_asset_count": 10
   },
   "assets": {
     "files": [
@@ -62,13 +62,13 @@
       },
       {
         "file": "provider-scki-fused-003-payments-domain.yaml",
-        "bytes": 290,
-        "sha256": "002a9b1e5b66b08dd4b02b1b158573788cd4c2e9441a6f16c386bdeeb4b41315"
+        "bytes": 307,
+        "sha256": "ef07da3fef9abe54c7ae6358835fe0ac527d28661177129527e4946bb16031f9"
       },
       {
         "file": "provider-scki-fused-004-ai-domain.yaml",
-        "bytes": 447,
-        "sha256": "8090e987609a44a7cd8c6d5236ec81b4ca4eaa804dc75a1e0a8b83f53ffa0d21"
+        "bytes": 569,
+        "sha256": "d9aed31d4f907733172eefa5541780b8d8289b6025028a81edd78dcd9680bdfb"
       },
       {
         "file": "provider-scki-fused-005-cnmedia-domain.yaml",
@@ -97,8 +97,8 @@
       },
       {
         "file": "provider-scki-fused-010-ad-domain.yaml",
-        "bytes": 11388501,
-        "sha256": "11207dc4fe7d989d875e3b4396886d77c4798b536a9afa128b6fdf7a98ff2cd2"
+        "bytes": 11304756,
+        "sha256": "75ccd1176b39f0ea4e8373d81291dd131e605f05b5b80d138fda739a385c58eb"
       },
       {
         "file": "provider-scki-fused-010-ad-ipcidr.yaml",
@@ -112,13 +112,13 @@
       },
       {
         "file": "provider-scki-fused-011-tools-domain.yaml",
-        "bytes": 370,
-        "sha256": "acefa8a461ffa3b39005340d320ed39df3059a568a3b71e4d9d07729f2f5be13"
+        "bytes": 445,
+        "sha256": "2a6c4912d392a78d8eb476c27c7703d629c2eb029ebbb4979eff8902bad52090"
       },
       {
         "file": "provider-scki-fused-012-intl-site-domain.yaml",
-        "bytes": 298,
-        "sha256": "78add4908fed9a9821143982edcd5423b8aba83716f9aaf1365c7e16e238e6ce"
+        "bytes": 337,
+        "sha256": "920efc20778e6f824745c60af772a8b595359da6214979f3858d390e263ed76d"
       },
       {
         "file": "provider-scki-fused-013-ai-domain.yaml",
@@ -142,8 +142,8 @@
       },
       {
         "file": "provider-scki-fused-016-ad-domain.yaml",
-        "bytes": 14116,
-        "sha256": "34478338bbedcf5640149c80cab11c70e2ea6cbc425a786b8974e50cb72283a2"
+        "bytes": 14115,
+        "sha256": "707aef5e8f0d33dc591723369c99bc7a8713dfa4eb46e4d56674e71e6e3c8725"
       },
       {
         "file": "provider-scki-fused-016-ad-ipcidr.yaml",
@@ -202,8 +202,8 @@
       },
       {
         "file": "provider-scki-fused-026-ai-domain.yaml",
-        "bytes": 1484,
-        "sha256": "7471f5917879540c7a913a1987b6b47321ae3da2ca628bdc5cfdf67656a5d6c3"
+        "bytes": 1372,
+        "sha256": "6750547d33ccb4218e9b68d25bef1301e5d85ad30b01a6c8a0df7d9b8e707c58"
       },
       {
         "file": "provider-scki-fused-026-ai-ipcidr.yaml",
@@ -282,8 +282,8 @@
       },
       {
         "file": "provider-scki-fused-035-ai-domain.yaml",
-        "bytes": 4507,
-        "sha256": "29baa026718a7b2a2e07af40cd109760a7511fbf7ce9a7e70e9d8ef9044305c3"
+        "bytes": 5157,
+        "sha256": "59df3953102c59e111ea39ca90d4e965fde0e2fbc3bbd978481e9f78ac0965ed"
       },
       {
         "file": "provider-scki-fused-035-ai-ipcidr-no-resolve.yaml",
@@ -447,8 +447,8 @@
       },
       {
         "file": "provider-scki-fused-056-music-domain.yaml",
-        "bytes": 2241,
-        "sha256": "ab91213f7d24df142113e6b3fb058953143d2f83d1aa438aeab8efe32b593e81"
+        "bytes": 2257,
+        "sha256": "e2fa243ab9752bf2b54de957ab4123e243b52b6492fcb005a35b0b7b833051a9"
       },
       {
         "file": "provider-scki-fused-056-music-ipcidr.yaml",
@@ -507,8 +507,8 @@
       },
       {
         "file": "provider-scki-fused-061-stream-other-domain.yaml",
-        "bytes": 11393,
-        "sha256": "8fb35dc201308e38952d6610f19af7eeaa4ce9dad73e1c9e25d3e470b9d2755e"
+        "bytes": 11470,
+        "sha256": "2a52919038219f1871a36105f7c4769e30129109b82249807c2ccba35600404e"
       },
       {
         "file": "provider-scki-fused-061-stream-other-ipcidr.yaml",
@@ -532,8 +532,8 @@
       },
       {
         "file": "provider-scki-fused-064-tools-domain.yaml",
-        "bytes": 15406,
-        "sha256": "d4b925af1a39c2b75d2ea7a8a6e545bacc8409795618f92461a8dc8521e5c9fd"
+        "bytes": 15456,
+        "sha256": "0e834955142a6dd8d925ae40e2fc66f6111ca61c8f2850c0ee8073e6e3e062d7"
       },
       {
         "file": "provider-scki-fused-064-tools-ipcidr.yaml",
@@ -602,8 +602,8 @@
       },
       {
         "file": "provider-scki-fused-069-gfw-domain.yaml",
-        "bytes": 113845,
-        "sha256": "b33cd15b95129f307f32888dfaf1285f4571984db7c516b5a6a8f416c74ba592"
+        "bytes": 113800,
+        "sha256": "63582ebbc8f2a07f71f87c6a4019ab14db2ba97b05f759ef5e27fcf830310a63"
       },
       {
         "file": "provider-scki-fused-069-gfw-ipcidr-no-resolve.yaml",
@@ -622,8 +622,8 @@
       },
       {
         "file": "provider-scki-fused-071-game-intl-domain.yaml",
-        "bytes": 22132,
-        "sha256": "1a304dc2bed2d8d4608a5348a4f678164c4a17b0ce75814f7f031bfe83039fd7"
+        "bytes": 22151,
+        "sha256": "ec837e9b6fd174afa43e08f826c456572005cb33d8e33b02222690e2908e1006"
       },
       {
         "file": "provider-scki-fused-071-game-intl-ipcidr.yaml",
@@ -677,8 +677,8 @@
       },
       {
         "file": "provider-scki-fused-075-cn-site-ipcidr-no-resolve.yaml",
-        "bytes": 119994,
-        "sha256": "bf092dd2b714fb22d1d68d2b89987c61cb1bb0cd897c73f8674c73b0166563c3"
+        "bytes": 120152,
+        "sha256": "3b7ecfa395c481d3563c7be8a18de0c611df892a523a0788815e17ef5ea47586"
       },
       {
         "file": "provider-scki-fused-076-direct-domain.yaml",
@@ -697,8 +697,8 @@
       },
       {
         "file": "provider-scki-fused-078-intl-site-domain.yaml",
-        "bytes": 241371,
-        "sha256": "5e185a8aa3bde98e99d7cdb7be47c2a6c97c948f0812f26f33690542cf69c5a7"
+        "bytes": 241312,
+        "sha256": "68c9f177c70dc6a23f9d1ceca4628e0876b1ed2286bd06a2c6ffaac1131bc62e"
       },
       {
         "file": "provider-scki-fused-078-intl-site-ipcidr-no-resolve.yaml",

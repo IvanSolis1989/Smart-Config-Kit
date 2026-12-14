@@ -9,7 +9,15 @@
         "ytimg.com",
         "ggpht.com",
         "youtube-nocookie.com",
-        "youtubekids.com"
+        "youtubekids.com",
+        "youtube.googleapis.com",
+        "youtubeembeddedplayer.googleapis.com",
+        "youtubei.googleapis.com",
+        "youtube-ui.l.google.com",
+        "wide-youtube.l.google.com"
+      ],
+      "domain": [
+        "yt3.googleusercontent.com"
       ]
     }
   ]

@@ -2,3 +2,5 @@
 # Source: rulesets/supplemental/clash/intl-site-guard.list
 domain_set:
   - "client.relay.crisp.chat"
+domain_suffix_set:
+  - "identrust.com"

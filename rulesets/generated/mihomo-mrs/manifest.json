@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T06:58:58.419Z",
+  "generated_at": "2026-12-14T06:39:47.281Z",
   "source": "rulesets/source/routing-graph.js raw provider graph before Mihomo MRS normalization",
-  "mihomo_bin": "mihomo-windows-amd64-compatible.exe",
+  "mihomo_bin": "41c6bb95874d4975a4438e7afbebbb148cfc3167bf81d421a7243ceb9a338962-mihomo.exe",
   "output_dir": "rulesets/generated/mihomo-mrs",
   "converted": [
     {
@@ -14190,15 +14190,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/adfp-ai.list",
-      "source_entry_count": 6,
+      "source_entry_count": 12,
       "type_counts": {
-        "domain": 6
+        "domain": 12
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-adfp-ai.mrs",
-          "entries": 6,
+          "entries": 12,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -14209,8 +14209,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "f6423d5e45fe5374acd54cc959e4c69680a9ccc22bd4caf117454f244beae93a",
-              "bytes": 175
+              "sha256": "7759913308bfd69789f44529d83f06748e344664356a79f5dc925c4d43c023c0",
+              "bytes": 239
             },
             "source": {
               "id": "repository-local",
@@ -14241,8 +14241,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "bce1233065d484b7c0988aa47096361a7192f8991ce2bfe7584d58e927b3c4f8",
-          "bytes": 279
+          "sha256": "83562994f5f9cdfb37d0a02a94fb19adf1209e2845f7a4260e8050120eb8f43f",
+          "bytes": 651
         },
         "source": {
           "id": "scki",
@@ -14421,15 +14421,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/adfp-payments.list",
-      "source_entry_count": 1,
+      "source_entry_count": 2,
       "type_counts": {
-        "domain": 1
+        "domain": 2
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-adfp-payments.mrs",
-          "entries": 1,
+          "entries": 2,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -14440,8 +14440,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "548ea73257a6714f00c2f250826ca4a15d5c67ef448431737cf4771a57e50fb3",
-              "bytes": 53
+              "sha256": "af93823d71ca24874ee0f95062c64e650e0055d024b39e387a845925945073fa",
+              "bytes": 66
             },
             "source": {
               "id": "repository-local",
@@ -14472,8 +14472,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "f52adb7e55629d4bdb8cd32b787a2d72200b5b6e20d617079403c42a130f2068",
-          "bytes": 25
+          "sha256": "393adfa693eee675b2cdcebd517a1e8a7d830f4c74b0f381cd517d0fd0f21dd8",
+          "bytes": 267
         },
         "source": {
           "id": "scki",
@@ -15191,15 +15191,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/intl-site-guard.list",
-      "source_entry_count": 1,
+      "source_entry_count": 2,
       "type_counts": {
-        "domain": 1
+        "domain": 2
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-intl-site-guard.mrs",
-          "entries": 1,
+          "entries": 2,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15210,8 +15210,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "3dca719874cbcd75a159ee887f4d8a3e5ead3c38b7e42dbfc4075b214e4a7a51",
-              "bytes": 72
+              "sha256": "93a6d73629e9012dff851ade5c9088f11a09f815919c5bf02257028bc976a546",
+              "bytes": 93
             },
             "source": {
               "id": "repository-local",
@@ -15242,8 +15242,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "b3c9997aff4a104a9249c251f60ed40fa770312c1cbf527133068d82f2009dca",
-          "bytes": 151
+          "sha256": "4b957889d10d148056967251be64907fc390608908a46ad442ce6ff2596139ba",
+          "bytes": 343
         },
         "source": {
           "id": "scki",
@@ -15422,15 +15422,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/tools-guard.list",
-      "source_entry_count": 5,
+      "source_entry_count": 9,
       "type_counts": {
-        "domain": 5
+        "domain": 9
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-tools-guard.mrs",
-          "entries": 5,
+          "entries": 9,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15441,8 +15441,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "0c76695ebac9848917d952beb2683c03b5c210d9104646a472efcf2eddd8a0cc",
-              "bytes": 132
+              "sha256": "a6f9eb187e1407506c867776b7f288e429589a22a6d2884a3ca5d0118b335fb0",
+              "bytes": 177
             },
             "source": {
               "id": "repository-local",
@@ -15473,8 +15473,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "2b5d7a13f590ad3ea85c603789518a09f1f92a6c0677184636a7111dda594a9c",
-          "bytes": 233
+          "sha256": "481fffe214dc73ea2ebd0970349b143db334ec4b574a6d6041b3952a3980f809",
+          "bytes": 586
         },
         "source": {
           "id": "scki",
@@ -15576,15 +15576,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/youtube-guard.list",
-      "source_entry_count": 7,
+      "source_entry_count": 13,
       "type_counts": {
-        "domain": 7
+        "domain": 13
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-youtube-guard.mrs",
-          "entries": 7,
+          "entries": 13,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15595,8 +15595,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "9a062b12cd4dd2200f21ddead3dc4ea30270ea5bb330046a9c12d89963b38f74",
-              "bytes": 150
+              "sha256": "5cbbe5ede9a0c589397463259c366d7957f1a7654a9dc2aa3744348117f6cd86",
+              "bytes": 240
             },
             "source": {
               "id": "repository-local",
@@ -15627,8 +15627,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "b1f5046e48085da648244d02ac4b4fb031399ad467d1d3bbaf5af23a8e773827",
-          "bytes": 192
+          "sha256": "af29050248572382f3ec90b96806c808a0af76dc667236658d32a73d6c86f99f",
+          "bytes": 672
         },
         "source": {
           "id": "scki",
@@ -16555,15 +16555,15 @@
       "source_behavior": "domain",
       "source_format": "text",
       "source_url": "https://ruleset.skk.moe/Clash/domainset/reject_phishing.txt",
-      "source_entry_count": 129322,
+      "source_entry_count": 128198,
       "type_counts": {
-        "domain": 129322
+        "domain": 128198
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "sukka-phishing.mrs",
-          "entries": 129322,
+          "entries": 128198,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -16574,8 +16574,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "9534eae1281d6545fb4fc03eb4d95dbedf965170391f55611b30ca395e8a28c8",
-              "bytes": 1196332
+              "sha256": "be84a585891cc4306cf4e728c4f80855a94faf3807abc861030740a924cb5abd",
+              "bytes": 1192199
             },
             "source": {
               "id": "repository-local",
@@ -16606,8 +16606,8 @@
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
-          "sha256": "7551f145cbe1bed9a8d26ae0c364b1f8d275bb6c7b4f5856a851a8ad268e4c42",
-          "bytes": 2885725
+          "sha256": "944c90b8ec7782f7c44147ec97245c795bece1115ff79f58098cfc3c413d584e",
+          "bytes": 2870926
         },
         "source": {
           "id": "sukka-service",
@@ -19722,7 +19722,7 @@
       "source_receipt": {
         "schema_version": 1,
         "requested_url": "https://fastly.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Providers/Ruleset/Zoom.yaml",
-        "effective_url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/c3df0d4673d8adf41aa911174332814b9dc73464/Clash/Providers/Ruleset/Zoom.yaml",
+        "effective_url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/ecd741b702ad91225cd83303f6854cc1a43dc696/Clash/Providers/Ruleset/Zoom.yaml",
         "local_path": null,
         "input_kind": "original-source",
         "acquisition": "downloaded",
@@ -19748,7 +19748,7 @@
             "data_license_status": "component-review-required",
             "note": "Pinned LICENCE was inspected in templates/findings.json; collected rule-source terms remain separate."
           },
-          "resolved_commit": "c3df0d4673d8adf41aa911174332814b9dc73464",
+          "resolved_commit": "ecd741b702ad91225cd83303f6854cc1a43dc696",
           "version_state": "pinned-commit"
         }
       }
@@ -32086,9 +32086,9 @@
       "source_behavior": "classical",
       "source_format": "yaml",
       "source_url": "https://fastly.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/coding.yaml",
-      "source_entry_count": 305,
+      "source_entry_count": 324,
       "type_counts": {
-        "domain": 271,
+        "domain": 290,
         "PROCESS-NAME": 16,
         "ipcidr": 6,
         "IP-ASN": 3
@@ -32097,7 +32097,7 @@
         {
           "behavior": "domain",
           "file": "vpsdance-ai-coding-domain.mrs",
-          "entries": 265,
+          "entries": 284,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -32108,8 +32108,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "9c9cc8104c986483e5ae50564252e281a67b5736853a57e16f254941bde8e7d2",
-              "bytes": 2940
+              "sha256": "e035e47d493c5a2102092619cf549310f312b2db8c0321ad23707fd39768b2a6",
+              "bytes": 3166
             },
             "source": {
               "id": "repository-local",
@@ -32203,15 +32203,15 @@
       "source_receipt": {
         "schema_version": 1,
         "requested_url": "https://fastly.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/coding.yaml",
-        "effective_url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/2f1264242ae8906ff826494be3f0581346605c10/rules/clash/coding.yaml",
+        "effective_url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/c7c47990a86e4ef127686017b7221d04a47b9a1b/rules/clash/coding.yaml",
         "local_path": null,
         "input_kind": "original-source",
         "acquisition": "downloaded",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
-          "sha256": "fb369746cd0ad3353cbf7152bd5a181e100d1121057feb7bd70d4e8bc4ce324f",
-          "bytes": 11581
+          "sha256": "faa5676c357718af8b112fc622dff3828805c69af7ab9509a711bec9896544a5",
+          "bytes": 12382
         },
         "source": {
           "id": "vpsdance",
@@ -32231,7 +32231,7 @@
             "data_license_status": "component-review-required",
             "note": "Frozen MIT LICENSE bytes inspected; imported feeds may have separate terms."
           },
-          "resolved_commit": "2f1264242ae8906ff826494be3f0581346605c10",
+          "resolved_commit": "c7c47990a86e4ef127686017b7221d04a47b9a1b",
           "version_state": "pinned-commit"
         }
       }

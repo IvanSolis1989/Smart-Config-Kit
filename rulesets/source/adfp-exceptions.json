@@ -16,8 +16,15 @@
           "level": "static"
         }
       ],
-      "positive_examples": ["static.dingtalk.com"],
-      "negative_examples": ["dingtalk.com", "child.static.dingtalk.com", "static.dingtalk.com.example", "resolver.dingtalk.com"],
+      "positive_examples": [
+        "static.dingtalk.com"
+      ],
+      "negative_examples": [
+        "dingtalk.com",
+        "child.static.dingtalk.com",
+        "static.dingtalk.com.example",
+        "resolver.dingtalk.com"
+      ],
       "expected_relation": {
         "negative_examples_match": false,
         "positive_examples_match": true
@@ -37,8 +44,15 @@
           "level": "static"
         }
       ],
-      "positive_examples": ["mcs.doubao.com"],
-      "negative_examples": ["doubao.com", "child.mcs.doubao.com", "mcs.doubao.com.example", "log.doubao.com"],
+      "positive_examples": [
+        "mcs.doubao.com"
+      ],
+      "negative_examples": [
+        "doubao.com",
+        "child.mcs.doubao.com",
+        "mcs.doubao.com.example",
+        "log.doubao.com"
+      ],
       "expected_relation": {
         "negative_examples_match": false,
         "positive_examples_match": true
@@ -1171,6 +1185,231 @@
         "child.hkshort.weixin.qq.com",
         "hkshort.weixin.qq.com.example",
         "other.weixin.qq.com"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-stripe-payments",
+      "provider": "scki-adfp-payments",
+      "rule": "DOMAIN-SUFFIX,stripe.com",
+      "match_scope": "suffix",
+      "target_policy": "🏦 金融支付",
+      "reason": "The Copilot classical provider ships shared checkout suffix stripe.com, so the payments host was captured by the AI block before the payments rules. The first-party Stripe site is pinned to the payments policy; sibling lookalikes stay outside the suffix scope.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-payments.list",
+          "anchor": "DOMAIN-SUFFIX,stripe.com",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "stripe.com",
+        "checkout.stripe.com"
+      ],
+      "negative_examples": [
+        "stripe.example.com",
+        "notstripe.com",
+        "stripes.com"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-elevenlabs",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,elevenlabs.io",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "ElevenLabs is a current-generation AI voice service. First-party site reviewed 2026-12-14; before this record no fused provider covered the apex, so it fell through to the international catch-all.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,elevenlabs.io",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "elevenlabs.io",
+        "api.elevenlabs.io"
+      ],
+      "negative_examples": [
+        "elevenlabs.io.example",
+        "notelevenlabs.io"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-lumalabs",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,lumalabs.ai",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Luma AI (Dream Machine) is a current-generation AI video service. First-party site reviewed 2026-12-14; the apex was uncovered and fell through to the international catch-all.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,lumalabs.ai",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "lumalabs.ai",
+        "dream-machine.lumalabs.ai"
+      ],
+      "negative_examples": [
+        "lumalabs.ai.example",
+        "notlumalabs.ai"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-luma-ai",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,luma.ai",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Short first-party alias used by Luma AI redirects. Reviewed 2026-12-14; kept separate from lumalabs.ai because it is a distinct registrable suffix.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,luma.ai",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "luma.ai",
+        "www.luma.ai"
+      ],
+      "negative_examples": [
+        "luma.ai.example",
+        "notluma.ai"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-pika",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,pika.art",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Pika is a current-generation AI video service. First-party site reviewed 2026-12-14; the apex was uncovered and fell through to the international catch-all.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,pika.art",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "pika.art",
+        "www.pika.art"
+      ],
+      "negative_examples": [
+        "pika.art.example",
+        "notpika.art"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-ideogram",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,ideogram.ai",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Ideogram is a current-generation AI image service. First-party site reviewed 2026-12-14; the apex was uncovered and fell through to the international catch-all.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,ideogram.ai",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "ideogram.ai",
+        "api.ideogram.ai"
+      ],
+      "negative_examples": [
+        "ideogram.ai.example",
+        "notideogram.ai"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
+    },
+    {
+      "id": "v6027-leonardo",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,leonardo.ai",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Leonardo AI is a current-generation image-generation service. First-party site reviewed 2026-12-14; the apex was captured by geosite gfw before the AI block.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.27 routing classification exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,leonardo.ai",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "leonardo.ai",
+        "app.leonardo.ai"
+      ],
+      "negative_examples": [
+        "leonardo.ai.example",
+        "notleonardo.ai"
       ],
       "expected_relation": {
         "negative_examples_match": false,

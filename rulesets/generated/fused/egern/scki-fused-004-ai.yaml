@@ -6,3 +6,10 @@ domain_set:
   - "a-api.anthropic.com"
   - "a-cdn.anthropic.com"
   - "origin-tracker.githubusercontent.com"
+domain_suffix_set:
+  - "elevenlabs.io"
+  - "lumalabs.ai"
+  - "luma.ai"
+  - "pika.art"
+  - "ideogram.ai"
+  - "leonardo.ai"

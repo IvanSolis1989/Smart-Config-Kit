@@ -16,6 +16,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.md) · [Documentation center](../../docs/README.md)
 
+## v6.0.27-cmfa.23 (2026-12-14)
+- Pin the YouTube InnerTube and thumbnail hosts in  so they no longer leave through the earlier Google provider; the emptied fused YouTube provider segment is pruned.
+- Route  to payments, and move shared Auth0/Algolia/Intercom/LaunchDarkly/IdenTrust hosts out of the AI block.
+- Add current AI services (ElevenLabs, Luma, Pika, Ideogram, Leonardo) to the AI guard, and pin MUBI, HIDIVE, Shudder, Criterion, KKBOX and Valorant to their business groups.
+- Regenerate the fused rule-set revision v6.0.27 and this client artifact. See the [deep routing research](../../docs/research/2026-12-14-deep-routing-research.md).
 ## v6.0.26-cmfa.22 (2026-12-11)
 
 - ★ FIX#LAN-FIRST：`scki-local-direct` 前移到 `rules` 首位，并补齐 RFC1918/回环/链路本地/CGNAT/组播与 IPv6 ULA 网段（全部 `no-resolve`）以及 `.lan/.local/.home.arpa`。

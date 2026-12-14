@@ -8,3 +8,10 @@ domain_set:
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "origin-tracker.githubusercontent.com"
+domain_suffix_set:
+  - "elevenlabs.io"
+  - "ideogram.ai"
+  - "leonardo.ai"
+  - "luma.ai"
+  - "lumalabs.ai"
+  - "pika.art"

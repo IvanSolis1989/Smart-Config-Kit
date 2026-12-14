@@ -3,3 +3,7 @@ host-suffix, elasticbeanstalk.com
 host-suffix, heroku.com
 host-suffix, herokuapp.com
 host-suffix, yahoo.co.jp
+host-suffix, auth0.com
+host-suffix, algolia.net
+host-suffix, intercom.io
+host-suffix, launchdarkly.com

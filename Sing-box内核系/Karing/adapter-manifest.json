@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "version": "v6.0.26-karing.9",
-  "build": "2026-12-10",
-  "baseline_version": "v6.0.26",
+  "version": "v6.0.27-karing.9",
+  "build": "2026-12-14",
+  "baseline_version": "v6.0.27",
   "authority": "rulesets/source/routing-graph.js -> fused manifest -> generated SingBox 1.13 route",
   "input_hashes": {
-    "Sing-box内核系/SingBox/SingBox(sing-box)-1.13.json": "393dc9435d9e7c2c45175122a96f6dfcdb2a4c4d9f38e6fe4e569b6f836f168a",
-    "rulesets/generated/fused/manifest.json": "d5ddbfc5ad3b414a29e84bfebd6067aa7069e6e02a35f61fe20d2612c733e566",
+    "Sing-box内核系/SingBox/SingBox(sing-box)-1.13.json": "0ce158afe383d4f1a9a50a9633bf9cccfa4100e7148139368e21b10614f4b006",
+    "rulesets/generated/fused/manifest.json": "82d291246aa4ca75a865605455376f870350b99223a67e7cbc14864b79c359b0",
     "rulesets/source/karing-support/manifest.json": "414065959125b3ef83e39af6ee99396a83db22d813eba81a0e2c08d60b3a3c5c",
-    "rulesets/source/routing-graph.js": "b6a6b7de3f25c80e18ac571820aeda2e27689a4dac4ec2f642f9786fe248b157",
-    "tools/generate-karing.js": "be4ea91d00af0e0a20c863de94964ba67e1df027ca3fe761efdab626aec8504c",
+    "rulesets/source/routing-graph.js": "347a20cdd3f4e97e73fa0a686a0252ad5ea5b2239e32bb3271e5303c17471cf0",
+    "tools/generate-karing.js": "501b2f4ad322b28b96bc592e243855dfc84a97e4cf813f87178ec0121ea81dea",
     "tools/lib/karing-registration.js": "36b02b35a2bfb7a7179a762d82c56edfbb3e135c160da3ad33aac19cc4091e9e",
     "tools/client-layout.json": "83e85a68844c27cf0e758699bf8e496c20cad0305acca24d0b6d3e476d4b6eab",
     "rulesets/generated/fused/sing-box/scki-fused-001-direct.srs": "748a2f340891f779421f16c778ffe023d7946b184b1053817115f3973fd43bee",
     "rulesets/generated/fused/sing-box/scki-fused-002-intl-site.srs": "edf71214c63c6536ba6468d711dd844191e94488ef310881768a3ba0c1e9185c",
-    "rulesets/generated/fused/sing-box/scki-fused-003-payments.srs": "28591d608fa4da769d5e9efad2a6284fb1eae81ad9eb4baa964b4ba71598dc8e",
-    "rulesets/generated/fused/sing-box/scki-fused-004-ai.srs": "b941ab5a234b5f253812c7b7d74690aef9e19abef809cc1c0a0e49f4d11d547b",
+    "rulesets/generated/fused/sing-box/scki-fused-003-payments.srs": "0ef4b11423ef5e85406f649e50010686def7ffd4ea02c0872f070c2d51c6eab2",
+    "rulesets/generated/fused/sing-box/scki-fused-004-ai.srs": "3848936f2a35b47f4abd4e7c60e624d88b7296ea204ab684ddc973a3affb8479",
     "rulesets/generated/fused/sing-box/scki-fused-005-cnmedia.srs": "47a411707970c95ef675d47a51e366b02ef968721fe8ec03c971ec95699c36a8",
     "rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs": "2bb9da59370462ad44ec65ccb53914f9ea029c35c93b55120f4e6c5c1f79c8ee",
     "rulesets/generated/fused/sing-box/scki-fused-007-stream-jpkr.srs": "a7a9feceb8a92455ad5a09710f2686b755db52d7f1245da40891309be2968f9e",
     "rulesets/generated/fused/sing-box/scki-fused-008-social.srs": "19e14f670173056b4cc82b385131afe702db590c1ce8912bcd5118b08a3f306b",
     "rulesets/generated/fused/sing-box/scki-fused-009-tiktok.srs": "2dd67c52190752baaa5a64a11441e6b939f0fb6875a5732b51c9d1bc5f255ce2",
-    "rulesets/generated/fused/sing-box/scki-fused-010-ad.srs": "6d220f6b1e559cad1e2e0683027490d4a40f90f8f6c44b67694acf496c20993f",
-    "rulesets/generated/fused/sing-box/scki-fused-011-tools.srs": "04cda244dd5c31cb0b2c39c78f353fbc3983ecf3755eef5bafad1adfdaaaafb2",
-    "rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs": "4388cd8b415cd757f55caaeaecf2e87bc48624e850920e1fffe8f11a8f4e299e",
+    "rulesets/generated/fused/sing-box/scki-fused-010-ad.srs": "41e4e9b25dffe2fc35be47bc15018ff3e66ceb8f7b523a7220cfcd446f4aaf60",
+    "rulesets/generated/fused/sing-box/scki-fused-011-tools.srs": "9ac65838eff56b046be3bde6955b368a36f5bc4b6d12cff5fa7f1e1efa2e4acd",
+    "rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs": "a8fbfab7f21b5c63d79aa60cd0ea63599aa50e627ac7f5f1fba9566eee931065",
     "rulesets/generated/fused/sing-box/scki-fused-013-ai.srs": "098d4e574dc6be1f9da85ff184b9fb0aa06cb3b8d4c3ee760a5752038b0086cd",
     "rulesets/generated/fused/sing-box/scki-fused-014-game-cn.srs": "0501c0d7dd449cf8d30a0563ecbdc46c3ebb6b73a151dbe7206f808139ba6638",
     "rulesets/generated/fused/sing-box/scki-fused-015-microsoft.srs": "7de308ebba842cd14caae383a0a1e30a1e98fd3458d2ad9a8def8c384ba5c2ba",
-    "rulesets/generated/fused/sing-box/scki-fused-016-ad.srs": "7ca12314b2d8d497c9899dd0cd9af5802f2cbd9065c0f68ad65b0b1646cb002b",
+    "rulesets/generated/fused/sing-box/scki-fused-016-ad.srs": "faf8fed13f6ec39d8175cabc1fc241bcbb9abb9291224020cbc74b3dec7bb0d2",
     "rulesets/generated/fused/sing-box/scki-fused-017-cn-site.srs": "2b8e80041e2d9f06d8cc9d3fd976af988973fe0cb4eb5c14ff56cab69c3aa8d3",
     "rulesets/generated/fused/sing-box/scki-fused-018-direct.srs": "e1f886fb0442916bc7c6402959832b0c1287d1eb1540c422ab795bbc2d5d2037",
     "rulesets/generated/fused/sing-box/scki-fused-019-work.srs": "4fca44273d75878e8a1d41c52a6d37a1bdb4022353ec3b93ac7d90e0c5f8ac2b",
     "rulesets/generated/fused/sing-box/scki-fused-020-crypto.srs": "438c6e5d1801225ce9ad5ba212d487cd418821e99f0b5746d173c03ac9dba1fc",
     "rulesets/generated/fused/sing-box/scki-fused-021-gfw.srs": "d57390bc6cc72632d8a989f0a701e1551eaec69bcce5b9ff615d3590eebe9d75",
-    "rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs": "ccfc4d7a582856fe30124f5ccb4616d32d30d9b24612ec8c19fd5d6396f1e447",
+    "rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs": "4377ee307609abd59ffdde2e3c9c0596e2189fa86a7eb02ab31fff23d0b0af79",
     "rulesets/generated/fused/sing-box/scki-fused-023-ai.srs": "8318b25bc19eb78d4d785e62d51ff46ae50952989819f803defc79480a2a248e",
     "rulesets/generated/fused/sing-box/scki-fused-024-google.srs": "129d108829f3e412cc1ee2b3139bbf01e4e4eb91e33ebf52fc159fd2150a5ba5",
     "rulesets/generated/fused/sing-box/scki-fused-025-work.srs": "8f3347f5c81899d70c93edf1801d214956a9ec970de7c370c550948d53205ded",
-    "rulesets/generated/fused/sing-box/scki-fused-026-ai.srs": "c7eb606ec37fd8d9b270ae7e0c56438d7bdb3eb3bd35eebd330641f94aabc3ca",
+    "rulesets/generated/fused/sing-box/scki-fused-026-ai.srs": "5a7d20d13e42a21e3db8b758ff983e04888f493bee9e4b53549fde429ed2b273",
     "rulesets/generated/fused/sing-box/scki-fused-027-intl-site.srs": "d516db5a0ed5ec684c7626cd0c799a4312f400ad635d79b69f69d28012f1866d",
     "rulesets/generated/fused/sing-box/scki-fused-028-im.srs": "633f14a2286b89064c20079bb8608d3bfca63c6d759b0783145f01f7dbbc8a56",
     "rulesets/generated/fused/sing-box/scki-fused-029-work.srs": "560ceb0442b06985a72cbf70ade68b73bf9b2d1679a249247ca839a8d125a491",
@@ -46,7 +46,7 @@
     "rulesets/generated/fused/sing-box/scki-fused-032-tools.srs": "a532638c449357a9688da827624cbe551021a721192ecba60ebbdfeb15204737",
     "rulesets/generated/fused/sing-box/scki-fused-033-ai.srs": "bb5ba05ef6454654afc8cf6c09e6eaa92e14d3c6d99ea4a0a87c67aba9871547",
     "rulesets/generated/fused/sing-box/scki-fused-034-google.srs": "f72dc9b999533684983b16a76c67976776c9930cc37ba2a26d9bfbdd876af705",
-    "rulesets/generated/fused/sing-box/scki-fused-035-ai.srs": "c181982bbf25a56bd942416f535ad60e3fdfaa41775e23da359d83070ff801e7",
+    "rulesets/generated/fused/sing-box/scki-fused-035-ai.srs": "c6b78bac44cb43f3a2258fb6d74e773144c2d2feba677de85646923e7959b5b5",
     "rulesets/generated/fused/sing-box/scki-fused-036-crypto.srs": "1584359437a37e0050dfb34301350c2f28ca5056d92edb8de87d668d6b805eaa",
     "rulesets/generated/fused/sing-box/scki-fused-037-payments.srs": "d98ee534bd4309549f9ddd7d37c8cf55cdb1c64a32777c75d246a7d2feb7fd57",
     "rulesets/generated/fused/sing-box/scki-fused-039-intl-site.srs": "5b65570ccc5ca9fc173971ed6084524825afbc519841029b6cf4e9be9e89f587",
@@ -59,36 +59,35 @@
     "rulesets/generated/fused/sing-box/scki-fused-046-direct.srs": "b546ae95e023c02dc315da0983f54010acc82f569e36235e68640d514f88f13a",
     "rulesets/generated/fused/sing-box/scki-fused-047-cnmedia.srs": "217555916f18df6f399b8e335465369678732a1efaf34e6c737430c54b39e028",
     "rulesets/generated/fused/sing-box/scki-fused-048-tiktok.srs": "23989f1c515408d7b84f39f55ed487167488c1f30aa801679b0456dc112d492a",
-    "rulesets/generated/fused/sing-box/scki-fused-049-youtube.srs": "a004bcdd4fbd84b6cedd359de2c0026bccdd58bc8d2d82a0947e69a6e9457493",
     "rulesets/generated/fused/sing-box/scki-fused-050-netflix.srs": "5c8b3efe2e1420dd865498a2030c353223683c22897e82243802f882bc12e81c",
     "rulesets/generated/fused/sing-box/scki-fused-051-disney.srs": "897990d3c450afc6d5414f8b7a6f9884e1faec01679faf414f24009fc1ae3977",
     "rulesets/generated/fused/sing-box/scki-fused-052-hbo-max.srs": "488c64e405117cc478f65651990d903e9f3372af0ebe9b07d8609e111855898c",
     "rulesets/generated/fused/sing-box/scki-fused-053-hulu.srs": "0a1416bb2a9cc60b1c4c6aff2aebcbc59eff9da19bc5f52222c70670deff2d8f",
     "rulesets/generated/fused/sing-box/scki-fused-054-prime-video.srs": "a3e6151aa5f8c8f6199ce5d4da3ca9c5a7f877516b09ee1dc26e510f54351ecb",
     "rulesets/generated/fused/sing-box/scki-fused-055-intl-site.srs": "e1345c095345c602027a686dddad07bbc89ac8ac800132396e6537699e2ec0a8",
-    "rulesets/generated/fused/sing-box/scki-fused-056-music.srs": "d1d2b5767cc75b157c82877e3880994141944fe459e0f1f3c81773c0bc55fa65",
+    "rulesets/generated/fused/sing-box/scki-fused-056-music.srs": "7ffe125c49bde648e9b7eb88c281a3a0eb220f75c984d8ed978820229e4db618",
     "rulesets/generated/fused/sing-box/scki-fused-057-stream-hk.srs": "72958533b50ffce2f459beae0018deb84953650fecca81b7404dcc824ec2071e",
     "rulesets/generated/fused/sing-box/scki-fused-058-stream-tw.srs": "90f9a82caf053c2a1c1f276ea34aae17c4f147dc0313370cbb48c55ba57d2a80",
     "rulesets/generated/fused/sing-box/scki-fused-059-stream-jpkr.srs": "314cbbc982e8fb4038a9dcb2fee815f73c1652ac769df299cb5fb8ecb58ef4a6",
     "rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs": "ea1830e06c64d3a08bf2486f6efed3b0aab7e70a26618c2b547ab33edaa2c7bf",
-    "rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs": "cde4f6e21cae2d74a0ed535c1a9b21faaf4c2700d72b09db563cf1d1d76c65a6",
+    "rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs": "fc00cfec3afca3cc6d3a3c5a5a0a9eb1d2e07a4ea9d61e3ffa733605f39a3ccd",
     "rulesets/generated/fused/sing-box/scki-fused-062-tools.srs": "594ec997e765e66331c5b055b975838fe86fd820cee58ef29fa801969d940bbc",
     "rulesets/generated/fused/sing-box/scki-fused-063-google.srs": "517ffa032fa2990d147a4a405b53cdce1d45d8c0bff4e8f48bf47cd9ee495cae",
-    "rulesets/generated/fused/sing-box/scki-fused-064-tools.srs": "444b8b7a1b0cb3b9a3aa06c681d98a22d7f20bcb8197caf6e6d3b942331f203e",
+    "rulesets/generated/fused/sing-box/scki-fused-064-tools.srs": "f972f9173f8fa6f6624cfee8e9422b5b5ff06a96f78fa792dd77ec5c05f340a2",
     "rulesets/generated/fused/sing-box/scki-fused-065-microsoft.srs": "273fccd42a67b4b79b3be792302141279e5d709f24681cf97fd3fa148f6bba46",
     "rulesets/generated/fused/sing-box/scki-fused-066-apple.srs": "b3ca48fba5a84f501a0e8516f763340f244c95c8b5b7024fa51898a1f33beb74",
     "rulesets/generated/fused/sing-box/scki-fused-067-download.srs": "9d64d15a47b85788597598011c57d3d874bb789239051486e6821ae5c874c032",
     "rulesets/generated/fused/sing-box/scki-fused-068-tracker.srs": "c56d6a9a03b9c2ca1089c64d1b00ae13d3d5011c2746b8c13826f8f4adbd634c",
-    "rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs": "40e0ea5cb69bdb7387de7c3eeee0db11e439b5c7f7c2638e93b6424cd2cada0e",
+    "rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs": "6a6ec92fe1301a633d0120bd5e5fdd55be0a7b258bfb09ca97c5fc5ad8c31616",
     "rulesets/generated/fused/sing-box/scki-fused-070-game-cn.srs": "c990e9719194052a81891f6ea05dcca7ecc3c65b3bf085ffaadfb60ede7aecad",
-    "rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs": "1dbf7c5e378c17eb9c07fb0a0d2495a5eab634d5c6c3c2dfcf796199ab159d9e",
+    "rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs": "47ffeb40c1833f64bb53b71b2b9c1c1f41408473c4b508a7818c9c2c6dd10612",
     "rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs": "3928e85bb8e14f5ea5b2ab44de8600a175bde0b2009333d57b169c1868f36f60",
     "rulesets/generated/fused/sing-box/scki-fused-073-payments.srs": "ff9aa57baff58506cf54f6a5f085c2491658e93813ce5aca732848a6d689bae2",
     "rulesets/generated/fused/sing-box/scki-fused-074-cnmedia.srs": "1d36dc5f645e9c8ce272c252b76c76071a9dd6057cfbd0e92033c72e51f1c17c",
-    "rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs": "189fbea1019afc6f794f42e84f6c55a7003c4a39edcfd08c3bb4fef00fd1c6ab",
+    "rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs": "81c8e8cdb9080ff3b75311fba9b6fb090a3d6464d88b90d3377ffa35fb5c307f",
     "rulesets/generated/fused/sing-box/scki-fused-076-direct.srs": "d24a63392d64c089d3b565b1e9b9051e905bce782fb94c5ac72946c73938ed10",
     "rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs": "1f7c091b224a165c2cfc239ecd0892875179903fe71737da2c9fb8c3393a92c4",
-    "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs": "c365bb3401e69a2814d6a469fd326472c5c3cc49c9c3e92a2b3f6442d090bced",
+    "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs": "52ccfe648dc9d70b01b3bf8e959093e17c4bb312e4274d091953b0c99972b0b3",
     "rulesets/generated/fused/sing-box/scki-fused-080-netflix.srs": "eb7d38ab64ccc4ebe4950f789be98aaf9f2f220e2439fa278d5166735e11d0d3",
     "rulesets/source/karing-support/geosite-youtube.json.gz": "d05559e59c1e1591983aae757e6a116b6ee840e9714c5031769d759e4a284334",
     "rulesets/source/karing-support/geosite-google.json.gz": "a358b15145d7e01445733dd1e3880aef08802a758d8f49b6ec8dde890b91e01d",
@@ -96,10 +95,10 @@
     "rulesets/source/karing-support/geosite-apple.json.gz": "679a4ca9fb5c27d2ff360edd7f4596a3a863f73a3a797bb5c8cce00c245e269f",
     "rulesets/source/karing-support/geosite-cn.json.gz": "0c3f161a757baf6a4e7d1f29c70167b3d9d767ae1854de548826f29409e50616"
   },
-  "source_rule_count": 98,
-  "generated_rule_count": 97,
+  "source_rule_count": 97,
+  "generated_rule_count": 96,
   "generated_source_asset_count": 19,
-  "profile_sha256": "0dbec1b1a80926e241ef2009720740f80d3554f6750031c9ac7458e53d94eb9a",
+  "profile_sha256": "d8e91789492809fddc0bdb4e962bd834f1caf78a069b28bb7b9700d9535a4f05",
   "manual_final": {
     "source_outbound": "🐟 漏网之鱼",
     "outbound": "currentSelected",
@@ -124,7 +123,7 @@
         "scki-fused-001-direct"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-001-direct.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-001-direct.srs?scki=v6.0.27"
       ]
     },
     {
@@ -142,7 +141,7 @@
         "scki-fused-002-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-002-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-002-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -160,7 +159,7 @@
         "scki-fused-003-payments"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-003-payments.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-003-payments.srs?scki=v6.0.27"
       ]
     },
     {
@@ -178,7 +177,7 @@
         "scki-fused-004-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-004-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-004-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -196,7 +195,7 @@
         "scki-fused-005-cnmedia"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-005-cnmedia.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-005-cnmedia.srs?scki=v6.0.27"
       ]
     },
     {
@@ -214,7 +213,7 @@
         "scki-fused-006-cn-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -233,7 +232,7 @@
         "scki-fused-007-stream-jpkr"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-007-stream-jpkr.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-007-stream-jpkr.srs?scki=v6.0.27"
       ]
     },
     {
@@ -251,7 +250,7 @@
         "scki-fused-008-social"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-008-social.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-008-social.srs?scki=v6.0.27"
       ]
     },
     {
@@ -269,7 +268,7 @@
         "scki-fused-009-tiktok"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-009-tiktok.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-009-tiktok.srs?scki=v6.0.27"
       ]
     },
     {
@@ -284,7 +283,7 @@
         "scki-fused-010-ad"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-010-ad.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-010-ad.srs?scki=v6.0.27"
       ]
     },
     {
@@ -302,7 +301,7 @@
         "scki-fused-011-tools"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-011-tools.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-011-tools.srs?scki=v6.0.27"
       ]
     },
     {
@@ -320,7 +319,7 @@
         "scki-fused-012-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -338,7 +337,7 @@
         "scki-fused-013-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-013-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-013-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -356,7 +355,7 @@
         "scki-fused-014-game-cn"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-014-game-cn.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-014-game-cn.srs?scki=v6.0.27"
       ]
     },
     {
@@ -374,7 +373,7 @@
         "scki-fused-015-microsoft"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-015-microsoft.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-015-microsoft.srs?scki=v6.0.27"
       ]
     },
     {
@@ -389,7 +388,7 @@
         "scki-fused-016-ad"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-016-ad.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-016-ad.srs?scki=v6.0.27"
       ]
     },
     {
@@ -407,7 +406,7 @@
         "scki-fused-017-cn-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-017-cn-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-017-cn-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -425,7 +424,7 @@
         "geosite-youtube"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-019-26287fc185de.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-019-26287fc185de.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-019-26287fc185de.json"
     },
@@ -444,7 +443,7 @@
         "geosite-google"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-020-8f1b4443197b.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-020-8f1b4443197b.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-020-8f1b4443197b.json"
     },
@@ -463,7 +462,7 @@
         "geosite-microsoft"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-021-998683cfd02e.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-021-998683cfd02e.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-021-998683cfd02e.json"
     },
@@ -482,7 +481,7 @@
         "geosite-apple"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json"
     },
@@ -500,7 +499,7 @@
         "geosite-cn"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-023-28525b585d4e.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-023-28525b585d4e.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-023-28525b585d4e.json"
     },
@@ -514,7 +513,7 @@
       "outbound_path": [],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json"
     },
@@ -528,7 +527,7 @@
       "outbound_path": [],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-025-fc1506634023.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-025-fc1506634023.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-025-fc1506634023.json"
     },
@@ -546,7 +545,7 @@
         "scki-fused-018-direct"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-018-direct.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-018-direct.srs?scki=v6.0.27"
       ]
     },
     {
@@ -564,7 +563,7 @@
         "scki-fused-019-work"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-019-work.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-019-work.srs?scki=v6.0.27"
       ]
     },
     {
@@ -579,7 +578,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-028-6f843f30639e.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-028-6f843f30639e.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-028-6f843f30639e.json"
     },
@@ -595,7 +594,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-029-463bda8b2b68.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-029-463bda8b2b68.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-029-463bda8b2b68.json"
     },
@@ -611,7 +610,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json"
     },
@@ -627,7 +626,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-031-247ef6d0b532.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-031-247ef6d0b532.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-031-247ef6d0b532.json"
     },
@@ -643,7 +642,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-032-bf849617bb18.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-032-bf849617bb18.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-032-bf849617bb18.json"
     },
@@ -659,7 +658,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json"
     },
@@ -675,7 +674,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-034-dde12ff2b951.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-034-dde12ff2b951.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-034-dde12ff2b951.json"
     },
@@ -691,7 +690,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-035-e26d38b4416a.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-035-e26d38b4416a.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-035-e26d38b4416a.json"
     },
@@ -707,7 +706,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-036-797b5a134fb7.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-036-797b5a134fb7.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-036-797b5a134fb7.json"
     },
@@ -723,7 +722,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json"
     },
@@ -742,7 +741,7 @@
         "scki-fused-020-crypto"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-020-crypto.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-020-crypto.srs?scki=v6.0.27"
       ]
     },
     {
@@ -760,7 +759,7 @@
         "scki-fused-021-gfw"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-021-gfw.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-021-gfw.srs?scki=v6.0.27"
       ]
     },
     {
@@ -778,7 +777,7 @@
         "scki-fused-022-youtube"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs?scki=v6.0.27"
       ]
     },
     {
@@ -796,7 +795,7 @@
         "scki-fused-023-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-023-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-023-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -814,7 +813,7 @@
         "scki-fused-024-google"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-024-google.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-024-google.srs?scki=v6.0.27"
       ]
     },
     {
@@ -832,7 +831,7 @@
         "scki-fused-025-work"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-025-work.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-025-work.srs?scki=v6.0.27"
       ]
     },
     {
@@ -850,7 +849,7 @@
         "scki-fused-026-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-026-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-026-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -868,7 +867,7 @@
         "scki-fused-027-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-027-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-027-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -886,7 +885,7 @@
         "scki-fused-028-im"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-028-im.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-028-im.srs?scki=v6.0.27"
       ]
     },
     {
@@ -904,7 +903,7 @@
         "scki-fused-029-work"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-029-work.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-029-work.srs?scki=v6.0.27"
       ]
     },
     {
@@ -922,7 +921,7 @@
         "scki-fused-030-download"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-030-download.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-030-download.srs?scki=v6.0.27"
       ]
     },
     {
@@ -940,7 +939,7 @@
         "scki-fused-031-google"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-031-google.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-031-google.srs?scki=v6.0.27"
       ]
     },
     {
@@ -956,7 +955,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-050-e6463a01dabf.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-050-e6463a01dabf.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-050-e6463a01dabf.json"
     },
@@ -973,7 +972,7 @@
       ],
       "source_rule_set_tags": [],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json?scki=v6.0.27"
       ],
       "generated_asset": "rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json"
     },
@@ -992,7 +991,7 @@
         "scki-fused-032-tools"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-032-tools.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-032-tools.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1010,7 +1009,7 @@
         "scki-fused-033-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-033-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-033-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1028,7 +1027,7 @@
         "scki-fused-034-google"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-034-google.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-034-google.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1046,7 +1045,7 @@
         "scki-fused-035-ai"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-035-ai.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-035-ai.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1064,7 +1063,7 @@
         "scki-fused-036-crypto"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-036-crypto.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-036-crypto.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1082,7 +1081,7 @@
         "scki-fused-037-payments"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-037-payments.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-037-payments.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1100,7 +1099,7 @@
         "scki-fused-039-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-039-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-039-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1117,7 +1116,7 @@
         "scki-fused-040-direct"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-040-direct.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-040-direct.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1135,7 +1134,7 @@
         "scki-fused-041-im"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-041-im.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-041-im.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1153,7 +1152,7 @@
         "scki-fused-042-social"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-042-social.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-042-social.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1171,7 +1170,7 @@
         "scki-fused-043-cn-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-043-cn-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-043-cn-site.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1189,7 +1188,7 @@
         "scki-fused-044-social"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-044-social.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-044-social.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1207,7 +1206,7 @@
         "scki-fused-045-work"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-045-work.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-045-work.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1224,7 +1223,7 @@
         "scki-fused-046-direct"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-046-direct.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-046-direct.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1242,7 +1241,7 @@
         "scki-fused-047-cnmedia"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-047-cnmedia.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-047-cnmedia.srs?scki=v6.0.27"
       ]
     },
     {
@@ -1260,30 +1259,12 @@
         "scki-fused-048-tiktok"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-048-tiktok.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-048-tiktok.srs?scki=v6.0.27"
       ]
     },
     {
       "source_rule_index": 67,
-      "name": "SCKI 068 scki-fused-049-youtube · 📹 YouTube",
-      "segment_id": "scki-fused-049-youtube",
-      "source_action": "route",
-      "source_outbound": "📹 YouTube",
-      "outbound": "currentSelected",
-      "outbound_path": [
-        "📹 YouTube",
-        "🌍 全球节点"
-      ],
-      "source_rule_set_tags": [
-        "scki-fused-049-youtube"
-      ],
-      "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-049-youtube.srs?scki=v6.0.26"
-      ]
-    },
-    {
-      "source_rule_index": 68,
-      "name": "SCKI 069 scki-fused-050-netflix · 🎥 Netflix",
+      "name": "SCKI 068 scki-fused-050-netflix · 🎥 Netflix",
       "segment_id": "scki-fused-050-netflix",
       "source_action": "route",
       "source_outbound": "🎥 Netflix",
@@ -1296,12 +1277,12 @@
         "scki-fused-050-netflix"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-050-netflix.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-050-netflix.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 69,
-      "name": "SCKI 070 scki-fused-051-disney · 🎬 Disney+",
+      "source_rule_index": 68,
+      "name": "SCKI 069 scki-fused-051-disney · 🎬 Disney+",
       "segment_id": "scki-fused-051-disney",
       "source_action": "route",
       "source_outbound": "🎬 Disney+",
@@ -1314,12 +1295,12 @@
         "scki-fused-051-disney"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-051-disney.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-051-disney.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 70,
-      "name": "SCKI 071 scki-fused-052-hbo-max · 📡 HBO/Max",
+      "source_rule_index": 69,
+      "name": "SCKI 070 scki-fused-052-hbo-max · 📡 HBO/Max",
       "segment_id": "scki-fused-052-hbo-max",
       "source_action": "route",
       "source_outbound": "📡 HBO/Max",
@@ -1332,12 +1313,12 @@
         "scki-fused-052-hbo-max"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-052-hbo-max.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-052-hbo-max.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 71,
-      "name": "SCKI 072 scki-fused-053-hulu · 📺 Hulu",
+      "source_rule_index": 70,
+      "name": "SCKI 071 scki-fused-053-hulu · 📺 Hulu",
       "segment_id": "scki-fused-053-hulu",
       "source_action": "route",
       "source_outbound": "📺 Hulu",
@@ -1350,12 +1331,12 @@
         "scki-fused-053-hulu"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-053-hulu.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-053-hulu.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 72,
-      "name": "SCKI 073 scki-fused-054-prime-video · 🎬 Prime Video",
+      "source_rule_index": 71,
+      "name": "SCKI 072 scki-fused-054-prime-video · 🎬 Prime Video",
       "segment_id": "scki-fused-054-prime-video",
       "source_action": "route",
       "source_outbound": "🎬 Prime Video",
@@ -1368,12 +1349,12 @@
         "scki-fused-054-prime-video"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-054-prime-video.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-054-prime-video.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 73,
-      "name": "SCKI 074 scki-fused-055-intl-site · 🌐 国外网站",
+      "source_rule_index": 72,
+      "name": "SCKI 073 scki-fused-055-intl-site · 🌐 国外网站",
       "segment_id": "scki-fused-055-intl-site",
       "source_action": "route",
       "source_outbound": "🌐 国外网站",
@@ -1386,12 +1367,12 @@
         "scki-fused-055-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-055-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-055-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 74,
-      "name": "SCKI 075 scki-fused-056-music · 🎵 音乐流媒体",
+      "source_rule_index": 73,
+      "name": "SCKI 074 scki-fused-056-music · 🎵 音乐流媒体",
       "segment_id": "scki-fused-056-music",
       "source_action": "route",
       "source_outbound": "🎵 音乐流媒体",
@@ -1404,12 +1385,12 @@
         "scki-fused-056-music"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-056-music.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-056-music.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 75,
-      "name": "SCKI 076 scki-fused-057-stream-hk · 🇭🇰 香港流媒体",
+      "source_rule_index": 74,
+      "name": "SCKI 075 scki-fused-057-stream-hk · 🇭🇰 香港流媒体",
       "segment_id": "scki-fused-057-stream-hk",
       "source_action": "route",
       "source_outbound": "🇭🇰 香港流媒体",
@@ -1423,12 +1404,12 @@
         "scki-fused-057-stream-hk"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-057-stream-hk.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-057-stream-hk.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 76,
-      "name": "SCKI 077 scki-fused-058-stream-tw · 🇹🇼 台湾流媒体",
+      "source_rule_index": 75,
+      "name": "SCKI 076 scki-fused-058-stream-tw · 🇹🇼 台湾流媒体",
       "segment_id": "scki-fused-058-stream-tw",
       "source_action": "route",
       "source_outbound": "🇹🇼 台湾流媒体",
@@ -1442,12 +1423,12 @@
         "scki-fused-058-stream-tw"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-058-stream-tw.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-058-stream-tw.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 77,
-      "name": "SCKI 078 scki-fused-059-stream-jpkr · 🇯🇵 日韩流媒体",
+      "source_rule_index": 76,
+      "name": "SCKI 077 scki-fused-059-stream-jpkr · 🇯🇵 日韩流媒体",
       "segment_id": "scki-fused-059-stream-jpkr",
       "source_action": "route",
       "source_outbound": "🇯🇵 日韩流媒体",
@@ -1461,12 +1442,12 @@
         "scki-fused-059-stream-jpkr"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-059-stream-jpkr.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-059-stream-jpkr.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 78,
-      "name": "SCKI 079 scki-fused-060-stream-eu · 🇪🇺 欧洲流媒体",
+      "source_rule_index": 77,
+      "name": "SCKI 078 scki-fused-060-stream-eu · 🇪🇺 欧洲流媒体",
       "segment_id": "scki-fused-060-stream-eu",
       "source_action": "route",
       "source_outbound": "🇪🇺 欧洲流媒体",
@@ -1480,12 +1461,12 @@
         "scki-fused-060-stream-eu"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 79,
-      "name": "SCKI 080 scki-fused-061-stream-other · 🌐 其他国外流媒体",
+      "source_rule_index": 78,
+      "name": "SCKI 079 scki-fused-061-stream-other · 🌐 其他国外流媒体",
       "segment_id": "scki-fused-061-stream-other",
       "source_action": "route",
       "source_outbound": "🌐 其他国外流媒体",
@@ -1498,12 +1479,12 @@
         "scki-fused-061-stream-other"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 80,
-      "name": "SCKI 081 scki-fused-062-tools · 🔧 工具与服务",
+      "source_rule_index": 79,
+      "name": "SCKI 080 scki-fused-062-tools · 🔧 工具与服务",
       "segment_id": "scki-fused-062-tools",
       "source_action": "route",
       "source_outbound": "🔧 工具与服务",
@@ -1516,12 +1497,12 @@
         "scki-fused-062-tools"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-062-tools.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-062-tools.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 81,
-      "name": "SCKI 082 scki-fused-063-google · 🔍 Google 服务",
+      "source_rule_index": 80,
+      "name": "SCKI 081 scki-fused-063-google · 🔍 Google 服务",
       "segment_id": "scki-fused-063-google",
       "source_action": "route",
       "source_outbound": "🔍 Google 服务",
@@ -1534,12 +1515,12 @@
         "scki-fused-063-google"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-063-google.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-063-google.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 82,
-      "name": "SCKI 083 scki-fused-064-tools · 🔧 工具与服务",
+      "source_rule_index": 81,
+      "name": "SCKI 082 scki-fused-064-tools · 🔧 工具与服务",
       "segment_id": "scki-fused-064-tools",
       "source_action": "route",
       "source_outbound": "🔧 工具与服务",
@@ -1552,12 +1533,12 @@
         "scki-fused-064-tools"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-064-tools.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-064-tools.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 83,
-      "name": "SCKI 084 scki-fused-065-microsoft · Ⓜ️ 微软服务",
+      "source_rule_index": 82,
+      "name": "SCKI 083 scki-fused-065-microsoft · Ⓜ️ 微软服务",
       "segment_id": "scki-fused-065-microsoft",
       "source_action": "route",
       "source_outbound": "Ⓜ️ 微软服务",
@@ -1570,12 +1551,12 @@
         "scki-fused-065-microsoft"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-065-microsoft.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-065-microsoft.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 84,
-      "name": "SCKI 085 scki-fused-066-apple · 🍎 苹果服务",
+      "source_rule_index": 83,
+      "name": "SCKI 084 scki-fused-066-apple · 🍎 苹果服务",
       "segment_id": "scki-fused-066-apple",
       "source_action": "route",
       "source_outbound": "🍎 苹果服务",
@@ -1588,12 +1569,12 @@
         "scki-fused-066-apple"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-066-apple.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-066-apple.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 85,
-      "name": "SCKI 086 scki-fused-067-download · 📥 下载更新",
+      "source_rule_index": 84,
+      "name": "SCKI 085 scki-fused-067-download · 📥 下载更新",
       "segment_id": "scki-fused-067-download",
       "source_action": "route",
       "source_outbound": "📥 下载更新",
@@ -1606,12 +1587,12 @@
         "scki-fused-067-download"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-067-download.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-067-download.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 86,
-      "name": "SCKI 087 scki-fused-068-tracker · 🛰️ BT/PT Tracker",
+      "source_rule_index": 85,
+      "name": "SCKI 086 scki-fused-068-tracker · 🛰️ BT/PT Tracker",
       "segment_id": "scki-fused-068-tracker",
       "source_action": "route",
       "source_outbound": "🛰️ BT/PT Tracker",
@@ -1624,12 +1605,12 @@
         "scki-fused-068-tracker"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-068-tracker.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-068-tracker.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 87,
-      "name": "SCKI 088 scki-fused-069-gfw · 🚫 受限网站",
+      "source_rule_index": 86,
+      "name": "SCKI 087 scki-fused-069-gfw · 🚫 受限网站",
       "segment_id": "scki-fused-069-gfw",
       "source_action": "route",
       "source_outbound": "🚫 受限网站",
@@ -1642,12 +1623,12 @@
         "scki-fused-069-gfw"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 88,
-      "name": "SCKI 089 scki-fused-070-game-cn · 🕹️ 国内游戏",
+      "source_rule_index": 87,
+      "name": "SCKI 088 scki-fused-070-game-cn · 🕹️ 国内游戏",
       "segment_id": "scki-fused-070-game-cn",
       "source_action": "route",
       "source_outbound": "🕹️ 国内游戏",
@@ -1660,12 +1641,12 @@
         "scki-fused-070-game-cn"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-070-game-cn.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-070-game-cn.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 89,
-      "name": "SCKI 090 scki-fused-071-game-intl · 🎮 国外游戏",
+      "source_rule_index": 88,
+      "name": "SCKI 089 scki-fused-071-game-intl · 🎮 国外游戏",
       "segment_id": "scki-fused-071-game-intl",
       "source_action": "route",
       "source_outbound": "🎮 国外游戏",
@@ -1678,12 +1659,12 @@
         "scki-fused-071-game-intl"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 90,
-      "name": "SCKI 091 scki-fused-072-intl-site · 🌐 国外网站",
+      "source_rule_index": 89,
+      "name": "SCKI 090 scki-fused-072-intl-site · 🌐 国外网站",
       "segment_id": "scki-fused-072-intl-site",
       "source_action": "route",
       "source_outbound": "🌐 国外网站",
@@ -1696,12 +1677,12 @@
         "scki-fused-072-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 91,
-      "name": "SCKI 092 scki-fused-073-payments · 🏦 金融支付",
+      "source_rule_index": 90,
+      "name": "SCKI 091 scki-fused-073-payments · 🏦 金融支付",
       "segment_id": "scki-fused-073-payments",
       "source_action": "route",
       "source_outbound": "🏦 金融支付",
@@ -1714,12 +1695,12 @@
         "scki-fused-073-payments"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-073-payments.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-073-payments.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 92,
-      "name": "SCKI 093 scki-fused-074-cnmedia · 📺 国内流媒体",
+      "source_rule_index": 91,
+      "name": "SCKI 092 scki-fused-074-cnmedia · 📺 国内流媒体",
       "segment_id": "scki-fused-074-cnmedia",
       "source_action": "route",
       "source_outbound": "📺 国内流媒体",
@@ -1732,12 +1713,12 @@
         "scki-fused-074-cnmedia"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-074-cnmedia.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-074-cnmedia.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 93,
-      "name": "SCKI 094 scki-fused-075-cn-site · 🏠 国内网站",
+      "source_rule_index": 92,
+      "name": "SCKI 093 scki-fused-075-cn-site · 🏠 国内网站",
       "segment_id": "scki-fused-075-cn-site",
       "source_action": "route",
       "source_outbound": "🏠 国内网站",
@@ -1750,12 +1731,12 @@
         "scki-fused-075-cn-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 94,
-      "name": "SCKI 095 scki-fused-076-direct · DIRECT",
+      "source_rule_index": 93,
+      "name": "SCKI 094 scki-fused-076-direct · DIRECT",
       "segment_id": "scki-fused-076-direct",
       "source_action": "route",
       "source_outbound": "DIRECT",
@@ -1767,12 +1748,12 @@
         "scki-fused-076-direct"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-076-direct.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-076-direct.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 95,
-      "name": "SCKI 096 scki-fused-077-cn-site · 🏠 国内网站",
+      "source_rule_index": 94,
+      "name": "SCKI 095 scki-fused-077-cn-site · 🏠 国内网站",
       "segment_id": "scki-fused-077-cn-site",
       "source_action": "route",
       "source_outbound": "🏠 国内网站",
@@ -1785,12 +1766,12 @@
         "scki-fused-077-cn-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 96,
-      "name": "SCKI 097 scki-fused-078-intl-site · 🌐 国外网站",
+      "source_rule_index": 95,
+      "name": "SCKI 096 scki-fused-078-intl-site · 🌐 国外网站",
       "segment_id": "scki-fused-078-intl-site",
       "source_action": "route",
       "source_outbound": "🌐 国外网站",
@@ -1803,12 +1784,12 @@
         "scki-fused-078-intl-site"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs?scki=v6.0.27"
       ]
     },
     {
-      "source_rule_index": 97,
-      "name": "SCKI 098 scki-fused-080-netflix · 🎥 Netflix",
+      "source_rule_index": 96,
+      "name": "SCKI 097 scki-fused-080-netflix · 🎥 Netflix",
       "segment_id": "scki-fused-080-netflix",
       "source_action": "route",
       "source_outbound": "🎥 Netflix",
@@ -1821,14 +1802,14 @@
         "scki-fused-080-netflix"
       ],
       "rule_set": [
-        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-080-netflix.srs?scki=v6.0.26"
+        "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-080-netflix.srs?scki=v6.0.27"
       ]
     }
   ],
   "rule_assets": [
     {
       "tag": "scki-fused-001-direct",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-001-direct.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-001-direct.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1837,7 +1818,7 @@
     },
     {
       "tag": "scki-fused-002-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-002-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-002-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1846,7 +1827,7 @@
     },
     {
       "tag": "scki-fused-003-payments",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-003-payments.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-003-payments.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1855,7 +1836,7 @@
     },
     {
       "tag": "scki-fused-004-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-004-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-004-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1864,7 +1845,7 @@
     },
     {
       "tag": "scki-fused-005-cnmedia",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-005-cnmedia.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-005-cnmedia.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1873,7 +1854,7 @@
     },
     {
       "tag": "scki-fused-006-cn-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1882,7 +1863,7 @@
     },
     {
       "tag": "scki-fused-007-stream-jpkr",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-007-stream-jpkr.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-007-stream-jpkr.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1891,7 +1872,7 @@
     },
     {
       "tag": "scki-fused-008-social",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-008-social.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-008-social.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1900,7 +1881,7 @@
     },
     {
       "tag": "scki-fused-009-tiktok",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-009-tiktok.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-009-tiktok.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1909,7 +1890,7 @@
     },
     {
       "tag": "scki-fused-010-ad",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-010-ad.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-010-ad.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1918,7 +1899,7 @@
     },
     {
       "tag": "scki-fused-011-tools",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-011-tools.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-011-tools.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1927,7 +1908,7 @@
     },
     {
       "tag": "scki-fused-012-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-012-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1936,7 +1917,7 @@
     },
     {
       "tag": "scki-fused-013-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-013-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-013-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1945,7 +1926,7 @@
     },
     {
       "tag": "scki-fused-014-game-cn",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-014-game-cn.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-014-game-cn.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1954,7 +1935,7 @@
     },
     {
       "tag": "scki-fused-015-microsoft",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-015-microsoft.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-015-microsoft.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1963,7 +1944,7 @@
     },
     {
       "tag": "scki-fused-016-ad",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-016-ad.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-016-ad.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1972,7 +1953,7 @@
     },
     {
       "tag": "scki-fused-017-cn-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-017-cn-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-017-cn-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -1990,7 +1971,7 @@
     },
     {
       "tag": "scki-karing-019-26287fc185de",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-019-26287fc185de.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-019-26287fc185de.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-019-26287fc185de.json",
@@ -2008,7 +1989,7 @@
     },
     {
       "tag": "scki-karing-020-8f1b4443197b",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-020-8f1b4443197b.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-020-8f1b4443197b.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-020-8f1b4443197b.json",
@@ -2026,7 +2007,7 @@
     },
     {
       "tag": "scki-karing-021-998683cfd02e",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-021-998683cfd02e.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-021-998683cfd02e.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-021-998683cfd02e.json",
@@ -2044,7 +2025,7 @@
     },
     {
       "tag": "scki-karing-022-c54a9ebd198a",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-022-c54a9ebd198a.json",
@@ -2062,7 +2043,7 @@
     },
     {
       "tag": "scki-karing-023-28525b585d4e",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-023-28525b585d4e.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-023-28525b585d4e.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-023-28525b585d4e.json",
@@ -2071,7 +2052,7 @@
     },
     {
       "tag": "scki-karing-024-47f6ab4b491a",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-024-47f6ab4b491a.json",
@@ -2080,7 +2061,7 @@
     },
     {
       "tag": "scki-karing-025-fc1506634023",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-025-fc1506634023.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-025-fc1506634023.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-025-fc1506634023.json",
@@ -2089,7 +2070,7 @@
     },
     {
       "tag": "scki-fused-018-direct",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-018-direct.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-018-direct.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2098,7 +2079,7 @@
     },
     {
       "tag": "scki-fused-019-work",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-019-work.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-019-work.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2107,7 +2088,7 @@
     },
     {
       "tag": "scki-karing-028-6f843f30639e",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-028-6f843f30639e.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-028-6f843f30639e.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-028-6f843f30639e.json",
@@ -2116,7 +2097,7 @@
     },
     {
       "tag": "scki-karing-029-463bda8b2b68",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-029-463bda8b2b68.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-029-463bda8b2b68.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-029-463bda8b2b68.json",
@@ -2125,7 +2106,7 @@
     },
     {
       "tag": "scki-karing-030-e634e1dd63f1",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-030-e634e1dd63f1.json",
@@ -2134,7 +2115,7 @@
     },
     {
       "tag": "scki-karing-031-247ef6d0b532",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-031-247ef6d0b532.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-031-247ef6d0b532.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-031-247ef6d0b532.json",
@@ -2143,7 +2124,7 @@
     },
     {
       "tag": "scki-karing-032-bf849617bb18",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-032-bf849617bb18.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-032-bf849617bb18.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-032-bf849617bb18.json",
@@ -2152,7 +2133,7 @@
     },
     {
       "tag": "scki-karing-033-45c71d1b4aa1",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-033-45c71d1b4aa1.json",
@@ -2161,7 +2142,7 @@
     },
     {
       "tag": "scki-karing-034-dde12ff2b951",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-034-dde12ff2b951.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-034-dde12ff2b951.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-034-dde12ff2b951.json",
@@ -2170,7 +2151,7 @@
     },
     {
       "tag": "scki-karing-035-e26d38b4416a",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-035-e26d38b4416a.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-035-e26d38b4416a.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-035-e26d38b4416a.json",
@@ -2179,7 +2160,7 @@
     },
     {
       "tag": "scki-karing-036-797b5a134fb7",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-036-797b5a134fb7.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-036-797b5a134fb7.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-036-797b5a134fb7.json",
@@ -2188,7 +2169,7 @@
     },
     {
       "tag": "scki-karing-037-cd2a7e346dfc",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-037-cd2a7e346dfc.json",
@@ -2197,7 +2178,7 @@
     },
     {
       "tag": "scki-fused-020-crypto",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-020-crypto.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-020-crypto.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2206,7 +2187,7 @@
     },
     {
       "tag": "scki-fused-021-gfw",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-021-gfw.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-021-gfw.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2215,7 +2196,7 @@
     },
     {
       "tag": "scki-fused-022-youtube",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-022-youtube.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2224,7 +2205,7 @@
     },
     {
       "tag": "scki-fused-023-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-023-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-023-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2233,7 +2214,7 @@
     },
     {
       "tag": "scki-fused-024-google",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-024-google.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-024-google.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2242,7 +2223,7 @@
     },
     {
       "tag": "scki-fused-025-work",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-025-work.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-025-work.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2251,7 +2232,7 @@
     },
     {
       "tag": "scki-fused-026-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-026-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-026-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2260,7 +2241,7 @@
     },
     {
       "tag": "scki-fused-027-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-027-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-027-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2269,7 +2250,7 @@
     },
     {
       "tag": "scki-fused-028-im",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-028-im.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-028-im.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2278,7 +2259,7 @@
     },
     {
       "tag": "scki-fused-029-work",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-029-work.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-029-work.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2287,7 +2268,7 @@
     },
     {
       "tag": "scki-fused-030-download",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-030-download.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-030-download.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2296,7 +2277,7 @@
     },
     {
       "tag": "scki-fused-031-google",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-031-google.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-031-google.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2305,7 +2286,7 @@
     },
     {
       "tag": "scki-karing-050-e6463a01dabf",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-050-e6463a01dabf.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-050-e6463a01dabf.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-050-e6463a01dabf.json",
@@ -2314,7 +2295,7 @@
     },
     {
       "tag": "scki-karing-051-6a9f1e564bbb",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json?scki=v6.0.27",
       "format": "source",
       "kind": "generated",
       "path": "rulesets/generated/karing/scki-karing-051-6a9f1e564bbb.json",
@@ -2323,7 +2304,7 @@
     },
     {
       "tag": "scki-fused-032-tools",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-032-tools.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-032-tools.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2332,7 +2313,7 @@
     },
     {
       "tag": "scki-fused-033-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-033-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-033-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2341,7 +2322,7 @@
     },
     {
       "tag": "scki-fused-034-google",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-034-google.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-034-google.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2350,7 +2331,7 @@
     },
     {
       "tag": "scki-fused-035-ai",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-035-ai.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-035-ai.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2359,7 +2340,7 @@
     },
     {
       "tag": "scki-fused-036-crypto",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-036-crypto.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-036-crypto.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2368,7 +2349,7 @@
     },
     {
       "tag": "scki-fused-037-payments",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-037-payments.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-037-payments.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2377,7 +2358,7 @@
     },
     {
       "tag": "scki-fused-039-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-039-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-039-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2386,7 +2367,7 @@
     },
     {
       "tag": "scki-fused-040-direct",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-040-direct.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-040-direct.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2395,7 +2376,7 @@
     },
     {
       "tag": "scki-fused-041-im",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-041-im.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-041-im.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2404,7 +2385,7 @@
     },
     {
       "tag": "scki-fused-042-social",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-042-social.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-042-social.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2413,7 +2394,7 @@
     },
     {
       "tag": "scki-fused-043-cn-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-043-cn-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-043-cn-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2422,7 +2403,7 @@
     },
     {
       "tag": "scki-fused-044-social",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-044-social.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-044-social.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2431,7 +2412,7 @@
     },
     {
       "tag": "scki-fused-045-work",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-045-work.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-045-work.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2440,7 +2421,7 @@
     },
     {
       "tag": "scki-fused-046-direct",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-046-direct.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-046-direct.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2449,7 +2430,7 @@
     },
     {
       "tag": "scki-fused-047-cnmedia",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-047-cnmedia.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-047-cnmedia.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2458,16 +2439,7 @@
     },
     {
       "tag": "scki-fused-048-tiktok",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-048-tiktok.srs?scki=v6.0.26",
-      "format": "binary",
-      "kind": "reused",
-      "usage": [
-        "profile-reference"
-      ]
-    },
-    {
-      "tag": "scki-fused-049-youtube",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-049-youtube.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-048-tiktok.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2476,7 +2448,7 @@
     },
     {
       "tag": "scki-fused-050-netflix",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-050-netflix.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-050-netflix.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2485,7 +2457,7 @@
     },
     {
       "tag": "scki-fused-051-disney",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-051-disney.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-051-disney.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2494,7 +2466,7 @@
     },
     {
       "tag": "scki-fused-052-hbo-max",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-052-hbo-max.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-052-hbo-max.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2503,7 +2475,7 @@
     },
     {
       "tag": "scki-fused-053-hulu",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-053-hulu.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-053-hulu.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2512,7 +2484,7 @@
     },
     {
       "tag": "scki-fused-054-prime-video",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-054-prime-video.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-054-prime-video.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2521,7 +2493,7 @@
     },
     {
       "tag": "scki-fused-055-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-055-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-055-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2530,7 +2502,7 @@
     },
     {
       "tag": "scki-fused-056-music",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-056-music.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-056-music.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2539,7 +2511,7 @@
     },
     {
       "tag": "scki-fused-057-stream-hk",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-057-stream-hk.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-057-stream-hk.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2548,7 +2520,7 @@
     },
     {
       "tag": "scki-fused-058-stream-tw",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-058-stream-tw.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-058-stream-tw.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2557,7 +2529,7 @@
     },
     {
       "tag": "scki-fused-059-stream-jpkr",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-059-stream-jpkr.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-059-stream-jpkr.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2566,7 +2538,7 @@
     },
     {
       "tag": "scki-fused-060-stream-eu",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2575,7 +2547,7 @@
     },
     {
       "tag": "scki-fused-061-stream-other",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-061-stream-other.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2584,7 +2556,7 @@
     },
     {
       "tag": "scki-fused-062-tools",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-062-tools.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-062-tools.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2593,7 +2565,7 @@
     },
     {
       "tag": "scki-fused-063-google",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-063-google.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-063-google.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2602,7 +2574,7 @@
     },
     {
       "tag": "scki-fused-064-tools",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-064-tools.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-064-tools.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2611,7 +2583,7 @@
     },
     {
       "tag": "scki-fused-065-microsoft",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-065-microsoft.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-065-microsoft.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2620,7 +2592,7 @@
     },
     {
       "tag": "scki-fused-066-apple",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-066-apple.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-066-apple.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2629,7 +2601,7 @@
     },
     {
       "tag": "scki-fused-067-download",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-067-download.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-067-download.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2638,7 +2610,7 @@
     },
     {
       "tag": "scki-fused-068-tracker",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-068-tracker.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-068-tracker.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2647,7 +2619,7 @@
     },
     {
       "tag": "scki-fused-069-gfw",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2656,7 +2628,7 @@
     },
     {
       "tag": "scki-fused-070-game-cn",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-070-game-cn.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-070-game-cn.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2665,7 +2637,7 @@
     },
     {
       "tag": "scki-fused-071-game-intl",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-071-game-intl.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2674,7 +2646,7 @@
     },
     {
       "tag": "scki-fused-072-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2683,7 +2655,7 @@
     },
     {
       "tag": "scki-fused-073-payments",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-073-payments.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-073-payments.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2692,7 +2664,7 @@
     },
     {
       "tag": "scki-fused-074-cnmedia",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-074-cnmedia.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-074-cnmedia.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2701,7 +2673,7 @@
     },
     {
       "tag": "scki-fused-075-cn-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2710,7 +2682,7 @@
     },
     {
       "tag": "scki-fused-076-direct",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-076-direct.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-076-direct.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2719,7 +2691,7 @@
     },
     {
       "tag": "scki-fused-077-cn-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2728,7 +2700,7 @@
     },
     {
       "tag": "scki-fused-078-intl-site",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2737,7 +2709,7 @@
     },
     {
       "tag": "scki-fused-080-netflix",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-080-netflix.srs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/sing-box/scki-fused-080-netflix.srs?scki=v6.0.27",
       "format": "binary",
       "kind": "reused",
       "usage": [
@@ -2780,7 +2752,7 @@
     "reported_client": "1.2.25.2802",
     "issue": "https://github.com/IvanSolis1989/Smart-Config-Kit/issues/196",
     "note": "自定义组已出现不代表 Rule Set 已登记或下载。受影响版本需逐组打开并保存后再核对；此清单不是可导入配置，也不证明客户端已修复。",
-    "expected_resource_count": 97
+    "expected_resource_count": 96
   },
   "manual_settings": [
     "先导入节点订阅，再在设置 → 分流 → 分流规则 → 编辑 → 自定义分流组菜单导入 diversion_rules_custom.json。",

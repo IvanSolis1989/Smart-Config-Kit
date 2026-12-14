@@ -2,8 +2,12 @@
 # Source id: provider-scki-fused-011-tools-domain
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml
 domain_suffix_set:
+  - "algolia.net"
+  - "auth0.com"
   - "aws.amazon.com"
   - "elasticbeanstalk.com"
   - "heroku.com"
   - "herokuapp.com"
+  - "intercom.io"
+  - "launchdarkly.com"
   - "yahoo.co.jp"

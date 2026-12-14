@@ -371,8 +371,11 @@ for (const host of WECHAT_CONNECTION_DIRECT_HOSTS) {
 
 test('WeChat connection exceptions preserve sibling ad rejection and do not exempt the parent or child domains', () => {
   for (const host of ['ad.weixin.qq.com', 'log.weixin.qq.com']) {
+    // A domain-only probe has no resolution outcome; no-resolve IP rules cannot
+    // match it and must not mask the later ad rule. Mihomo semantics: no-resolve
+    // never initiates DNS. The explicit field keeps the static model honest.
     const route = firstMatch(SEMANTICS, {
-      host, network: 'tcp', destinationPort: 443, processName: 'Weixin.exe',
+      host, network: 'tcp', destinationPort: 443, processName: 'Weixin.exe', resolution: 'unresolved',
     });
     assert.equal(route.status, 'match');
     assert.equal(route.policy, '🛑 广告拦截', `${host} must retain its existing ad/privacy rejection`);

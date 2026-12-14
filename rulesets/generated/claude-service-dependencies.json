@@ -6015,7 +6015,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357394,
+              "entryIndex": 354002,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6024,7 +6024,7 @@
             },
             "hit": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357394,
+              "entryIndex": 354002,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6043,7 +6043,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 357394,
+              "entryIndex": 354002,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6131,26 +6131,26 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,auth0.com",
-              "entryIndex": 13,
-              "index": 51,
-              "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.yaml",
-              "policy": "🤖 AI 服务",
-              "provider": "scki-fused-026-ai-domain",
+              "entryIndex": 5,
+              "index": 15,
+              "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml",
+              "policy": "🔧 工具与服务",
+              "provider": "scki-fused-011-tools-domain",
               "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,auth0.com",
-              "entryIndex": 13,
-              "index": 51,
-              "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.yaml",
-              "policy": "🤖 AI 服务",
-              "provider": "scki-fused-026-ai-domain",
+              "entryIndex": 5,
+              "index": 15,
+              "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml",
+              "policy": "🔧 工具与服务",
+              "provider": "scki-fused-011-tools-domain",
               "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
             },
             "mode": "domain-projection",
             "overlapCount": 0,
             "overlaps": [],
-            "policy": "🤖 AI 服务",
+            "policy": "🔧 工具与服务",
             "status": "match",
             "unknownBlockerCount": 0,
             "unknownBlockers": []
@@ -6159,11 +6159,11 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,auth0.com",
-              "entryIndex": 13,
-              "index": 51,
-              "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.yaml",
-              "policy": "🤖 AI 服务",
-              "provider": "scki-fused-026-ai-domain",
+              "entryIndex": 5,
+              "index": 15,
+              "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml",
+              "policy": "🔧 工具与服务",
+              "provider": "scki-fused-011-tools-domain",
               "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
             },
             "hit": null,
@@ -6172,7 +6172,7 @@
             "overlaps": [],
             "policy": null,
             "status": "unknown",
-            "unknownBlockerCount": 23,
+            "unknownBlockerCount": 4,
             "unknownBlockers": [
               {
                 "entry": "IP-CIDR,0.0.0.0/8,no-resolve",
@@ -6212,180 +6212,6 @@
                 "policy": "🛑 广告拦截",
                 "provider": "scki-fused-010-ad-ipcidr",
                 "reason": "destination IP or DNS resolution outcome missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "IP-CIDR,0.0.0.0/24",
-                "entryIndex": 0,
-                "index": 22,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.yaml",
-                "policy": "🛑 广告拦截",
-                "provider": "scki-fused-016-ad-ipcidr",
-                "reason": "destination IP or DNS resolution outcome missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,youtube)),📹 YouTube",
-                "entryIndex": null,
-                "index": 25,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "📹 YouTube",
-                "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,google)),🔍 Google 服务",
-                "entryIndex": null,
-                "index": 26,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "🔍 Google 服务",
-                "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,microsoft)),Ⓜ️ 微软服务",
-                "entryIndex": null,
-                "index": 27,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "Ⓜ️ 微软服务",
-                "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,apple)),🍎 苹果服务",
-                "entryIndex": null,
-                "index": 28,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "🍎 苹果服务",
-                "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT",
-                "entryIndex": null,
-                "index": 29,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "REJECT",
-                "reason": "destinationPort missing; network missing; unsupported predicate GEOSITE",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,7680,REJECT",
-                "entryIndex": null,
-                "index": 30,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "REJECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "GEOIP,PRIVATE,no-resolve",
-                "entryIndex": 0,
-                "index": 32,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
-                "policy": "DIRECT",
-                "provider": "scki-fused-018-direct-residual",
-                "reason": "unsupported predicate GEOIP",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "PROCESS-NAME,RustDesk.exe",
-                "entryIndex": 0,
-                "index": 33,
-                "path": "rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml",
-                "policy": "🧑‍💼 会议协作",
-                "provider": "scki-fused-019-work-residual",
-                "reason": "processName missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,26880,DIRECT",
-                "entryIndex": null,
-                "index": 34,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,6540,DIRECT",
-                "entryIndex": null,
-                "index": 35,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,33068,DIRECT",
-                "entryIndex": null,
-                "index": 36,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,123,DIRECT",
-                "entryIndex": null,
-                "index": 37,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,3478,DIRECT",
-                "entryIndex": null,
-                "index": 38,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,3479,DIRECT",
-                "entryIndex": null,
-                "index": 39,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,5349,DIRECT",
-                "entryIndex": null,
-                "index": 40,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,19302,DIRECT",
-                "entryIndex": null,
-                "index": 41,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,19305,DIRECT",
-                "entryIndex": null,
-                "index": 42,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
-                "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
-              },
-              {
-                "entry": "DST-PORT,19307,DIRECT",
-                "entryIndex": null,
-                "index": 43,
-                "path": "Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js",
-                "policy": "DIRECT",
-                "reason": "destinationPort missing",
                 "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization"
               }
             ]
@@ -6793,7 +6619,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90541,
+              "entryIndex": 91476,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6802,7 +6628,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90541,
+              "entryIndex": 91476,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6821,7 +6647,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,cdn.usefathom.com",
-              "entryIndex": 90541,
+              "entryIndex": 91476,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6909,7 +6735,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8391,
+              "entryIndex": 8474,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6918,7 +6744,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8391,
+              "entryIndex": 8474,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6937,7 +6763,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsig.anthropic.com",
-              "entryIndex": 8391,
+              "entryIndex": 8474,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7025,7 +6851,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77802,
+              "entryIndex": 78628,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7034,7 +6860,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77802,
+              "entryIndex": 78628,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7053,7 +6879,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,sentry.io",
-              "entryIndex": 77802,
+              "entryIndex": 78628,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7141,7 +6967,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82025,
+              "entryIndex": 82879,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7150,7 +6976,7 @@
             },
             "hit": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82025,
+              "entryIndex": 82879,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7169,7 +6995,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-SUFFIX,statsigapi.net",
-              "entryIndex": 82025,
+              "entryIndex": 82879,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -7241,10 +7067,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "eacf9cfd04b633c6ccec1bf2933f9ce927ba51f323f682abc1d5a099b687e6cc",
+  "report_identity": "9ae787c1d368f4b32226dedf3f8da6a6f0ac2172fbc769d28cfb83768b981b41",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "07a12796f14887350efd719499169643b7fe8109ab8903ec5a6841ae4b06f7c5",
+  "semantic_identity": "b679ef5bdf67e54f877e9603212fa96305ba4edb3458f963237d1cb13cf8b95e",
   "sources": [
     {
       "authority": "anthropic",

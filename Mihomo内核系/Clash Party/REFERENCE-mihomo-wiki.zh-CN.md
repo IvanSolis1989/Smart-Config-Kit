@@ -2,6 +2,7 @@
 
 [English](REFERENCE-mihomo-wiki.md) | **简体中文**
 
+
 > 核对于 2026-11-28。已核对 [Clash Party v2.0.5](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5)、[Mihomo v1.19.34](https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34) 及 [vernesong/mihomo Smart Alpha `1348c4d`](https://github.com/vernesong/mihomo/blob/1348c4d2dee81f6941443b3d8b8a78a602b3d89c/adapter/outboundgroup/smart.go#L89-L96)。[App 配置生成](https://github.com/mihomo-party-org/clash-party/blob/v2.0.5/src/main/core/factory.ts#L145-L219) 在 JS 前检查远程订阅的 DNS，关闭 `controlDns` 时删除 App 受控 DNS 与 hosts 配置。本地 YAML 自持 DNS。分别在远程订阅刷新、本地保存重载后核对实际运行配置。v1.19.33 引入的 [`tun.dns-mode`](https://wiki.metacubex.one/en/config/inbound/tun/#dns-mode) 省略时沿用既有行为。Smart 选项仍含 `uselightgbm`、`collectdata`、`tolerance`，源码选项未定义 `strategy`。
 
 > 核对于 2026-11-25。复核 ZeroTier 设备选择器沿用的 [PASS 出站](https://wiki.metacubex.one/en/config/proxies/built-in/#pass)和 [profile.store-selected](https://wiki.metacubex.one/en/config/general/#cache)。四条 UDP/9993 规则沿用原有匹配条件。此前核对的 Mihomo v1.19.32 源码包括[嵌套组匹配](https://github.com/MetaCubeX/mihomo/blob/v1.19.32/tunnel/tunnel.go#L670)、[保存选择](https://github.com/MetaCubeX/mihomo/blob/v1.19.32/hub/route/proxies.go#L92-L98)和[恢复选择](https://github.com/MetaCubeX/mihomo/blob/v1.19.32/hub/executor/executor.go#L439-L466)。同一核心缓存按组名保存选择。请在各设备上另行核验 UDP 回包。

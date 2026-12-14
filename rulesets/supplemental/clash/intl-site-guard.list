@@ -1,2 +1,5 @@
 # Crisp relay has a static shared-cloud ASN overlap risk; this narrow guard is inferred, not a confirmed live misroute.
 DOMAIN,client.relay.crisp.chat
+# v6.0.27 CA-GUARD: IdenTrust serves OCSP/CRL for Let's Encrypt and other CAs and
+# arrived via the Copilot list; certificate checks belong with the other CA sets.
+DOMAIN-SUFFIX,identrust.com

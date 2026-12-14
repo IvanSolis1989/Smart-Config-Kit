@@ -4,6 +4,7 @@
 **English** | [简体中文](REFERENCE-Stash-wiki.zh-CN.md)
 
 
+
 > Updated on 2026-11-28 (previous review 2026-10-28). Verified the current Apple storefront, Mac update feed, and official DNS, policy group, rule, and HTTP API references.
 
 > Reviewed on 2026-10-28: only GoogleFCM moved from downloads/updates to Google services. [Stash rule types](https://stash.wiki/rules/rule-types) was rechecked; rule targets and existing domain/ipcidr formats were retained. DNS, fake-IP, sniffing, other push services, and node groups were unchanged; no fields, minimum versions, or device-pass claims were added.

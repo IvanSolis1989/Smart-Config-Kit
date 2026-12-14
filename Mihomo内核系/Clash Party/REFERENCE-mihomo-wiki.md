@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-mihomo-wiki.zh-CN.md)
 
+
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Reviewed 2026-11-28 against [Clash Party v2.0.5](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5), [Mihomo v1.19.34](https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34), and [vernesong/mihomo Smart Alpha `1348c4d`](https://github.com/vernesong/mihomo/blob/1348c4d2dee81f6941443b3d8b8a78a602b3d89c/adapter/outboundgroup/smart.go#L89-L96). The [App factory](https://github.com/mihomo-party-org/clash-party/blob/v2.0.5/src/main/core/factory.ts#L145-L219) applies the remote subscription DNS guard before JS and removes controlled DNS and hosts when `controlDns` is off. The local YAML path provides its own DNS. Compare App-rendered configuration after remote refresh and local reload separately. Mihomo's [`tun.dns-mode`](https://wiki.metacubex.one/en/config/inbound/tun/#dns-mode), introduced in v1.19.33, keeps legacy behavior when omitted. The Smart options still include `uselightgbm`, `collectdata`, and `tolerance`; the supported options listed in source do not include `strategy`.

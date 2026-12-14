@@ -4,3 +4,7 @@ payload:
   - "+.heroku.com"
   - "+.herokuapp.com"
   - "+.yahoo.co.jp"
+  - "+.auth0.com"
+  - "+.algolia.net"
+  - "+.intercom.io"
+  - "+.launchdarkly.com"

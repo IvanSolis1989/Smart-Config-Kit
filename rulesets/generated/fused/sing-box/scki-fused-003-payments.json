@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "paddle.com"
+        "paddle.com",
+        "stripe.com"
       ]
     }
   ]

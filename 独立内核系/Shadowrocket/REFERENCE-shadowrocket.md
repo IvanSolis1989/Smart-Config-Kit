@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-shadowrocket.zh-CN.md)
 
+
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Scope review on 2026-10-28: this change only retargets FCM in existing RULE-SET entries, retaining current formats and platform boundaries. The old help.shadowrocket.net site remained inaccessible; it is not new official compatibility evidence. No fields or minimum versions were added. DNS, fake-IP, and other push services are unchanged; static contract success does not replace app acceptance.

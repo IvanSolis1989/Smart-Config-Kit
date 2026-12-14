@@ -2,3 +2,4 @@
 # Source: rulesets/supplemental/clash/adfp-payments.list
 domain_suffix_set:
   - "paddle.com"
+  - "stripe.com"

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v6.0.26-meow.7",
+  "version": "v6.0.27-meow.7",
   "policy": {
     "app": "AEROVE Lite",
     "app_commit": "457fab8455ac8713fc9828e129d2050b11bf1beb",
@@ -30,10 +30,10 @@
     }
   },
   "inputs": {
-    "providers_sha256": "280c70bf08853969661f94dd815663d4c1eeeaee3e4297eb330e23b7752b9b0a",
-    "fused_manifest_sha256": "737a475a542d2b5f3a9d6f80907606e82419bbb293117c9c44905b8d5db0c1fa",
+    "providers_sha256": "676a69952226b9c6ff0c6257655bb936dc50465894d9d5a7b768793608e954d5",
+    "fused_manifest_sha256": "e98ec3e965e34a2313a631a531bc6da444c2a870bbf5f8935efb047daffadd5a",
     "files": {
-      "rulesets/source/routing-graph.js": "b6a6b7de3f25c80e18ac571820aeda2e27689a4dac4ec2f642f9786fe248b157",
+      "rulesets/source/routing-graph.js": "347a20cdd3f4e97e73fa0a686a0252ad5ea5b2239e32bb3271e5303c17471cf0",
       "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",
       "tools/generate-aerove-rule-assets.js": "1aa8e7baeca8ba4924d4fccf89db6dc3b46721d5f9cb813fa7851663e08d3c14"
     }
@@ -42,7 +42,7 @@
     {
       "provider": "scki-fused-001-direct-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "81d103af84e87538651f6630de79638cf9977f489768c02df01f863888be76ce",
@@ -82,7 +82,7 @@
     {
       "provider": "scki-fused-001-direct-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "50d8194b932b8e410639600bfaba227d9822f223c27733c961f8501faa184ec9",
@@ -113,7 +113,7 @@
     {
       "provider": "scki-fused-002-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "05ac0dc120126024b6a914895b92ea2cd897679301c447ac4eb74fb678b6cae9",
@@ -153,87 +153,87 @@
     {
       "provider": "scki-fused-003-payments-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "548ea73257a6714f00c2f250826ca4a15d5c67ef448431737cf4771a57e50fb3",
-      "bytes": 53,
+      "sha256": "af93823d71ca24874ee0f95062c64e650e0055d024b39e387a845925945073fa",
+      "bytes": 66,
       "metrics": {
-        "entries": 1,
-        "labels": 3,
-        "text_bytes": 13,
+        "entries": 2,
+        "labels": 6,
+        "text_bytes": 26,
         "max_entry_bytes": 12,
         "max_entry_labels": 3,
-        "header_entries": 1,
-        "decompressed_bytes": 74,
-        "encoded_leaves": 2,
-        "encoded_label_bytes": 12
+        "header_entries": 2,
+        "decompressed_bytes": 81,
+        "encoded_leaves": 4,
+        "encoded_label_bytes": 19
       },
       "native_metrics": {
-        "entries": 2,
-        "labels": 5,
-        "text_bytes": 24,
+        "entries": 4,
+        "labels": 10,
+        "text_bytes": 48,
         "max_entry_bytes": 12,
         "max_entry_labels": 3
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.yaml",
-        "sha256": "993b57e75d48f188d8930d99ee78c5ae0548e564da0d7da204be067f07357dab",
-        "bytes": 28,
+        "sha256": "7934bb6cef14e950b02b908d7d6dbdd81917641760c896a2120a2c612712290e",
+        "bytes": 47,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 1,
-        "canonical_predicates": 2,
-        "canonical_sha256": "09757ed36fe30ac54094f5b3682308ed43ca215695827056bf621fe91ba600c6",
-        "compact_entries": 1
+        "insertions": 2,
+        "canonical_predicates": 4,
+        "canonical_sha256": "856b223f0136bfa51d59f028f7d57de5fd3284e281ff9cf9600c5f79cd2a5eab",
+        "compact_entries": 2
       }
     },
     {
       "provider": "scki-fused-004-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "f6423d5e45fe5374acd54cc959e4c69680a9ccc22bd4caf117454f244beae93a",
-      "bytes": 175,
+      "sha256": "7759913308bfd69789f44529d83f06748e344664356a79f5dc925c4d43c023c0",
+      "bytes": 239,
       "metrics": {
-        "entries": 6,
-        "labels": 20,
-        "text_bytes": 157,
+        "entries": 12,
+        "labels": 38,
+        "text_bytes": 236,
         "max_entry_bytes": 36,
         "max_entry_labels": 5,
-        "header_entries": 6,
-        "decompressed_bytes": 213,
-        "encoded_leaves": 6,
-        "encoded_label_bytes": 119
+        "header_entries": 12,
+        "decompressed_bytes": 298,
+        "encoded_leaves": 18,
+        "encoded_label_bytes": 180
       },
       "native_metrics": {
-        "entries": 6,
-        "labels": 20,
-        "text_bytes": 157,
+        "entries": 18,
+        "labels": 50,
+        "text_bytes": 303,
         "max_entry_bytes": 36,
         "max_entry_labels": 5
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
-        "sha256": "f126f388febe75540faa47069c5e3e4e2b881efc288b8b427d13b6f078a7358a",
-        "bytes": 202,
+        "sha256": "916a9fa468fb4d303f04c8f8459b3a24b1f7a3bb024c3bc9a326abb65b95e41d",
+        "bytes": 317,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 6,
-        "canonical_predicates": 6,
-        "canonical_sha256": "186896c0eb0d13c410ff3efbd9c3b7171d0d414a05d6f19d92299e6fc3952394",
-        "compact_entries": 6
+        "insertions": 12,
+        "canonical_predicates": 18,
+        "canonical_sha256": "8b9005bd33f7b7b988517540c8b92b9490fe9477f0382637ec8825f2cd40bda3",
+        "compact_entries": 12
       }
     },
     {
       "provider": "scki-fused-005-cnmedia-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-005-cnmedia-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-005-cnmedia-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-005-cnmedia-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "44bb75304b1eb549d6f9c79c7ed2e7a79842c667d723da68aa0d23f3daabe951",
@@ -273,7 +273,7 @@
     {
       "provider": "scki-fused-006-cn-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "786fe5a41621999a5157f23e2c9d305360f72d87d36579c29e67510afc9a4023",
@@ -313,7 +313,7 @@
     {
       "provider": "scki-fused-007-stream-jpkr-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-007-stream-jpkr-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-007-stream-jpkr-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-007-stream-jpkr-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "71e0295f6912072e8b178e872244484833bc9a66cf0305b354c02c9c87ed21b8",
@@ -353,7 +353,7 @@
     {
       "provider": "scki-fused-008-social-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-008-social-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "fbf4b297be68bc5434fc94d642246993c40c13c0c6ddf250a57fb9936a8da7a9",
@@ -393,7 +393,7 @@
     {
       "provider": "scki-fused-008-social-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "e492ca410720a753c9252b01929eb2eb9d6160f0a22135def1e6396767dce3eb",
@@ -416,7 +416,7 @@
     {
       "provider": "scki-fused-009-tiktok-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "efc8cd3fbc41635688abf731c4fc410891245c2c16c7116bcb17c36bfbf3d459",
@@ -456,7 +456,7 @@
     {
       "provider": "scki-fused-009-tiktok-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "b2375d886d27e3e2b4569afcaeaad02bca79a1fdd3d23abe0ebb6297666b50e0",
@@ -479,48 +479,48 @@
     {
       "provider": "scki-fused-010-ad-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "968e43dc56bd2ebaaacb8fae8a5e7461f770643e7c569e2355dc7fa1e39306a8",
-      "bytes": 3520524,
+      "sha256": "47360beb6cda486d63490f627e30afcc4f40f658c4a1fef82526ed034057d8f4",
+      "bytes": 3444558,
       "metrics": {
-        "entries": 437417,
-        "labels": 1354800,
-        "text_bytes": 9227226,
+        "entries": 434029,
+        "labels": 1344222,
+        "text_bytes": 9163713,
         "max_entry_bytes": 198,
         "max_entry_labels": 12,
-        "header_entries": 437417,
-        "decompressed_bytes": 6336393,
-        "encoded_leaves": 669167,
-        "encoded_label_bytes": 4608251
+        "header_entries": 434029,
+        "decompressed_bytes": 6296784,
+        "encoded_leaves": 665731,
+        "encoded_label_bytes": 4579442
       },
       "native_metrics": {
-        "entries": 669167,
-        "labels": 1907680,
-        "text_bytes": 13816805,
+        "entries": 665731,
+        "labels": 1897398,
+        "text_bytes": 13760468,
         "max_entry_bytes": 198,
         "max_entry_labels": 12
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
-        "sha256": "2bd97cfe31fbea3730f17284e26a9aa877fe44c19dc9f1aa19b7596de30a6db1",
-        "bytes": 11851737,
+        "sha256": "929978c77c9d38912d0739e04177717666593ef400428b25a94b4f43599f916d",
+        "bytes": 11767896,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 437417,
-        "canonical_predicates": 669167,
-        "canonical_sha256": "a2dba984d279f43c86ccdfb6ac34f76530d1f74f6caccf6e5059e75f2a8cf9c5",
-        "compact_entries": 437417
+        "insertions": 434029,
+        "canonical_predicates": 665731,
+        "canonical_sha256": "d6221265dd4c4b02a602f4844bf10ad13265d5795487206d604be409cc183e02",
+        "compact_entries": 434029
       },
       "exact_union_verified": true
     },
     {
       "provider": "scki-fused-010-ad-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "12277fd66c2cef0304634b2c65592bad0b8ae0f65ac8297fec48a80b38f04c23",
@@ -551,7 +551,7 @@
     {
       "provider": "scki-fused-010-ad-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "02f3f7b13c831a3ca0f9f26352d44803c243384d8f064a1528321c545a5947b4",
@@ -574,87 +574,87 @@
     {
       "provider": "scki-fused-011-tools-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "0c76695ebac9848917d952beb2683c03b5c210d9104646a472efcf2eddd8a0cc",
-      "bytes": 132,
+      "sha256": "a6f9eb187e1407506c867776b7f288e429589a22a6d2884a3ca5d0118b335fb0",
+      "bytes": 177,
       "metrics": {
-        "entries": 5,
-        "labels": 17,
-        "text_bytes": 83,
+        "entries": 9,
+        "labels": 29,
+        "text_bytes": 142,
         "max_entry_bytes": 22,
         "max_entry_labels": 4,
-        "header_entries": 5,
-        "decompressed_bytes": 152,
-        "encoded_leaves": 10,
-        "encoded_label_bytes": 66
+        "header_entries": 9,
+        "decompressed_bytes": 207,
+        "encoded_leaves": 18,
+        "encoded_label_bytes": 113
       },
       "native_metrics": {
-        "entries": 10,
-        "labels": 29,
-        "text_bytes": 156,
+        "entries": 18,
+        "labels": 49,
+        "text_bytes": 266,
         "max_entry_bytes": 22,
         "max_entry_labels": 4
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml",
-        "sha256": "22ff583cceaff1dbc422f88e477d253cdc8d13b9ff4eb3ba72d374bfc678464d",
-        "bytes": 122,
+        "sha256": "4395ea46fac84a8ee6743789d58a59284d941577b44ef3ca4a87ab2cc673a645",
+        "bytes": 205,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 5,
-        "canonical_predicates": 10,
-        "canonical_sha256": "a44cfe634cd6d85f68f8fa4e7b8daddeb9025e08ccaddd9797281c22214b0ffd",
-        "compact_entries": 5
+        "insertions": 9,
+        "canonical_predicates": 18,
+        "canonical_sha256": "bba5e0d0a0b313ab3b7740265ca5789d8452b59cb0a1a4e1d14be3ea70e615e4",
+        "compact_entries": 9
       }
     },
     {
       "provider": "scki-fused-012-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "3dca719874cbcd75a159ee887f4d8a3e5ead3c38b7e42dbfc4075b214e4a7a51",
-      "bytes": 72,
+      "sha256": "93a6d73629e9012dff851ade5c9088f11a09f815919c5bf02257028bc976a546",
+      "bytes": 93,
       "metrics": {
-        "entries": 1,
-        "labels": 4,
-        "text_bytes": 24,
+        "entries": 2,
+        "labels": 7,
+        "text_bytes": 40,
         "max_entry_bytes": 23,
         "max_entry_labels": 4,
-        "header_entries": 1,
-        "decompressed_bytes": 85,
-        "encoded_leaves": 1,
-        "encoded_label_bytes": 23
+        "header_entries": 2,
+        "decompressed_bytes": 108,
+        "encoded_leaves": 3,
+        "encoded_label_bytes": 38
       },
       "native_metrics": {
-        "entries": 1,
-        "labels": 4,
-        "text_bytes": 24,
+        "entries": 3,
+        "labels": 9,
+        "text_bytes": 54,
         "max_entry_bytes": 23,
         "max_entry_labels": 4
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.yaml",
-        "sha256": "de3d9d42106353fd925fb731e622975158eeef5ffa49cd3a4cc1f4ad3c49297d",
-        "bytes": 39,
+        "sha256": "57ca85cb6a9bb570b3ffe354a1e75f3827b79c6835b8169be7357e2f083fe5ab",
+        "bytes": 61,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 1,
-        "canonical_predicates": 1,
-        "canonical_sha256": "2c5fd0c64adce5a2ca6288f928667ca7278ad089af4fb584388938aa8b929c72",
-        "compact_entries": 1
+        "insertions": 2,
+        "canonical_predicates": 3,
+        "canonical_sha256": "4f30298d730f4a94ba7ebdfeca9da1f06121ddeba8cf6fe45a404d2acc07737b",
+        "compact_entries": 2
       }
     },
     {
       "provider": "scki-fused-013-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-013-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-013-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-013-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "9760abf93583aead9972de350059eb3bc3543ace44c40f54798cd1b641f1eee3",
@@ -694,7 +694,7 @@
     {
       "provider": "scki-fused-014-game-cn-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-014-game-cn-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-014-game-cn-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-014-game-cn-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "69842177547df71ab42b3c6d00f36b7608596ed61ea5e49ecf949ece29bd7271",
@@ -734,7 +734,7 @@
     {
       "provider": "scki-fused-015-microsoft-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-015-microsoft-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "7af58203d6298876bddfe6a9b44ffc458990ec1595cf643d23084dd3a8639375",
@@ -774,7 +774,7 @@
     {
       "provider": "scki-fused-015-microsoft-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-015-microsoft-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "7a182839e8f740e864ceac99ed1bff83ebdd0308f7781edca91e75c4290814e0",
@@ -797,47 +797,47 @@
     {
       "provider": "scki-fused-016-ad-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "ccf79f3161b9c10ef1f30e52cc8bca20d834a6991ecfb29e4cd1502351b5ed74",
-      "bytes": 5075,
+      "sha256": "c038beb1ec26306f4040786f0a35f2aea52d5307aa3c43bf7071fb7dbaeb128f",
+      "bytes": 5063,
       "metrics": {
-        "entries": 562,
-        "labels": 1980,
-        "text_bytes": 10923,
+        "entries": 561,
+        "labels": 1975,
+        "text_bytes": 10924,
         "max_entry_bytes": 54,
         "max_entry_labels": 8,
-        "header_entries": 562,
-        "decompressed_bytes": 7485,
-        "encoded_leaves": 788,
-        "encoded_label_bytes": 5407
+        "header_entries": 561,
+        "decompressed_bytes": 7507,
+        "encoded_leaves": 785,
+        "encoded_label_bytes": 5421
       },
       "native_metrics": {
-        "entries": 788,
-        "labels": 2586,
-        "text_bytes": 14525,
+        "entries": 785,
+        "labels": 2575,
+        "text_bytes": 14500,
         "max_entry_bytes": 54,
         "max_entry_labels": 8
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.yaml",
-        "sha256": "2efe0eb80b7680d7a9ac97bb4af5906e1c18c93a86bfd806da60f7e254d89450",
-        "bytes": 14304,
+        "sha256": "e83f270a42687ce27f30cae51f75feaaf4f9c2d0a4445bffec375d292677c4ca",
+        "bytes": 14299,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 562,
-        "canonical_predicates": 788,
-        "canonical_sha256": "d7b32b7e0dfba872f3dbe8b03e0d0d4353c919af99ca34f0a7d829f69dbbbcb6",
-        "compact_entries": 562
+        "insertions": 561,
+        "canonical_predicates": 785,
+        "canonical_sha256": "2a3ad1fd4392479076f0d1738e3c9da3d67da7a48fc85bc0e7e68cfca7586704",
+        "compact_entries": 561
       }
     },
     {
       "provider": "scki-fused-016-ad-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "880a355882d3835f04f075e40c75091598fdf9abe54cfbe3c3e410f1260381d2",
@@ -868,7 +868,7 @@
     {
       "provider": "scki-fused-016-ad-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "b5244f35d1c0bff6cb2a4deead930cc9b2a6162be10cce0c42f6593c06aa6693",
@@ -891,7 +891,7 @@
     {
       "provider": "scki-fused-017-cn-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-017-cn-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-017-cn-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-017-cn-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "5ad292806616100cb05c465e96c7e92b679d22281dc1caf914e9efc33a8b4381",
@@ -931,7 +931,7 @@
     {
       "provider": "scki-fused-018-direct-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "efa38401d757a768c622abd655564badde98bc821ee5593287cf35d08c804e93",
@@ -971,7 +971,7 @@
     {
       "provider": "scki-fused-018-direct-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "3b53babd596d872395bc701a8c1e6f6675064f4e07ac666a0a28b0a268e75b93",
@@ -994,7 +994,7 @@
     {
       "provider": "scki-fused-019-work-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "e5602a76a7f64c1a0cd0e59e32d9a71d46a1cc9558b14026f5599400a93262ee",
@@ -1017,7 +1017,7 @@
     {
       "provider": "scki-fused-020-crypto-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-020-crypto-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-020-crypto-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-020-crypto-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "5d70ad6e82e825c81e7dc3a459a7404226b0872777cb9ec98fb6884fc36148cd",
@@ -1057,7 +1057,7 @@
     {
       "provider": "scki-fused-021-gfw-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-021-gfw-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-021-gfw-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-021-gfw-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "1f0dcac2e498d0c2f9a3887c3362974c25eb52c3ba71309091330d2978e831d8",
@@ -1097,47 +1097,47 @@
     {
       "provider": "scki-fused-022-youtube-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "9a062b12cd4dd2200f21ddead3dc4ea30270ea5bb330046a9c12d89963b38f74",
-      "bytes": 150,
+      "sha256": "5cbbe5ede9a0c589397463259c366d7957f1a7654a9dc2aa3744348117f6cd86",
+      "bytes": 240,
       "metrics": {
-        "entries": 7,
-        "labels": 21,
-        "text_bytes": 108,
-        "max_entry_bytes": 22,
-        "max_entry_labels": 3,
-        "header_entries": 7,
-        "decompressed_bytes": 166,
-        "encoded_leaves": 14,
-        "encoded_label_bytes": 80
+        "entries": 13,
+        "labels": 46,
+        "text_bytes": 278,
+        "max_entry_bytes": 38,
+        "max_entry_labels": 5,
+        "header_entries": 13,
+        "decompressed_bytes": 304,
+        "encoded_leaves": 25,
+        "encoded_label_bytes": 186
       },
       "native_metrics": {
-        "entries": 14,
-        "labels": 35,
-        "text_bytes": 202,
-        "max_entry_bytes": 22,
-        "max_entry_labels": 3
+        "entries": 25,
+        "labels": 77,
+        "text_bytes": 506,
+        "max_entry_bytes": 38,
+        "max_entry_labels": 5
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.yaml",
-        "sha256": "df3764af017eebfe73c815e43c0ee47716f8bfb4b240d40aefbc64a574c1796d",
-        "bytes": 159,
+        "sha256": "343d8561f43afad768f4e5d7f9ca9e603f0ad324de2cade233ead43bdf6e1b55",
+        "bytes": 365,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 7,
-        "canonical_predicates": 14,
-        "canonical_sha256": "0416d5f3187d320ea7a6a4c7dafc8324a71dd669840e6bdded02105c32782731",
-        "compact_entries": 7
+        "insertions": 13,
+        "canonical_predicates": 25,
+        "canonical_sha256": "520fe7aa788d030eef3a40b2d8949cb2c2b3a24eac7584a98de12c8c65f79f72",
+        "compact_entries": 13
       }
     },
     {
       "provider": "scki-fused-023-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-023-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-023-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-023-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "68afcba8155ed87840277f48c103e85f412b85a1dfbc55594df873bdfc16dd9b",
@@ -1177,7 +1177,7 @@
     {
       "provider": "scki-fused-024-google-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-024-google-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "7f76a0d949963ed15e6db9d86edad39c28dbdc353f5c2a4ceeedd7c0d825bc88",
@@ -1217,7 +1217,7 @@
     {
       "provider": "scki-fused-024-google-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "83918f03969936ae4d43b66c4758556b69f5864dd92930764f1ae88f3a3901ef",
@@ -1240,7 +1240,7 @@
     {
       "provider": "scki-fused-025-work-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-025-work-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-025-work-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-025-work-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "57aa60a35be23fb48b6011ca74ccb53daffe840d834cfdb4ca7e6c798326e374",
@@ -1280,47 +1280,47 @@
     {
       "provider": "scki-fused-026-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "bd9aa648871dba96839dac0bb9fc6131a1a969dc921741da7a0babb1dc4bdd8b",
-      "bytes": 692,
+      "sha256": "cf1902f0fed0da918763e96d0bf9e5f609f8675092ccf6790dabef5c378d1484",
+      "bytes": 641,
       "metrics": {
-        "entries": 55,
-        "labels": 180,
-        "text_bytes": 969,
+        "entries": 49,
+        "labels": 162,
+        "text_bytes": 881,
         "max_entry_bytes": 35,
         "max_entry_labels": 6,
-        "header_entries": 55,
-        "decompressed_bytes": 993,
-        "encoded_leaves": 99,
-        "encoded_label_bytes": 683
+        "header_entries": 49,
+        "decompressed_bytes": 913,
+        "encoded_leaves": 87,
+        "encoded_label_bytes": 627
       },
       "native_metrics": {
-        "entries": 99,
-        "labels": 276,
-        "text_bytes": 1590,
+        "entries": 87,
+        "labels": 246,
+        "text_bytes": 1426,
         "max_entry_bytes": 35,
         "max_entry_labels": 6
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.yaml",
-        "sha256": "53ccc40b218a7fb6621502565c4069a3a40b2a4e8ea89d56259715182826aecc",
-        "bytes": 1308,
+        "sha256": "36e55d0500c6c3dc5fd95c03b15095ddd49ec27f2d33233746fc17777b4901b0",
+        "bytes": 1184,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 55,
-        "canonical_predicates": 99,
-        "canonical_sha256": "1d0a93e99623495a0724dc90e3449323da45cb505f9013711d45d09e2731df57",
-        "compact_entries": 55
+        "insertions": 49,
+        "canonical_predicates": 87,
+        "canonical_sha256": "56f0612667275f80365d60100c50fb2234bc0d9659986c3b861d9a028a805f8f",
+        "compact_entries": 49
       }
     },
     {
       "provider": "scki-fused-026-ai-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "f395f8f030637bbc9fea291f99ab25d4249522ae2c744e976ac6bd65267c6564",
@@ -1351,7 +1351,7 @@
     {
       "provider": "scki-fused-026-ai-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "6b56f685e8612e86cb641991c0c650cc7d58789b39885b7051c2a15bdc11df99",
@@ -1374,7 +1374,7 @@
     {
       "provider": "scki-fused-027-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-027-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-027-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-027-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "e47e5318027a009e7e41edcfaf22601b7d1178b0c404625887fee952aafe41ae",
@@ -1414,7 +1414,7 @@
     {
       "provider": "scki-fused-028-im-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-028-im-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-028-im-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-028-im-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "10d5d3ae8a6b5918c95e81b026eb05d4e48ae8818961ec6b37c4ce68f90fcbac",
@@ -1454,7 +1454,7 @@
     {
       "provider": "scki-fused-029-work-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-029-work-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-029-work-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-029-work-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "00d447efea95634ae0d640294c6bfd20ffb185fcadc3e95eef944d12bf9d1fbb",
@@ -1494,7 +1494,7 @@
     {
       "provider": "scki-fused-030-download-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-030-download-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "bae94ba8c48f03c55e7252107c980ca16f107b2f9ac286120d5bc15e0a1b9a08",
@@ -1534,7 +1534,7 @@
     {
       "provider": "scki-fused-030-download-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
@@ -1557,7 +1557,7 @@
     {
       "provider": "scki-fused-031-google-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-031-google-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "5e830a61811e449f801de7c0b802afc38b885c4ea67d3828c14125674c819203",
@@ -1582,7 +1582,7 @@
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-031-google-domain.yaml",
-        "sha256": "39e3b8448410567b6ef1dd1dec3a1294ab12908e89bb9403ba26ccccdfe2cee8",
+        "sha256": "ba8fc9b4e70ede05aa957c786ab4ac8f6118e0ea9cefe1b20b04ed96f83e7984",
         "bytes": 16627,
         "normalization": "canonical LF"
       },
@@ -1597,7 +1597,7 @@
     {
       "provider": "scki-fused-031-google-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "b949967cb3fb796c8c7c456634f3c67167cc9a536425f2946a5c9425cb41c267",
@@ -1628,7 +1628,7 @@
     {
       "provider": "scki-fused-031-google-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "8b9d473cc5e96cc3b42caf011189ba29e905c1cb583ca6cf0bf2336f97f214a7",
@@ -1659,7 +1659,7 @@
     {
       "provider": "scki-fused-032-tools-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-032-tools-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-032-tools-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-032-tools-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "fb1fba97ef198c62701935da54b0a4c934828cd674e363a20e96c32ef09a216a",
@@ -1699,7 +1699,7 @@
     {
       "provider": "scki-fused-033-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "93c231cccbedbd4d7e3a067b2352702fc2f854318242e83c0faf4c33fd750803",
@@ -1739,7 +1739,7 @@
     {
       "provider": "scki-fused-033-ai-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "8750d3cde28bafce2c46a7402da2f6216e4cd33880d8d124013a7184fb5fe771",
@@ -1770,7 +1770,7 @@
     {
       "provider": "scki-fused-033-ai-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "7a17cb620755dcbe147096ed520a4330dcdb58ced3e2a2e5627cc3d44c267563",
@@ -1793,7 +1793,7 @@
     {
       "provider": "scki-fused-034-google-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "edafdd0d9bbafb02acdb7083f3c46dd54eb39358c452661a139d4356358fbdf0",
@@ -1833,47 +1833,47 @@
     {
       "provider": "scki-fused-035-ai-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "5d3d1bad8d61fd79319bf1eab464a3639273d4796154a29f819717a194db8bdf",
-      "bytes": 2147,
+      "sha256": "29f9db4d7cb9391e14cad3ff0094322deb440842909f666b45510894612e730b",
+      "bytes": 2352,
       "metrics": {
-        "entries": 180,
-        "labels": 609,
-        "text_bytes": 3696,
+        "entries": 199,
+        "labels": 676,
+        "text_bytes": 4232,
         "max_entry_bytes": 50,
         "max_entry_labels": 7,
-        "header_entries": 180,
-        "decompressed_bytes": 3188,
-        "encoded_leaves": 319,
-        "encoded_label_bytes": 2278
+        "header_entries": 199,
+        "decompressed_bytes": 3497,
+        "encoded_leaves": 338,
+        "encoded_label_bytes": 2499
       },
       "native_metrics": {
-        "entries": 319,
-        "labels": 933,
-        "text_bytes": 5762,
+        "entries": 338,
+        "labels": 1000,
+        "text_bytes": 6298,
         "max_entry_bytes": 50,
         "max_entry_labels": 7
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.yaml",
-        "sha256": "785d2f0577b189385612298cc130dc26fafc478edf755e546ac957c37ad69aca",
-        "bytes": 4785,
+        "sha256": "ed7755124cce454aa2f6b5087f955f4edb0e80ea3f9a8573eab3132604fd4aa1",
+        "bytes": 5435,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 180,
-        "canonical_predicates": 319,
-        "canonical_sha256": "2fa24da84dd80c9072f7cdb1413a1904e7c7edd40ed34b0a4dc04e2e8035f838",
-        "compact_entries": 180
+        "insertions": 199,
+        "canonical_predicates": 338,
+        "canonical_sha256": "4b362880cb8a2982c23f1527a070c53d87ba70eefeeeef6ccb8fbbc01ca27001",
+        "compact_entries": 199
       }
     },
     {
       "provider": "scki-fused-035-ai-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "839c4a6d89910572f193135af201ef7ca9b6eebfcd8f2af1061066c65710d39c",
@@ -1904,7 +1904,7 @@
     {
       "provider": "scki-fused-035-ai-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "4685d2b66370b7210b6e871704e4e9a9425a3a902e3bd209e7294f9e2d9d5481",
@@ -1927,7 +1927,7 @@
     {
       "provider": "scki-fused-036-crypto-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-036-crypto-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "7c8654ee38a0806b3f11171a3970e477fc9896e26a59e3dc37ae538fa0c5943e",
@@ -1967,7 +1967,7 @@
     {
       "provider": "scki-fused-036-crypto-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-036-crypto-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "eaaf72cbb63fc859491531ee8f2d141334e7c99c92447e5c593717fbff3de3d3",
@@ -1990,7 +1990,7 @@
     {
       "provider": "scki-fused-037-payments-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-037-payments-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "c9f4bfe21422e516abe2874185ce606f14ecb1af4bc60a0c33d799df777e757f",
@@ -2030,7 +2030,7 @@
     {
       "provider": "scki-fused-037-payments-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "e6f2dcb48798a969b7a41ecbe200976c61a4bb3b1c42225d73fc7507ef9c875a",
@@ -2053,7 +2053,7 @@
     {
       "provider": "scki-fused-039-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-039-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-039-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-039-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "df16998a3e6dfde870490d76710c105268ffcc6ba290c320268c4ce80a174ed9",
@@ -2093,7 +2093,7 @@
     {
       "provider": "scki-fused-040-direct-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-040-direct-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-040-direct-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-040-direct-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "11d624ffab525543df90f7d13cb0ccdc1ade9f023b073ad2ba8ef166c775220d",
@@ -2133,7 +2133,7 @@
     {
       "provider": "scki-fused-041-im-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-041-im-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "0d2274a04821a7b362b6728615a0173808234ad93a65b8beb281104696048fab",
@@ -2173,7 +2173,7 @@
     {
       "provider": "scki-fused-041-im-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "3da8bad5888aaf45ed06275527bcce6eb82239d3aaac8fea21883152383dc610",
@@ -2204,7 +2204,7 @@
     {
       "provider": "scki-fused-041-im-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3",
@@ -2235,7 +2235,7 @@
     {
       "provider": "scki-fused-041-im-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-041-im-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "afa1ee269dee8846bfec33a0b3e29e2d6f21889ee908cd07d93ec1ec3f125036",
@@ -2258,7 +2258,7 @@
     {
       "provider": "scki-fused-042-social-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-042-social-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "56ffc3c32b1c65c67ec104e3e03db3fe43a7f7f1526ff4f11f33261f5372c986",
@@ -2298,7 +2298,7 @@
     {
       "provider": "scki-fused-042-social-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "6e41c4b5dbb2b75f0c04114122d5484729946dbc9fae0861cf377fef1fdf7a8c",
@@ -2329,7 +2329,7 @@
     {
       "provider": "scki-fused-042-social-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "54c008ecfa22e977755cec494abc571f46104e5f25a3ed5b8d5e6a288a260d6d",
@@ -2360,7 +2360,7 @@
     {
       "provider": "scki-fused-042-social-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-042-social-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "8379b58eff2a12057e4dba1409cb50e347636d393fe0d5e6a232a3168e027189",
@@ -2383,7 +2383,7 @@
     {
       "provider": "scki-fused-043-cn-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-043-cn-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-043-cn-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-043-cn-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "4ff0a389c0b7a210ba52b308cf070fb6b26235f7408fe308e4efdd1d257fc430",
@@ -2423,7 +2423,7 @@
     {
       "provider": "scki-fused-044-social-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-044-social-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-044-social-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-044-social-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "9f8741db0089b321e74901058b043fcea5deff92164e1d44a5d539ee097b82e8",
@@ -2463,7 +2463,7 @@
     {
       "provider": "scki-fused-045-work-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-045-work-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "2d8c1194b63802aea8ee5914f9fa2c23b16b43e110215633f9c69f4fc7b7289e",
@@ -2503,7 +2503,7 @@
     {
       "provider": "scki-fused-045-work-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-045-work-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "2ffaebe7c18da695c2f023bb67e526a7a3d5c575e5a9cc4d3a2c008067073ec1",
@@ -2534,7 +2534,7 @@
     {
       "provider": "scki-fused-045-work-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-045-work-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "4d7aecdba33fcfbfe18763f3c4127281c70a879e29ab613e71f205c9bba2b2aa",
@@ -2557,7 +2557,7 @@
     {
       "provider": "scki-fused-046-direct-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-046-direct-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-046-direct-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-046-direct-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "f6ba44e92924be9c9688cec40ee3bfc2b8a4694dc2554f19c7b84677c68ef2d3",
@@ -2597,7 +2597,7 @@
     {
       "provider": "scki-fused-047-cnmedia-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-047-cnmedia-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-047-cnmedia-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-047-cnmedia-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "5f5329b62eb0f4f27d900f15b085e1d89dd01f21c2613835fbc76fcecf86e0b8",
@@ -2637,7 +2637,7 @@
     {
       "provider": "scki-fused-048-tiktok-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-048-tiktok-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-048-tiktok-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-048-tiktok-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "27eb8c67a78538b86a788163811165dd1f2ff23431f5e0c004968566b4e25679",
@@ -2675,49 +2675,9 @@
       }
     },
     {
-      "provider": "scki-fused-049-youtube-domain",
-      "original_path": "rulesets/generated/fused/mihomo/scki-fused-049-youtube-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-049-youtube-domain.mrs?scki=v6.0.26",
-      "behavior": "domain",
-      "format": "mrs",
-      "sha256": "fe4b56a7088b64335501ba22de50bd0f6c6b5fa1a993451e7a50c75b48004230",
-      "bytes": 167,
-      "metrics": {
-        "entries": 6,
-        "labels": 25,
-        "text_bytes": 170,
-        "max_entry_bytes": 38,
-        "max_entry_labels": 5,
-        "header_entries": 6,
-        "decompressed_bytes": 207,
-        "encoded_leaves": 11,
-        "encoded_label_bytes": 113
-      },
-      "native_metrics": {
-        "entries": 11,
-        "labels": 42,
-        "text_bytes": 304,
-        "max_entry_bytes": 38,
-        "max_entry_labels": 5
-      },
-      "source_yaml": {
-        "path": "rulesets/generated/fused/mihomo/scki-fused-049-youtube-domain.yaml",
-        "sha256": "532321bb877936cefcfa5b7a56af3347881d1bc0d6533a7654e3c8173fc3c540",
-        "bytes": 215,
-        "normalization": "canonical LF"
-      },
-      "domain_proof": {
-        "schema_version": 1,
-        "insertions": 6,
-        "canonical_predicates": 11,
-        "canonical_sha256": "5aba21b257d404453eb081112895e8bb91de40aaae63aa1df4411c383747c960",
-        "compact_entries": 6
-      }
-    },
-    {
       "provider": "scki-fused-050-netflix-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-050-netflix-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "daecea060b67af1c82fe9624e7a164f59d16be6ee4d61257526e0be0e9a5b57c",
@@ -2757,7 +2717,7 @@
     {
       "provider": "scki-fused-050-netflix-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-050-netflix-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "0e9ea19aff4576a2a2412262db4bc99a69204d08ba6073da9694360190f4df8d",
@@ -2788,7 +2748,7 @@
     {
       "provider": "scki-fused-051-disney-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-051-disney-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "01eddb051dbee100127e8a477b59b5816ed4e1019980342cf31775b6ff18f74a",
@@ -2828,7 +2788,7 @@
     {
       "provider": "scki-fused-051-disney-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-051-disney-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "3bcbeafdac260712915f805f585b683c5dedff6cd4c56533385149cc4e5fae5c",
@@ -2851,7 +2811,7 @@
     {
       "provider": "scki-fused-052-hbo-max-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "b023f5ff275e3b420f2039a5c63977826e0208894e8434ffaaf0278fd44f83a1",
@@ -2891,7 +2851,7 @@
     {
       "provider": "scki-fused-052-hbo-max-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "fe52c969cec679ae8b875dc965a6d3c9042475408ce547cde34ed6f19a341589",
@@ -2914,7 +2874,7 @@
     {
       "provider": "scki-fused-053-hulu-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-053-hulu-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "e2dcf6e6ffcff53d9a5cb4f65df97582807f9ca4920711c43426dfca6fab7df8",
@@ -2954,7 +2914,7 @@
     {
       "provider": "scki-fused-053-hulu-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-053-hulu-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "f69b63d808c5b3c3af39d66b9fd2d12eed910583c67be263926a5735dd14dd67",
@@ -2977,7 +2937,7 @@
     {
       "provider": "scki-fused-054-prime-video-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-054-prime-video-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "3dd29b29acec3c510fbe30b0e20f02d4783824e1aea1548357a951ba311c2b6c",
@@ -3017,7 +2977,7 @@
     {
       "provider": "scki-fused-054-prime-video-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-054-prime-video-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "65ba36f8541e8780d5f30e7fe624ebc55f4fff159a771e6a349271e3ba329654",
@@ -3040,7 +3000,7 @@
     {
       "provider": "scki-fused-055-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-055-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "5d343fac6ad6cb43723b9c6155d8f652772f03d4dbdb777550016a7c47b1dc35",
@@ -3080,7 +3040,7 @@
     {
       "provider": "scki-fused-055-intl-site-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-055-intl-site-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "93fda7e4588c7acced45eb1a51460392c18601c8a66e433480af4bd57fa43f67",
@@ -3111,7 +3071,7 @@
     {
       "provider": "scki-fused-055-intl-site-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-055-intl-site-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "ed25305eccca9112306da6ab9c61264c75fe9acbd49cd8ec2d01875c107d00f7",
@@ -3134,47 +3094,47 @@
     {
       "provider": "scki-fused-056-music-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-056-music-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "f92d65de44ef70289b25ac23ddfc9243d16fcfa2e2e1b0200cd198563f811a4e",
-      "bytes": 991,
+      "sha256": "45d45e68eae8468ea7a4681569fa9d88443493262a56a47d2b97f9c49954005b",
+      "bytes": 997,
       "metrics": {
-        "entries": 100,
-        "labels": 310,
-        "text_bytes": 1544,
+        "entries": 101,
+        "labels": 313,
+        "text_bytes": 1556,
         "max_entry_bytes": 39,
         "max_entry_labels": 5,
-        "header_entries": 100,
-        "decompressed_bytes": 1445,
-        "encoded_leaves": 191,
-        "encoded_label_bytes": 1015
+        "header_entries": 101,
+        "decompressed_bytes": 1451,
+        "encoded_leaves": 193,
+        "encoded_label_bytes": 1021
       },
       "native_metrics": {
-        "entries": 191,
-        "labels": 499,
-        "text_bytes": 2624,
+        "entries": 193,
+        "labels": 504,
+        "text_bytes": 2646,
         "max_entry_bytes": 39,
         "max_entry_labels": 5
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-056-music-domain.yaml",
-        "sha256": "0bcfa6f2084843883bcd1bee7fcd6b1a1fd45684aaaaf2d425b0b3c2de4d64da",
-        "bytes": 2153,
+        "sha256": "e435a872bd0b7fb31768d97b8892f6a80c10e88288291caa60a22fd886698454",
+        "bytes": 2171,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 100,
-        "canonical_predicates": 191,
-        "canonical_sha256": "16f2c4657f04748cf87571eb6e504f2e9e1d275cf2cda780e2ad75ab17f58956",
-        "compact_entries": 100
+        "insertions": 101,
+        "canonical_predicates": 193,
+        "canonical_sha256": "97de439b7e9d1a0e6d37183a9e039677d0dab88fa2a4ac5c0ec0c506a30615fc",
+        "compact_entries": 101
       }
     },
     {
       "provider": "scki-fused-056-music-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-056-music-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "2e3f89d2280fb965c9b3629df621ef14cc72c9a79e3c622c9436b96e33d5c384",
@@ -3205,7 +3165,7 @@
     {
       "provider": "scki-fused-057-stream-hk-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "6e16ef1c82eb16ed3926f57c4447ab3665239110abcb2aa8b3a3492fa1dd1bb2",
@@ -3245,7 +3205,7 @@
     {
       "provider": "scki-fused-057-stream-hk-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "cecd59785b2c0716f0e6006f65b8da71fb631ae6a36db180b5f3dd8329a13031",
@@ -3276,7 +3236,7 @@
     {
       "provider": "scki-fused-057-stream-hk-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "8f2caf47b83ab47221cb89c8d95c1eeff9dd17e8a5d26946af3a9e41b928f116",
@@ -3299,7 +3259,7 @@
     {
       "provider": "scki-fused-058-stream-tw-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "4ba29ddf14ed100005eb47cc375b8b3f1febdcaa01ddf385c7cdffa079a77cb1",
@@ -3339,7 +3299,7 @@
     {
       "provider": "scki-fused-058-stream-tw-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "a34928a92501a6071e78c28a747eeb9d4e553b9e379a57fd12cdb55bfd860d5d",
@@ -3362,7 +3322,7 @@
     {
       "provider": "scki-fused-059-stream-jpkr-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "1cac3004969613fddae76b9fb96c44fe111ccf8f7448635f612d2823e1b8eeb6",
@@ -3402,7 +3362,7 @@
     {
       "provider": "scki-fused-059-stream-jpkr-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "ae64babc1a068a54eeec1b7bcff8a17816b1a0a730138ac9708b115bc9fd79c3",
@@ -3433,7 +3393,7 @@
     {
       "provider": "scki-fused-059-stream-jpkr-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "9946911b4cda8741b45218de84568aa408480ba53f5af46c1e99e74cddeda07a",
@@ -3456,7 +3416,7 @@
     {
       "provider": "scki-fused-060-stream-eu-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "599e5b3ec028211304e9cc5be9ae1346146ffe943ca77e074e0502895396cba0",
@@ -3496,7 +3456,7 @@
     {
       "provider": "scki-fused-060-stream-eu-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "f0472300e8dacec9439716ff6b68e2a7ffe1e4d03944d32a5ba330abb6f4ab62",
@@ -3519,47 +3479,47 @@
     {
       "provider": "scki-fused-061-stream-other-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "754da62ac811a512bd5f2e4111ecea8b90b297d7cfe5498f849cda424763ff4a",
-      "bytes": 5161,
+      "sha256": "40605b5684e847ede6df6c5a670549e7ecb9b4adad6b33a434ac927972372d63",
+      "bytes": 5200,
       "metrics": {
-        "entries": 515,
-        "labels": 1662,
-        "text_bytes": 9258,
+        "entries": 519,
+        "labels": 1674,
+        "text_bytes": 9319,
         "max_entry_bytes": 50,
         "max_entry_labels": 6,
-        "header_entries": 515,
-        "decompressed_bytes": 7749,
-        "encoded_leaves": 1007,
-        "encoded_label_bytes": 5599
+        "header_entries": 519,
+        "decompressed_bytes": 7785,
+        "encoded_leaves": 1015,
+        "encoded_label_bytes": 5627
       },
       "native_metrics": {
-        "entries": 1007,
-        "labels": 2753,
-        "text_bytes": 16974,
+        "entries": 1015,
+        "labels": 2773,
+        "text_bytes": 17088,
         "max_entry_bytes": 50,
         "max_entry_labels": 6
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.yaml",
-        "sha256": "79068277173eb600dca6961556243a9f9afb0a33dfe3e02287d5856efd29cdb0",
-        "bytes": 12357,
+        "sha256": "a3ac2870cf5d3a9d278a2ee50bd6c4b0adb3cd3c1c9e1f255ec1848b88f4741e",
+        "bytes": 12442,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 515,
-        "canonical_predicates": 1007,
-        "canonical_sha256": "bd13c2ed243a0b3edd4fb0a5acb702525f3aa15c1cbc227bbf626d8b941772e6",
-        "compact_entries": 515
+        "insertions": 519,
+        "canonical_predicates": 1015,
+        "canonical_sha256": "bd493aeb970f7eb79a5dfb27fddfe49bdfcf023ea9e295fe647eb0581649a635",
+        "compact_entries": 519
       }
     },
     {
       "provider": "scki-fused-061-stream-other-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-061-stream-other-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "210454849ed7abd6322db963112b53ea67e8fe6ecc9c2e656fb4f8e62f630b39",
@@ -3590,7 +3550,7 @@
     {
       "provider": "scki-fused-061-stream-other-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-061-stream-other-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "1948535fb09eaf6c2bd0846d659ca0dc12fb27e886142b1bb197370cfc7860a0",
@@ -3613,7 +3573,7 @@
     {
       "provider": "scki-fused-062-tools-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-062-tools-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-062-tools-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-062-tools-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "d9a6681fd305a03539a0d8436e96b824bac2333e5f302c354224b981a5e705cb",
@@ -3653,7 +3613,7 @@
     {
       "provider": "scki-fused-063-google-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-063-google-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-063-google-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-063-google-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "6bfc98f35963085b30d5f91935b2aab86a487a630c8aa84aec68d1ed5786f8c2",
@@ -3693,47 +3653,47 @@
     {
       "provider": "scki-fused-064-tools-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "086c98b851621c05aad1d92147e42c6849d84f188a5022a3dcab4d887cb97b5b",
-      "bytes": 8090,
+      "sha256": "b5e405f3b6b3a96d597887597114bfc8312a33ab22b523908c14543225ec955e",
+      "bytes": 8108,
       "metrics": {
-        "entries": 815,
-        "labels": 2559,
-        "text_bytes": 14718,
+        "entries": 818,
+        "labels": 2568,
+        "text_bytes": 14756,
         "max_entry_bytes": 72,
         "max_entry_labels": 6,
-        "header_entries": 815,
-        "decompressed_bytes": 12354,
-        "encoded_leaves": 1559,
-        "encoded_label_bytes": 8948
+        "header_entries": 818,
+        "decompressed_bytes": 12386,
+        "encoded_leaves": 1565,
+        "encoded_label_bytes": 8964
       },
       "native_metrics": {
-        "entries": 1559,
-        "labels": 4106,
-        "text_bytes": 25389,
+        "entries": 1565,
+        "labels": 4121,
+        "text_bytes": 25459,
         "max_entry_bytes": 72,
         "max_entry_labels": 6
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.yaml",
-        "sha256": "64b1f0add15ce6ea024309b7862a15f4c5c0657e5156ea57b01ca55520b08a7f",
-        "bytes": 19617,
+        "sha256": "6da3504236254b4ac480cb19750b7b8c8eb09f3f4ce6f4cfd8aee21ffc51cf2c",
+        "bytes": 19673,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 815,
-        "canonical_predicates": 1559,
-        "canonical_sha256": "e7717936f30c3653dd47e1a9998869591206fc55aac6782c5c2d4f0d60e1b014",
-        "compact_entries": 815
+        "insertions": 818,
+        "canonical_predicates": 1565,
+        "canonical_sha256": "0b1d0059b4bf84c3ff6acb49d48bf6f57c96d64d510183194f815f0a68eb840c",
+        "compact_entries": 818
       }
     },
     {
       "provider": "scki-fused-064-tools-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "a0accedd735b7ba37cf9ce87d3e8dfdbb17ed7b4e97fd70f8c476bfa6a8dcdaa",
@@ -3764,7 +3724,7 @@
     {
       "provider": "scki-fused-064-tools-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "396f0fa5f57b76afca3820161bbc8254717b7bc214494abd8c141925560ba7c5",
@@ -3787,7 +3747,7 @@
     {
       "provider": "scki-fused-065-microsoft-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "43efc964e9502690715be4e8686d4dcc8304ecb8681f54507bf28bf8644a4b43",
@@ -3812,7 +3772,7 @@
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.yaml",
-        "sha256": "b604e5d1d4098ed6d6916b471e7c3e4316126b2cf448fd405282347d0ccd9f69",
+        "sha256": "620e77226876dbed122d9110c2a4d0305e1f0d6e8ab9fd8b73f26de520688ba5",
         "bytes": 12452,
         "normalization": "canonical LF"
       },
@@ -3827,7 +3787,7 @@
     {
       "provider": "scki-fused-065-microsoft-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-065-microsoft-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "4835a645db1b2f38ead5ccedd835d70d3da932f36e59e3c7bc7ddceb5036dd8e",
@@ -3850,7 +3810,7 @@
     {
       "provider": "scki-fused-066-apple-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "9459628c7173d8300c187d39c6628145701e42431287511ffeb45fecbb92fa25",
@@ -3875,7 +3835,7 @@
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.yaml",
-        "sha256": "174527515a117c2f4a6cee24ba94b41c49b58c7bed4a1ed08acd7d40b9c254f0",
+        "sha256": "7b53f728f392e8427440861a9bcd40e462bd86ab1a049e9eafba04303dd27d84",
         "bytes": 36218,
         "normalization": "canonical LF"
       },
@@ -3890,7 +3850,7 @@
     {
       "provider": "scki-fused-066-apple-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "02bbc25da607152726caee9d2b5924548b8e7859b990de6f8f1da6e01bb81b9b",
@@ -3921,7 +3881,7 @@
     {
       "provider": "scki-fused-066-apple-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "6836badc6cc4c8f356184b6c397c3e80fdf8e8316a4a005bffb88ba59eeb2819",
@@ -3944,7 +3904,7 @@
     {
       "provider": "scki-fused-067-download-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-067-download-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "18590fa91826053e1689a2eedffea7dceead31205fda2567c5ceef325ae95752",
@@ -3984,7 +3944,7 @@
     {
       "provider": "scki-fused-067-download-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-067-download-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "6e90d81a69b25471b8d5fe0ab8182c7f626982b72bcc0d864aceaaf53028688f",
@@ -4015,7 +3975,7 @@
     {
       "provider": "scki-fused-067-download-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-067-download-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "06e019b5bd8b2cd8bfd170e5b977bb81ece436a880f823a70b40b891aae2be9b",
@@ -4038,7 +3998,7 @@
     {
       "provider": "scki-fused-068-tracker-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-068-tracker-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "3625cb16183254c7a049df6f0276dfc85ed77034a1dc6be74fa12140fd51a2ea",
@@ -4078,7 +4038,7 @@
     {
       "provider": "scki-fused-068-tracker-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-068-tracker-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "d3b192676ae74c57f76f345e77599f0cfeaac349891440a6c2d8d5451bb17b93",
@@ -4109,7 +4069,7 @@
     {
       "provider": "scki-fused-068-tracker-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-068-tracker-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "9d738a139591f922187e6bb71dcb717d27722da229f6265de5529b9f354faca9",
@@ -4132,47 +4092,47 @@
     {
       "provider": "scki-fused-069-gfw-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "042e3d3c912f8866a41e9da796914621b4ac6adfb5060629742b0c795be0eaa9",
-      "bytes": 44005,
+      "sha256": "caa384c69d7bb0a621c7918e103f972edc0e9e8c2413b1613b78fe645a361c13",
+      "bytes": 44001,
       "metrics": {
-        "entries": 5855,
-        "labels": 17766,
-        "text_bytes": 90170,
+        "entries": 5852,
+        "labels": 17757,
+        "text_bytes": 90137,
         "max_entry_bytes": 35,
         "max_entry_labels": 6,
-        "header_entries": 5855,
-        "decompressed_bytes": 66262,
-        "encoded_leaves": 11703,
-        "encoded_label_bytes": 48152
+        "header_entries": 5852,
+        "decompressed_bytes": 66250,
+        "encoded_leaves": 11697,
+        "encoded_label_bytes": 48140
       },
       "native_metrics": {
-        "entries": 11703,
-        "labels": 29663,
-        "text_bytes": 168455,
+        "entries": 11697,
+        "labels": 29648,
+        "text_bytes": 168395,
         "max_entry_bytes": 35,
         "max_entry_labels": 6
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.yaml",
-        "sha256": "4cfe2b2b8ef9ea4832fbc89bd0e3060fdfdabb5217784ace3237bbe4efb1db89",
-        "bytes": 125309,
+        "sha256": "5c60f498fe81e552dbc4604aac01461858b678cdab30fee315ed4dec193e7604",
+        "bytes": 125258,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 5855,
-        "canonical_predicates": 11703,
-        "canonical_sha256": "bf26c046b03d56587c32f4619848a7f1ec245f7a58abf9be861963643b4f310a",
-        "compact_entries": 5855
+        "insertions": 5852,
+        "canonical_predicates": 11697,
+        "canonical_sha256": "85cbead5e19b27133de54f4663b539ffe8048fa48289ab2c80c95fe42076620f",
+        "compact_entries": 5852
       }
     },
     {
       "provider": "scki-fused-069-gfw-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "6c56081a25471ca69aba5d041428205c328c2915c6f8c6cbcf2cdf27996bc190",
@@ -4203,7 +4163,7 @@
     {
       "provider": "scki-fused-069-gfw-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "c41d7bdb3854089561c6195ac2d026168296ce31a39f30004bb769808e74f6d1",
@@ -4226,7 +4186,7 @@
     {
       "provider": "scki-fused-070-game-cn-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-070-game-cn-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-070-game-cn-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-070-game-cn-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "4770eda1d375ed3caffe76cbca9775b30b7d668082877c146380e3c8753ec55d",
@@ -4266,47 +4226,47 @@
     {
       "provider": "scki-fused-071-game-intl-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "fa53abf948588f1d8b99fdb1d1c5e0e35e4700dae2ce01727baffdb651cad2bb",
-      "bytes": 10775,
+      "sha256": "c33ad257022946675c8342ab82636e0c6323aa8abbbb1bd610eb52eea996b9e8",
+      "bytes": 10746,
       "metrics": {
-        "entries": 1128,
-        "labels": 3587,
-        "text_bytes": 20185,
+        "entries": 1129,
+        "labels": 3590,
+        "text_bytes": 20200,
         "max_entry_bytes": 62,
         "max_entry_labels": 6,
-        "header_entries": 1128,
-        "decompressed_bytes": 16455,
-        "encoded_leaves": 2191,
-        "encoded_label_bytes": 11929
+        "header_entries": 1129,
+        "decompressed_bytes": 16457,
+        "encoded_leaves": 2193,
+        "encoded_label_bytes": 11931
       },
       "native_metrics": {
-        "entries": 2191,
-        "labels": 5894,
-        "text_bytes": 36528,
+        "entries": 2193,
+        "labels": 5899,
+        "text_bytes": 36556,
         "max_entry_bytes": 62,
         "max_entry_labels": 6
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.yaml",
-        "sha256": "951363957c2c886f50c223505e13b111bbad587266e4aa45c4fb0c65035f9122",
-        "bytes": 26962,
+        "sha256": "ae97780c9501f6326aac94b4455643364bb119514ea103039ae991d94b40171d",
+        "bytes": 26983,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 1128,
-        "canonical_predicates": 2191,
-        "canonical_sha256": "9abd3781ab699396aaf98a1807bcd34d9d7f71d12f7e75757bf5a4693970ca75",
-        "compact_entries": 1128
+        "insertions": 1129,
+        "canonical_predicates": 2193,
+        "canonical_sha256": "f06e7071c6aafa745414a12dbf5dc2e7589dc921b231df6fa94a54305c056e6b",
+        "compact_entries": 1129
       }
     },
     {
       "provider": "scki-fused-071-game-intl-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-071-game-intl-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "a449fbc41d5a566e3c48a7b1134101ee947763093ff2c5c7175952f431b945df",
@@ -4337,7 +4297,7 @@
     {
       "provider": "scki-fused-071-game-intl-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-071-game-intl-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "eb61be960f277b345cd6c4cb95c843cca1e5f63da86fa7f74e14a1fee488594c",
@@ -4360,7 +4320,7 @@
     {
       "provider": "scki-fused-072-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-072-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "58f44e3ca7971ab321f5abb586c028f66275e1fad671166917165b04a353dbf7",
@@ -4400,7 +4360,7 @@
     {
       "provider": "scki-fused-072-intl-site-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-072-intl-site-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "2f267a91b5e223021829a316e53bc8e08fde7d3c42e590b132bf9750de03b7fc",
@@ -4431,7 +4391,7 @@
     {
       "provider": "scki-fused-072-intl-site-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "bffeed38871996adc4c99410c4bd9968f8288ed08221234416581d8d3d41c9c2",
@@ -4454,7 +4414,7 @@
     {
       "provider": "scki-fused-073-payments-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-073-payments-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-073-payments-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-073-payments-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "d95850db36b3d7fb3ba5cae8aaf5dd80a760c74b122885e23f7a3dc84febc44c",
@@ -4494,7 +4454,7 @@
     {
       "provider": "scki-fused-074-cnmedia-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "91988f3ad38dd4e31498ad26f424c6863ba975a7118169343f55914547626035",
@@ -4534,7 +4494,7 @@
     {
       "provider": "scki-fused-074-cnmedia-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "e39363563f64867cd4c8f6049ce176c54e1ba7949df6b26569be9ed185dbfca9",
@@ -4565,7 +4525,7 @@
     {
       "provider": "scki-fused-074-cnmedia-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "0eeca768ccd49568a5bf01115dff4d02aedb02a2c554ce0c3261dc9b7f8e24e9",
@@ -4588,7 +4548,7 @@
     {
       "provider": "scki-fused-075-cn-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "7ddd13d1b1e37b20e5e70648efd49f8dc79b6df282a5e54fcc2085684861c3de",
@@ -4629,38 +4589,38 @@
     {
       "provider": "scki-fused-075-cn-site-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
-      "sha256": "8288dfbca45d7971364eb84d41afe5a8ecba0a10b5800f784a23816f19c7471e",
-      "bytes": 24871,
+      "sha256": "56d8de66b615c1c57c0b49a5543224427a649e4f8a742d16190ade7945b20ca7",
+      "bytes": 24877,
       "metrics": {
-        "entries": 5424,
-        "labels": 17835,
-        "text_bytes": 87132,
+        "entries": 5431,
+        "labels": 17848,
+        "text_bytes": 87248,
         "max_entry_bytes": 19,
         "max_entry_labels": 4,
-        "header_entries": 5424,
-        "decompressed_bytes": 117662
+        "header_entries": 5431,
+        "decompressed_bytes": 117726
       },
       "native_metrics": {
-        "entries": 5424,
-        "labels": 17835,
-        "text_bytes": 87132,
+        "entries": 5431,
+        "labels": 17848,
+        "text_bytes": 87248,
         "max_entry_bytes": 19,
         "max_entry_labels": 4
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.yaml",
-        "sha256": "5fa014453afd2838a17eae393d8c4d86564e40b197637dc13c94802adebd7f9a",
-        "bytes": 119685,
+        "sha256": "dc34029f44be52aff8f91c4ccf5ca99f92f12ac67b65d012382a8107fa4a8b3c",
+        "bytes": 119843,
         "normalization": "canonical LF"
       }
     },
     {
       "provider": "scki-fused-076-direct-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-076-direct-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-076-direct-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-076-direct-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "1730e75a1f37d0c9e55b0e25c02c0e7b7e3a61ef627a13013f41dd4290604523",
@@ -4700,7 +4660,7 @@
     {
       "provider": "scki-fused-077-cn-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-077-cn-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
       "sha256": "87bd877cb0ced158261691983a07e260dd093f4887ba85010a7176caed019d2a",
@@ -4740,7 +4700,7 @@
     {
       "provider": "scki-fused-077-cn-site-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "6133b8fe15b7d219c7f66daf70bec0913d002bfbb4a82ff3202e2acdaf359f61",
@@ -4763,47 +4723,47 @@
     {
       "provider": "scki-fused-078-intl-site-domain",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs?scki=v6.0.27",
       "behavior": "domain",
       "format": "mrs",
-      "sha256": "7f6a7eb506391c274d3ee8d23dcb12849408a48b59c6f15bc26e4c86d4a7f242",
-      "bytes": 91969,
+      "sha256": "7330b60a1bb926f35869c52a1f627686c7e10af84719cec2bbf204fcec7ca746",
+      "bytes": 92001,
       "metrics": {
-        "entries": 11612,
-        "labels": 34844,
-        "text_bytes": 194620,
+        "entries": 11609,
+        "labels": 34835,
+        "text_bytes": 194573,
         "max_entry_bytes": 65,
         "max_entry_labels": 5,
-        "header_entries": 11612,
-        "decompressed_bytes": 140113,
-        "encoded_leaves": 23162,
-        "encoded_label_bytes": 101859
+        "header_entries": 11609,
+        "decompressed_bytes": 140084,
+        "encoded_leaves": 23156,
+        "encoded_label_bytes": 101838
       },
       "native_metrics": {
-        "entries": 23162,
-        "labels": 57941,
-        "text_bytes": 364734,
+        "entries": 23156,
+        "labels": 57926,
+        "text_bytes": 364646,
         "max_entry_bytes": 65,
         "max_entry_labels": 5
       },
       "source_yaml": {
         "path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.yaml",
-        "sha256": "1bf75a7597133287f2682254e5481a3f8c0d76a6248b90e3a04782f90d1958c3",
-        "bytes": 264301,
+        "sha256": "fd78a4d469b2bd366dc7f834fe576308d016ecd2787c37c8efd1b54f8c8121be",
+        "bytes": 264236,
         "normalization": "canonical LF"
       },
       "domain_proof": {
         "schema_version": 1,
-        "insertions": 11612,
-        "canonical_predicates": 23162,
-        "canonical_sha256": "3523ffdd9b89ec19798bbc5787846c32913bebd0ae8143c66b5b003797e9b395",
-        "compact_entries": 11612
+        "insertions": 11609,
+        "canonical_predicates": 23156,
+        "canonical_sha256": "a646d00de7360a17d1086409175116b652e25f250ab099fc3d4598534b3632aa",
+        "compact_entries": 11609
       }
     },
     {
       "provider": "scki-fused-078-intl-site-ipcidr",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "dff1642ec54908d9f871ba758dbac92bfe9e16b1d388b4be87d462048e6db293",
@@ -4834,7 +4794,7 @@
     {
       "provider": "scki-fused-078-intl-site-ipcidr-no-resolve",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr-no-resolve.mrs",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr-no-resolve.mrs?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr-no-resolve.mrs?scki=v6.0.27",
       "behavior": "ipcidr",
       "format": "mrs",
       "sha256": "c1f8e1ec939ad00aceeab7ac7e9adeac56f2392e202fa8325adb3c6165f1a48b",
@@ -4865,7 +4825,7 @@
     {
       "provider": "scki-fused-078-intl-site-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "f38987d2c019349366104b6ab99fea342fe5e098bb8ff0361566d85a93a1f5bf",
@@ -4888,7 +4848,7 @@
     {
       "provider": "scki-fused-079-im-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-079-im-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-079-im-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-079-im-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "7b60f761ec9ba8a876183c2117fbde4f071b769c589dcf0fae0487e12fa8125c",
@@ -4911,7 +4871,7 @@
     {
       "provider": "scki-fused-080-netflix-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-080-netflix-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-080-netflix-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-080-netflix-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "575f04da869bb7bc37960506ba83c640e86659b54a700774d03e1222b23076bd",
@@ -4934,7 +4894,7 @@
     {
       "provider": "scki-fused-081-social-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-081-social-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-081-social-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-081-social-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "9cc17ddb5c9018583ea5113e7a0404050a47371ad1e7517590a8384adb4fb24f",
@@ -4957,7 +4917,7 @@
     {
       "provider": "scki-fused-082-google-residual",
       "original_path": "rulesets/generated/fused/mihomo/scki-fused-082-google-residual.yaml",
-      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-082-google-residual.yaml?scki=v6.0.26",
+      "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-082-google-residual.yaml?scki=v6.0.27",
       "behavior": "classical",
       "format": "yaml",
       "sha256": "fa7500fcb0cc80a55ed312e90fa091b4a49616fc92cfe917bdae34bde4b1b9b6",
@@ -4981,92 +4941,92 @@
   "assets": [
     {
       "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-001.mrs",
-      "sha256": "64e9fa57625e1041bded00134a37c06910c727a7e5cbf2bdbaf45b5c57c1be7a",
-      "bytes": 820470,
+      "sha256": "f74091ed6c70aa1dff1b4e38dccd2a7a3cfc9805d50d3a9112c536ac78a0d0cf",
+      "bytes": 822030,
       "metrics": {
-        "entries": 85617,
-        "labels": 292807,
-        "text_bytes": 1898654,
+        "entries": 85559,
+        "labels": 292777,
+        "text_bytes": 1901037,
         "max_entry_bytes": 112,
         "max_entry_labels": 9,
-        "header_entries": 85617,
-        "decompressed_bytes": 1494396,
-        "encoded_leaves": 171234,
-        "encoded_label_bytes": 1086790
+        "header_entries": 85559,
+        "decompressed_bytes": 1498127,
+        "encoded_leaves": 171118,
+        "encoded_label_bytes": 1089505
       },
       "native_metrics": {
-        "entries": 171234,
-        "labels": 499997,
-        "text_bytes": 3626074,
+        "entries": 171118,
+        "labels": 499995,
+        "text_bytes": 3630956,
         "max_entry_bytes": 112,
         "max_entry_labels": 9
       }
     },
     {
       "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-002.mrs",
-      "sha256": "b87526abc21517e5642923951480166ac5c692197f40abbeba28554213989779",
-      "bytes": 803460,
+      "sha256": "cfad0ba7e98ddc27d46f4855a01d7ad0f7238912434360b42f391dc1d9736d00",
+      "bytes": 804340,
       "metrics": {
-        "entries": 87987,
-        "labels": 293993,
-        "text_bytes": 1891803,
+        "entries": 87999,
+        "labels": 293997,
+        "text_bytes": 1892766,
         "max_entry_bytes": 126,
         "max_entry_labels": 12,
-        "header_entries": 87987,
-        "decompressed_bytes": 1476675,
-        "encoded_leaves": 175974,
-        "encoded_label_bytes": 1073909
+        "header_entries": 87999,
+        "decompressed_bytes": 1478825,
+        "encoded_leaves": 175998,
+        "encoded_label_bytes": 1075467
       },
       "native_metrics": {
-        "entries": 175974,
-        "labels": 499999,
-        "text_bytes": 3607632,
+        "entries": 175998,
+        "labels": 499995,
+        "text_bytes": 3609534,
         "max_entry_bytes": 126,
         "max_entry_labels": 12
       }
     },
     {
       "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-003.mrs",
-      "sha256": "f253f8bbd1ac90c1bde2e63e307e329d160e080e6edb9121f468f99204bfeb26",
-      "bytes": 1047242,
+      "sha256": "14f0caa7c9cbe62383fac8dfb230c69709475c7736094c35f63053a20e649255",
+      "bytes": 1048404,
       "metrics": {
-        "entries": 121519,
-        "labels": 360314,
-        "text_bytes": 2507499,
+        "entries": 121621,
+        "labels": 360037,
+        "text_bytes": 2511735,
         "max_entry_bytes": 111,
-        "max_entry_labels": 12,
-        "header_entries": 121519,
-        "decompressed_bytes": 1885382,
-        "encoded_leaves": 179665,
-        "encoded_label_bytes": 1371144
+        "max_entry_labels": 11,
+        "header_entries": 121621,
+        "decompressed_bytes": 1887906,
+        "encoded_leaves": 179765,
+        "encoded_label_bytes": 1372988
       },
       "native_metrics": {
-        "entries": 179665,
-        "labels": 499998,
-        "text_bytes": 3653829,
+        "entries": 179765,
+        "labels": 499997,
+        "text_bytes": 3661803,
         "max_entry_bytes": 111,
-        "max_entry_labels": 12
+        "max_entry_labels": 11
       }
     },
     {
       "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-004.mrs",
-      "sha256": "68ca59184d6572155127d2ffc38cd8bc16a71b9f92636c49e1c8114be158a1ce",
-      "bytes": 990753,
+      "sha256": "7ade3d327963a4a6fc2dfefc8a37c1b8490a233929159c6b76a654b7092a7d43",
+      "bytes": 963694,
       "metrics": {
-        "entries": 142294,
-        "labels": 407686,
-        "text_bytes": 2929270,
+        "entries": 138850,
+        "labels": 397411,
+        "text_bytes": 2858175,
         "max_entry_bytes": 198,
         "max_entry_labels": 11,
-        "header_entries": 142294,
-        "decompressed_bytes": 1927320,
-        "encoded_leaves": 142294,
-        "encoded_label_bytes": 1401650
+        "header_entries": 138850,
+        "decompressed_bytes": 1875264,
+        "encoded_leaves": 138850,
+        "encoded_label_bytes": 1363786
       },
       "native_metrics": {
-        "entries": 142294,
-        "labels": 407686,
-        "text_bytes": 2929270,
+        "entries": 138850,
+        "labels": 397411,
+        "text_bytes": 2858175,
         "max_entry_bytes": 198,
         "max_entry_labels": 11
       }
@@ -5123,25 +5083,25 @@
       {
         "id": "scki-fused-010-ad-domain-aerove-part-001",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-001.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-001.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-010-ad-domain-aerove-part-001.mrs",
-        "sha256": "64e9fa57625e1041bded00134a37c06910c727a7e5cbf2bdbaf45b5c57c1be7a",
-        "bytes": 820470,
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-001.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-010-ad-domain-aerove-part-001.mrs",
+        "sha256": "f74091ed6c70aa1dff1b4e38dccd2a7a3cfc9805d50d3a9112c536ac78a0d0cf",
+        "bytes": 822030,
         "metrics": {
-          "entries": 85617,
-          "labels": 292807,
-          "text_bytes": 1898654,
+          "entries": 85559,
+          "labels": 292777,
+          "text_bytes": 1901037,
           "max_entry_bytes": 112,
           "max_entry_labels": 9,
-          "header_entries": 85617,
-          "decompressed_bytes": 1494396,
-          "encoded_leaves": 171234,
-          "encoded_label_bytes": 1086790
+          "header_entries": 85559,
+          "decompressed_bytes": 1498127,
+          "encoded_leaves": 171118,
+          "encoded_label_bytes": 1089505
         },
         "native_metrics": {
-          "entries": 171234,
-          "labels": 499997,
-          "text_bytes": 3626074,
+          "entries": 171118,
+          "labels": 499995,
+          "text_bytes": 3630956,
           "max_entry_bytes": 112,
           "max_entry_labels": 9
         }
@@ -5149,25 +5109,25 @@
       {
         "id": "scki-fused-010-ad-domain-aerove-part-002",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-002.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-002.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-010-ad-domain-aerove-part-002.mrs",
-        "sha256": "b87526abc21517e5642923951480166ac5c692197f40abbeba28554213989779",
-        "bytes": 803460,
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-002.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-010-ad-domain-aerove-part-002.mrs",
+        "sha256": "cfad0ba7e98ddc27d46f4855a01d7ad0f7238912434360b42f391dc1d9736d00",
+        "bytes": 804340,
         "metrics": {
-          "entries": 87987,
-          "labels": 293993,
-          "text_bytes": 1891803,
+          "entries": 87999,
+          "labels": 293997,
+          "text_bytes": 1892766,
           "max_entry_bytes": 126,
           "max_entry_labels": 12,
-          "header_entries": 87987,
-          "decompressed_bytes": 1476675,
-          "encoded_leaves": 175974,
-          "encoded_label_bytes": 1073909
+          "header_entries": 87999,
+          "decompressed_bytes": 1478825,
+          "encoded_leaves": 175998,
+          "encoded_label_bytes": 1075467
         },
         "native_metrics": {
-          "entries": 175974,
-          "labels": 499999,
-          "text_bytes": 3607632,
+          "entries": 175998,
+          "labels": 499995,
+          "text_bytes": 3609534,
           "max_entry_bytes": 126,
           "max_entry_labels": 12
         }
@@ -5175,51 +5135,51 @@
       {
         "id": "scki-fused-010-ad-domain-aerove-part-003",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-003.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-003.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-010-ad-domain-aerove-part-003.mrs",
-        "sha256": "f253f8bbd1ac90c1bde2e63e307e329d160e080e6edb9121f468f99204bfeb26",
-        "bytes": 1047242,
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-003.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-010-ad-domain-aerove-part-003.mrs",
+        "sha256": "14f0caa7c9cbe62383fac8dfb230c69709475c7736094c35f63053a20e649255",
+        "bytes": 1048404,
         "metrics": {
-          "entries": 121519,
-          "labels": 360314,
-          "text_bytes": 2507499,
+          "entries": 121621,
+          "labels": 360037,
+          "text_bytes": 2511735,
           "max_entry_bytes": 111,
-          "max_entry_labels": 12,
-          "header_entries": 121519,
-          "decompressed_bytes": 1885382,
-          "encoded_leaves": 179665,
-          "encoded_label_bytes": 1371144
+          "max_entry_labels": 11,
+          "header_entries": 121621,
+          "decompressed_bytes": 1887906,
+          "encoded_leaves": 179765,
+          "encoded_label_bytes": 1372988
         },
         "native_metrics": {
-          "entries": 179665,
-          "labels": 499998,
-          "text_bytes": 3653829,
+          "entries": 179765,
+          "labels": 499997,
+          "text_bytes": 3661803,
           "max_entry_bytes": 111,
-          "max_entry_labels": 12
+          "max_entry_labels": 11
         }
       },
       {
         "id": "scki-fused-010-ad-domain-aerove-part-004",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-004.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-004.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-010-ad-domain-aerove-part-004.mrs",
-        "sha256": "68ca59184d6572155127d2ffc38cd8bc16a71b9f92636c49e1c8114be158a1ce",
-        "bytes": 990753,
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-004.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-010-ad-domain-aerove-part-004.mrs",
+        "sha256": "7ade3d327963a4a6fc2dfefc8a37c1b8490a233929159c6b76a654b7092a7d43",
+        "bytes": 963694,
         "metrics": {
-          "entries": 142294,
-          "labels": 407686,
-          "text_bytes": 2929270,
+          "entries": 138850,
+          "labels": 397411,
+          "text_bytes": 2858175,
           "max_entry_bytes": 198,
           "max_entry_labels": 11,
-          "header_entries": 142294,
-          "decompressed_bytes": 1927320,
-          "encoded_leaves": 142294,
-          "encoded_label_bytes": 1401650
+          "header_entries": 138850,
+          "decompressed_bytes": 1875264,
+          "encoded_leaves": 138850,
+          "encoded_label_bytes": 1363786
         },
         "native_metrics": {
-          "entries": 142294,
-          "labels": 407686,
-          "text_bytes": 2929270,
+          "entries": 138850,
+          "labels": 397411,
+          "text_bytes": 2858175,
           "max_entry_bytes": 198,
           "max_entry_labels": 11
         }
@@ -5229,8 +5189,8 @@
       {
         "id": "scki-fused-075-cn-site-domain-aerove-part-001",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-001.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-001.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-075-cn-site-domain-aerove-part-001.mrs",
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-001.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-075-cn-site-domain-aerove-part-001.mrs",
         "sha256": "aedcf06ac5bfc1f3b2ea958a2177dccc5acd9065dd00c9d28e8689c6065c321b",
         "bytes": 486894,
         "metrics": {
@@ -5255,8 +5215,8 @@
       {
         "id": "scki-fused-075-cn-site-domain-aerove-part-002",
         "asset_path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-002.mrs",
-        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-002.mrs?scki=v6.0.26-meow.7",
-        "cache_path": "./ruleset/v6.0.26-meow.7/scki-fused-075-cn-site-domain-aerove-part-002.mrs",
+        "url": "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Meow%E5%86%85%E6%A0%B8%E7%B3%BB/Aerove%20Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-002.mrs?scki=v6.0.27-meow.7",
+        "cache_path": "./ruleset/v6.0.27-meow.7/scki-fused-075-cn-site-domain-aerove-part-002.mrs",
         "sha256": "960cb07cdab64f5f3302d4599a6a607b4fb15817680cc8829af4334fcef30628",
         "bytes": 93499,
         "metrics": {

@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-surge-manual.zh-CN.md)
 
+
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. [Surge rules](https://manual.nssurge.com/rule.html) were reviewed; existing RULE-SET targets were retained without new rule types. DNS, fake-IP, sniffing, other push traffic, and node groups were unchanged. No new fields, minimum versions, or device-success claims were added.

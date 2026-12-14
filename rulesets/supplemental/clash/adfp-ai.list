@@ -5,3 +5,12 @@ DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,a-api.anthropic.com
 DOMAIN,a-cdn.anthropic.com
 DOMAIN,origin-tracker.githubusercontent.com
+# v6.0.27 AI-GUARD: current-generation AI services that were uncovered or had
+# drifted into the GFW/international catch-alls. First-party service sites were
+# reviewed 2026-12-14; this only fixes routing classification.
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,leonardo.ai

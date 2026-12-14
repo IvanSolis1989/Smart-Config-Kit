@@ -14,6 +14,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project README](../../README.md) · [Documentation index](../../docs/README.md)
 
+## v6.0.27-sing.18 (2026-12-14)
+- Pin the YouTube InnerTube and thumbnail hosts in `scki-youtube-guard` so they no longer leave through the earlier Google provider; the pruned `scki-fused-049-youtube` segment disappears from the rule-set list.
+- Add the `scki-adfp-ai` AI-service routing exceptions (ElevenLabs, Luma, Pika, Ideogram, Leonardo) and `scki-adfp-payments` `stripe.com` protection ahead of the broad AI block.
+- Move shared SaaS suffixes (Auth0, Algolia, Intercom, LaunchDarkly) and IdenTrust to their own guards, and pin long-tail streaming/game hosts (MUBI, HIDIVE, Shudder, Criterion, KKBOX, Valorant).
+- Renew the fused rule-set revision for v6.0.27; the generated Full profile still targets minimum sing-box 1.14.3 and the 1.13 variant keeps `download_detour`.
 ## v6.0.26-sing.17 (2026-12-11)
 
 - Evaluate the local/private baseline before every ad and business rule set; LAN, NAS, printer and mDNS traffic no longer walks the remote guard rule sets or triggers DNS.

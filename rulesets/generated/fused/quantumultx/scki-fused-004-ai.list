@@ -4,3 +4,9 @@ host, o33249.ingest.us.sentry.io
 host, a-api.anthropic.com
 host, a-cdn.anthropic.com
 host, origin-tracker.githubusercontent.com
+host-suffix, elevenlabs.io
+host-suffix, lumalabs.ai
+host-suffix, luma.ai
+host-suffix, pika.art
+host-suffix, ideogram.ai
+host-suffix, leonardo.ai

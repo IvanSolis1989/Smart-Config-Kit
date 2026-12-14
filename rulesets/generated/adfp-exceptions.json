@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "source_graph_version": "v6.0.26",
-  "registry_sha256": "214bacf8b574f4c431373880af0adc8a7e6b1e256abde496b439a07f3c313601",
-  "total_records": 41,
+  "source_graph_version": "v6.0.27",
+  "registry_sha256": "1288345afc26cb6976cb44756ede10fa33d33d95e6a1fdfb9422e78d2c3161e5",
+  "total_records": 48,
   "coverage": {
     "scki-adfp-direct": 31,
     "scki-adfp-intl-site": 3,
-    "scki-adfp-payments": 1,
-    "scki-adfp-ai": 6
+    "scki-adfp-payments": 2,
+    "scki-adfp-ai": 12
   },
   "ordered_provider_indices": {
     "scki-adfp-direct": 1,
@@ -19,8 +19,8 @@
   "scope": "Registered payload coverage, matching boundaries and static early first-match probes; no live-client claim.",
   "registry": {
     "path": "rulesets/source/adfp-exceptions.json",
-    "sha256": "214bacf8b574f4c431373880af0adc8a7e6b1e256abde496b439a07f3c313601",
-    "bytes": 43262,
+    "sha256": "1288345afc26cb6976cb44756ede10fa33d33d95e6a1fdfb9422e78d2c3161e5",
+    "bytes": 50715,
     "text_normalization": "LF"
   },
   "payloads": [
@@ -38,14 +38,14 @@
     },
     {
       "path": "rulesets/supplemental/clash/adfp-payments.list",
-      "sha256": "f52adb7e55629d4bdb8cd32b787a2d72200b5b6e20d617079403c42a130f2068",
-      "bytes": 25,
+      "sha256": "393adfa693eee675b2cdcebd517a1e8a7d830f4c74b0f381cd517d0fd0f21dd8",
+      "bytes": 267,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/supplemental/clash/adfp-ai.list",
-      "sha256": "bce1233065d484b7c0988aa47096361a7192f8991ce2bfe7584d58e927b3c4f8",
-      "bytes": 279,
+      "sha256": "83562994f5f9cdfb37d0a02a94fb19adf1209e2845f7a4260e8050120eb8f43f",
+      "bytes": 651,
       "text_normalization": "LF"
     }
   ],
@@ -361,6 +361,90 @@
       "resolution": "unresolved",
       "expected_policy": "DIRECT",
       "exception_id": "wechat-connection-hkshort"
+    },
+    {
+      "host": "stripe.com",
+      "resolution": "unresolved",
+      "expected_policy": "🏦 金融支付",
+      "exception_id": "v6027-stripe-payments"
+    },
+    {
+      "host": "checkout.stripe.com",
+      "resolution": "unresolved",
+      "expected_policy": "🏦 金融支付",
+      "exception_id": "v6027-stripe-payments"
+    },
+    {
+      "host": "elevenlabs.io",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-elevenlabs"
+    },
+    {
+      "host": "api.elevenlabs.io",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-elevenlabs"
+    },
+    {
+      "host": "lumalabs.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-lumalabs"
+    },
+    {
+      "host": "dream-machine.lumalabs.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-lumalabs"
+    },
+    {
+      "host": "luma.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-luma-ai"
+    },
+    {
+      "host": "www.luma.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-luma-ai"
+    },
+    {
+      "host": "pika.art",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-pika"
+    },
+    {
+      "host": "www.pika.art",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-pika"
+    },
+    {
+      "host": "ideogram.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-ideogram"
+    },
+    {
+      "host": "api.ideogram.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-ideogram"
+    },
+    {
+      "host": "leonardo.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-leonardo"
+    },
+    {
+      "host": "app.leonardo.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-leonardo"
     }
   ],
   "ordered_positive_probes": [
@@ -1298,6 +1382,258 @@
         "index": 0,
         "policy": "DIRECT",
         "provider": "scki-fused-001-direct-domain"
+      }
+    },
+    {
+      "host": "stripe.com",
+      "resolution": "unresolved",
+      "expected_policy": "🏦 金融支付",
+      "exception_id": "v6027-stripe-payments",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🏦 金融支付",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,stripe.com",
+        "entryIndex": 1,
+        "index": 3,
+        "policy": "🏦 金融支付",
+        "provider": "scki-fused-003-payments-domain"
+      }
+    },
+    {
+      "host": "checkout.stripe.com",
+      "resolution": "unresolved",
+      "expected_policy": "🏦 金融支付",
+      "exception_id": "v6027-stripe-payments",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🏦 金融支付",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,stripe.com",
+        "entryIndex": 1,
+        "index": 3,
+        "policy": "🏦 金融支付",
+        "provider": "scki-fused-003-payments-domain"
+      }
+    },
+    {
+      "host": "elevenlabs.io",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-elevenlabs",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,elevenlabs.io",
+        "entryIndex": 6,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "api.elevenlabs.io",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-elevenlabs",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,elevenlabs.io",
+        "entryIndex": 6,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "lumalabs.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-lumalabs",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,lumalabs.ai",
+        "entryIndex": 7,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "dream-machine.lumalabs.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-lumalabs",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,lumalabs.ai",
+        "entryIndex": 7,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "luma.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-luma-ai",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,luma.ai",
+        "entryIndex": 8,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "www.luma.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-luma-ai",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,luma.ai",
+        "entryIndex": 8,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "pika.art",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-pika",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,pika.art",
+        "entryIndex": 9,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "www.pika.art",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-pika",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,pika.art",
+        "entryIndex": 9,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "ideogram.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-ideogram",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,ideogram.ai",
+        "entryIndex": 10,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "api.ideogram.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-ideogram",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,ideogram.ai",
+        "entryIndex": 10,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "leonardo.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-leonardo",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,leonardo.ai",
+        "entryIndex": 11,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
+      }
+    },
+    {
+      "host": "app.leonardo.ai",
+      "resolution": "unresolved",
+      "expected_policy": "🤖 AI 服务",
+      "exception_id": "v6027-leonardo",
+      "mode": "full-static",
+      "status": "match",
+      "actual_policy": "🤖 AI 服务",
+      "evidence": {
+        "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+        "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
+        "entry": "DOMAIN-SUFFIX,leonardo.ai",
+        "entryIndex": 11,
+        "index": 4,
+        "policy": "🤖 AI 服务",
+        "provider": "scki-fused-004-ai-domain"
       }
     }
   ]

@@ -1,1 +1,5 @@
 DOMAIN-SUFFIX,paddle.com
+# v6.0.27 PAY-GUARD: the Copilot classical provider ships shared checkout/auth
+# suffixes (stripe.com), so Stripe left through the AI group before the payments
+# block. Pin the first-party apex ahead of the AI rules.
+DOMAIN-SUFFIX,stripe.com

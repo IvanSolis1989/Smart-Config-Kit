@@ -7,6 +7,9 @@ const os = require('node:os');
 const { clientDirectory } = require('../lib/client-layout');
 const { spawnSync } = require('node:child_process');
 const root = path.resolve(__dirname, '../..');
+// Derive the generated rule count from the fused manifest so a pruned empty
+// segment does not require a hardcoded fixture update.
+const EXPECTED_RULES = JSON.parse(fs.readFileSync(path.join(root, 'rulesets/generated/fused/manifest.json'), 'utf8')).generated_passwall_files;
 const shell = process.platform === 'win32' ? 'C:/Program Files/Git/bin/bash.exe' : '/bin/sh';
 
 function runScript(t, app, backend, mode = '--replace', options = {}) {
@@ -81,14 +84,14 @@ for (const app of ['Passwall', 'Passwall2']) {
   test(`${app} accepts ordinary nodes without protocol and a non-shunt Xray node`, t => {
     const result = runScript(t, app, 'sing-box', '--append', { ordinary: true });
     assert.equal(result.status, 0, result.stderr);
-    assert.equal(result.writes.filter(x => x.startsWith('add ')).length, 78);
+    assert.equal(result.writes.filter(x => x.startsWith('add ')).length, EXPECTED_RULES);
     assert.equal(result.writes.filter(x => x.startsWith('commit ')).length, 1);
   });
   for (const mode of ['--replace', '--append']) test(`${app} executes all generated rules with verified sing-box (${mode})`, t => {
     const result = runScript(t, app, 'sing-box', mode);
     assert.equal(result.status, 0, result.stderr);
-    assert.equal(result.writes.filter(x => x.startsWith('add ')).length, 78);
-    assert.equal(result.writes.filter(x => x.startsWith('add_list ') && x.includes('.domain_list=rule-set:remote:')).length, 78);
+    assert.equal(result.writes.filter(x => x.startsWith('add ')).length, EXPECTED_RULES);
+    assert.equal(result.writes.filter(x => x.startsWith('add_list ') && x.includes('.domain_list=rule-set:remote:')).length, EXPECTED_RULES);
     assert.equal(result.writes.filter(x => x.startsWith('commit ')).length, 1);
     assert.equal(result.writes.filter(x => x.startsWith('delete ')).length, 0);
   });

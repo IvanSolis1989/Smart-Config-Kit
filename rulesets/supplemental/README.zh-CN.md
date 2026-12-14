@@ -62,3 +62,7 @@ These exceptions do not cover `weixin.qq.com` or child hosts. The advertising ne
 `clash/adfp-direct.list` 在广告规则前仅对 `static.dingtalk.com` 和 `mcs.doubao.com` 做精确直连。[Issue #203](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/203) 报告两个域名被拒绝时图片加载失败。冻结的 HaGeZi Ultimate 输入和生成规则都能复现拦截。[钉钉 CLI 讨论](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/issues/273) 记录了 `static.dingtalk.com/media/` 图片链接。
 
 [HaGeZi #7801](https://github.com/hagezi/dns-blocklists/issues/7801) 将 `mcs.doubao.com` 分类为遥测。本次针对报告做兼容性放行，该主机的遥测请求也可以通过。豆包图片加载是否恢复仍需在报告者的客户端验证。两个例外仅覆盖上述主机名，`log.doubao.com` 和 `resolver.dingtalk.com` 继续拦截。
+## v6.0.27 分流分类例外
+blackmatrix7 的 Copilot classical provider 把共享收款、身份、搜索与客服组件后缀和 Copilot 端点合并在同一清单里。本次发布前 `stripe.com` 被 AI 组提前截获而非金融支付组，`auth0.com`、`algolia.net`、`intercom.io`、`launchdarkly.com`、`identrust.com` 同样被 AI 区块吞掉。现在 `clash/adfp-payments.list` 把 `stripe.com` 锚定到金融支付，`clash/tools-guard.list` 承载共享 SaaS 后缀，`clash/intl-site-guard.list` 承载 `identrust.com`。
+同一轮复核还发现 `elevenlabs.io`、`lumalabs.ai`、`luma.ai`、`pika.art`、`ideogram.ai`、`leonardo.ai` 等当代 AI 服务未被覆盖或落入受限网站/国际兜底。`clash/adfp-ai.list` 在广谱规则前把它们锚定到 AI 策略。`clash/youtube-guard.list` 补入被 `googleapis.com`/`googleusercontent.com` 后缀遮蔽的 YouTube InnerTube 与缩略图主机，使 YouTube API 不再走 Google 组。
+以上仅为分流分类例外；各域名于 2026-12-14 对照官方站点核对，不声称当前广告清单会拦截这些主机。父子域与相似域名按注册表记录保持例外范围之外。

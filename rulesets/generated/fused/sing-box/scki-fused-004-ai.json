@@ -9,6 +9,14 @@
         "a-api.anthropic.com",
         "a-cdn.anthropic.com",
         "origin-tracker.githubusercontent.com"
+      ],
+      "domain_suffix": [
+        "elevenlabs.io",
+        "lumalabs.ai",
+        "luma.ai",
+        "pika.art",
+        "ideogram.ai",
+        "leonardo.ai"
       ]
     }
   ]

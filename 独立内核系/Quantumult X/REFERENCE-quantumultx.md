@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-quantumultx.zh-CN.md)
 
+
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. The [official sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf) was reviewed; existing filter_remote tag/force-policy and local-rule policies were retained. DNS, fake-IP, sniffing, other push traffic, and node groups did not change. No fields, minimum versions, or real-device success claims were added.

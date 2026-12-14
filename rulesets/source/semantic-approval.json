@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "beforeIdentity": "b8ac3f9a4b316ce272f65907a23b4ff5b24cc1cbbb83a2b272862d006dae5d88",
-  "afterIdentity": "3f9b859930541657594e8b486b3a61db23b13f3ead21b8239e68d74b25ccbc3b",
-  "reviewedChangeDigest": "fc637165bb853208f6507c240c418256861094c1219ed6562dfeabd652539d26",
-  "reviewedEvidenceDigest": "7db7ec442f3c5c3f3981d6463bb5aa5874119c62e7930be27f15d42499d49353",
-  "acknowledgedUndecidableDigest": "decf8115f5bf85ce4ada410177436c127cc32840e65dbc324f23e2ba9981c1c9",
+  "beforeIdentity": "07a12796f14887350efd719499169643b7fe8109ab8903ec5a6841ae4b06f7c5",
+  "afterIdentity": "b679ef5bdf67e54f877e9603212fa96305ba4edb3458f963237d1cb13cf8b95e",
+  "reviewedChangeDigest": "14b454264ff16e1fcce7e57e81a8944b651c3b025c345f8d2740e74f0b143c45",
+  "reviewedEvidenceDigest": "5b43cf5a5032e2c2e1de7d5473cfb8aba0e0fea8b3d3031f5af47562bce59454",
+  "acknowledgedUndecidableDigest": "8f6375c9dd78e9db0f94a7d2a5adf3456f9ece0d221f049db54d5ddb37021714",
   "acknowledgeTruncation": true,
-  "baselineRef": "aefb06b3bdf62c6cb2786226b77ddaf8a5bceb7d",
-  "reason": "Reviewed for the maintainer-authorized v6.0.25 publication. The delta contains the scheduled MetaCubeX sync exercised by the weekly workflow plus two local guard anchors: Microsoft Flight Simulator service domains are pinned ahead of the shared azureedge.net CDN fallback, and the CHINANET-FJ 1.0.1.0/24 and 1.0.2.0/23 blocks dropped by upstream geoip:cn drift are pinned to the domestic IP policy. The bounded domain-projection report records 64 changed providers, 401 route changes and 649 undecidable witnesses; truncation and unknown witnesses are acknowledged, not converted into match conclusions. Focused verification: domestic-route-regression 16/16 keeps flightsimulator.azureedge.net and flightsimulator.com on Microsoft while foo.azureedge.net and notflightsimulator.azureedge.net remain international; official sing-box 1.13 and 1.14 passed 8/8 schema tests including 1.0.1.1 and 240e::1 cn-ip matches and 1.0.0.255 and 2606:4700:4700::1111 non-matches; JS overwrite, strict artifact contracts (2326 checks), PROCESS-NAME, asset-size and ADFP validations passed."
+  "baselineRef": "dece1c2182367551f1ce7801ec05c64cf0ef41bd",
+  "reason": "Reviewed for the maintainer-authorized v6.0.27 publication. Changes: (1) YouTube InnerTube/thumbnail hosts pinned in scki-youtube-guard so they no longer leave through the earlier google provider; the emptied scki-fused-049-youtube segment is pruned; (2) seven routing-classification exceptions added to scki-adfp-ai/scki-adfp-payments with first-party evidence records (ElevenLabs, Luma, Pika, Ideogram, Leonardo, stripe.com); (3) shared SaaS suffixes Auth0/Algolia/Intercom/LaunchDarkly moved to scki-tools-guard and IdenTrust to scki-intl-site-guard; (4) long-tail streaming/game hosts pinned (MUBI, HIDIVE, Shudder, Criterion, KKBOX, Valorant). The bounded domain-projection report records 20 changed providers, 19236 entry changes, 442 route changes and 689 undecidable witnesses; truncation and unknown witnesses are acknowledged, not converted into match conclusions. Focused verification: stripe.com now first-matches the payments guard; youtubei.googleapis.com first-matches the YouTube guard; elevenlabs.io first-matches the AI guard; strict artifact contracts, JS overwrites, PROCESS-NAME, asset-size, ADFP registry and Karing checks pass."
 }

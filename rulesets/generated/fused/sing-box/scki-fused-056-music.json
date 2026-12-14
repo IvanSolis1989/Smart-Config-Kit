@@ -104,7 +104,8 @@
         "qobuz.us",
         "quobuz.com",
         "quobuz.fr",
-        "static-qobuz.com"
+        "static-qobuz.com",
+        "kkbox.com"
       ],
       "ip_cidr": [
         "52.211.1.180/32",

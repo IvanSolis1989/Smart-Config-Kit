@@ -120,7 +120,7 @@ ChatGPT、Claude 桌面端按目的地址分流。官方服务域名继续进入
 - Shadowrocket / Surge / Loon / Quantumult X / Egern：`rulesets/generated/fused/<platform>/scki-fused-*`
 - sing-box：`rulesets/generated/fused/sing-box/scki-fused-*.srs`；GUI 导入边界见对应教程
 - v2rayN Xray：由 fused sing-box JSON 展平成 Xray `RuleObject`
-- Passwall / Passwall2：78 条 `rule-set:remote` fused `.srs`，仅用于 sing-box 分流后端
+- Passwall / Passwall2：77 条 `rule-set:remote` fused `.srs`，仅用于 sing-box 分流后端
 
 </details>
 

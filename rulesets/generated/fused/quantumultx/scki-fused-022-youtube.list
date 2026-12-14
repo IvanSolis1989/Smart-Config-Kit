@@ -5,3 +5,9 @@ host-suffix, ytimg.com
 host-suffix, ggpht.com
 host-suffix, youtube-nocookie.com
 host-suffix, youtubekids.com
+host, yt3.googleusercontent.com
+host-suffix, youtube.googleapis.com
+host-suffix, youtubeembeddedplayer.googleapis.com
+host-suffix, youtubei.googleapis.com
+host-suffix, youtube-ui.l.google.com
+host-suffix, wide-youtube.l.google.com

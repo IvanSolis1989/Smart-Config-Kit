@@ -34,7 +34,7 @@ Native client URL fields/rule syntax, asset formats, rule contents, policy targe
 
 Empty-content references were handled by platform capability. `scki-fused-019-work.list` contains only a newline, so its empty `RULE-SET` reference was removed from Shadowrocket, Loon, and Quantumult X. Surge’s corresponding four `PROCESS-NAME` rules have actual content and were retained.
 
-The generator removes only unsupported or content-free remote references. Original payloads and effective policy order are unchanged. In v6.0.19 configurations, remote fused-rule line counts are Shadowrocket 77, Surge 78, Loon 77, and Quantumult X 77.
+The generator removes only unsupported or content-free remote references. Original payloads and effective policy order are unchanged. In v6.0.27 configurations, remote fused-rule line counts are Shadowrocket 76, Surge 77, Loon 76, and Quantumult X 76. (v6.0.19 recorded 77/78/77/77.)
 
 Count other clients from their own effective configurations rather than extrapolating these figures.
 

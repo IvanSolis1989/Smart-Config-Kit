@@ -3,6 +3,7 @@
 
 **English** | [简体中文](REFERENCE-mihomo-wiki.zh-CN.md)
 
+
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
 > Reviewed 2026-11-28. Both [CMFA v2.11.37](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37) and the [November 18 prerelease](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha) point to Mihomo v1.19.34 (`0455d0d`), as shown by the linked core in the [dependency update](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/856/files). The [VPN hotspot fix](https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864) is App-level and is listed for the prerelease. Keep `Subscribe`, MRS, group `exclude-type` and `empty-fallback` in the existing YAML contract. On device, verify provider fetch, one populated region, an empty regional group and a first-match result. Hotspot routing with private-network bypass requires its own handset and peer check.

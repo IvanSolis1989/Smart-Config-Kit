@@ -4,6 +4,7 @@
 **English** | [简体中文](REFERENCE-passwall2.zh-CN.md)
 
 
+
 > Updated on 2026-11-28. The current review covers 26.11.23-1 and the subscription DNS and shunt backends used by that release.
 
 <a id="current-review"></a>

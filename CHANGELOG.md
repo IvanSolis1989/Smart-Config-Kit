@@ -16,6 +16,13 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.27 (2026-12-14)
+- ★ YT-API-GUARD：`youtubei.googleapis.com`、`youtube.googleapis.com`、`youtubeembeddedplayer.googleapis.com`、`youtube-ui.l.google.com`、`wide-youtube.l.google.com`、`yt3.googleusercontent.com` 前置到 `scki-youtube-guard`，YouTube API 与缩略图不再被更早的 Google provider 吞掉；被清空的 YouTube 融合段已剪除。
+- ★ AI-2026：`elevenlabs.io`、`lumalabs.ai`、`luma.ai`、`pika.art`、`ideogram.ai`、`leonardo.ai` 以首方站点依据写入 `scki-adfp-ai`，避免落入国际兜底或 `geosite gfw`。
+- ★ SHARED-INFRA：`stripe.com` 归入金融支付；`auth0.com`、`algolia.net`、`intercom.io`、`launchdarkly.com` 改走工具与服务；`identrust.com` 归入国际站点 CA 守卫。上述共享后缀此前由 blackmatrix7 Copilot 清单带入 AI 区块。
+- ★ LONG-TAIL：`mubi.com`、`hidive.com`、`shudder.com`、`criterionchannel.com` 归入其他国外流媒体；`kkbox.com` 归入音乐流媒体；`valorant.com`、`playvalorant.com` 归入国外游戏。
+- 研究结论与未采纳项（宽泛 geosite 类别、Amazon/GFW 重排、Stash pre-matching、`fake-ip-disable-mapping`）见[深度分流研究](docs/research/2026-12-14-deep-routing-research.md)。
+- 全端同步再生：CMFA / Clash Party / OpenClash / FlClash / Stash / Egern / Shadowrocket / Surge / Loon / Quantumult X / Sing-box / v2rayN / Passwall / Passwall2 / Karing / Meow。
 ## v6.0.26 (2026-12-11)
 
 - ★ FIX#LAN-FIRST：本地/私有网段直连基线前移到全部业务规则之前，局域网、NAS、打印机与 mDNS 流量不再经过广告/威胁情报规则集，也不会触发无谓 DNS 解析。

@@ -126,7 +126,7 @@ Compiled outputs are distributed by platform:
 - Shadowrocket / Surge / Loon / Quantumult X / Egern: `rulesets/generated/fused/<platform>/scki-fused-*`
 - sing-box: `rulesets/generated/fused/sing-box/scki-fused-*.srs`; see the relevant guide for GUI import limits.
 - v2rayN Xray: fused sing-box JSON flattened into Xray `RuleObject` entries.
-- Passwall / Passwall2: 78 `rule-set:remote` fused `.srs` entries, only for the sing-box routing backend.
+- Passwall / Passwall2: 77 `rule-set:remote` fused `.srs` entries, only for the sing-box routing backend.
 
 </details>
 

@@ -22,6 +22,11 @@
 
 - Accept Git's CRLF checkout in the shared artifact and Karing generation checks. Document the first explicit ZeroTier selection and the device cache lifecycle.
 
+## v6.0.27-dns.34 / v6.0.27-normal.34 (2026-12-14)
+- Pin the YouTube InnerTube and thumbnail hosts in  so they no longer leave through the earlier Google provider; the emptied fused YouTube provider segment is pruned (170 rules / 147 providers).
+- Route  to payments, and move shared Auth0/Algolia/Intercom/LaunchDarkly/IdenTrust hosts out of the AI block.
+- Add current AI services (ElevenLabs, Luma, Pika, Ideogram, Leonardo) to the AI guard, and pin MUBI, HIDIVE, Shudder, Criterion, KKBOX and Valorant to their business groups.
+- Regenerate the fused rule-set revision v6.0.27. See the [deep routing research](../../docs/research/2026-12-14-deep-routing-research.md).
 ## v6.0.26-dns.33 / v6.0.26-normal.33 (2026-12-11)
 
 - ★ FIX#LAN-FIRST：`scki-local-direct` 前移到 `rules` 首位，并补齐 RFC1918/回环/链路本地/CGNAT/组播与 IPv6 ULA 网段（全部 `no-resolve`）以及 `.lan/.local/.home.arpa`，局域网请求不再先扫 8 组 guard/广告规则集。

@@ -23,7 +23,7 @@ const NATIVE_PATH = `${CLIENT_DIR}/Meow(meow).yaml`;
 const CMFA_PATH = 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml';
 const MANIFEST_PATH = `${FAMILY_DIR}/adapter-manifest.json`;
 const VERSION = `${SOURCE_GRAPH_VERSION}-meow.15`;
-const BUILD = '2026-12-10';
+const BUILD = '2026-12-14';
 const NATIVE_VERSION = `${SOURCE_GRAPH_VERSION}-meow.11`;
 const NATIVE_BUILD = BUILD;
 const canonical = text => text.replace(/\r\n/g, '\n');

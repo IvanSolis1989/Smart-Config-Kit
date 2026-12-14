@@ -4,6 +4,7 @@
 **English** | [简体中文](REFERENCE-sing-box.zh-CN.md)
 
 
+
 > Reviewed on 2026-11-28 (previous review 2026-10-28). The official current stable is 1.14.6 and the 1.15 prerelease changes the default TUN stack. See the version-specific checks and client boundaries below.
 
 <a id="compatibility-review-2026-11-28"></a>

@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.26';
+const SOURCE_GRAPH_VERSION = 'v6.0.27';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -1640,6 +1640,9 @@ function injectRules(config, quicPolicy) {
     `RULE-SET,overcast,${BIZ.MUSIC}`,
     `RULE-SET,lastfm,${BIZ.MUSIC}`,
     `RULE-SET,qobuz,${BIZ.MUSIC}`,
+    // v6.0.27 MUSIC-GUARD: kkbox.com is inside geosite gfw and previously left the
+    // GFW group; a dedicated music group exists, so pin it ahead of the GFW block.
+    `DOMAIN-SUFFIX,kkbox.com,${BIZ.MUSIC}`,
 
     // ============ 🇭🇰 香港流媒体 ============
     // v5.4.27 CLEAN#165: mytvsuper.com/nowe.com/rthk.hk/cabletv.com.hk 已被同策略 RULE-SET 覆盖，移除直写
@@ -1780,6 +1783,12 @@ function injectRules(config, quicPolicy) {
     `RULE-SET,paramount,${BIZ.STREAM_OTHER}`,
     `RULE-SET,peacock,${BIZ.STREAM_OTHER}`,
     `RULE-SET,twitch,${BIZ.STREAM_OTHER}`,
+    // v6.0.27 STREAM-GUARD: long-tail streaming hosts that the GFW/international
+    // catch-alls captured (mubi.com) or never covered (hidive/shudder/criterion).
+    `DOMAIN-SUFFIX,mubi.com,${BIZ.STREAM_OTHER}`,
+    `DOMAIN-SUFFIX,hidive.com,${BIZ.STREAM_OTHER}`,
+    `DOMAIN-SUFFIX,shudder.com,${BIZ.STREAM_OTHER}`,
+    `DOMAIN-SUFFIX,criterionchannel.com,${BIZ.STREAM_OTHER}`,
     `DOMAIN-SUFFIX,crunchyroll.com,${BIZ.STREAM_OTHER}`,
     `DOMAIN-SUFFIX,vrv.co,${BIZ.STREAM_OTHER}`,
     `DOMAIN-SUFFIX,pluto.tv,${BIZ.STREAM_OTHER}`,
@@ -1994,6 +2003,10 @@ function injectRules(config, quicPolicy) {
     // CLEAN#165: 下列直写域名已被同策略 RULE-SET 覆盖（ubi/riot/rockstar/gog/supercell/garena/hoyoverse）
     `RULE-SET,rockstar,${BIZ.GAME_INTL}`,
     `RULE-SET,riot,${BIZ.GAME_INTL}`,
+    // v6.0.27 GAME-GUARD: riotgames.com is covered by the Riot provider but the
+    // Valorant client/store apex domains are not; keep them on the game policy.
+    `DOMAIN-SUFFIX,valorant.com,${BIZ.GAME_INTL}`,
+    `DOMAIN-SUFFIX,playvalorant.com,${BIZ.GAME_INTL}`,
     `RULE-SET,gog,${BIZ.GAME_INTL}`,
     `RULE-SET,supercell,${BIZ.GAME_INTL}`,
     `RULE-SET,garena,${BIZ.GAME_INTL}`,

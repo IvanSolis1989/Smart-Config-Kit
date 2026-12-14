@@ -4,6 +4,9 @@
     {
       "domain": [
         "client.relay.crisp.chat"
+      ],
+      "domain_suffix": [
+        "identrust.com"
       ]
     }
   ]
