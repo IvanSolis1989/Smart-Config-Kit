@@ -1,5 +1,5 @@
 'use strict';
-// Local Issue bridge v1.0.7. GitHub is the durable inbox; only this process publishes.
+// Local Issue bridge v1.0.8. GitHub is the durable inbox; only this process publishes.
 const { POLICY, language, text, assertLanguage, assertReplyLanguage } = require('./ai-issue-language');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -116,7 +116,12 @@ class Worker {
     this.state = fs.existsSync(this.stateFile) ? readJSON(this.stateFile) : { schemaVersion: 1, cursor: this.config.enabledAfter, tasks: {} };
     if (this.state.schemaVersion !== 1 || !this.state.tasks || !Number.isFinite(Date.parse(this.state.cursor))) throw new Error('Invalid worker state; refusing to discard it');
     for (const record of Object.values(this.state.tasks)) {
-      if (ACTIVE.has(record.status)) { record.status = 'interrupted'; record.error = 'Worker stopped during execution; inspect saved session before explicit retry'; }
+      if (ACTIVE.has(record.status)) {
+        const stage = record.status === 'validating' ? record.status : record.phase;
+        if (stage) record.failureStage = stage;
+        delete record.phase;
+        record.status = 'interrupted'; record.error = 'Worker stopped during execution; inspect saved session before explicit retry';
+      }
     }
     this.save();
   }
@@ -194,7 +199,11 @@ class Worker {
   async prepare(record) {
     const bare = path.join(this.config.worktreeRoot, 'repository.git');
     const origin = `https://github.com/${this.config.repository}.git`;
-    if (!fs.existsSync(bare)) await this.prepareGit('clone', ['clone', '--bare', '--filter=blob:none', origin, bare], undefined, () => !fs.existsSync(bare));
+    if (!fs.existsSync(bare)) {
+      record.phase = 'clone'; this.save();
+      await this.prepareGit('clone', ['clone', '--bare', '--filter=blob:none', origin, bare], undefined, () => !fs.existsSync(bare));
+    }
+    record.phase = 'repository'; this.save();
     if (await this.git(['--git-dir', bare, 'remote', 'get-url', 'origin']) !== origin) throw new Error('Unexpected bridge Git remote');
     if (process.platform === 'win32') {
       // The MSIX physical install path and repository filenames can exceed MAX_PATH.
@@ -202,8 +211,10 @@ class Worker {
       // Generated artifacts are checked against the same bytes used in CI.
       await this.git(['--git-dir', bare, 'config', '--local', 'core.autocrlf', 'false']);
     }
+    record.phase = 'fetch'; this.save();
     await this.prepareGit('fetch', ['--git-dir', bare, 'fetch', '--no-tags', 'origin', 'main']);
     record.baseSha = await this.git(['--git-dir', bare, 'rev-parse', 'FETCH_HEAD']);
+    record.phase = 'checkout';
     const suffix = taskId(`${record.task.taskKey}-${record.attempt || 1}`);
     record.branch = `codex/issue-${record.task.issueNumber}-${suffix}`;
     record.cwd = path.join(this.config.worktreeRoot, `issue-${record.task.issueNumber}-${suffix}`);
@@ -291,6 +302,7 @@ class Worker {
     throw new Error(`Remote validation timed out; inspect ${record.validationRunUrl || VALIDATION_WORKFLOW}`);
   }
   async publish(record, result) {
+    record.phase = 'publication-preflight'; this.save();
     if (record.task.mode === 'followup') throw new Error('Author follow-up cannot publish code');
     if (this.signal?.aborted) throw new Error('Worker stopped before publication');
     if (await this.git(['rev-parse', 'HEAD'], record.cwd) !== record.baseSha ||
@@ -321,6 +333,7 @@ class Worker {
     // --raw includes index/blob identities; establish the baseline after staging/commit.
     const fingerprint = await this.fingerprint(record);
     record.draftReply = result.reply;
+    delete record.phase;
     record.status = 'validating'; this.save();
     // Candidate code executes only on an ephemeral, read-only-credential GitHub runner.
     await this.git(['push', 'origin', `${record.commitSha}:refs/heads/${record.branch}`], record.cwd);
@@ -374,21 +387,26 @@ class Worker {
   async process(record, { seedPatch } = {}) {
     if (record.task.mode === 'smoke') return this.smoke(record);
     const followup = record.task.mode === 'followup';
-    record.attempt = (record.attempt || 0) + 1; record.status = 'preparing'; this.save();
+    record.attempt = (record.attempt || 0) + 1; record.status = 'preparing'; record.phase = 'preparing'; this.save();
     record.model = this.config.model; record.effort = this.config.effort;
     record.replyLanguage = 'und';
     try {
       if (followup && seedPatch) throw new Error('Author follow-up cannot apply a patch');
+      record.phase = 'snapshot'; this.save();
       const issue = await this.snapshot(record.task);
-      if (issue.state !== 'open') { record.status = 'skipped'; record.error = 'Issue is closed'; this.save(); return; }
+      if (issue.state !== 'open') {
+        delete record.phase;
+        record.status = 'skipped'; record.error = 'Issue is closed'; this.save(); return;
+      }
       record.replyLanguage = assertLanguage(language(issue));
       this.save();
       await this.prepare(record);
       if (seedPatch) {
+        record.phase = 'seed-patch'; this.save();
         await this.git(['apply', '--index', '--binary', '--', seedPatch], record.cwd);
         record.seedTree = await this.git(['write-tree'], record.cwd);
       }
-      record.status = 'running'; this.save();
+      record.phase = 'session'; record.status = 'running'; this.save();
       const result = await this.runCodexTask({ command: this.config.codexCommand, args: this.config.codexArgs,
         model: this.config.model, effort: this.config.effort,
         cwd: record.cwd, prompt: this.prompt(record, issue) + (seedPatch
@@ -404,6 +422,7 @@ class Worker {
           throw new Error('Author follow-up produced an unpublishable change');
         }
         record.draftReply = parsed.reply;
+        delete record.phase;
         record.status = 'completed'; record.finishedAt = new Date().toISOString(); this.save();
         this.log(`Completed read-only ${record.task.taskKey}`);
         return;
@@ -411,14 +430,20 @@ class Worker {
       if (parsed.outcome === 'ready') await this.publish(record, parsed);
       else {
         if ((await this.changes(record)).length) throw new Error(`${parsed.outcome} result left unpublishable changes; inspect saved checkout`);
+        delete record.phase;
         record.reply = parsed.reply; record.status = 'published'; this.save();
       }
       await this.reply(record); this.log(`Completed ${record.task.taskKey}${record.commitSha ? ` ${record.commitSha}` : ''}`);
     } catch (error) {
-      // Push/comment acknowledgement can be lost; reconcile these phases without rerunning Codex.
-      if (!['publishing', 'published', 'replying'].includes(record.status)) record.status = this.signal?.aborted ? 'interrupted' : 'failed';
+      // A pending or completed push/reply must retain its publication state.
+      if (!['publishing', 'published', 'replying', 'completed'].includes(record.status)) {
+        record.failureStage = record.status === 'validating' ? record.status : record.phase;
+        delete record.phase;
+        record.status = this.signal?.aborted ? 'interrupted' : 'failed';
+      }
       record.error = redact(error.message); record.updatedAt = new Date().toISOString(); this.save();
-      this.log(`Task ${record.task.taskKey} ${record.status}: ${record.error}`);
+      const failureStage = record.failureStage ? ` during ${record.failureStage}` : '';
+      this.log(`Task ${record.task.taskKey} ${record.status}${failureStage}: ${record.error}`);
       if (record.status === 'failed' && !this.signal?.aborted && !seedPatch && !followup) {
         record.completionStatus = 'failed';
         // Unknown language is a local blocker, not a wrong-language public notice.
@@ -450,10 +475,12 @@ class Worker {
   retry(key) {
     const record = this.state.tasks[key];
     if (!record || !['failed', 'interrupted'].includes(record.status) || record.commitSha) throw new Error('Only failed/interrupted unpublished tasks may be explicitly retried');
-    record.history = [...(record.history || []), { status: record.status, threadId: record.threadId, turnId: record.turnId, cwd: record.cwd,
+    record.history = [...(record.history || []), { attempt: record.attempt, status: record.status, failureStage: record.failureStage,
+      threadId: record.threadId, turnId: record.turnId, sessionUrl: record.sessionUrl, cwd: record.cwd, branch: record.branch, baseSha: record.baseSha,
       error: record.error, completionStatus: record.completionStatus, commentId: record.commentId, finishedAt: record.finishedAt }];
     record.status = 'queued';
-    for (const field of ['error', 'threadId', 'turnId', 'sessionUrl', 'completionStatus', 'reply', 'commentId', 'finishedAt', 'updatedAt', 'outcome', 'summary', 'seedTree']) delete record[field];
+    for (const field of ['error', 'phase', 'failureStage', 'threadId', 'turnId', 'sessionUrl', 'cwd', 'branch', 'baseSha',
+      'completionStatus', 'reply', 'draftReply', 'replyLanguage', 'commentId', 'finishedAt', 'updatedAt', 'outcome', 'summary', 'seedTree']) delete record[field];
     this.save();
     return record;
   }
