@@ -16,3 +16,6 @@ DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,leonardo.ai
 # v6.0.28 AI-GUARD: Genspark is an AI service captured by the ad feeds.
 DOMAIN-SUFFIX,genspark.ai
+# v6.0.33 AI-GUARD: Gemini/Bard Google AI endpoint captured by an ad feed
+# (SukkaW/Surge Source/non_ip/ai.conf; acc-gemini already names this suffix).
+DOMAIN-SUFFIX,geller-pa.googleapis.com

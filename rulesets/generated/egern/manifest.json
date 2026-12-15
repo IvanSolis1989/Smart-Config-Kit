@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "generator": "tools/generate-egern-from-cmfa.js",
-  "asset_revision": "v6.0.32",
+  "asset_revision": "v6.0.33",
   "source": {
-    "cmfa_sha256": "ad0d701a38ddb00810413a0aa881488061d647588a02397f7e4f5c30a159e6c9",
-    "routing_graph_sha256": "563c6ab3d4ca4f81f0ddc490997318b0cd5a223dbf8079625a408bc0f50dc9bd",
+    "cmfa_sha256": "c881c59d2e58f438aaa362c4700b7d2f20598acf8bfc39713573593f3f2f0781",
+    "routing_graph_sha256": "22171683144424de11d2245ef7d46147cac66c1460a8741f5cacb2e4836bf965",
     "cmfa_provider_count": 148,
     "cmfa_rule_count": 167
   },
   "rendered": {
-    "profile_sha256": "149ad35ba7f123a9bc9f880c7d16ea6fba802dc5a66fb995d8661676c056bf0f",
+    "profile_sha256": "53120eb94ffa51b36bfc0797be572ee9dea35491bf656c4d8db2df71fd28e555",
     "rule_count": 156,
     "rule_set_ref_count": 139,
     "native_rule_set_count": 144,
-    "source_entry_count": 605277,
+    "source_entry_count": 605286,
     "dedup_removed": 118919,
     "global_exact_duplicates_removed": 118373,
     "empty_asset_count": 9
@@ -47,8 +47,8 @@
       },
       {
         "file": "provider-scki-fused-001-direct-domain.yaml",
-        "bytes": 1913,
-        "sha256": "2a26d8da8842163ec556f6a480fe689d954ca707f1e9da14ecd681bb2c983831"
+        "bytes": 2065,
+        "sha256": "0db457cad7a47c9f608b329ec16420f846dca55596678af384732bf6e725ff28"
       },
       {
         "file": "provider-scki-fused-001-direct-ipcidr-no-resolve.yaml",
@@ -67,8 +67,8 @@
       },
       {
         "file": "provider-scki-fused-004-ai-domain.yaml",
-        "bytes": 587,
-        "sha256": "f204ee67a1b70a8cb558bca02eda6a094187765216c96d5c32cf7d8b1b96e6a9"
+        "bytes": 618,
+        "sha256": "51b3b3db56b04ae52a2ed9fc909d0d934b83e29774e977f9c4f97d3c153a1726"
       },
       {
         "file": "provider-scki-fused-005-cnmedia-domain.yaml",
@@ -207,8 +207,8 @@
       },
       {
         "file": "provider-scki-fused-026-ai-domain.yaml",
-        "bytes": 1875,
-        "sha256": "64e92c5624b67620313acc393f7c853b5dab8f861d9dae54f5fe6873c3d85082"
+        "bytes": 1954,
+        "sha256": "cce3c9d1412215246114c684d257751ef546e22a7938d814707614eca83d4055"
       },
       {
         "file": "provider-scki-fused-026-ai-ipcidr.yaml",
@@ -282,8 +282,8 @@
       },
       {
         "file": "provider-scki-fused-034-google-domain.yaml",
-        "bytes": 1371,
-        "sha256": "97e9845698665abd45edc1989022a65e618a32fb745aca778494adc7d71f8944"
+        "bytes": 1340,
+        "sha256": "3cb2d830a4581ea95f39bd498cf253fea583febe791f49cfcd43e860dc8f9bae"
       },
       {
         "file": "provider-scki-fused-034-google-residual.yaml",
@@ -547,8 +547,8 @@
       },
       {
         "file": "provider-scki-fused-064-tools-domain.yaml",
-        "bytes": 15456,
-        "sha256": "0e834955142a6dd8d925ae40e2fc66f6111ca61c8f2850c0ee8073e6e3e062d7"
+        "bytes": 15397,
+        "sha256": "b557a9c8597f0cce8cb3150c3d26b23700e1cfb8afbc73bb2c380333d734a96f"
       },
       {
         "file": "provider-scki-fused-064-tools-ipcidr.yaml",
@@ -567,8 +567,8 @@
       },
       {
         "file": "provider-scki-fused-066-apple-domain.yaml",
-        "bytes": 516,
-        "sha256": "f4ec1b2fdcba3d3520ed82710f4e2069a5d1bc876cd85435a4631837294361a3"
+        "bytes": 575,
+        "sha256": "165fec74022c37dab29a5c3262c81db9cd19e3645b64d2d0eac1d93971adc54e"
       },
       {
         "file": "provider-scki-fused-066-apple-ipcidr.yaml",
@@ -612,8 +612,8 @@
       },
       {
         "file": "provider-scki-fused-069-gfw-domain.yaml",
-        "bytes": 123835,
-        "sha256": "7026fd54fc709308033c1e0b050160cc049cdca07ab32777543b1c3b3711053d"
+        "bytes": 123807,
+        "sha256": "df877b4169fab863828a59db161a62219e3a0e61a89de35b6840fe96a1714d40"
       },
       {
         "file": "provider-scki-fused-069-gfw-ipcidr-no-resolve.yaml",
@@ -707,8 +707,8 @@
       },
       {
         "file": "provider-scki-fused-078-intl-site-domain.yaml",
-        "bytes": 241033,
-        "sha256": "ace332ee4b736d426ad1b92b02b914f2f64d8b6655eef5c7c671400ceef3d912"
+        "bytes": 241002,
+        "sha256": "7f2567c00b16b4cffd90cccfe1a476f3f60defbf58b70cfa8e5b757b880c3b18"
       },
       {
         "file": "provider-scki-fused-078-intl-site-ipcidr-no-resolve.yaml",

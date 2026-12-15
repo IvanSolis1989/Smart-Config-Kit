@@ -77,6 +77,11 @@ domain_suffix_set:
   - "clipdrop.co"
   - "lovart.ai"
   - "grokipedia.com"
+  - "g.ai"
+  - "openart.ai"
+  - "groq.com"
+  - "jasper.ai"
+  - "livekit.cloud"
   - "civitai.com"
 domain_keyword_set:
   - "openaicom-api"

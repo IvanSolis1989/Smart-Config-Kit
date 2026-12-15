@@ -44,14 +44,14 @@ This folder's `FlClash(concord).yaml` derives from the same fused source graph a
 - **Smart group fields:** `uselightgbm`, `collectdata`, `sample-rate`, `prefer-asn` and top-level `lgbm-*` / `profile.smart-collector-size` are ignored. This profile does not use any of them.
 - **No relay group:** use `dialer-proxy`; this profile does not use `relay`.
 - **Rule-provider bundle:** `path-in-bundle` is ignored; only remote/cached providers are used here.
-- **Local provider storage:** relative paths live inside the Concord home directory; paths escaping it or passing through symlinks are refused. This profile uses `./proxy_providers/subscribe.yaml` and `./ruleset/v6.0.32/...` remote cache paths; FlClash chooses the home directory.
+- **Local provider storage:** relative paths live inside the Concord home directory; paths escaping it or passing through symlinks are refused. This profile uses `./proxy_providers/subscribe.yaml` and `./ruleset/v6.0.33/...` remote cache paths; FlClash chooses the home directory.
 - **DNS / TUN differences:** a `dhcp://` server becomes `system://`; Tailscale `ts://`/`tailscale://` DNS servers are skipped (Tailscale uses `mesh.tailscale`); TUN `stack` is always sing-box's stack; TUN route/package filters are ignored. This profile avoids those unsupported keys.
 - **Rule-set cache:** Concord caches parsed domain rule sets under `rule-set-cache/`; deleting it is safe and triggers reparse.
 - **App validation:** this repository has validated the YAML structure, schema key set, MRS/YAML provider formats, group counts, DNS synchronization and Ruby YAML parsing, but has not executed a live FlClash v0.9.6-pre.4 import or connection test on a device. Record app/core versions and warnings when reporting behavior differences.
 <a id="rule-providers-and-rules"></a>
 ## Rule-provider and rule notes
 - `behavior: domain` and `behavior: ipcidr` providers use `format: mrs`; classical residual providers use `format: yaml`. Concord accepts both declared formats and caches domain text/YAML; remote MRS downloads are bounded by the default limits and the provider `size-limit`.
-- Frozen provider URLs include `?scki=v6.0.32`; the profile's `rule-providers` and `rules` sections are refreshed by `tools/build-fused-rule-sets.js`, and `nameserver-policy` by `tools/sync-business-dns-policy.js`.
+- Frozen provider URLs include `?scki=v6.0.33`; the profile's `rule-providers` and `rules` sections are refreshed by `tools/build-fused-rule-sets.js`, and `nameserver-policy` by `tools/sync-business-dns-policy.js`.
 - `AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT` and the four Google/YouTube/Microsoft/Apple QUIC guards rely on Concord reading `GeoSite.dat` from the `geosite` geox URL. If GeoSite data is missing, wait for the background download or pre-place the file in the Concord home directory.
 <a id="verification"></a>
 ## Repository checks and pending app acceptance

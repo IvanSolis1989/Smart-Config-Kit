@@ -3,6 +3,7 @@
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.yaml
 domain_suffix_set:
   - "apple-support.akadns.net"
+  - "apple.com.akadns.net"
   - "apple.com.edgekey.net"
   - "appstore.com"
   - "cdn-apple.com.akadns.net"
@@ -11,3 +12,4 @@ domain_suffix_set:
   - "icloud.com.edgekey.net"
   - "ls-apple.com.akadns.net"
   - "origin-apple.com.akadns.net"
+  - "push-apple.com.akadns.net"

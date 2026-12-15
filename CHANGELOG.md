@@ -16,6 +16,12 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.33 (2026-12-15)
+- ★ AI/APPLE-GUARD：调研 SukkaW/Surge AI 与 Apple 列表及 ma-wenqian/ai-proxy-rules；AI supplement 补入 `g.ai`、`openart.ai`、`groq.com`、`jasper.ai`、`livekit.cloud`；`adfp-ai` 锁定被广告拦截的 `geller-pa.googleapis.com`（注册 `v6033-geller-pa`）；`developer` 提供者剔除 Apple CloudKit/MapKit/push 重复项，恢复 Apple 策略。
+- ★ CARRIER-PORTAL-DIRECT：运营商登录/门户域 `id6.me`、`cmpassport.com`、`open.e.189.cn`、`mdn.open.wo.cn`、`opencloud.wostore.cn`、`wosms.cn`、`10099.com.cn`、`wo.com.cn` 在广告/兜底前直连（此前仅加入 fake-ip-filter）。
+- ★ FAKEIP-REALIP：fake-ip-filter 增补 `time-ios.apple.com`、`+.srv.nintendo.net`、`xbox.*.microsoft.com`、`teredo.*.*`、`teredo.*.*.*`。
+- ★ RESEARCH：补查 SukkaW/Surge、n0de-sudo/Perfect-Rules、powerfullz/override-rules、Lanlan13-14/Rules、ma-wenqian/ai-proxy-rules、Repcz/EgernRules、luestr/ShuntRules、REIJI007 去广告规则、surgio、SagerNet sing-geosite/geoip、Loyalsoldier/surge-rules 等未覆盖仓库并更新 REFERENCE 补记。
+- 详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.32 (2026-12-15)
 - ★ TLD-GUARD：修复 `mirrors/UK.list` 的裸 `DOMAIN-SUFFIX,uk`/`co.uk` 误将全部英国站点（gov.uk、ac.uk、银行、媒体等）送入 `🇪🇺 欧洲流媒体`；移除后由 `routing-graph.js` 的国际兜底线在流媒体规则之后接管。`geosite:cn` 的裸 `+.ms`/`+.full` 同样会吞掉 `.ms` 站点，已剔除并让通用 `.ms` 回到国外网站；BBC/ITV/Sky Go 与 Microsoft/Google 短链仍由更早规则命中。
 - ★ KEYWORD-ROOT-FIX：融合去重与语义分析器统一保留 `DOMAIN-KEYWORD` 尾点（`analytics.` 不再放宽成 `analytics`）；`szkane-ai`/`vpsdance-ai-coding` 清除 `datadoghq`/`datadog`/`gmail`/`antigravity` 裸关键词并保留 Claude 静态资源后缀；`szkane-developer` 移除 `registry`，`advertising` 移除 `pancakeswap`，`skygo` 改为官方后缀，工具守卫固定 Datadog/Helm。

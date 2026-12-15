@@ -3,7 +3,7 @@
 Standalone static routing profile for **FlClash v0.9.6-pre.4**, which runs on the **Concord Rust core** instead of Mihomo. Download the YAML, set your subscription URL, and import it as a local profile.
 [![Downloads](../../docs/assets/readme/nav-downloads.svg)](../../docs/guide/downloads.md) [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [![Validation](../../docs/assets/readme/nav-verify.svg)](../../docs/guide/dns-and-verification.md#verification)
 [Before you start](#before-you-start) · [Download](#download) · [Import](#import) · [Verification](#verification) · [FAQ](#faq) · [Advanced](#advanced)
-> Configuration: `FlClash(concord).yaml` · **v6.0.32-concord.2** · Build: 2026-12-15. Source: `rulesets/source/routing-graph.js` v6.0.32. See [CHANGELOG](CHANGELOG.md) and the [Concord reference](REFERENCE-concord.md).
+> Configuration: `FlClash(concord).yaml` · **v6.0.33-concord.3** · Build: 2026-12-15. Source: `rulesets/source/routing-graph.js` v6.0.33. See [CHANGELOG](CHANGELOG.md) and the [Concord reference](REFERENCE-concord.md).
 ## Before you start
 - **Use FlClash v0.9.6-pre.4 or later Concord prerelease.** The current stable FlClash v0.9.5 still embeds Mihomo and uses the separate [Mihomo JS override guide](../../Mihomo内核系/FlClash/README.md). Do not mix the two entries.
 - **A Rust core is a different runtime.** Concord reads mihomo-style YAML, including MRS rule providers and the logical/GEOSITE rules used by this profile, but it has its own compatibility limits. The [Concord reference](REFERENCE-concord.md) lists the checked features and differences.
@@ -18,7 +18,7 @@ Raw URL:
 ```text
 https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml
 ```
-The file is self-contained apart from your subscription and the remote fused rule providers. Keep the `?scki=v6.0.32` asset revision; update the profile and remote rules together.
+The file is self-contained apart from your subscription and the remote fused rule providers. Keep the `?scki=v6.0.33` asset revision; update the profile and remote rules together.
 <a id="import"></a>
 ## Import
 1. **Edit the subscription URL** in a local copy of `FlClash(concord).yaml`. Replace the placeholder in `proxy-providers.Subscribe.url` with your own Clash-compatible subscription URL.

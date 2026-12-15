@@ -1447,6 +1447,38 @@
         "negative_examples_match": false,
         "positive_examples_match": true
       }
+    },
+    {
+      "id": "v6033-geller-pa",
+      "provider": "scki-adfp-ai",
+      "rule": "DOMAIN-SUFFIX,geller-pa.googleapis.com",
+      "match_scope": "suffix",
+      "target_policy": "🤖 AI 服务",
+      "reason": "Google Gemini/Bard AI endpoint geller-pa.googleapis.com is listed in SukkaW/Surge Source/non_ip/ai.conf and the repository acc-gemini provider, but an ad feed captured it before the AI block. Pin the official suffix to AI ahead of anti-ad; other googleapis.com hosts remain unaffected.",
+      "evidence": [
+        {
+          "path": "rulesets/supplemental/README.md",
+          "anchor": "v6.0.33 AI endpoint and carrier-portal exceptions",
+          "level": "static"
+        },
+        {
+          "path": "rulesets/supplemental/clash/adfp-ai.list",
+          "anchor": "DOMAIN-SUFFIX,geller-pa.googleapis.com",
+          "level": "static"
+        }
+      ],
+      "positive_examples": [
+        "geller-pa.googleapis.com",
+        "sub.geller-pa.googleapis.com"
+      ],
+      "negative_examples": [
+        "geller-pa.googleapis.com.example",
+        "other.googleapis.com"
+      ],
+      "expected_relation": {
+        "negative_examples_match": false,
+        "positive_examples_match": true
+      }
     }
   ]
 }

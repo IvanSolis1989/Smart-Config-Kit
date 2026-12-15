@@ -74,6 +74,11 @@ DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,civitai.com
 IP-CIDR,24.199.123.28/32
 IP-CIDR,64.23.132.171/32

@@ -14,6 +14,10 @@ domain_set:
   - "click.simba.taobao.com"
   - "ufosdk.baidu.com"
   - "svc2.sc.com"
+  - "id6.me"
+  - "open.e.189.cn"
+  - "mdn.open.wo.cn"
+  - "opencloud.wostore.cn"
 domain_suffix_set:
   - "lan"
   - "local"
@@ -45,6 +49,10 @@ domain_suffix_set:
   - "aqara.com"
   - "mairuan.com"
   - "piaohua.com"
+  - "cmpassport.com"
+  - "wosms.cn"
+  - "10099.com.cn"
+  - "wo.com.cn"
 ip_cidr_set:
   - "0.0.0.0/8"
   - "10.0.0.0/8"

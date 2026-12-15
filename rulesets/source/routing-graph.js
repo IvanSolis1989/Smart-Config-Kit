@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.32';
+const SOURCE_GRAPH_VERSION = 'v6.0.33';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -344,6 +344,19 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
     // Official PancakeSwap hosts are already mapped to Crypto by the
     // cryptocurrency provider; the bare keyword blocked the exchange as an ad.
     dropDomainKeywords: ['pancakeswap'],
+  },
+  'developer': {
+    // Apple CloudKit/MapKit/push hosts are duplicated in the later Apple
+    // developer provider; keep them on Apple instead of the earlier Tools segment.
+    dropDomainSuffixes: [
+      'apple-cloudkit.com', 'apple-mapkit.com', 'push-apple.com.akadns.net',
+      'courier-push-apple.com.akadns.net', 'apple.com.akadns.net',
+    ],
+  },
+  'geosite:category-dev': {
+    // MetaCubeX geosite category-dev also carries Apple runtime CloudKit/MapKit
+    // duplicates; drop them so the later Apple provider owns these hosts.
+    dropDomainSuffixes: ['apple-cloudkit.com', 'apple-mapkit.com'],
   },
   'acc-vf-revolut': {
     // Explicit Revolut suffixes remain; the bare keyword captured unrelated

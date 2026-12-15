@@ -74,6 +74,11 @@ host-suffix, clipdrop.co
 host-suffix, lovart.ai
 host, gateway.ai.cloudflare.com
 host-suffix, grokipedia.com
+host-suffix, g.ai
+host-suffix, openart.ai
+host-suffix, groq.com
+host-suffix, jasper.ai
+host-suffix, livekit.cloud
 host-suffix, civitai.com
 ip-cidr, 24.199.123.28/32
 ip-cidr, 64.23.132.171/32

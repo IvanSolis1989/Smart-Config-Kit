@@ -1,5 +1,4 @@
 payload:
-  - "+.geller-pa.googleapis.com"
   - "+.generativelanguage.googleapis.com"
   - "+.www.googleapis.com"
   - "+.maps.googleapis.com"

@@ -699,6 +699,8 @@ DOMAIN-SUFFIX,kobbeatssbydredk.com
 DOMAIN-SUFFIX,jkbeats.com
 DOMAIN-SUFFIX,italiabeatsbydrdre.com
 DOMAIN-SUFFIX,ioffergift.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,imonsterbeats.com
 DOMAIN-SUFFIX,ibeatsbydre.com
 DOMAIN-SUFFIX,ibeatsbydre.cc
@@ -1329,10 +1331,13 @@ DOMAIN-SUFFIX,apple.com.co
 DOMAIN-SUFFIX,apple.com.br
 DOMAIN-SUFFIX,apple.com.bo
 DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,cdn-apple.com.akadns.net
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
 DOMAIN-SUFFIX,ls-apple.com.akadns.net
 DOMAIN-SUFFIX,origin-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple-appstore.cn

@@ -38,6 +38,14 @@ host-suffix, todesk.com
 host-suffix, aqara.com
 host-suffix, mairuan.com
 host-suffix, piaohua.com
+host, id6.me
+host-suffix, cmpassport.com
+host, open.e.189.cn
+host, mdn.open.wo.cn
+host, opencloud.wostore.cn
+host-suffix, wosms.cn
+host-suffix, 10099.com.cn
+host-suffix, wo.com.cn
 host, login.nvidia.cn
 host, dns.weixin.qq.com
 host, dns.weixin.qq.com.cn

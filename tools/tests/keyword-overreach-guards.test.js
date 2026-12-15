@@ -78,6 +78,20 @@ test('v6.0.32 TLD and keyword roots keep generic domains out of unrelated busine
   assert.equal(policy('datadog.com'), '🛑 广告拦截');
   assert.equal(policy('datadoghq.eu'), '🛑 广告拦截');
 });
+test('v6.0.33 AI/Apple endpoints and carrier portals keep their reviewed routes', () => {
+  const expected = [
+    ['geller-pa.googleapis.com', '🤖 AI 服务'], ['sub.geller-pa.googleapis.com', '🤖 AI 服务'],
+    ['g.ai', '🤖 AI 服务'], ['openart.ai', '🤖 AI 服务'],
+    ['groq.com', '🤖 AI 服务'], ['jasper.ai', '🤖 AI 服务'], ['livekit.cloud', '🤖 AI 服务'],
+    ['apple-cloudkit.com', '🍎 苹果服务'], ['cdn.apple-cloudkit.com', '🍎 苹果服务'],
+    ['apple-mapkit.com', '🍎 苹果服务'], ['push-apple.com.akadns.net', '🍎 苹果服务'],
+    ['id6.me', 'DIRECT'], ['cmpassport.com', 'DIRECT'], ['www.cmpassport.com', 'DIRECT'],
+    ['open.e.189.cn', 'DIRECT'], ['mdn.open.wo.cn', 'DIRECT'],
+    ['opencloud.wostore.cn', 'DIRECT'], ['auth.wosms.cn', 'DIRECT'],
+    ['10099.com.cn', 'DIRECT'], ['wo.com.cn', 'DIRECT'],
+  ];
+  for (const [host, expectedPolicy] of expected) assert.equal(policy(host), expectedPolicy, host);
+});
 
 test('keyword overreach fixes keep official services and guard unrelated brands', () => {
   const expected = [

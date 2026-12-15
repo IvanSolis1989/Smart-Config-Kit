@@ -59,3 +59,13 @@ DOMAIN-SUFFIX,todesk.com
 DOMAIN-SUFFIX,aqara.com
 DOMAIN-SUFFIX,mairuan.com
 DOMAIN-SUFFIX,piaohua.com
+# v6.0.33 CARRIER-PORTAL-DIRECT: these carrier login/portal hosts already live
+# in fake-ip-filter for real DNS; routing must also bypass ad feeds and proxy fallback.
+DOMAIN,id6.me
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN,open.e.189.cn
+DOMAIN,mdn.open.wo.cn
+DOMAIN,opencloud.wostore.cn
+DOMAIN-SUFFIX,wosms.cn
+DOMAIN-SUFFIX,10099.com.cn
+DOMAIN-SUFFIX,wo.com.cn

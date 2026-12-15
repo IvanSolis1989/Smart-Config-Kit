@@ -17,7 +17,8 @@
         "pika.art",
         "ideogram.ai",
         "leonardo.ai",
-        "genspark.ai"
+        "genspark.ai",
+        "geller-pa.googleapis.com"
       ]
     }
   ]

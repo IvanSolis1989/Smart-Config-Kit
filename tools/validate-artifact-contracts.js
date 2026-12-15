@@ -150,6 +150,11 @@ const REQUIRED_FAKE_IP_FILTER_ENTRIES = [
   '+.argotunnel.com',
   '+.tailscale.com',
   '+.tailscale.io',
+  'time-ios.apple.com',
+  '+.srv.nintendo.net',
+  'xbox.*.microsoft.com',
+  'teredo.*.*',
+  'teredo.*.*.*',
 ];
 const DOUYIN_CNMEDIA_DOMAINS = [
   'douyin.com',

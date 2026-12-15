@@ -699,6 +699,8 @@ host-suffix, kobbeatssbydredk.com
 host-suffix, jkbeats.com
 host-suffix, italiabeatsbydrdre.com
 host-suffix, ioffergift.com
+host-suffix, apple-cloudkit.com
+host-suffix, apple-mapkit.com
 host-suffix, imonsterbeats.com
 host-suffix, ibeatsbydre.com
 host-suffix, ibeatsbydre.cc
@@ -1329,10 +1331,13 @@ host-suffix, apple.com.co
 host-suffix, apple.com.br
 host-suffix, apple.com.bo
 host-suffix, itunes-apple.com.akadns.net
+host-suffix, apple.com.akadns.net
 host-suffix, apple.com.edgekey.net
 host-suffix, cdn-apple.com.akadns.net
+host-suffix, courier-push-apple.com.akadns.net
 host-suffix, ls-apple.com.akadns.net
 host-suffix, origin-apple.com.akadns.net
+host-suffix, push-apple.com.akadns.net
 host-suffix, apple.cn
 host-suffix, apple.com.cn
 host-suffix, apple-appstore.cn

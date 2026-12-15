@@ -12,7 +12,6 @@ domain_suffix_set:
   - "encrypted-tbn3.gstatic.com"
   - "fonts.googleapis.com"
   - "fonts.gstatic.com"
-  - "geller-pa.googleapis.com"
   - "gemini.google"
   - "generativelanguage.googleapis.com"
   - "googleads.g.doubleclick.net"

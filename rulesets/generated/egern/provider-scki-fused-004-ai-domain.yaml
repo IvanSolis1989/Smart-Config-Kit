@@ -10,6 +10,7 @@ domain_set:
   - "origin-tracker.githubusercontent.com"
 domain_suffix_set:
   - "elevenlabs.io"
+  - "geller-pa.googleapis.com"
   - "genspark.ai"
   - "ideogram.ai"
   - "leonardo.ai"

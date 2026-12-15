@@ -21514,14 +21514,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 70
+          "domain": 65
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "developer.mrs",
-            "entries": 70,
+            "entries": 65,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -21532,8 +21532,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "68bef061fc937505b4f769d2f503e62f865d803b2aafc8379df046ab9d9e69d0",
-                "bytes": 895
+                "sha256": "3d15efee40794e82a2a72162f75d8683e481fc12f4eb540561d568edf60f4dab",
+                "bytes": 834
               },
               "source": {
                 "id": "repository-local",
@@ -21562,8 +21562,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "68bef061fc937505b4f769d2f503e62f865d803b2aafc8379df046ab9d9e69d0",
-                "bytes": 895
+                "sha256": "3d15efee40794e82a2a72162f75d8683e481fc12f4eb540561d568edf60f4dab",
+                "bytes": 834
               },
               "source": {
                 "id": "repository-local",
@@ -43336,8 +43336,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "2134c1acc26a81e332066b3396e262cd2f202c68a06fbf46d82bfc76f3c9fd56",
-          "bytes": 749
+          "sha256": "017b68bc8da6579d5b41f1cc3a99c36431bfddce9fb9bb894ffcaadbb223504c",
+          "bytes": 940
         },
         "source": {
           "id": "scki",
@@ -43360,14 +43360,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 13
+          "domain": 14
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-adfp-ai.mrs",
-            "entries": 13,
+            "entries": 14,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -43378,8 +43378,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
-                "bytes": 249
+                "sha256": "cecb1790c45613fe805bd2557dfd1d31092d41df5e91b3a7a94f33504f14c8bc",
+                "bytes": 270
               },
               "source": {
                 "id": "repository-local",
@@ -43408,8 +43408,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
-                "bytes": 249
+                "sha256": "cecb1790c45613fe805bd2557dfd1d31092d41df5e91b3a7a94f33504f14c8bc",
+                "bytes": 270
               },
               "source": {
                 "id": "repository-local",
@@ -43856,8 +43856,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "1da7fb73e4aef9abf4451185944544c961bca4378824148265a67a9f336568eb",
-          "bytes": 1589
+          "sha256": "6817f9d56eb0a8902788276b264292aae7b54aa75fcdc6a2314012cd6fbb0e96",
+          "bytes": 1987
         },
         "source": {
           "id": "scki",
@@ -43880,14 +43880,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 54
+          "domain": 59
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-ai-supplement.mrs",
-            "entries": 54,
+            "entries": 59,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -43898,8 +43898,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b93f1ed4d4e5fd2287dd16ffbc6073ab2f6de68636727d9617ab179f12ff6804",
-                "bytes": 550
+                "sha256": "f251b732966e5d9aed862547ac7bafcc82bcbad1c2bee322df05c52520876ca6",
+                "bytes": 583
               },
               "source": {
                 "id": "repository-local",
@@ -43928,8 +43928,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b93f1ed4d4e5fd2287dd16ffbc6073ab2f6de68636727d9617ab179f12ff6804",
-                "bytes": 550
+                "sha256": "f251b732966e5d9aed862547ac7bafcc82bcbad1c2bee322df05c52520876ca6",
+                "bytes": 583
               },
               "source": {
                 "id": "repository-local",
@@ -45743,8 +45743,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "a69767800bb71d3c3b6502706cb6fd8fe53e6285039c372f816d50b27370c6de",
-          "bytes": 2036
+          "sha256": "e4baffb689ef2cf1d5d46578a45e4551d0d341e97724438686421c6874d0e55e",
+          "bytes": 2391
         },
         "source": {
           "id": "scki",
@@ -45768,14 +45768,14 @@
         "status": "split",
         "type_counts": {
           "ipcidr": 12,
-          "domain": 42
+          "domain": 50
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-local-direct-domain.mrs",
-            "entries": 42,
+            "entries": 50,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45786,8 +45786,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1572f23c2784d6ca532ced2b2f5939f85f7cceb74638c366baa875b16eaaf483",
-                "bytes": 534
+                "sha256": "1925dd305bd8b55196a8d6726d83f4d453fe3a25e92fb23c623f3fa72a4f9217",
+                "bytes": 621
               },
               "source": {
                 "id": "repository-local",
@@ -45816,8 +45816,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1572f23c2784d6ca532ced2b2f5939f85f7cceb74638c366baa875b16eaaf483",
-                "bytes": 534
+                "sha256": "1925dd305bd8b55196a8d6726d83f4d453fe3a25e92fb23c623f3fa72a4f9217",
+                "bytes": 621
               },
               "source": {
                 "id": "repository-local",
@@ -84842,14 +84842,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 70
+          "domain": 65
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "developer.mrs",
-            "entries": 70,
+            "entries": 65,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -84860,8 +84860,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "68bef061fc937505b4f769d2f503e62f865d803b2aafc8379df046ab9d9e69d0",
-                "bytes": 895
+                "sha256": "3d15efee40794e82a2a72162f75d8683e481fc12f4eb540561d568edf60f4dab",
+                "bytes": 834
               },
               "source": {
                 "id": "repository-local",
@@ -84890,8 +84890,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "68bef061fc937505b4f769d2f503e62f865d803b2aafc8379df046ab9d9e69d0",
-                "bytes": 895
+                "sha256": "3d15efee40794e82a2a72162f75d8683e481fc12f4eb540561d568edf60f4dab",
+                "bytes": 834
               },
               "source": {
                 "id": "repository-local",
@@ -109934,8 +109934,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "2134c1acc26a81e332066b3396e262cd2f202c68a06fbf46d82bfc76f3c9fd56",
-          "bytes": 749
+          "sha256": "017b68bc8da6579d5b41f1cc3a99c36431bfddce9fb9bb894ffcaadbb223504c",
+          "bytes": 940
         },
         "source": {
           "id": "scki",
@@ -109958,14 +109958,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 13
+          "domain": 14
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-adfp-ai.mrs",
-            "entries": 13,
+            "entries": 14,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -109976,8 +109976,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
-                "bytes": 249
+                "sha256": "cecb1790c45613fe805bd2557dfd1d31092d41df5e91b3a7a94f33504f14c8bc",
+                "bytes": 270
               },
               "source": {
                 "id": "repository-local",
@@ -110006,8 +110006,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
-                "bytes": 249
+                "sha256": "cecb1790c45613fe805bd2557dfd1d31092d41df5e91b3a7a94f33504f14c8bc",
+                "bytes": 270
               },
               "source": {
                 "id": "repository-local",
@@ -110454,8 +110454,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "1da7fb73e4aef9abf4451185944544c961bca4378824148265a67a9f336568eb",
-          "bytes": 1589
+          "sha256": "6817f9d56eb0a8902788276b264292aae7b54aa75fcdc6a2314012cd6fbb0e96",
+          "bytes": 1987
         },
         "source": {
           "id": "scki",
@@ -110478,14 +110478,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 54
+          "domain": 59
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-ai-supplement.mrs",
-            "entries": 54,
+            "entries": 59,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -110496,8 +110496,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b93f1ed4d4e5fd2287dd16ffbc6073ab2f6de68636727d9617ab179f12ff6804",
-                "bytes": 550
+                "sha256": "f251b732966e5d9aed862547ac7bafcc82bcbad1c2bee322df05c52520876ca6",
+                "bytes": 583
               },
               "source": {
                 "id": "repository-local",
@@ -110526,8 +110526,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "b93f1ed4d4e5fd2287dd16ffbc6073ab2f6de68636727d9617ab179f12ff6804",
-                "bytes": 550
+                "sha256": "f251b732966e5d9aed862547ac7bafcc82bcbad1c2bee322df05c52520876ca6",
+                "bytes": 583
               },
               "source": {
                 "id": "repository-local",
@@ -112538,8 +112538,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "a69767800bb71d3c3b6502706cb6fd8fe53e6285039c372f816d50b27370c6de",
-          "bytes": 2036
+          "sha256": "e4baffb689ef2cf1d5d46578a45e4551d0d341e97724438686421c6874d0e55e",
+          "bytes": 2391
         },
         "source": {
           "id": "scki",
@@ -112563,14 +112563,14 @@
         "status": "split",
         "type_counts": {
           "ipcidr": 12,
-          "domain": 42
+          "domain": 50
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-local-direct-domain.mrs",
-            "entries": 42,
+            "entries": 50,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -112581,8 +112581,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1572f23c2784d6ca532ced2b2f5939f85f7cceb74638c366baa875b16eaaf483",
-                "bytes": 534
+                "sha256": "1925dd305bd8b55196a8d6726d83f4d453fe3a25e92fb23c623f3fa72a4f9217",
+                "bytes": 621
               },
               "source": {
                 "id": "repository-local",
@@ -112611,8 +112611,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1572f23c2784d6ca532ced2b2f5939f85f7cceb74638c366baa875b16eaaf483",
-                "bytes": 534
+                "sha256": "1925dd305bd8b55196a8d6726d83f4d453fe3a25e92fb23c623f3fa72a4f9217",
+                "bytes": 621
               },
               "source": {
                 "id": "repository-local",
@@ -112669,8 +112669,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "a69767800bb71d3c3b6502706cb6fd8fe53e6285039c372f816d50b27370c6de",
-          "bytes": 2036
+          "sha256": "e4baffb689ef2cf1d5d46578a45e4551d0d341e97724438686421c6874d0e55e",
+          "bytes": 2391
         },
         "source": {
           "id": "scki",
@@ -112694,7 +112694,7 @@
         "status": "split",
         "type_counts": {
           "ipcidr": 12,
-          "domain": 42
+          "domain": 50
         },
         "reason": null,
         "outputs": [
@@ -129629,11 +129629,11 @@
   },
   "source_graph": {
     "path": "rulesets/source/routing-graph.js",
-    "sha256": "563c6ab3d4ca4f81f0ddc490997318b0cd5a223dbf8079625a408bc0f50dc9bd",
-    "bytes": 136530,
+    "sha256": "22171683144424de11d2245ef7d46147cac66c1460a8741f5cacb2e4836bf965",
+    "bytes": 137144,
     "text_normalization": "LF",
-    "version": "v6.0.32",
-    "semantic_fingerprint": "9975ff50a518840c762b9a310be5c8b0655a1d48a74c2c7310f9cef94933860b"
+    "version": "v6.0.33",
+    "semantic_fingerprint": "23338c129cbdc1a2e150ac31316545e7b7c11d012ce17ce5ea4aae83aadd39fb"
   },
   "registry": {
     "path": "rulesets/source/upstream-sources.json",
@@ -129716,7 +129716,7 @@
     },
     {
       "path": "tools/generate-stash-from-cmfa.js",
-      "sha256": "dc2a9f577a5912e05df7f61687bfdd7b7f46b9681694c3d8ffbce996dfb8f796",
+      "sha256": "a2dfafd139daceb745f236d860928424ec01f0a127a8643ad130d900927df815",
       "bytes": 9197,
       "text_normalization": "LF"
     },
@@ -129728,25 +129728,25 @@
     },
     {
       "path": "tools/generate-egern-from-cmfa.js",
-      "sha256": "04f553ab2b736470e16a70994bf8897b75df97912c8bd7c862ca307edcf58448",
+      "sha256": "bc310aade032e95de160eb322a1cf4016e44db7ff80454af1f631f742772ed23",
       "bytes": 53532,
       "text_normalization": "LF"
     },
     {
       "path": "Sing-box内核系/SingBox/SingBox(sing-box)-generator.js",
-      "sha256": "2103ea35b995b6108f71adf873a87df791971d079e2aa6d60d805b6a4e7e2625",
+      "sha256": "690eccf198e183852ea88964be6e4c8ebe5a5fe453cfc9249f3587f678c956b4",
       "bytes": 31291,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-fused-fallback-artifacts.js",
-      "sha256": "b1f830750663e1992becd7df983960a24d277be849841cb92d104bb1e5c943b7",
+      "sha256": "a1f3e754dabcd34cc639f22807ab8729912228cdf7a1bfa5eb32e9418e310424",
       "bytes": 28080,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-karing.js",
-      "sha256": "3171a6931cbe59fc050f8f11426a45c8d7860711324dc2b0e86414ff4c467291",
+      "sha256": "8d367f49c33d29bf2aa0254157a7515045c119abe3de494cfd3344d1a3288b80",
       "bytes": 24473,
       "text_normalization": "LF"
     },
@@ -129789,7 +129789,7 @@
   ],
   "mrs_manifest": {
     "path": "rulesets/generated/mihomo-mrs/manifest.json",
-    "sha256": "daf05a36104796ec29d39147a65ad9e4e876d752eb228f49bcd9199434b05e33",
+    "sha256": "e516c35b01fd5824cd1f8c01f248d5183010cd478f6cbecee4b48e9ce1be56fb",
     "bytes": 1440420,
     "text_normalization": "LF"
   },
@@ -142412,8 +142412,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "2134c1acc26a81e332066b3396e262cd2f202c68a06fbf46d82bfc76f3c9fd56",
-        "bytes": 749
+        "sha256": "017b68bc8da6579d5b41f1cc3a99c36431bfddce9fb9bb894ffcaadbb223504c",
+        "bytes": 940
       },
       "source": {
         "id": "scki",
@@ -142544,8 +142544,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "1da7fb73e4aef9abf4451185944544c961bca4378824148265a67a9f336568eb",
-        "bytes": 1589
+        "sha256": "6817f9d56eb0a8902788276b264292aae7b54aa75fcdc6a2314012cd6fbb0e96",
+        "bytes": 1987
       },
       "source": {
         "id": "scki",
@@ -142973,8 +142973,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "a69767800bb71d3c3b6502706cb6fd8fe53e6285039c372f816d50b27370c6de",
-        "bytes": 2036
+        "sha256": "e4baffb689ef2cf1d5d46578a45e4551d0d341e97724438686421c6874d0e55e",
+        "bytes": 2391
       },
       "source": {
         "id": "scki",
@@ -154037,7 +154037,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "b3d538e827710c9041eb72a96a382a26341e065f445e719d0e6ca8d7f2f09420",
+        "sha256": "1bd8d895b5aa7cda926b9d1b3cde838cc8b13c71e8ced866a7f1a68f31fcde07",
         "bytes": 101473
       },
       "source": {
@@ -154068,7 +154068,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "420031f9f977e66b9c63389d9593a708d3d236fabc665d27393fad81941cfee2",
+        "sha256": "c9a02bba36aa2f71663dbd1b25d113b3ad41e8494d425d96faf2aa5c5a14cbc0",
         "bytes": 358529
       },
       "source": {
@@ -154099,7 +154099,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "bd3bba3df5b860ba5f70ad1e62bad7003f531f6c8bdb087f34bc8d81f99f9d1e",
+        "sha256": "863bd127ed81ca5e19aa220f67cf1acb60dc9e76958b7329f13c0c03a871b8af",
         "bytes": 63901
       },
       "source": {
@@ -154130,7 +154130,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "f5992f119dcd4a5d1c23c3cf663aa49bd3bbd10d2a1cfac9659011a1922ff047",
+        "sha256": "85f1471a080539f1d766661f0326847fbc2fd91aa221a6eefeaa2854e1241460",
         "bytes": 1024
       },
       "source": {
@@ -154161,7 +154161,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "bc25a744757466593149ce7e5c8462fade479bde63d08409887838acaf9b271a",
+        "sha256": "3f01869b29d3b648b03c402aa547af860ab929e863ae5234ae0c2a22529489cf",
         "bytes": 1689
       },
       "source": {
@@ -156562,8 +156562,8 @@
   "fused_outputs": [
     {
       "path": "rulesets/generated/fused/clash/scki-fused-001-direct.list",
-      "sha256": "302674ab91e5984579b401f9c13e4eb21940688ce9d39b7ceb1d8c09748a252e",
-      "bytes": 2332,
+      "sha256": "7d8fec9a878ded87b4a7cf14d6c2eaaded844c7ea6b86f780bed4b6ed521475e",
+      "bytes": 2520,
       "text_normalization": "LF"
     },
     {
@@ -156580,8 +156580,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-004-ai.list",
-      "sha256": "fe01332e644683a9c6f63efffdea26d89432983746bace1345d2defed671d251",
-      "bytes": 376,
+      "sha256": "3693878544d471339180c67f1e2f0bcb073de148f320b8af72a03ac3ba6298ea",
+      "bytes": 415,
       "text_normalization": "LF"
     },
     {
@@ -156712,8 +156712,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-026-ai.list",
-      "sha256": "b4b1c0834b1318e3395f849cfd253723828a2442d02a673f0b9e8dd18543f79a",
-      "bytes": 2225,
+      "sha256": "6d17cccbd46be82000c1ab84a3027e6b6ad4037935367ef18b6e5ae997eaa2cf",
+      "bytes": 2344,
       "text_normalization": "LF"
     },
     {
@@ -156934,8 +156934,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-064-tools.list",
-      "sha256": "c03b7c5502d05e315966c7f2be5a6f84c0da23c4cf39f8d57307682daf77f696",
-      "bytes": 24309,
+      "sha256": "e652903ed2ef99d09b3f56a13f2482993217bdc72fe5e9252257c4caee12f409",
+      "bytes": 24122,
       "text_normalization": "LF"
     },
     {
@@ -156946,8 +156946,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-066-apple.list",
-      "sha256": "21b4fe56da8318493d46f9e106ad59b34bc350b0e9453435bfa9a445ff77d547",
-      "bytes": 44576,
+      "sha256": "1e33313308e83706b3229d6a1be8373d12f464badfb3b63b256849f7c472ccb6",
+      "bytes": 44763,
       "text_normalization": "LF"
     },
     {
@@ -156964,8 +156964,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-069-gfw.list",
-      "sha256": "46ce9d709e8630b90dce95657bfc019aa1a086cd3cba793fb8da0fcd0ae80014",
-      "bytes": 173928,
+      "sha256": "6d4cfa5ca8f727c09db32ca56ef0ba4d7b98270d1ffb714d2ac885cf616f7ffd",
+      "bytes": 173884,
       "text_normalization": "LF"
     },
     {
@@ -157018,8 +157018,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-078-intl-site.list",
-      "sha256": "c16577eb93a30391c02d0dd4b34aa5d70da3a612859a8bf89619378fc89273ed",
-      "bytes": 381098,
+      "sha256": "a88f5354ae22e04a61e620d9242badc83266767767b5b96da7aae83037abf191",
+      "bytes": 381051,
       "text_normalization": "LF"
     },
     {
@@ -157030,8 +157030,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-001-direct.yaml",
-      "sha256": "1ae928819ec7be22d0c2049ece44842c646c9958c0c67c65efe0dc034632049c",
-      "bytes": 1971,
+      "sha256": "d26b027cb3981f189c1564a1a4994320dc6a8ec4cd830dbc6067d298d2c00503",
+      "bytes": 2123,
       "text_normalization": "LF"
     },
     {
@@ -157048,8 +157048,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-004-ai.yaml",
-      "sha256": "c3e888c44acd5eafe8e8a49d7ccbfc9be90799049fa24a4d22078e52f93878e3",
-      "bytes": 391,
+      "sha256": "178d5c0c43649d7b615b10bce22075ea851bb99c384ac0ab50c44c41fffb7334",
+      "bytes": 422,
       "text_normalization": "LF"
     },
     {
@@ -157180,8 +157180,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-026-ai.yaml",
-      "sha256": "54256b45bde6fa5e2f4a47f6b5c402280208d3c86f2fb9a3712d9322856c2507",
-      "bytes": 1811,
+      "sha256": "225243e88ec3981a4a233fade1bd548a08fd97e1a6dc811f8f0a7b57e673895b",
+      "bytes": 1890,
       "text_normalization": "LF"
     },
     {
@@ -157402,8 +157402,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-064-tools.yaml",
-      "sha256": "59263997bb782b836fac767718e808a82a2544c673ff0a5206e6afe18e701db4",
-      "bytes": 18345,
+      "sha256": "7d1eb5413603688eb07cea9167faf0de46915ab5d663e05fe59ec53c6c2e929f",
+      "bytes": 18198,
       "text_normalization": "LF"
     },
     {
@@ -157414,8 +157414,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-066-apple.yaml",
-      "sha256": "dcbc43472ae83eca89318d00986b184ed8778794a113c4c1611b205744982a6b",
-      "bytes": 33581,
+      "sha256": "bf2da7586e4a7e5a3ec4754a512baac9487b84eb50681dece89b208cf8a15a8b",
+      "bytes": 33728,
       "text_normalization": "LF"
     },
     {
@@ -157432,8 +157432,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-069-gfw.yaml",
-      "sha256": "879f6a92d9fc9404f01a8fb9120ae7a39a83d9dc9c8ae82bc55dc2f880f6d30d",
-      "bytes": 122985,
+      "sha256": "75007250b50c69d591077e52f43fadd2afdbf947af41099cad4e9204af46a9c8",
+      "bytes": 122957,
       "text_normalization": "LF"
     },
     {
@@ -157486,8 +157486,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-078-intl-site.yaml",
-      "sha256": "8ca881827bd824c3871fd2b76fad9435814da6a06522250b212fe2340617fa7d",
-      "bytes": 269510,
+      "sha256": "a78a3cb358943984f121a01f79f2720ce8000469fe2e013a989ca21fe2157ea9",
+      "bytes": 269479,
       "text_normalization": "LF"
     },
     {
@@ -157498,14 +157498,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs",
-      "sha256": "f5233173cff69f64a957e95db7d681355e2eca7eb87125bcde5c2f40fde3b042",
-      "bytes": 794,
+      "sha256": "8b65cb45c90c2fd370a015571ea8f968d9572c6839b010446a27ae11497d583b",
+      "bytes": 878,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.yaml",
-      "sha256": "65e9295aa94cb6c4cc370a8b8a55f5a84004c72fe5fdd2e990e434955d3a912c",
-      "bytes": 1713,
+      "sha256": "957421f7b6e1906701fb18d9afc1b563c5e1cf0618e13608af921f2c9f3638ae",
+      "bytes": 1873,
       "text_normalization": "LF"
     },
     {
@@ -157546,14 +157546,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs",
-      "sha256": "f04941da290a938e8324e2bb5445aff8f92cc11290324ea00ab0f4728d790a5a",
-      "bytes": 249,
+      "sha256": "cecb1790c45613fe805bd2557dfd1d31092d41df5e91b3a7a94f33504f14c8bc",
+      "bytes": 270,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.yaml",
-      "sha256": "0cf19211eb5dd6e22fab3da36f438af9e9d07fdf6852420830800e639f4d4b91",
-      "bytes": 337,
+      "sha256": "05305549c89cf985f0c6d41f7e086538d5d8c72ce7db10df967fcd024fd94a06",
+      "bytes": 370,
       "text_normalization": "LF"
     },
     {
@@ -157870,14 +157870,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs",
-      "sha256": "e4b15f7d9c80226f047d6139a53ae0e12ea48874de4478ad21e8b0e70fd94705",
-      "bytes": 868,
+      "sha256": "927793f41ca904b73bf3f642b326045060260c7021ae80b12c388b0b9c8adc7a",
+      "bytes": 903,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.yaml",
-      "sha256": "8b1e96db1ccaec490a8831814a9cfe051af01452d9fa7f2d114305c715ecc06e",
-      "bytes": 1737,
+      "sha256": "6ad5fcb8e22a3eabd805e334339be03d9475792fe80a1904add7a21e2aa88bba",
+      "bytes": 1826,
       "text_normalization": "LF"
     },
     {
@@ -158032,14 +158032,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs",
-      "sha256": "edafdd0d9bbafb02acdb7083f3c46dd54eb39358c452661a139d4356358fbdf0",
+      "sha256": "fea745131191ec5ac67815f3d2e6df3c8be834a8572b462165c150a4d3f649e1",
       "bytes": 517,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-034-google-domain.yaml",
-      "sha256": "63ae11043444a3ba1746c04e51049615583882dbf3776a30d97d03b164b9596a",
-      "bytes": 1183,
+      "sha256": "89c412b4693eee034cd7969a3ef90286c161714444c647e3f0435ab0792f1328",
+      "bytes": 1150,
       "text_normalization": "LF"
     },
     {
@@ -158626,14 +158626,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs",
-      "sha256": "fcb468761d884faa589c62f69f12eedb397dcf2c5fbcea7ce8832141822ac402",
-      "bytes": 7930,
+      "sha256": "22c93629e9bb414ad94a93ac4ad72a3801d92323fe15327312be3be042bb35f0",
+      "bytes": 7860,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.yaml",
-      "sha256": "0ca399aa20066f9b0e4f0ee6d9c6fda69db4f2be3339ee0828f2793ff74ca1fa",
-      "bytes": 19318,
+      "sha256": "dfe59dce214cc8d7d6a674b0f1b1c76d4fb050907f8398d8c73ed66f93ba21e8",
+      "bytes": 19161,
       "text_normalization": "LF"
     },
     {
@@ -158668,14 +158668,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs",
-      "sha256": "9459628c7173d8300c187d39c6628145701e42431287511ffeb45fecbb92fa25",
-      "bytes": 14507,
+      "sha256": "8b069afe17a0bb5f53c18979aac1b1aace40842ee64ea8781f3ddf8503e77c59",
+      "bytes": 14582,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.yaml",
-      "sha256": "01bb54f519e8fbd00c37c99889df1f8fc2fd1ec051b3fb0adfc3d3ada426e9e0",
-      "bytes": 36218,
+      "sha256": "5462de403cba27279366dada08354e898415cb39bce50df6af48bfb1e8639507",
+      "bytes": 36375,
       "text_normalization": "LF"
     },
     {
@@ -158758,14 +158758,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs",
-      "sha256": "1882c1126cdb08e9452b5fdb65ec276a4b5a9211de2fde3eb099d2546a255431",
-      "bytes": 48070,
+      "sha256": "9a578509dc259ebaf55fd79af894bd772a45d2f3bc560fdf8b02fe2370bda9e7",
+      "bytes": 47645,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.yaml",
-      "sha256": "44e766266f7e5074c6f120b7cdc012a51536679e1886088610212f6d8959d5be",
-      "bytes": 136363,
+      "sha256": "9c68b6ea8dd70e6aff1656c386863f5e94294fe4cbffba6ac420274f05eaf0f7",
+      "bytes": 136331,
       "text_normalization": "LF"
     },
     {
@@ -158956,14 +158956,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs",
-      "sha256": "902a069108baa1a5f05469c71749175871cd805695326b4922656755a2d320c2",
-      "bytes": 91779,
+      "sha256": "d75da3cb6b7b7efc1822d4561a5aa9d29f2cb841e3625e018b21627043c3132a",
+      "bytes": 92083,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.yaml",
-      "sha256": "a33b2a94c38dc6b4401edde1b498576126dd3a79b622ee341371ad6f36d10493",
-      "bytes": 263948,
+      "sha256": "f3863f598833c08d2637c3344897c5cea846dfc92d059bc60e3233d14a40da8d",
+      "bytes": 263913,
       "text_normalization": "LF"
     },
     {
@@ -159022,8 +159022,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-001-direct.list",
-      "sha256": "288d88264969e757781f45af84ed2b67b63ca617f4fe46691169da801171f0b1",
-      "bytes": 2285,
+      "sha256": "a23f05bdcb5ff5e9f62fa3d2a62383788d45e2281124ba3c09442a45412d0ced",
+      "bytes": 2465,
       "text_normalization": "LF"
     },
     {
@@ -159040,8 +159040,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-004-ai.list",
-      "sha256": "98f99f5ec7795a91b982439c527091db69b4e5beec01937f598af2643e911d7a",
-      "bytes": 363,
+      "sha256": "f66b84e20c4a3d5d3adbe6aa1a2ce5f05178130f4955a96a978facdac4a2d948",
+      "bytes": 401,
       "text_normalization": "LF"
     },
     {
@@ -159172,8 +159172,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-026-ai.list",
-      "sha256": "89655ac0a3c307bbd844eebdfc4ca72641d7166933706459a2a98248fb9af505",
-      "bytes": 2151,
+      "sha256": "2dfcf6076d7fad6d021a50f799182824c545fde2a13ef80a608d4c2c9f1ff684",
+      "bytes": 2265,
       "text_normalization": "LF"
     },
     {
@@ -159394,8 +159394,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-064-tools.list",
-      "sha256": "300df9eb31b1b2d925f61a7dbbc02efa948e15770d4ed43e65a24d273ea57187",
-      "bytes": 23514,
+      "sha256": "e2c79d73d582151fb7ff9ccf7408b3fd399b0725a70afeacd16e1bfe61d261bc",
+      "bytes": 23332,
       "text_normalization": "LF"
     },
     {
@@ -159406,8 +159406,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-066-apple.list",
-      "sha256": "3c48c3517832f775a39cff88150833ec2d5977bfb32015306c671e05e6ef987f",
-      "bytes": 43184,
+      "sha256": "425dabfd971e3f953f9e78ff344752ea8bcb0566003872eafa0e0bece0d84079",
+      "bytes": 43366,
       "text_normalization": "LF"
     },
     {
@@ -159424,8 +159424,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-069-gfw.list",
-      "sha256": "218690429814aa075785f4f7ac08d6c6536363da320b471d9f19ff3a05157f65",
-      "bytes": 167696,
+      "sha256": "eb1ea3ab10b61a34b6fe2fb01a70e76a48f5f4a7a533760c9f21cefc17f67a5a",
+      "bytes": 167654,
       "text_normalization": "LF"
     },
     {
@@ -159478,8 +159478,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-078-intl-site.list",
-      "sha256": "2ff935bc1e10cf5a21cc8cee2bc5ba1a4ca13bb1d465197ba4744d219cbb390b",
-      "bytes": 372421,
+      "sha256": "9423cf5b9be04989820a4049abc2d787a494c885b79afe1099e512ce0fc5822e",
+      "bytes": 372376,
       "text_normalization": "LF"
     },
     {
@@ -159490,14 +159490,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-001-direct.json",
-      "sha256": "95f874db79118f92381bc69898067280bbea012074ea9c59f5d01361687d9cc9",
-      "bytes": 2399,
+      "sha256": "14af4ea7c689400a8dcd053739634d2b00dd299e443eb3b386bb71bd7de3c0fe",
+      "bytes": 2591,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-001-direct.srs",
-      "sha256": "461b7bb5e6d3940317c81db7ce032e402a3609e4105e40a25479e988d4e6d1a8",
-      "bytes": 856,
+      "sha256": "316bfb4c9017522158ad70f848be01ced78e57f93c4c2c6dbd1b863576c2382d",
+      "bytes": 928,
       "text_normalization": null
     },
     {
@@ -159526,14 +159526,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-004-ai.json",
-      "sha256": "343439bba126ee8c89150eadcd4067bd1533ab8a8a18ac6f0e0974b68d38bc6f",
-      "bytes": 486,
+      "sha256": "2d2b62a1fe31e287b3c062eeb8f2f923a69bc2e1966a24ffdf0e442d1f65c0d9",
+      "bytes": 522,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-004-ai.srs",
-      "sha256": "3dd0fca22eb0e2ca163c77d56a8a050ae229f4db14ebd1815d909771420eac0a",
-      "bytes": 229,
+      "sha256": "4bb5ac965d587e16c784b260df59d3b20ac4e816a27f99cfe708385dd1ca4aa3",
+      "bytes": 252,
       "text_normalization": null
     },
     {
@@ -159790,14 +159790,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-026-ai.json",
-      "sha256": "0af60117ca1e691d4e93b8cc1c6b5f4d4de1554e42a523f818cc2531b43fafa5",
-      "bytes": 52979,
+      "sha256": "77097b7a8f0a3c3d9d45fb9c25ebaaf7b507baec00154aa0c45446a20c57a978",
+      "bytes": 53083,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-026-ai.srs",
-      "sha256": "bc3b23d1e374fd8a26ab512262da0fd94025bbee4f27cb837372149c7adbc5d5",
-      "bytes": 10193,
+      "sha256": "17e6ebdf6f6458c43a6875542dc256e0bee6f28e62c3fc2fb8fd7116ef2bdb81",
+      "bytes": 10221,
       "text_normalization": null
     },
     {
@@ -160234,14 +160234,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-064-tools.json",
-      "sha256": "badb1c3d4ff2e3ec5fb242a6e4deea76641b87cc0bda72daecbc9278022d3a6d",
-      "bytes": 22659,
+      "sha256": "5125acfab300549f353a0be244e8834bb89729613d21c90c40402244eb9b7447",
+      "bytes": 22487,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-064-tools.srs",
-      "sha256": "4fe807e92dd67689c899267a462ada4b5dcd486e9cd05a1256454f998fa53c4f",
-      "bytes": 7107,
+      "sha256": "73b19794287512b9da742baba9f89ad243e8d34c003a806e8785d9c132bd4a57",
+      "bytes": 7077,
       "text_normalization": null
     },
     {
@@ -160258,14 +160258,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-066-apple.json",
-      "sha256": "6a957f3921d160cc329fc03dfeea0af002260ba0eb4976dd3ab1054cd5f2bc09",
-      "bytes": 40739,
+      "sha256": "7ed6a45cb819c3e59ecb24dfe6bd7af4a4dd81511b23affce52e08e73fae7215",
+      "bytes": 40911,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-066-apple.srs",
-      "sha256": "b3ca48fba5a84f501a0e8516f763340f244c95c8b5b7024fa51898a1f33beb74",
-      "bytes": 12818,
+      "sha256": "4a6b2dbe7594dc251d77d35a9f29ca4ba5f85e30a6b63d7f7857cc65107b6d94",
+      "bytes": 12843,
       "text_normalization": null
     },
     {
@@ -160294,14 +160294,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-069-gfw.json",
-      "sha256": "074550bc8b26b97bf743ea22df7d281f25ef539f1f89cde89ecc7aa7f63124fc",
-      "bytes": 153859,
+      "sha256": "a7b7d29a2d8d8633fea8d7689aa6aac4b9bcd2d746ed6803b5b71c697ce2dc65",
+      "bytes": 153821,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs",
-      "sha256": "3a3c8d8c1d0fb4aa471998e556e730a023734797af711a48b45a37f86d6a4e72",
-      "bytes": 38196,
+      "sha256": "330a890618adbdcb92676593f53f1c0743d8a881863538743e384be033224454",
+      "bytes": 38254,
       "text_normalization": null
     },
     {
@@ -160402,14 +160402,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.json",
-      "sha256": "1491aa089ae16cb5327a97cf37905961115825ca9f1a57bc9dc735f59318a972",
-      "bytes": 4167088,
+      "sha256": "c0a38d581c631b7bf31185c98ce15f180ed1ac72ad90d12b08267e9a304e37e8",
+      "bytes": 4167047,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs",
-      "sha256": "351274cd99b41a357c04cd1477a5d51a1f05c97f47e26c6eb4015d595fde6716",
-      "bytes": 520077,
+      "sha256": "261434c3e3204e7d06040aa4a26f6e60798c598e3c8e497c4c318886fb3d12be",
+      "bytes": 519948,
       "text_normalization": null
     },
     {
@@ -160426,8 +160426,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-001-direct.list",
-      "sha256": "302674ab91e5984579b401f9c13e4eb21940688ce9d39b7ceb1d8c09748a252e",
-      "bytes": 2332,
+      "sha256": "7d8fec9a878ded87b4a7cf14d6c2eaaded844c7ea6b86f780bed4b6ed521475e",
+      "bytes": 2520,
       "text_normalization": "LF"
     },
     {
@@ -160444,8 +160444,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-004-ai.list",
-      "sha256": "fe01332e644683a9c6f63efffdea26d89432983746bace1345d2defed671d251",
-      "bytes": 376,
+      "sha256": "3693878544d471339180c67f1e2f0bcb073de148f320b8af72a03ac3ba6298ea",
+      "bytes": 415,
       "text_normalization": "LF"
     },
     {
@@ -160576,8 +160576,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-026-ai.list",
-      "sha256": "b4b1c0834b1318e3395f849cfd253723828a2442d02a673f0b9e8dd18543f79a",
-      "bytes": 2225,
+      "sha256": "6d17cccbd46be82000c1ab84a3027e6b6ad4037935367ef18b6e5ae997eaa2cf",
+      "bytes": 2344,
       "text_normalization": "LF"
     },
     {
@@ -160798,8 +160798,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-064-tools.list",
-      "sha256": "854bf91c2fa7866e7fcb16b3d25c95f097731cda6c7e443226557db8110be4ff",
-      "bytes": 24386,
+      "sha256": "4b4027f7e66a6610d18154898732e888db3e557ee6a07988a02a32ef47338497",
+      "bytes": 24199,
       "text_normalization": "LF"
     },
     {
@@ -160810,8 +160810,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-066-apple.list",
-      "sha256": "2c6fdfd8cff183617b9c4baf9e159f878c1b47e686164927f9c4053e5c28f3db",
-      "bytes": 44670,
+      "sha256": "f590f3e72e8ec92060e266af700d37a32c371b360c2ff57df749a3e1c305539a",
+      "bytes": 44857,
       "text_normalization": "LF"
     },
     {
@@ -160828,8 +160828,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-069-gfw.list",
-      "sha256": "46ce9d709e8630b90dce95657bfc019aa1a086cd3cba793fb8da0fcd0ae80014",
-      "bytes": 173928,
+      "sha256": "6d4cfa5ca8f727c09db32ca56ef0ba4d7b98270d1ffb714d2ac885cf616f7ffd",
+      "bytes": 173884,
       "text_normalization": "LF"
     },
     {
@@ -160882,8 +160882,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-078-intl-site.list",
-      "sha256": "c16577eb93a30391c02d0dd4b34aa5d70da3a612859a8bf89619378fc89273ed",
-      "bytes": 381098,
+      "sha256": "a88f5354ae22e04a61e620d9242badc83266767767b5b96da7aae83037abf191",
+      "bytes": 381051,
       "text_normalization": "LF"
     },
     {
@@ -160893,7 +160893,7 @@
       "text_normalization": "LF"
     }
   ],
-  "fused_payload_fingerprint": "0d3e3e56f5ede91196387736d080bc0fd63ac7c12fc5e743794803dd04d0de51",
+  "fused_payload_fingerprint": "e3607867a2beeabbf99cecf57afce4b1c1ff637d963e56483ad01b12308fcbad",
   "incremental_build_receipt": {
     "path": "rulesets/generated/supplemental-patch.json",
     "sha256": "823757931661098c78a1cd2ec316ff43ac373bf615b964383c7d6d875125b72a",

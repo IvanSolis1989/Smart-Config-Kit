@@ -329,10 +329,8 @@ host-suffix, wpewebkit.org
 host-suffix, calendarserver.org
 host-suffix, foundationdb.org
 host-suffix, macruby.org
-host-suffix, apple-cloudkit.com
 host-suffix, webkit.org
 host-suffix, macosforge.org
-host-suffix, apple-mapkit.com
 host-suffix, webkitgtk.org
 host-suffix, carekit.org
 host-suffix, researchandcare.org
@@ -630,14 +628,11 @@ host-suffix, digitalocean.com
 host-suffix, vultr.com
 host-suffix, linode.com
 host-suffix, datadog.com
-host-suffix, apple.com.akadns.net
 host-suffix, appleworldwidedeveloper.hb-api.omtrdc.net
 host-suffix, appleworldwidedeveloper.sc.omtrdc.net
-host-suffix, courier-push-apple.com.akadns.net
 host-suffix, notary-submissions-prod.s3-accelerate.amazonaws.com
 host-suffix, notary-submissions-prod.s3.us-west-2.amazonaws.com
 host-suffix, p-events-delivery.akamaized.net
-host-suffix, push-apple.com.akadns.net
 host-suffix, debian.com
 host-suffix, elastic.co
 host-suffix, elastic.com

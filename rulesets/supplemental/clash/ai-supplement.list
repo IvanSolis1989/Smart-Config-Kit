@@ -55,3 +55,12 @@ DOMAIN-SUFFIX,lovart.ai
 DOMAIN,gateway.ai.cloudflare.com
 # v6.0.31 AI-GUARD: keep xAI's Grokipedia on AI after removing the bare grok keyword.
 DOMAIN-SUFFIX,grokipedia.com
+# v6.0.33 AI-GUARD: reviewed against SukkaW/Surge Source/non_ip/ai.conf and
+# ma-wenqian/ai-proxy-rules. g.ai/openart.ai were captured by GFW, groq.com and
+# jasper.ai fell to the international catch-all, and livekit.cloud (ChatGPT
+# advanced-voice dynamic hosts) was unmatched.
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,livekit.cloud
