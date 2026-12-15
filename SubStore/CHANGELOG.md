@@ -9,7 +9,7 @@
 
 > SubStore is an auxiliary-script directory, outside generation of the 14 formal client-routing product categories recorded here.
 
-[![Documentation](../docs/assets/readme/nav-docs.svg)](../docs/README.md) [Project home](../README.md) · [Repository documentation](../docs/README.md)
+[![Documentation](../docs/assets/readme/nav-docs.svg)](../docs/README.md) [Project home](../README.en.md) · [Repository documentation](../docs/README.md)
 
 ## Compatibility reference (2026-11-28)
 

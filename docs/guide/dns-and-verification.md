@@ -14,7 +14,7 @@ Understand resolver responsibilities, then check imported rules, DNS paths, and 
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Downloads](../assets/readme/nav-downloads.svg)](downloads.md)
 
-[Project home](../../README.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
+[Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
 
 [Platform boundaries](#platforms) · [Service-policy source](#business-dns) · [Resolver addresses](#resolvers) · [Runtime verification](#verification) · [Troubleshooting](#troubleshooting)
 
@@ -128,4 +128,4 @@ Record the client version, actual core, import mode, failing domain, rule match,
 
 ---
 
-[← Project home](../../README.md) · [Documentation index](../README.md)
+[← Project home](../../README.en.md) · [Documentation index](../README.md)

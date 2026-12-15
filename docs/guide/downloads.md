@@ -11,7 +11,7 @@ Find your client, select the matching format, and follow its import guide.
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Post-import validation](../assets/readme/nav-verify.svg)](dns-and-verification.md#verification)
 
-[Project home](../../README.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
+[Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
 
 Download buttons open Raw files on `main`; right-click to copy a URL. The **16 client entries and 20 distinct files** have import guides, including the FlClash v0.9.6-pre.4 Concord preview profile. There are also **two Meow-family candidates**: official Meow YAML and AEROVE Lite JS. Compatible entries may share a file. Candidate app validation is recorded separately.
 
@@ -147,4 +147,4 @@ Client files are grouped by core family. Directory migration changed old Raw URL
 
 ---
 
-[← Project home](../../README.md) · [Documentation index](../README.md)
+[← Project home](../../README.en.md) · [Documentation index](../README.md)

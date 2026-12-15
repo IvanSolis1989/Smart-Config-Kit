@@ -7,7 +7,7 @@
 
 # Karing — Changelog
 
-[![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) · [Project home](../../README.md) · [Usage](README.md) · [Documentation](../../docs/README.md)
+[![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) · [Project home](../../README.en.md) · [Usage](README.md) · [Documentation](../../docs/README.md)
 
 > Native custom-routing artifacts follow the authoritative routing graph. See README and adapter manifest for platform differences.
 

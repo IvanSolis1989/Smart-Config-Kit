@@ -9,7 +9,7 @@
 
 按客户端选择配置和导入指南；官方 Meow 与 AEROVE Lite 使用同源分流，各自维护客户端接入与验收。
 
-[项目首页](../README.zh-CN.md) · [下载目录](../docs/guide/downloads.zh-CN.md#meow) · [支持队列](../docs/support-queue.zh-CN.md#meow)
+[项目首页](../README.md) · [下载目录](../docs/guide/downloads.zh-CN.md#meow) · [支持队列](../docs/support-queue.zh-CN.md#meow)
 
 ## 官方 Meow
 

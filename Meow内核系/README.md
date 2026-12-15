@@ -9,7 +9,7 @@
 
 Choose the configuration and import guide for your client. Official Meow and AEROVE Lite share routing sources, but maintain separate client integration and acceptance checks.
 
-[Project home](../README.md) · [Downloads](../docs/guide/downloads.md#meow) · [Support queue](../docs/support-queue.md#meow)
+[Project home](../README.en.md) · [Downloads](../docs/guide/downloads.md#meow) · [Support queue](../docs/support-queue.md#meow)
 
 ## Official Meow
 

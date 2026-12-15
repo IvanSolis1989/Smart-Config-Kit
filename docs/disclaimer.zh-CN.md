@@ -2,7 +2,7 @@
 
 [English](disclaimer.md) | **中文**
 
-[项目首页](../README.zh-CN.md) · [文档中心](README.zh-CN.md) · [来源与致谢](guide/acknowledgements.zh-CN.md)
+[项目首页](../README.md) · [文档中心](README.zh-CN.md) · [来源与致谢](guide/acknowledgements.zh-CN.md)
 
 ## 项目提供什么
 

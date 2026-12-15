@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "All tracked README.md files. Hashes record the reviewed pair, not automatic proof of semantic equivalence. Review both editions and update receipts after intentional changes; do not blindly regenerate to make checks pass.",
+  "scope": "All tracked README.md files plus the root English README.en.md edition. The root README.md defaults to Chinese; child README.md files retain English defaults with README.zh-CN.md editions. Hashes record the reviewed pair, not automatic proof of semantic equivalence. Review both editions and update receipts after intentional changes; do not blindly regenerate to make checks pass.",
   "review_baseline": "789072839892c340141cafed48440ed2ae32ff51",
   "pairs": [
     {
@@ -18,8 +18,8 @@
     {
       "english": "Meow内核系/README.md",
       "chinese": "Meow内核系/README.zh-CN.md",
-      "english_sha256": "6f146246dfe8a971480aacb5e514beb2776d005adf8d34112886465970cb2136",
-      "chinese_sha256": "36242d3438f8f6d7eea23a598dcc95225345db048343ae6cf1764ae19085e1bf"
+      "english_sha256": "99b20ff3c066b7791040059dffd70bb72034968948eb1930a581b7a3c4e3cdc0",
+      "chinese_sha256": "8a49ead5c3ffc76f4cf4a3a469025194a53ec037f047f6b5ffee33c38827043d"
     },
     {
       "english": "Mihomo内核系/Clash Meta For Android/README.md",
@@ -52,10 +52,10 @@
       "chinese_sha256": "eaf5e3524b61d11a7c57c03436cf6045f2e4519cf5dce285d1aa790c23702c96"
     },
     {
-      "english": "README.md",
-      "chinese": "README.zh-CN.md",
-      "english_sha256": "4d66c71cc5aef1127df2c213f6574a9e2c974655641101fbd6646301869c0749",
-      "chinese_sha256": "8f03e65c49be13eec642ba1506bdf9963af51230c7d3bd204d2f08d37878bd6c"
+      "english": "README.en.md",
+      "chinese": "README.md",
+      "english_sha256": "a30f8ce81ccfc8a148b34c685893100406a22919410d3817b14fa6f816cfd349",
+      "chinese_sha256": "b164a77b8960d47db6622d804320eed18d354ceb29cc623307c08359ba0d16a5"
     },
     {
       "english": "Sing-box内核系/Karing/README.md",
@@ -114,14 +114,14 @@
     {
       "english": "docs/README.md",
       "chinese": "docs/README.zh-CN.md",
-      "english_sha256": "648443ca16079d592140a6e05940baaac40441f2ae751ac010c70d98c9d78ba8",
-      "chinese_sha256": "6628e4f6a2b5ca9d803a41a145b46c339d745a8cb0768e63eeb5d0b3a00fb650"
+      "english_sha256": "56648c82c5958cd2ea7144e30087c4600daf72e721b9dd17e5bcaec4208abc39",
+      "chinese_sha256": "f1d821783e16897793dfd6561303aa47844d7ef6019f3e5b13b4830788d5e9ee"
     },
     {
       "english": "docs/archive/README.md",
       "chinese": "docs/archive/README.zh-CN.md",
-      "english_sha256": "ef9833e8d8b9ff2063b3d5cf9f3803859ab988f4f9fb80716e93a455fd514059",
-      "chinese_sha256": "92ea0006b3e06074d7fa9397a80a656f8dc092e66d43be87dcca9d62007d5271"
+      "english_sha256": "b5bff72565034e78636ff1d2bc635cfc53d4d5479e0ce384df56d83bfbaf615b",
+      "chinese_sha256": "f4ddbe26d3cd5735b6f2ebbfa048560fca880834122c2789b2cbd3c4ab784e61"
     },
     {
       "english": "docs/upstream/2026-10-19/README.md",

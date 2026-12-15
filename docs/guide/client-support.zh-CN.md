@@ -13,7 +13,7 @@
 
 [![文档中心](../assets/readme/zh-CN/nav-docs.svg)](../README.zh-CN.md) [![下载目录](../assets/readme/zh-CN/nav-downloads.svg)](downloads.zh-CN.md)
 
-[项目首页](../../README.zh-CN.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
+[项目首页](../../README.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
 
 [按场景选择](#choose) · [协议矩阵](#protocols) · [条件与证据](#conditions)
 
@@ -179,4 +179,4 @@ Clash Party 包含 Clash Party / Clash Verge Rev / Mihomo Party；CMFA 是 Clash
 
 ---
 
-[← 项目首页](../../README.zh-CN.md) · [文档索引](../README.zh-CN.md)
+[← 项目首页](../../README.md) · [文档索引](../README.zh-CN.md)

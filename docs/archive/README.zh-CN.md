@@ -11,7 +11,7 @@
 
 [![文档中心](../assets/readme/zh-CN/nav-docs.svg)](../README.md) [![下载目录](../assets/readme/zh-CN/nav-downloads.svg)](../guide/downloads.md)
 
-[项目首页](../../README.zh-CN.md) · [现行文档](../README.zh-CN.md) · [客户端官方参考](#references) · [历史核验](#history)
+[项目首页](../../README.md) · [现行文档](../README.zh-CN.md) · [客户端官方参考](#references) · [历史核验](#history)
 
 > 日常导入请使用[当前下载目录](../guide/downloads.zh-CN.md)和对应客户端教程。历史档案只证明记录日期的检查结果，不能替代当前版本与设备验收。
 

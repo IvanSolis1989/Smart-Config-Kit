@@ -39,19 +39,21 @@ test('both existing SVG catalogs are deterministic and English output contains n
 });
 
 test('renderer includes both README languages and both SVG locales, including future clients', () => {
-  for (const file of ['README.md', 'README.zh-CN.md', 'New Family/New Client/README.md', 'New Family/New Client/README.zh-CN.md', 'docs/guide/new.md', 'docs/guide/new.zh-CN.md']) assert.equal(isReviewPage(file), true, file);
+  for (const file of ['README.md', 'README.en.md', 'New Family/New Client/README.md', 'New Family/New Client/README.zh-CN.md', 'docs/guide/new.md', 'docs/guide/new.zh-CN.md']) assert.equal(isReviewPage(file), true, file);
   for (const file of ['docs/assets/readme/new.svg', 'docs/assets/readme/zh-CN/new.svg']) assert.equal(isReviewSvg(file), true, file);
-  for (const file of ['docs/research/2026-01-01.md', 'docs/research/2026-01-01.zh-CN.md', 'Client/REFERENCE-client.md', 'Client/CHANGELOG.md', 'tools/js-engine-tests/REFERENCE.md', 'tools/js-engine-tests/REFERENCE.zh-CN.md']) assert.equal(isReviewPage(file), true);
-  for (const file of ['AGENTS.md', 'Client/AGENTS.md', 'docs/upstream/date/product/bodies/source.md']) assert.equal(isReviewPage(file), false);
+  for (const file of ['docs/research/2026-01-01.md', 'docs/research/2026-01-01.zh-CN.md', 'Client/REFERENCE-client.md', 'Client/CHANGELOG.md', 'tools/js-engine-tests/REFERENCE.md', 'tools/js-engine-tests/REFERENCE.zh-CN.md']) assert.equal(isReviewPage(file), true, file);
+  for (const file of ['AGENTS.md', 'Client/AGENTS.md', 'docs/upstream/date/product/bodies/source.md']) assert.equal(isReviewPage(file), false, file);
   assert.equal(isReviewSvg('docs/assets/readme/unrelated/new.svg'), false);
-  assert.equal(documentLanguage('README.zh-CN.md'), 'zh-CN');
-  assert.equal(documentLanguage('README.md'), 'en');
+  assert.equal(documentLanguage('README.md'), 'zh-CN');
+  assert.equal(documentLanguage('README.en.md'), 'en');
+  assert.equal(documentLanguage('Client/README.md'), 'en');
+  assert.equal(documentLanguage('Client/README.zh-CN.md'), 'zh-CN');
   const files = execFileSync('git', ['ls-files', '-z'], { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean);
   const readmes = files.filter(f => /(?:^|\/)README\.md$/.test(f));
   assert.ok(readmes.length >= 36);
-  for (const file of readmes) {
-    const chinese = file.replace(/\.md$/, '.zh-CN.md');
-    assert.ok(fs.existsSync(path.join(root, chinese)), chinese);
-    assert.equal(isReviewPage(chinese), true);
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/readme-localization.json'), 'utf8'));
+  for (const pair of manifest.pairs) for (const file of [pair.english, pair.chinese]) {
+    assert.ok(files.includes(file), file);
+    assert.equal(isReviewPage(file), true, file);
   }
 });

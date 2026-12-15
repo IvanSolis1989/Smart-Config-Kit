@@ -2,11 +2,11 @@
 
 # Documentation language coverage
 
-[Project home](../README.md) · [Documentation](README.md) · [Licensing notice](disclaimer.md)
+[Project home](../README.en.md) · [Documentation](README.md) · [Licensing notice](disclaimer.md)
 
 ## Default and explicit choices
 
-User-facing README files, client references, guides, research and acceptance reports, and historical design documents use English at their existing paths. Separate `.zh-CN.md` editions provide an explicit Chinese choice. The configuration page and generated navigation images default to English. Browser locale does not silently change the configuration page; its **中文** control is explicit. Issue replies continue to follow the language of the question.
+The root project homepage uses Chinese by default at `README.md`; its English edition is `README.en.md`. Client and directory README files retain English at their existing `README.md` paths with separate `.zh-CN.md` editions for an explicit Chinese choice. Other client references, guides, research and acceptance reports, and historical design documents use English at their existing paths. The configuration page and generated navigation images default to English. Browser locale does not silently change the configuration page; its **中文** control is explicit. Issue replies continue to follow the language of the question.
 
 All 20 CHANGELOG files contain complete English entries, rather than English indexes pointing to Chinese histories. There are no separate Chinese CHANGELOG editions. Dates, original entry structure, source links and historical anchors are retained; translation does not turn past assertions into new test results or guarantees.
 

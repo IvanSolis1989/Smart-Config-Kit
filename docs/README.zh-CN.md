@@ -11,7 +11,7 @@
 
 [![下载目录](assets/readme/zh-CN/nav-downloads.svg)](guide/downloads.md) [![导入后验收](assets/readme/zh-CN/nav-verify.svg)](guide/dns-and-verification.md#verification)
 
-[项目首页](../README.zh-CN.md) · [下载目录](guide/downloads.zh-CN.md) · [客户端选择](guide/client-support.zh-CN.md) · [提交问题](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)
+[项目首页](../README.md) · [下载目录](guide/downloads.zh-CN.md) · [客户端选择](guide/client-support.zh-CN.md) · [提交问题](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)
 
 ## 先完成这三步
 

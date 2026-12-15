@@ -11,7 +11,7 @@ The project builds on community software. This page collects upstream references
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Downloads](../assets/readme/nav-downloads.svg)](downloads.md)
 
-[Project home](../../README.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
+[Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
 
 [Upstream projects](#upstream) · [Scope and responsible use](#usage) · [Licensing](#license)
 
@@ -60,4 +60,4 @@ For optional support information, see [Support the project](../donate.md).
 
 ---
 
-[← Project home](../../README.md) · [Documentation](../README.md)
+[← Project home](../../README.en.md) · [Documentation](../README.md)

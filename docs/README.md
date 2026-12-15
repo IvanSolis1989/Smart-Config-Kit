@@ -11,7 +11,7 @@ Choose a path from configuration selection and complete import instructions to r
 
 [![Downloads](assets/readme/nav-downloads.svg)](guide/downloads.md) [![Post-import verification](assets/readme/nav-verify.svg)](guide/dns-and-verification.md#verification)
 
-[Project home](../README.md) · [Downloads](guide/downloads.md) · [Client selection](guide/client-support.md) · [Report a problem](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)
+[Project home](../README.en.md) · [Downloads](guide/downloads.md) · [Client selection](guide/client-support.md) · [Report a problem](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)
 
 ## Start with these three steps
 

@@ -13,7 +13,7 @@
 
 [![文档中心](../assets/readme/zh-CN/nav-docs.svg)](../README.zh-CN.md) [![下载目录](../assets/readme/zh-CN/nav-downloads.svg)](downloads.zh-CN.md)
 
-[项目首页](../../README.zh-CN.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
+[项目首页](../../README.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
 
 [平台边界](#platforms) · [业务策略来源](#business-dns) · [解析器地址](#resolvers) · [运行验证](#verification) · [问题入口](#troubleshooting)
 
@@ -119,4 +119,4 @@ Clash / OpenClash / CMFA / FlClash / Stash 里 `rule-providers` 不应有大面�
 
 ---
 
-[← 项目首页](../../README.zh-CN.md) · [文档索引](../README.zh-CN.md)
+[← 项目首页](../../README.md) · [文档索引](../README.zh-CN.md)

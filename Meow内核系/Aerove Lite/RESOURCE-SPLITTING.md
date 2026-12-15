@@ -82,7 +82,7 @@ After integrating same-release scripts/resources, AEROVE still must verify downl
 
 ## Provenance and licensing boundaries
 
-Earlier root README and acknowledgement text described MIT, while noting separate third-party licenses. No tracked root `LICENSE` text substantiated a repository-wide grant. The current [README](../../README.md) and [disclaimer](../../docs/disclaimer.md) correct that ambiguity: do not infer blanket MIT permission. This clarification does not change the historical technical results above.
+Earlier root README and acknowledgement text described MIT, while noting separate third-party licenses. No tracked root `LICENSE` text substantiated a repository-wide grant. The current [README](../../README.en.md) and [disclaimer](../../docs/disclaimer.md) correct that ambiguity: do not infer blanket MIT permission. This clarification does not change the historical technical results above.
 
 The ad segment's ten source rules are recorded in the [fused manifest](../../rulesets/generated/fused/manifest.json) `source_segments`, segment `scki-fused-010-ad`. [upstream-sources.json](../../rulesets/source/upstream-sources.json) is the authoritative source-identity/licensing-evidence registry; capture/output relationships appear in [source-ledger.json](../../rulesets/generated/source-ledger.json):
 

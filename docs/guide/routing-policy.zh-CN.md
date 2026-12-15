@@ -13,7 +13,7 @@
 
 [![文档中心](../assets/readme/zh-CN/nav-docs.svg)](../README.zh-CN.md) [![下载目录](../assets/readme/zh-CN/nav-downloads.svg)](downloads.zh-CN.md)
 
-[项目首页](../../README.zh-CN.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
+[项目首页](../../README.md) · [文档中心](../README.zh-CN.md) · [导入后验收](dns-and-verification.zh-CN.md#verification)
 
 [架构概览](#architecture) · [业务组与来源](#business-groups) · [覆盖与约束](#coverage)
 
@@ -167,4 +167,4 @@ Google AI 产品（Gemini、AI Studio、NotebookLM、Antigravity、Jules）会�
 
 ---
 
-[← 项目首页](../../README.zh-CN.md) · [文档索引](../README.zh-CN.md)
+[← 项目首页](../../README.md) · [文档索引](../README.zh-CN.md)

@@ -13,7 +13,7 @@
 
 ---
 
-[![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
+[![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.en.md) · [Documentation center](docs/README.md)
 
 
 ## v6.0.34 (2026-12-15)

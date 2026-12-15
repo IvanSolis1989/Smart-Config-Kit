@@ -14,7 +14,7 @@ Understand how service policies, regional exits, and rule matches relate to one 
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Downloads](../assets/readme/nav-downloads.svg)](downloads.md)
 
-[Project home](../../README.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
+[Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
 
 [Architecture](#architecture) · [Service groups and sources](#business-groups) · [Coverage and constraints](#coverage)
 
@@ -178,4 +178,4 @@ Example: v2rayN Xray and Passwall no longer maintain a handwritten 33-group fall
 
 ---
 
-[← Project home](../../README.md) · [Documentation index](../README.md)
+[← Project home](../../README.en.md) · [Documentation index](../README.md)

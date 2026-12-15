@@ -2,7 +2,7 @@
 
 **English** | [中文](disclaimer.zh-CN.md)
 
-[Project home](../README.md) · [Documentation](README.md) · [Sources and acknowledgements](guide/acknowledgements.md)
+[Project home](../README.en.md) · [Documentation](README.md) · [Sources and acknowledgements](guide/acknowledgements.md)
 
 ## What this project provides
 

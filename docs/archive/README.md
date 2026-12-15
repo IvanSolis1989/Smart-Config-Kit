@@ -11,7 +11,7 @@ Browse official references by client and verification archives by date. This ind
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Downloads](../assets/readme/nav-downloads.svg)](../guide/downloads.md)
 
-[Project home](../../README.md) · [Current documentation](../README.md) · [Official client references](#references) · [Historical verification](#history)
+[Project home](../../README.en.md) · [Current documentation](../README.md) · [Official client references](#references) · [Historical verification](#history)
 
 > For normal imports, use [current downloads](../guide/downloads.md) and the relevant client guide. Historical archives establish only checks recorded at that date, not current-version or real-device acceptance.
 

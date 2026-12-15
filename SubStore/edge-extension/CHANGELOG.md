@@ -7,7 +7,7 @@
 
 # Automatic subscription synchronization helper — Changelog
 
-[![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.md) · [Repository documentation](../../docs/README.md)
+[![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.en.md) · [Repository documentation](../../docs/README.md)
 
 ## v1.8.1 (2026-10-23)
 

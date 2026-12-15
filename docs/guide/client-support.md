@@ -14,7 +14,7 @@ Choose a client for your device, then verify protocol support, core version, and
 
 [![Documentation](../assets/readme/nav-docs.svg)](../README.md) [![Downloads](../assets/readme/nav-downloads.svg)](downloads.md)
 
-[Project home](../../README.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
+[Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import checks](dns-and-verification.md#verification)
 
 [Choose by use case](#choose) · [Protocol matrix](#protocols) · [Conditions and evidence](#conditions)
 
@@ -182,4 +182,4 @@ For complete setup entry points, see [Downloads and import](downloads.md). For p
 
 ---
 
-[← Project home](../../README.md) · [Documentation index](../README.md)
+[← Project home](../../README.en.md) · [Documentation index](../README.md)

@@ -9,7 +9,7 @@
 
 The default Full configuration is unchanged. Open the [configuration page](https://ivansolis1989.github.io/Smart-Config-Kit/), select a client, service profile and supported options, then download a configuration without a CLI. You can also save the [offline HTML](configuration.html).
 
-[Home](../README.md) · [Documentation](README.md) · [Downloads](guide/downloads.md) · [Validation](guide/dns-and-verification.md#verification) · [Limitations and licensing](disclaimer.md)
+[Home](../README.en.md) · [Documentation](README.md) · [Downloads](guide/downloads.md) · [Validation](guide/dns-and-verification.md#verification) · [Limitations and licensing](disclaimer.md)
 
 ## Select and download
 
