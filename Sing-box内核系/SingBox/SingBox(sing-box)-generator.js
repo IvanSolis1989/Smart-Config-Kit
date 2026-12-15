@@ -8,9 +8,9 @@ const TRAFFIC_OPTIONS = getTrafficOptions();
 // SingBox Smart Full; minimum core: sing-box 1.14.3.
 // 20 regional + 33 business groups + one node selector; source graph stays authoritative.
 // Change history: Sing-box内核系/SingBox/CHANGELOG.md. Metadata belongs here, outside the core JSON schema.
-const VERSION = 'v6.0.30-sing.21';
+const VERSION = 'v6.0.31-sing.22';
 const BUILD = '2026-12-15';
-const BASELINE = 'Clash Party v6.0.30';
+const BASELINE = 'Clash Party v6.0.31';
 const RULE_SET_HTTP_CLIENT = 'rules-download';
 
 const SMART = {
@@ -659,17 +659,29 @@ const DOMAIN_SUFFIX_RULE_SET_PAIRS = [
   { domain: 'vimeo.com',         ruleSetTag: 'vimeo' },
   { domain: 'dailymotion.com',   ruleSetTag: 'dailymotion' },
 ];
-const redundantDomainSet = new Set(
+const routeTargetKey = (rule) => (rule.action === 'reject' ? 'reject' : `${rule.action || 'route'}:${rule.outbound || ''}`);
+const ruleSetTargets = new Map();
+for (const rule of convertedRules) {
+  if (rule.rule_set?.length === 1) ruleSetTargets.set(rule.rule_set[0], routeTargetKey(rule));
+}
+const redundantDomainTags = new Map(
   DOMAIN_SUFFIX_RULE_SET_PAIRS
-    .filter((pair) => availableRuleSets.has(pair.ruleSetTag))
-    .map((pair) => pair.domain)
+    .filter((pair) => availableRuleSets.has(pair.ruleSetTag) && ruleSetTargets.has(pair.ruleSetTag))
+    .map((pair) => [pair.domain, pair.ruleSetTag]),
 );
-if (redundantDomainSet.size > 0) {
+if (redundantDomainTags.size > 0) {
   const before = convertedRules.length;
-  convertedRules = convertedRules.filter((rule) => {
-    if (!rule.domain_suffix || rule.rule_set) return true;
-    // Keep if none of the domain_suffix entries are in the redundant set
-    return !rule.domain_suffix.some((d) => redundantDomainSet.has(d));
+  convertedRules = convertedRules.flatMap((rule) => {
+    if (!rule.domain_suffix || rule.rule_set) return [rule];
+    if (!Object.keys(rule).every((key) => ['domain_suffix', 'action', 'outbound'].includes(key))) return [rule];
+    const target = routeTargetKey(rule);
+    const remaining = rule.domain_suffix.filter((domain) => {
+      const tag = redundantDomainTags.get(domain);
+      return !(tag && ruleSetTargets.get(tag) === target);
+    });
+    if (remaining.length === rule.domain_suffix.length) return [rule];
+    if (remaining.length === 0) return [];
+    return [{ ...rule, domain_suffix: remaining }];
   });
   if (before !== convertedRules.length) {
     console.log(`removed ${before - convertedRules.length} redundant domain_suffix rules`);

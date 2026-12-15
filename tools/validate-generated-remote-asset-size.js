@@ -24,6 +24,7 @@ const CLIENT_FILES = [
   'Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js',
   'Mihomo内核系/Clash Party/ClashParty(mihomo).js',
   'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml',
+  'Concord内核系/FlClash/FlClash(concord).yaml',
   '独立内核系/Egern/Egern.yaml',
   'Mihomo内核系/FlClash/FlClash(mihomo).js',
   '独立内核系/Loon/Loon.conf',

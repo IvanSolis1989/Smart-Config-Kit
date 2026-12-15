@@ -25,6 +25,7 @@
 | --- | --- |
 | Smart 择路 | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Smart：需 Smart 内核 + LightGBM，消费融合规则集。 |
 | 普通 Mihomo | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Normal / [FlClash](../../Mihomo内核系/FlClash/README.md)：规则语义相同，区域组使用 url-test；Clash Verge Rev 默认选 Normal。 |
+| FlClash Concord（v0.9.6-pre.4） | [FlClash Concord](../../Concord内核系/FlClash/README.zh-CN.md)：预发布版 Rust **Concord** 内核的独立静态 YAML；正式版 v0.9.5 继续使用上方独立的 Mihomo JS 覆写。 |
 | Android Mihomo | [CMFA](../../Mihomo内核系/Clash%20Meta%20For%20Android/README.md)：原生 YAML，同步产物，不是规则基准。 |
 | 官方 Meow / meow-rs | [Meow](../../Meow内核系/Meow/README.zh-CN.md)：原生 YAML，先替换节点订阅占位 URL；核心配置校验已通过，官方 Android/iOS 导入与连接待验。 |
 | AEROVE Lite（开发联调） | [AEROVE Lite](../../Meow内核系/Aerove%20Lite/README.zh-CN.md)：JS 覆写，节点先展开；生产 Meow 校验已接线，新分片已通过固定 Rust reader 与 App 原样头部/条目预算检查，固定 APK 全资源重验及真实路由待完成。 |
@@ -171,6 +172,7 @@ Clash Party 包含 Clash Party / Clash Verge Rev / Mihomo Party；CMFA 是 Clash
 - **Clash Verge Rev** 使用 Normal 覆写。检查订阅扩展是否替换 DNS 策略表、App 是否接管 TUN 或 IPv6，以及续载后的最终规则。2.6.0 AutoBuild 可从连接详情增加规则，并在选择某些节点时联动父组。测试版须单独核对新增规则与实际出口。[覆写顺序](https://www.clashverge.dev/guide/extend.html) · [AutoBuild](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/autobuild)
 - **Happ** 按订阅管理原生路由 Profile，应用变更后需要重连。JSON 订阅最多有一份随订阅提供的 Profile，路由数组只适用于 v2rayN。Desktop 4.8.3 对部分 JSON 订阅的 TUN 域名规则有专项修复，验证时以导入格式、重连和最终命中为准。[官方路由文档](https://www.happ.su/main/dev-docs/routing) · [Desktop 4.8.3](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.3)
 - **HomeProxy** 由 UCI 生成配置，尚未验证完整 JSON 导入。**Stash** 与 **Egern** 使用各自 YAML。**Passwall** 与 **Passwall2** 的融合 SRS 仅适用于 sing-box 分流节点。[额外消费者核对](../upstream/2026-10-19/consumers/report.md)
+- **macOS 27 进程规则**：[mihomo issue #3355](https://github.com/MetaCubeX/mihomo/issues/3355) 报告未签名进程在 macOS 27 上无法被 `PROCESS-NAME` / `PROCESS-PATH` 命中。请保留按域名的兜底规则，并在目标系统上实际验证进程规则；Surge/Loon 的进程规则也应同样复核。
 
 
 完整操作入口见 [下载与导入](downloads.zh-CN.md)，各平台 DNS 与导入后的检查见 [DNS 与运行验证](dns-and-verification.zh-CN.md)。

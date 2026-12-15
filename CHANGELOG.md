@@ -16,6 +16,12 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.31 (2026-12-15)
+- ★ KEYWORD-ROOT-FIX：修复上游裸关键词误捕：`acc-vf-revolut` 移除 `revolut`、`acc-vf-monzo`/`acc-vf-wise`/`acc-bank-us`/`gemini`/`stripe` 将 `monzo`/`transferwise`/`zelle`/`colab`/`stripe` 换为官方后缀；`szkane-ai`、`vpsdance-ai-coding` 移除 `grok`/`openai`/`colab`/`sift` 裸关键词。
+- ★ TRANCO-TOP100K：按 Tranco 前十万域名审计补齐误捕守卫：`headspace.com`、`koodomobile.com`、`portalinmobiliario.com`、`adverts.ie` 与报纸域、`stripes.com`、`3stripes.net`、`stripe-club.com`、`groklaw.net` 归国外网站；`ngrok`、`announcekit` 归工具；`grokipedia.com` 归 AI；`vkontakte.ru` 归社交；`kwai.com` 归国内流媒体；`youtube-3rd-party.com` 归 YouTube。
+- ★ DOCS/UPSTREAM：同步 v2fly #4445 YouTube 域名与 README FAQ（macOS 27 进程规则、sing-box TUN `action: resolve`）；全端重新生成 v6.0.31。
+- ★ FLCLASH-CONCORD：新增 `Concord内核系/FlClash/FlClash(concord).yaml`（`v6.0.31-concord.1`），面向 FlClash v0.9.6-pre.4 的 Rust Concord 内核，配套中英文 README、REFERENCE 与 CHANGELOG；与正式版 Mihomo 入口分离并接入构建、DNS 同步、能力矩阵与校验链。
+- 详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.30 (2026-12-15)
 - ★ OPTIMIZER：融合规则优化器新增同族同修饰符 CIDR 兄弟网精确合并（supernet aggregation）与纯字面量 DOMAIN-KEYWORD 包含去重（跳过通配），manifest 新增 `cidrMerged`/`keywordSubsumed` 统计；全量重建 provider 更瘦且确定性更强；sing-box intl-site 目标规则集由 950,152 条压缩至 149,843 条（801,736 次精确兄弟合并）。
 - ★ KEYWORD-GUARD：`star-telegram.com`、`staradvertiser.com`、`revolutiongolf.com`、`guzelleselim.com`、`fastcolabs.com`、`apnewsregistry.com` 被裸关键词 `telegram`/`advert`/`revolut`/`zelle`/`colab`/`registry` 误捕，已锚定到国外网站守卫。

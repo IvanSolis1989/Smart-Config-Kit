@@ -2,6 +2,5 @@
 # Source id: provider-scki-fused-024-google-residual
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml
 domain_keyword_set:
-  - "colab"
   - "developerprofiles"
   - "generativelanguage"

@@ -9,3 +9,6 @@ DOMAIN-SUFFIX,iesdouyin.net
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-SUFFIX,ntes53.netease.com
+# v6.0.31: HaGeZi Ultimate blocks kwai.com whole-domain; keep Kuaishou's
+# international brand on the domestic-media policy like kuaishou.com.
+DOMAIN-SUFFIX,kwai.com

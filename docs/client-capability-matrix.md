@@ -19,7 +19,7 @@ Browse by core family, then inspect subscription input, dynamic grouping, endpoi
 
 > Generated from `docs/client-capability-matrix.json` and its display-only translation catalog. After changing claims or evidence, run `node tools/generate-client-capability-matrix.js`; CI rejects drift with `--check`.
 
-This matrix covers 15 products. See the [support queue](support-queue.md) for the Meow and AEROVE Lite adapters and app validation status.
+This matrix covers 16 products. See the [support queue](support-queue.md) for the Meow and AEROVE Lite adapters and app validation status.
 
 This matrix describes **integration points owned by this repository's artifacts**, not a client's advertised protocol list. A client's ability to import subscriptions does not mean these artifacts can read, rewrite or project them at runtime.
 
@@ -30,6 +30,7 @@ This matrix describes **integration points owned by this repository's artifacts*
 ## Browse by family
 
 - **Mihomo family**: [Clash Party (Smart / Normal)](#clash-party) · [Clash Meta for Android (CMFA)](#cmfa) · [OpenClash (Normal / Smart)](#openclash) · [FlClash override](#flclash)
+- **Concord family**: [FlClash Concord (static YAML)](#flclash-concord)
 - **sing-box family**: [sing-box (1.14 / 1.13 static configuration)](#sing-box) · [Karing (native diversion adapter)](#karing)
 - **Xray family**: [v2rayN Xray routing fallback](#v2rayn-xray)
 - **Dual-core family**: [Passwall](#passwall) · [Passwall2](#passwall2)
@@ -140,6 +141,34 @@ Artifacts: [FlClash(mihomo).js](../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlC
   The profile is part of the override and cannot be changed by the subscription.
 
   `optional_node_dns_sidecar` → `integrated_runtime_profile`. Evidence: [FlClash(mihomo).js](../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js)
+
+## Concord family
+
+<a id="flclash-concord"></a>
+
+### FlClash Concord (static YAML)
+
+Artifacts: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+
+- **Subscription input · Documented manual setup**
+  Set the Subscribe provider URL; the client fetches it.
+
+  `subscription_input` → `provider_node_feed`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+
+- **Dynamic grouping · Built-in**
+  Concord runs url-test and business selection groups directly from the YAML profile.
+
+  `dynamic_grouping` → `engine_filter`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+
+- **Endpoint DNS hints · Documented manual setup**
+  The static YAML resolves node and service DNS through its own DNS section and does not read provider source configuration.
+
+  `node_dns_hint` → `manual_native_config`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+
+- **Optional Node-DNS sidecar · Unavailable / not applicable**
+  No automatic sidecar reads the provider's source configuration.
+
+  `optional_node_dns_sidecar` → `none`. Evidence: [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
 
 ## sing-box family
 
@@ -441,6 +470,6 @@ Artifacts: [Egern.yaml](../%E7%8B%AC%E7%AB%8B%E5%86%85%E6%A0%B8%E7%B3%BB/Egern/E
 - `runtime_hook` / `restricted_projection` exist only in this repository's Clash Party, OpenClash and FlClash overrides. Profiles are trusted local settings, not subscription input.
 - `engine_filter`, `client_regex_filter` and `engine_smart_filter` describe selection through declared regular expressions or native smart mechanisms. They do not grant runtime authority to write subscription DNS.
 - `manual_mihomo_overlay` / `manual_native_config` require DNS merging in the client's local configuration layer. Do not overwrite the global DNS baseline or copy Mihomo fields into Apple-client, sing-box or Passwall formats.
-- Every evidence entry is a repository file and mechanically checked marker. `tools/validate-artifact-contracts.js` verifies the schema, 15 products, four fixed columns, file existence and exact markers.
+- 每项能力的“证据”都是仓库内可机械校验的文件与 marker；`tools/validate-artifact-contracts.js` 会验证 schema, 16 个产品, 4 个固定列, 文件存在性与 marker.
 
 Further reading: [Private endpoint DNS: restricted projection and client boundaries](./private-node-dns.md).

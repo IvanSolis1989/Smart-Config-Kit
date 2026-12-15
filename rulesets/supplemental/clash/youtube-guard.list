@@ -14,3 +14,6 @@ DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
 DOMAIN-SUFFIX,youtubei.googleapis.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
+# v6.0.31: v2fly/domain-list-community #4445 adds YouTube's Chromium
+# domain-reliability host; pin it here before meta-rules-dat catches up.
+DOMAIN-SUFFIX,youtube-3rd-party.com

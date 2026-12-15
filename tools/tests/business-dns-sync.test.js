@@ -63,7 +63,7 @@ test('business DNS synchronizer checks all owned projections without writing', (
 test('projection preparation is pure and rejects a corrupt later target before any writes', () => {
   const { prepareUpdates } = require('../sync-business-dns-policy');
   const prepared = prepareUpdates();
-  assert.equal(prepared.length, 6);
+  assert.equal(prepared.length, 7);
   assert.ok(prepared.every(item => fs.readFileSync(item.file, 'utf8') === item.original));
   assert.ok(prepared.every(item => item.updated === item.original));
   assert.throws(() => prepareUpdates({ readFile(file, encoding) {
@@ -96,7 +96,7 @@ test('one source resolver edit reaches all six prepared projections without touc
 test('CMFA, both OpenClash heredocs and generated Stash parse to the original policy map', context => {
   const ruby = process.env.RUBY || 'ruby';
   if (spawnSync(ruby, ['--version'], { encoding: 'utf8', windowsHide: true }).status !== 0) return context.skip('Ruby unavailable');
-  const files = ['Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh', '独立内核系/Stash/Stash.yaml'];
+  const files = ['Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Concord内核系/FlClash/FlClash(concord).yaml', 'Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh', '独立内核系/Stash/Stash.yaml'];
   const inputs = files.map(file => {
     let source = fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n');
     if (file.endsWith('.sh')) {
@@ -111,7 +111,7 @@ test('CMFA, both OpenClash heredocs and generated Stash parse to the original po
   { input: JSON.stringify(inputs), encoding: 'utf8', windowsHide: true, maxBuffer: 2 * 1024 * 1024 });
   assert.equal(probe.status, 0, probe.stderr);
   const maps = JSON.parse(probe.stdout);
-  assert.equal(maps.length, 4);
+  assert.equal(maps.length, 5);
   for (const map of maps) {
     assert.deepEqual(map, expected);
     assert.deepEqual(Object.keys(map), ['geosite:cn', 'geosite:geolocation-!cn', ...Object.keys(expected).filter(key => key.startsWith('+.'))]);

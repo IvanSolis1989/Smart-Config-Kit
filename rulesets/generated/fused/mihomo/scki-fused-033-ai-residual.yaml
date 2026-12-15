@@ -1,10 +1,8 @@
 payload:
-  - "DOMAIN-KEYWORD,openai"
   - "DOMAIN-KEYWORD,chatgpt"
   - "DOMAIN-KEYWORD,datadoghq"
   - "DOMAIN-KEYWORD,anthropic"
   - "DOMAIN-KEYWORD,claude"
-  - "DOMAIN-KEYWORD,grok"
   - "DOMAIN-KEYWORD,edgeassetservice"
   - "DOMAIN-KEYWORD,gmail"
   - "DOMAIN-KEYWORD,antigravity"

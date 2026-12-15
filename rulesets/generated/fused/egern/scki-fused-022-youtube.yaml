@@ -14,3 +14,4 @@ domain_suffix_set:
   - "youtubei.googleapis.com"
   - "youtube-ui.l.google.com"
   - "wide-youtube.l.google.com"
+  - "youtube-3rd-party.com"

@@ -14,7 +14,8 @@
         "youtubeembeddedplayer.googleapis.com",
         "youtubei.googleapis.com",
         "youtube-ui.l.google.com",
-        "wide-youtube.l.google.com"
+        "wide-youtube.l.google.com",
+        "youtube-3rd-party.com"
       ],
       "domain": [
         "yt3.googleusercontent.com"

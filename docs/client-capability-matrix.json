@@ -648,6 +648,67 @@
       }
     },
     {
+      "id": "flclash-concord",
+      "name": "FlClash Concord（静态 YAML）",
+      "artifacts": [
+        "Concord内核系/FlClash/FlClash(concord).yaml"
+      ],
+      "capabilities": {
+        "subscription_input": {
+          "state": "documented_manual",
+          "mode": "provider_node_feed",
+          "summary": "编辑 Subscribe provider 的 URL 后由客户端拉取。",
+          "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).yaml",
+              "contains": "  Subscribe:"
+            }
+          ]
+        },
+        "dynamic_grouping": {
+          "state": "built_in",
+          "mode": "engine_filter",
+          "summary": "url-test 与业务选择组由 Concord 直接按 YAML 配置运行。",
+          "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).yaml",
+              "contains": "type: url-test"
+            },
+            {
+              "file": "Concord内核系/FlClash/README.zh-CN.md",
+              "contains": "22 个区域 `url-test` 组"
+            }
+          ]
+        },
+        "node_dns_hint": {
+          "state": "documented_manual",
+          "mode": "manual_native_config",
+          "summary": "静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。",
+          "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).yaml",
+              "contains": "proxy-server-nameserver:"
+            },
+            {
+              "file": "Concord内核系/FlClash/README.zh-CN.md",
+              "contains": "DNS 段生效"
+            }
+          ]
+        },
+        "optional_node_dns_sidecar": {
+          "state": "not_available",
+          "mode": "none",
+          "summary": "不交付读取机场源配置的自动 sidecar。",
+          "evidence": [
+            {
+              "file": "Concord内核系/FlClash/README.zh-CN.md",
+              "contains": "独立静态分流配置"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "stash",
       "name": "Stash",
       "artifacts": [

@@ -14,10 +14,11 @@
         "gemini.google.com",
         "generativeai.google",
         "proactivebackend-pa.googleapis.com",
-        "apis.google.com"
+        "apis.google.com",
+        "colab.google",
+        "colab.research.google.com"
       ],
       "domain_keyword": [
-        "colab",
         "developerprofiles",
         "generativelanguage"
       ]

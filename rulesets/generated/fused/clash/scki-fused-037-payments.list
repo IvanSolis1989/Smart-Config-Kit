@@ -78,6 +78,9 @@ DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
 DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,revolut.me
 DOMAIN-SUFFIX,braintree-api.com
 DOMAIN-SUFFIX,cash.app
 DOMAIN-SUFFIX,squareup.com
@@ -94,6 +97,14 @@ DOMAIN-SUFFIX,dana.id
 DOMAIN-SUFFIX,shopeepay.co.id
 DOMAIN-SUFFIX,xendit.co
 DOMAIN-SUFFIX,doku.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripeassets.com
+DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN-SUFFIX,stripe.events
+DOMAIN-SUFFIX,stripe.jobs
+DOMAIN-SUFFIX,stripe.partners
 DOMAIN-SUFFIX,visa.be
 DOMAIN-SUFFIX,visa.ca
 DOMAIN-SUFFIX,visa.cl
@@ -214,6 +225,8 @@ DOMAIN-SUFFIX,zhijianfengyi.cn
 DOMAIN-SUFFIX,zhijianfengyi.com
 DOMAIN-SUFFIX,hsbc.com.us
 DOMAIN-SUFFIX,us.hsbc.com
+DOMAIN-SUFFIX,zellepay.com
+DOMAIN-SUFFIX,zelle.com
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,wellsfargo.com
 DOMAIN-SUFFIX,citi.com
@@ -365,7 +378,11 @@ DOMAIN-SUFFIX,labanquepostale.fr
 DOMAIN-SUFFIX,caisse-epargne.fr
 DOMAIN-SUFFIX,banquepopulaire.fr
 DOMAIN-SUFFIX,cic.fr
+DOMAIN-SUFFIX,monzo.com
+DOMAIN-SUFFIX,monzo.statuspage.io
 DOMAIN-SUFFIX,ws-eu.pusher.com
+DOMAIN-SUFFIX,monzo.me
+DOMAIN-SUFFIX,aqueduct.revolutlabs.com
 DOMAIN-SUFFIX,chime.com
 DOMAIN-SUFFIX,affirm.com
 DOMAIN-SUFFIX,robinhood.com
@@ -376,9 +393,4 @@ DOMAIN-SUFFIX,etrade.com
 DOMAIN-SUFFIX,merrilledge.com
 DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-KEYWORD,paypal
-DOMAIN-KEYWORD,stripe
-DOMAIN-KEYWORD,zelle
 DOMAIN-KEYWORD,bankofamerica
-DOMAIN-KEYWORD,transferwise
-DOMAIN-KEYWORD,monzo
-DOMAIN-KEYWORD,revolut

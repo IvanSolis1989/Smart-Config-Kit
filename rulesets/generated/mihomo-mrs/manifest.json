@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:58:44.207Z",
+  "generated_at": "2026-12-15T02:37:19.954Z",
   "source": "rulesets/source/routing-graph.js raw provider graph before Mihomo MRS normalization",
   "mihomo_bin": "41c6bb95874d4975a4438e7afbebbb148cfc3167bf81d421a7243ceb9a338962-mihomo.exe",
   "output_dir": "rulesets/generated/mihomo-mrs",
@@ -3754,6 +3754,252 @@
           "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
           "requested_ref": "main",
           "source_path": "UnsupportVPN/UnsupportVPN.yaml",
+          "declaration": "rulesets/source/upstream-sources.json#accademia",
+          "license": {
+            "status": "declared",
+            "spdx": "MIT",
+            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
+            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
+            "declaration_bytes": 1066,
+            "scope": "repository",
+            "data_license_status": "component-review-required",
+            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
+          },
+          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+          "version_state": "pinned-commit"
+        }
+      }
+    },
+    {
+      "id": "acc-vf-monzo",
+      "source_behavior": "classical",
+      "source_format": "yaml",
+      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Monzo.yaml",
+      "source_entry_count": 4,
+      "type_counts": {
+        "domain": 5
+      },
+      "generated": [
+        {
+          "behavior": "domain",
+          "file": "acc-vf-monzo.mrs",
+          "entries": 5,
+          "output_receipt": {
+            "schema_version": 1,
+            "requested_url": null,
+            "effective_url": null,
+            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo.mrs",
+            "input_kind": "generated-output",
+            "acquisition": "local-file",
+            "verification": "content-sha256",
+            "content_normalization": "raw-bytes",
+            "content": {
+              "sha256": "2354953c5cfe1f3c69c73dcd19332bf176349c833c48e8d3eeccea781a269005",
+              "bytes": 118
+            },
+            "source": {
+              "id": "repository-local",
+              "kind": "local",
+              "repository_url": null,
+              "requested_ref": null,
+              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo.mrs",
+              "declaration": null,
+              "license": {
+                "status": "unknown",
+                "spdx": null,
+                "declaration_url": null,
+                "note": "No license evidence registered."
+              },
+              "resolved_commit": null,
+              "version_state": "local-content-addressed"
+            }
+          }
+        }
+      ],
+      "source_receipt": {
+        "schema_version": 1,
+        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Monzo.yaml",
+        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Monzo.yaml",
+        "local_path": null,
+        "input_kind": "original-source",
+        "acquisition": "downloaded",
+        "verification": "content-sha256",
+        "content_normalization": "raw-bytes",
+        "content": {
+          "sha256": "82b96b9ecc5aa1f2c7220b174f25ceecc665d930036b8252a59c2a0614c81acd",
+          "bytes": 297
+        },
+        "source": {
+          "id": "accademia",
+          "kind": "git",
+          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
+          "requested_ref": "main",
+          "source_path": "VirtualFinance/Monzo.yaml",
+          "declaration": "rulesets/source/upstream-sources.json#accademia",
+          "license": {
+            "status": "declared",
+            "spdx": "MIT",
+            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
+            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
+            "declaration_bytes": 1066,
+            "scope": "repository",
+            "data_license_status": "component-review-required",
+            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
+          },
+          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+          "version_state": "pinned-commit"
+        }
+      }
+    },
+    {
+      "id": "acc-vf-revolut",
+      "source_behavior": "classical",
+      "source_format": "yaml",
+      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Revolut.yaml",
+      "source_entry_count": 3,
+      "type_counts": {
+        "domain": 2
+      },
+      "generated": [
+        {
+          "behavior": "domain",
+          "file": "acc-vf-revolut.mrs",
+          "entries": 2,
+          "output_receipt": {
+            "schema_version": 1,
+            "requested_url": null,
+            "effective_url": null,
+            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut.mrs",
+            "input_kind": "generated-output",
+            "acquisition": "local-file",
+            "verification": "content-sha256",
+            "content_normalization": "raw-bytes",
+            "content": {
+              "sha256": "173ac74a846ce36f8a38a4f09dad3754aa27a028f97b85cb1c9fa2deab7ff252",
+              "bytes": 93
+            },
+            "source": {
+              "id": "repository-local",
+              "kind": "local",
+              "repository_url": null,
+              "requested_ref": null,
+              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut.mrs",
+              "declaration": null,
+              "license": {
+                "status": "unknown",
+                "spdx": null,
+                "declaration_url": null,
+                "note": "No license evidence registered."
+              },
+              "resolved_commit": null,
+              "version_state": "local-content-addressed"
+            }
+          }
+        }
+      ],
+      "source_receipt": {
+        "schema_version": 1,
+        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Revolut.yaml",
+        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Revolut.yaml",
+        "local_path": null,
+        "input_kind": "original-source",
+        "acquisition": "downloaded",
+        "verification": "content-sha256",
+        "content_normalization": "raw-bytes",
+        "content": {
+          "sha256": "3fdd34cfb5d77a955792bd90b35319df31692d60f79b42e16467474c00e0b838",
+          "bytes": 247
+        },
+        "source": {
+          "id": "accademia",
+          "kind": "git",
+          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
+          "requested_ref": "main",
+          "source_path": "VirtualFinance/Revolut.yaml",
+          "declaration": "rulesets/source/upstream-sources.json#accademia",
+          "license": {
+            "status": "declared",
+            "spdx": "MIT",
+            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
+            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
+            "declaration_bytes": 1066,
+            "scope": "repository",
+            "data_license_status": "component-review-required",
+            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
+          },
+          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
+          "version_state": "pinned-commit"
+        }
+      }
+    },
+    {
+      "id": "acc-vf-wise",
+      "source_behavior": "classical",
+      "source_format": "yaml",
+      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Wise.yaml",
+      "source_entry_count": 2,
+      "type_counts": {
+        "domain": 3
+      },
+      "generated": [
+        {
+          "behavior": "domain",
+          "file": "acc-vf-wise.mrs",
+          "entries": 3,
+          "output_receipt": {
+            "schema_version": 1,
+            "requested_url": null,
+            "effective_url": null,
+            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-wise.mrs",
+            "input_kind": "generated-output",
+            "acquisition": "local-file",
+            "verification": "content-sha256",
+            "content_normalization": "raw-bytes",
+            "content": {
+              "sha256": "bc2ad9b9d27f48c523592f1682163e7a25559d68f04dc3be213cfd72fd8085a5",
+              "bytes": 72
+            },
+            "source": {
+              "id": "repository-local",
+              "kind": "local",
+              "repository_url": null,
+              "requested_ref": null,
+              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-wise.mrs",
+              "declaration": null,
+              "license": {
+                "status": "unknown",
+                "spdx": null,
+                "declaration_url": null,
+                "note": "No license evidence registered."
+              },
+              "resolved_commit": null,
+              "version_state": "local-content-addressed"
+            }
+          }
+        }
+      ],
+      "source_receipt": {
+        "schema_version": 1,
+        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Wise.yaml",
+        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Wise.yaml",
+        "local_path": null,
+        "input_kind": "original-source",
+        "acquisition": "downloaded",
+        "verification": "content-sha256",
+        "content_normalization": "raw-bytes",
+        "content": {
+          "sha256": "4df9d0040ed9a9bceda8b296248ea057653eea357bd0325e24c55a00bf194a64",
+          "bytes": 196
+        },
+        "source": {
+          "id": "accademia",
+          "kind": "git",
+          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
+          "requested_ref": "main",
+          "source_path": "VirtualFinance/Wise.yaml",
           "declaration": "rulesets/source/upstream-sources.json#accademia",
           "license": {
             "status": "declared",
@@ -14580,15 +14826,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/ai-supplement.list",
-      "source_entry_count": 53,
+      "source_entry_count": 54,
       "type_counts": {
-        "domain": 53
+        "domain": 54
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-ai-supplement.mrs",
-          "entries": 53,
+          "entries": 54,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -14599,8 +14845,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "65ce595e275f99c91afcda2d67a46f316e5c6184d3521009f9e156f9f0e29527",
-              "bytes": 541
+              "sha256": "b93f1ed4d4e5fd2287dd16ffbc6073ab2f6de68636727d9617ab179f12ff6804",
+              "bytes": 550
             },
             "source": {
               "id": "repository-local",
@@ -14631,8 +14877,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "212d232edf41902722f193fac35e8846d4b665cdbbff1a39f26438e8c6e600af",
-          "bytes": 1474
+          "sha256": "1da7fb73e4aef9abf4451185944544c961bca4378824148265a67a9f336568eb",
+          "bytes": 1589
         },
         "source": {
           "id": "scki",
@@ -14734,15 +14980,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/cnmedia-guard.list",
-      "source_entry_count": 11,
+      "source_entry_count": 12,
       "type_counts": {
-        "domain": 11
+        "domain": 12
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-cnmedia-guard.mrs",
-          "entries": 11,
+          "entries": 12,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -14753,8 +14999,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "44bb75304b1eb549d6f9c79c7ed2e7a79842c667d723da68aa0d23f3daabe951",
-              "bytes": 167
+              "sha256": "115800d9540c46a46cb9d45195abbbc1affa2bf0fc6789f2ac680e6ef1ba7ede",
+              "bytes": 175
             },
             "source": {
               "id": "repository-local",
@@ -14785,8 +15031,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "e656185b80d2b76b71f37d8eb3d1d3722ff9e43d46c2b42306c6c025b95e674e",
-          "bytes": 306
+          "sha256": "71f8b2802aab5dc5e6182a3c8c9c4586c5e3d239c1c9f50812a611309e1ff7cd",
+          "bytes": 472
         },
         "source": {
           "id": "scki",
@@ -15273,15 +15519,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/intl-site-guard.list",
-      "source_entry_count": 9,
+      "source_entry_count": 24,
       "type_counts": {
-        "domain": 9
+        "domain": 24
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-intl-site-guard.mrs",
-          "entries": 9,
+          "entries": 24,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15292,8 +15538,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "d9b4a62f25392bd8121f4ee0be31d4239f930648a77e20d95fa28ba434315a1a",
-              "bytes": 191
+              "sha256": "a5ca5c312ed65a92a2ef62fe51433ec6fba05eca8e81e5ba147514ea99f604b1",
+              "bytes": 357
             },
             "source": {
               "id": "repository-local",
@@ -15324,8 +15570,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "5a5d0ad5aa2507a9605beb106def5cd69407cdd7ee2e384cf178da98c641c643",
-          "bytes": 860
+          "sha256": "05d66f3999c217e8ce71b8b07225c4c4b73ff7b903eed50b907926c47a978c5e",
+          "bytes": 1547
         },
         "source": {
           "id": "scki",
@@ -15504,15 +15750,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/tools-guard.list",
-      "source_entry_count": 36,
+      "source_entry_count": 45,
       "type_counts": {
-        "domain": 36
+        "domain": 45
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-tools-guard.mrs",
-          "entries": 36,
+          "entries": 45,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15523,8 +15769,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "8b9415f83cddb2f302289da917db063b2cf0d118200954d427fc6a8bd000174c",
-              "bytes": 434
+              "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
+              "bytes": 519
             },
             "source": {
               "id": "repository-local",
@@ -15555,8 +15801,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "0424b57ee135ad71106fbf1a83769c0108f5e45637a162b4fa2ecc03a9a89dc6",
-          "bytes": 1567
+          "sha256": "4da4a1ef8b2f2a5cff2e909e90d08fd55b09d65285608894a4baf59b423ae487",
+          "bytes": 1927
         },
         "source": {
           "id": "scki",
@@ -15658,15 +15904,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/youtube-guard.list",
-      "source_entry_count": 13,
+      "source_entry_count": 14,
       "type_counts": {
-        "domain": 13
+        "domain": 14
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-youtube-guard.mrs",
-          "entries": 13,
+          "entries": 14,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15677,8 +15923,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "5cbbe5ede9a0c589397463259c366d7957f1a7654a9dc2aa3744348117f6cd86",
-              "bytes": 240
+              "sha256": "c505c3dd2606d8f7e860eab8ce63c2629f917c7ee1e5318d45d38f5e297893eb",
+              "bytes": 259
             },
             "source": {
               "id": "repository-local",
@@ -15709,8 +15955,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "af29050248572382f3ec90b96806c808a0af76dc667236658d32a73d6c86f99f",
-          "bytes": 672
+          "sha256": "509a3c1e0ffc04a614439626c345106de4c959855ca49be26e65a71eb24fcd16",
+          "bytes": 850
         },
         "source": {
           "id": "scki",
@@ -16533,6 +16779,88 @@
           "repository_url": "https://github.com/blackmatrix7/ios_rule_script",
           "requested_ref": "master",
           "source_path": "rule/Clash/SteamCN/SteamCN.yaml",
+          "declaration": "rulesets/source/upstream-sources.json#blackmatrix7",
+          "license": {
+            "status": "declared",
+            "spdx": "GPL-2.0",
+            "declaration_url": "https://github.com/blackmatrix7/ios_rule_script/blob/19c84682407580056d0ae2f27e406f70db679de1/LICENSE",
+            "declaration_commit": "19c84682407580056d0ae2f27e406f70db679de1",
+            "declaration_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+            "declaration_bytes": 18092,
+            "scope": "repository",
+            "data_license_status": "component-review-required",
+            "note": "Frozen LICENSE bytes inspected; individual collected inputs retain separate terms."
+          },
+          "resolved_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+          "version_state": "pinned-commit"
+        }
+      }
+    },
+    {
+      "id": "stripe",
+      "source_behavior": "classical",
+      "source_format": "yaml",
+      "source_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Stripe/Stripe.yaml",
+      "source_entry_count": 1,
+      "type_counts": {
+        "domain": 9
+      },
+      "generated": [
+        {
+          "behavior": "domain",
+          "file": "stripe.mrs",
+          "entries": 9,
+          "output_receipt": {
+            "schema_version": 1,
+            "requested_url": null,
+            "effective_url": null,
+            "local_path": "rulesets/generated/mihomo-mrs/stripe.mrs",
+            "input_kind": "generated-output",
+            "acquisition": "local-file",
+            "verification": "content-sha256",
+            "content_normalization": "raw-bytes",
+            "content": {
+              "sha256": "d2882ae8e32ee153dc4008eb167f6bcc40718b66e5a1b3c5e87926e2874e6de6",
+              "bytes": 188
+            },
+            "source": {
+              "id": "repository-local",
+              "kind": "local",
+              "repository_url": null,
+              "requested_ref": null,
+              "source_path": "rulesets/generated/mihomo-mrs/stripe.mrs",
+              "declaration": null,
+              "license": {
+                "status": "unknown",
+                "spdx": null,
+                "declaration_url": null,
+                "note": "No license evidence registered."
+              },
+              "resolved_commit": null,
+              "version_state": "local-content-addressed"
+            }
+          }
+        }
+      ],
+      "source_receipt": {
+        "schema_version": 1,
+        "requested_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Stripe/Stripe.yaml",
+        "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Stripe/Stripe.yaml",
+        "local_path": null,
+        "input_kind": "original-source",
+        "acquisition": "downloaded",
+        "verification": "content-sha256",
+        "content_normalization": "raw-bytes",
+        "content": {
+          "sha256": "1136cf1ec6bfb689c85176de3c371e142e48ce3cf14fe4ef2120f8235b993e83",
+          "bytes": 191
+        },
+        "source": {
+          "id": "blackmatrix7",
+          "kind": "git",
+          "repository_url": "https://github.com/blackmatrix7/ios_rule_script",
+          "requested_ref": "master",
+          "source_path": "rule/Clash/Stripe/Stripe.yaml",
           "declaration": "rulesets/source/upstream-sources.json#blackmatrix7",
           "license": {
             "status": "declared",
@@ -23539,7 +23867,7 @@
         {
           "behavior": "domain",
           "file": "acc-bank-us-domain.mrs",
-          "entries": 43,
+          "entries": 45,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -23550,8 +23878,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "df924ce088cad17c166b4f4c66c7c4d33a35cf56663911a903964d1f0187d442",
-              "bytes": 437
+              "sha256": "8bae31359a1717ab9da8ac141799e31ba1ba9b82c25be2a62d3c9902b8134315",
+              "bytes": 460
             },
             "source": {
               "id": "repository-local",
@@ -23575,7 +23903,7 @@
       "residual": {
         "behavior": "classical",
         "file": "acc-bank-us-classical.yaml",
-        "entries": 3,
+        "entries": 1,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -23586,8 +23914,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "3faceda41197e73bb878f13abb351115eb43d6cdde7b193b7f3d12b9c540edea",
-            "bytes": 107
+            "sha256": "55e4ae1128f51232072419839d8c08eda8ec2f145bbd1abd25b6dacdbfb58b33",
+            "bytes": 46
           },
           "source": {
             "id": "repository-local",
@@ -24553,357 +24881,6 @@
           "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
           "requested_ref": "main",
           "source_path": "PreRepairEasyPrivacy/PreRepairEasyPrivacy.yaml",
-          "declaration": "rulesets/source/upstream-sources.json#accademia",
-          "license": {
-            "status": "declared",
-            "spdx": "MIT",
-            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
-            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
-            "declaration_bytes": 1066,
-            "scope": "repository",
-            "data_license_status": "component-review-required",
-            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
-          },
-          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-          "version_state": "pinned-commit"
-        }
-      }
-    },
-    {
-      "id": "acc-vf-monzo",
-      "source_behavior": "classical",
-      "source_format": "yaml",
-      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Monzo.yaml",
-      "source_entry_count": 4,
-      "type_counts": {
-        "domain": 4
-      },
-      "generated": [
-        {
-          "behavior": "domain",
-          "file": "acc-vf-monzo-domain.mrs",
-          "entries": 3,
-          "output_receipt": {
-            "schema_version": 1,
-            "requested_url": null,
-            "effective_url": null,
-            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo-domain.mrs",
-            "input_kind": "generated-output",
-            "acquisition": "local-file",
-            "verification": "content-sha256",
-            "content_normalization": "raw-bytes",
-            "content": {
-              "sha256": "8e9e38d3ded5a0016f9f788ed53be19808039c659b87fa4cfe7c077d0bd544f7",
-              "bytes": 108
-            },
-            "source": {
-              "id": "repository-local",
-              "kind": "local",
-              "repository_url": null,
-              "requested_ref": null,
-              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo-domain.mrs",
-              "declaration": null,
-              "license": {
-                "status": "unknown",
-                "spdx": null,
-                "declaration_url": null,
-                "note": "No license evidence registered."
-              },
-              "resolved_commit": null,
-              "version_state": "local-content-addressed"
-            }
-          }
-        }
-      ],
-      "residual": {
-        "behavior": "classical",
-        "file": "acc-vf-monzo-classical.yaml",
-        "entries": 1,
-        "output_receipt": {
-          "schema_version": 1,
-          "requested_url": null,
-          "effective_url": null,
-          "local_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo-classical.yaml",
-          "input_kind": "generated-output",
-          "acquisition": "local-file",
-          "verification": "content-sha256",
-          "content_normalization": "LF",
-          "content": {
-            "sha256": "4b113079bcb02d1992346ed8b5d0689ae21da0e6439122c6976cf0cedb1f8dcc",
-            "bytes": 38
-          },
-          "source": {
-            "id": "repository-local",
-            "kind": "local",
-            "repository_url": null,
-            "requested_ref": null,
-            "source_path": "rulesets/generated/mihomo-mrs/acc-vf-monzo-classical.yaml",
-            "declaration": null,
-            "license": {
-              "status": "unknown",
-              "spdx": null,
-              "declaration_url": null,
-              "note": "No license evidence registered."
-            },
-            "resolved_commit": null,
-            "version_state": "local-content-addressed"
-          }
-        }
-      },
-      "source_receipt": {
-        "schema_version": 1,
-        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Monzo.yaml",
-        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Monzo.yaml",
-        "local_path": null,
-        "input_kind": "original-source",
-        "acquisition": "downloaded",
-        "verification": "content-sha256",
-        "content_normalization": "raw-bytes",
-        "content": {
-          "sha256": "82b96b9ecc5aa1f2c7220b174f25ceecc665d930036b8252a59c2a0614c81acd",
-          "bytes": 297
-        },
-        "source": {
-          "id": "accademia",
-          "kind": "git",
-          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
-          "requested_ref": "main",
-          "source_path": "VirtualFinance/Monzo.yaml",
-          "declaration": "rulesets/source/upstream-sources.json#accademia",
-          "license": {
-            "status": "declared",
-            "spdx": "MIT",
-            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
-            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
-            "declaration_bytes": 1066,
-            "scope": "repository",
-            "data_license_status": "component-review-required",
-            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
-          },
-          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-          "version_state": "pinned-commit"
-        }
-      }
-    },
-    {
-      "id": "acc-vf-revolut",
-      "source_behavior": "classical",
-      "source_format": "yaml",
-      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Revolut.yaml",
-      "source_entry_count": 3,
-      "type_counts": {
-        "domain": 3
-      },
-      "generated": [
-        {
-          "behavior": "domain",
-          "file": "acc-vf-revolut-domain.mrs",
-          "entries": 2,
-          "output_receipt": {
-            "schema_version": 1,
-            "requested_url": null,
-            "effective_url": null,
-            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut-domain.mrs",
-            "input_kind": "generated-output",
-            "acquisition": "local-file",
-            "verification": "content-sha256",
-            "content_normalization": "raw-bytes",
-            "content": {
-              "sha256": "173ac74a846ce36f8a38a4f09dad3754aa27a028f97b85cb1c9fa2deab7ff252",
-              "bytes": 93
-            },
-            "source": {
-              "id": "repository-local",
-              "kind": "local",
-              "repository_url": null,
-              "requested_ref": null,
-              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut-domain.mrs",
-              "declaration": null,
-              "license": {
-                "status": "unknown",
-                "spdx": null,
-                "declaration_url": null,
-                "note": "No license evidence registered."
-              },
-              "resolved_commit": null,
-              "version_state": "local-content-addressed"
-            }
-          }
-        }
-      ],
-      "residual": {
-        "behavior": "classical",
-        "file": "acc-vf-revolut-classical.yaml",
-        "entries": 1,
-        "output_receipt": {
-          "schema_version": 1,
-          "requested_url": null,
-          "effective_url": null,
-          "local_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut-classical.yaml",
-          "input_kind": "generated-output",
-          "acquisition": "local-file",
-          "verification": "content-sha256",
-          "content_normalization": "LF",
-          "content": {
-            "sha256": "8333ba1514987f998b64dfdb1678895f42339a1bed2b3c7cd7fce645635c1200",
-            "bytes": 40
-          },
-          "source": {
-            "id": "repository-local",
-            "kind": "local",
-            "repository_url": null,
-            "requested_ref": null,
-            "source_path": "rulesets/generated/mihomo-mrs/acc-vf-revolut-classical.yaml",
-            "declaration": null,
-            "license": {
-              "status": "unknown",
-              "spdx": null,
-              "declaration_url": null,
-              "note": "No license evidence registered."
-            },
-            "resolved_commit": null,
-            "version_state": "local-content-addressed"
-          }
-        }
-      },
-      "source_receipt": {
-        "schema_version": 1,
-        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Revolut.yaml",
-        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Revolut.yaml",
-        "local_path": null,
-        "input_kind": "original-source",
-        "acquisition": "downloaded",
-        "verification": "content-sha256",
-        "content_normalization": "raw-bytes",
-        "content": {
-          "sha256": "3fdd34cfb5d77a955792bd90b35319df31692d60f79b42e16467474c00e0b838",
-          "bytes": 247
-        },
-        "source": {
-          "id": "accademia",
-          "kind": "git",
-          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
-          "requested_ref": "main",
-          "source_path": "VirtualFinance/Revolut.yaml",
-          "declaration": "rulesets/source/upstream-sources.json#accademia",
-          "license": {
-            "status": "declared",
-            "spdx": "MIT",
-            "declaration_url": "https://github.com/Accademia/Additional_Rule_For_Clash/blob/0dff7831cdebc155ef57998fcd88ed20d977f788/LICENSE",
-            "declaration_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-            "declaration_sha256": "827b24eaf4e08cc4fbe9b77f502acdd54ce5ff01e9d74f31b84ef8a0c37aa0c7",
-            "declaration_bytes": 1066,
-            "scope": "repository",
-            "data_license_status": "component-review-required",
-            "note": "Frozen MIT LICENSE bytes inspected. Independently sourced rule data may have separate terms."
-          },
-          "resolved_commit": "0dff7831cdebc155ef57998fcd88ed20d977f788",
-          "version_state": "pinned-commit"
-        }
-      }
-    },
-    {
-      "id": "acc-vf-wise",
-      "source_behavior": "classical",
-      "source_format": "yaml",
-      "source_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Wise.yaml",
-      "source_entry_count": 2,
-      "type_counts": {
-        "domain": 2
-      },
-      "generated": [
-        {
-          "behavior": "domain",
-          "file": "acc-vf-wise-domain.mrs",
-          "entries": 1,
-          "output_receipt": {
-            "schema_version": 1,
-            "requested_url": null,
-            "effective_url": null,
-            "local_path": "rulesets/generated/mihomo-mrs/acc-vf-wise-domain.mrs",
-            "input_kind": "generated-output",
-            "acquisition": "local-file",
-            "verification": "content-sha256",
-            "content_normalization": "raw-bytes",
-            "content": {
-              "sha256": "c9ef273126aa02f07629abe5d2aa051ee8877679dab5fc68b7665628db7f465d",
-              "bytes": 50
-            },
-            "source": {
-              "id": "repository-local",
-              "kind": "local",
-              "repository_url": null,
-              "requested_ref": null,
-              "source_path": "rulesets/generated/mihomo-mrs/acc-vf-wise-domain.mrs",
-              "declaration": null,
-              "license": {
-                "status": "unknown",
-                "spdx": null,
-                "declaration_url": null,
-                "note": "No license evidence registered."
-              },
-              "resolved_commit": null,
-              "version_state": "local-content-addressed"
-            }
-          }
-        }
-      ],
-      "residual": {
-        "behavior": "classical",
-        "file": "acc-vf-wise-classical.yaml",
-        "entries": 1,
-        "output_receipt": {
-          "schema_version": 1,
-          "requested_url": null,
-          "effective_url": null,
-          "local_path": "rulesets/generated/mihomo-mrs/acc-vf-wise-classical.yaml",
-          "input_kind": "generated-output",
-          "acquisition": "local-file",
-          "verification": "content-sha256",
-          "content_normalization": "LF",
-          "content": {
-            "sha256": "0990fa929dc2abb3498fa0f4e59edad89dcea555391648cfdbc31c7d31aa5ee0",
-            "bytes": 45
-          },
-          "source": {
-            "id": "repository-local",
-            "kind": "local",
-            "repository_url": null,
-            "requested_ref": null,
-            "source_path": "rulesets/generated/mihomo-mrs/acc-vf-wise-classical.yaml",
-            "declaration": null,
-            "license": {
-              "status": "unknown",
-              "spdx": null,
-              "declaration_url": null,
-              "note": "No license evidence registered."
-            },
-            "resolved_commit": null,
-            "version_state": "local-content-addressed"
-          }
-        }
-      },
-      "source_receipt": {
-        "schema_version": 1,
-        "requested_url": "https://fastly.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@main/VirtualFinance/Wise.yaml",
-        "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Wise.yaml",
-        "local_path": null,
-        "input_kind": "original-source",
-        "acquisition": "downloaded",
-        "verification": "content-sha256",
-        "content_normalization": "raw-bytes",
-        "content": {
-          "sha256": "4df9d0040ed9a9bceda8b296248ea057653eea357bd0325e24c55a00bf194a64",
-          "bytes": 196
-        },
-        "source": {
-          "id": "accademia",
-          "kind": "git",
-          "repository_url": "https://github.com/Accademia/Additional_Rule_For_Clash",
-          "requested_ref": "main",
-          "source_path": "VirtualFinance/Wise.yaml",
           "declaration": "rulesets/source/upstream-sources.json#accademia",
           "license": {
             "status": "declared",
@@ -27110,13 +27087,13 @@
       "source_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml",
       "source_entry_count": 13,
       "type_counts": {
-        "domain": 13
+        "domain": 14
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "gemini-domain.mrs",
-          "entries": 10,
+          "entries": 12,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -27127,8 +27104,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "7f76a0d949963ed15e6db9d86edad39c28dbdc353f5c2a4ceeedd7c0d825bc88",
-              "bytes": 208
+              "sha256": "50407ff654f6cd3bc8e870290993ea6f2cb500517d18ae49b5ba0085855c68e3",
+              "bytes": 233
             },
             "source": {
               "id": "repository-local",
@@ -27152,7 +27129,7 @@
       "residual": {
         "behavior": "classical",
         "file": "gemini-classical.yaml",
-        "entries": 3,
+        "entries": 2,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -27163,8 +27140,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "83918f03969936ae4d43b66c4758556b69f5864dd92930764f1ae88f3a3901ef",
-            "bytes": 115
+            "sha256": "2f4ed03c4686cd071abc0a3c8b65582a57fd24b70583e98c56904b51add44142",
+            "bytes": 88
           },
           "source": {
             "id": "repository-local",
@@ -30123,16 +30100,16 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/social-guard.list",
-      "source_entry_count": 13,
+      "source_entry_count": 14,
       "type_counts": {
         "PROCESS-NAME": 1,
-        "domain": 12
+        "domain": 13
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-social-guard-domain.mrs",
-          "entries": 12,
+          "entries": 13,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -30143,8 +30120,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "288d2637441bd8ac0ce9087b416de80bca74b3c94702cd1ade590e73872f05f6",
-              "bytes": 216
+              "sha256": "c1296414ed36b74b51066e5c47367d38552b03045e91dde87320db03e6aa7dfd",
+              "bytes": 233
             },
             "source": {
               "id": "repository-local",
@@ -30210,8 +30187,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "ccdea58cee89d80f3fb8fca8b079198600be4a33f614eeada52fbb756bf77690",
-          "bytes": 686
+          "sha256": "73a9c3f1fbad2ab80889b8f588f11f284e11749bd38884f930a68116d8ccc700",
+          "bytes": 794
         },
         "source": {
           "id": "scki",
@@ -30508,7 +30485,7 @@
       "source_url": "https://fastly.jsdelivr.net/gh/szkane/ClashRuleSet@main/Clash/Ruleset/AiDomain.list",
       "source_entry_count": 270,
       "type_counts": {
-        "domain": 184,
+        "domain": 181,
         "PROCESS-NAME": 10,
         "ipcidr": 28
       },
@@ -30587,7 +30564,7 @@
       "residual": {
         "behavior": "classical",
         "file": "szkane-ai-classical.yaml",
-        "entries": 22,
+        "entries": 19,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -30598,8 +30575,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "f962247fc47d95dc869e6ed4cff1d27817f7fd2efd070fe75d9bcb0651619f00",
-            "bytes": 755
+            "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
+            "bytes": 674
           },
           "source": {
             "id": "repository-local",
@@ -32053,7 +32030,7 @@
       "source_url": "https://fastly.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/coding.yaml",
       "source_entry_count": 324,
       "type_counts": {
-        "domain": 289,
+        "domain": 287,
         "PROCESS-NAME": 16,
         "ipcidr": 6,
         "IP-ASN": 3
@@ -32133,7 +32110,7 @@
       "residual": {
         "behavior": "classical",
         "file": "vpsdance-ai-coding-classical.yaml",
-        "entries": 24,
+        "entries": 22,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -32144,8 +32121,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "470680a597d304099313a09d46e15944fb2fa217ba0b765f938344df7804e1bc",
-            "bytes": 777
+            "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
+            "bytes": 723
           },
           "source": {
             "id": "repository-local",
@@ -34901,51 +34878,6 @@
           },
           "resolved_commit": null,
           "version_state": "local-content-addressed"
-        }
-      }
-    },
-    {
-      "id": "stripe",
-      "reason": "unsupported-rule-types",
-      "source_behavior": "classical",
-      "source_format": "yaml",
-      "source_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Stripe/Stripe.yaml",
-      "type_counts": {
-        "domain": 1
-      },
-      "source_receipt": {
-        "schema_version": 1,
-        "requested_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Stripe/Stripe.yaml",
-        "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Stripe/Stripe.yaml",
-        "local_path": null,
-        "input_kind": "original-source",
-        "acquisition": "downloaded",
-        "verification": "content-sha256",
-        "content_normalization": "raw-bytes",
-        "content": {
-          "sha256": "1136cf1ec6bfb689c85176de3c371e142e48ce3cf14fe4ef2120f8235b993e83",
-          "bytes": 191
-        },
-        "source": {
-          "id": "blackmatrix7",
-          "kind": "git",
-          "repository_url": "https://github.com/blackmatrix7/ios_rule_script",
-          "requested_ref": "master",
-          "source_path": "rule/Clash/Stripe/Stripe.yaml",
-          "declaration": "rulesets/source/upstream-sources.json#blackmatrix7",
-          "license": {
-            "status": "declared",
-            "spdx": "GPL-2.0",
-            "declaration_url": "https://github.com/blackmatrix7/ios_rule_script/blob/19c84682407580056d0ae2f27e406f70db679de1/LICENSE",
-            "declaration_commit": "19c84682407580056d0ae2f27e406f70db679de1",
-            "declaration_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
-            "declaration_bytes": 18092,
-            "scope": "repository",
-            "data_license_status": "component-review-required",
-            "note": "Frozen LICENSE bytes inspected; individual collected inputs retain separate terms."
-          },
-          "resolved_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-          "version_state": "pinned-commit"
         }
       }
     }

@@ -1,0 +1,67 @@
+[English](README.md) | **中文**
+# FlClash Concord 导入指南
+面向 **FlClash v0.9.6-pre.4** 的独立静态分流配置。该预发布版本改用 **Concord Rust 内核**，不再内置 Mihomo；下载 YAML、替换订阅地址后作为本地配置导入即可使用。
+[![下载目录](../../docs/assets/readme/zh-CN/nav-downloads.svg)](../../docs/guide/downloads.zh-CN.md) [![文档中心](../../docs/assets/readme/zh-CN/nav-docs.svg)](../../docs/README.zh-CN.md) [![导入验收](../../docs/assets/readme/zh-CN/nav-verify.svg)](../../docs/guide/dns-and-verification.zh-CN.md#verification)
+[开始前](#before-you-start) · [下载配置](#download) · [导入步骤](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
+> 配置版本：`FlClash(concord).yaml` · **v6.0.31-concord.1** · Build：2026-12-15。规则源：`rulesets/source/routing-graph.js` v6.0.31。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+<a id="before-you-start"></a>
+## 开始前：确认版本、内核与订阅
+- **仅适用于 FlClash v0.9.6-pre.4 及后续 Concord 预发布版。** 当前正式版 FlClash v0.9.5 仍内置 Mihomo，请使用独立的 [Mihomo JS 覆写教程](../../Mihomo内核系/FlClash/README.zh-CN.md)，不要混用两个入口。
+- **这是新的 Rust 内核。** Concord 读取 mihomo 风格的 YAML，支持本配置使用的 MRS rule-providers 与逻辑/GEOSITE 规则，但有独立的兼容边界；详见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+- **准备节点订阅。** 先备份现有配置并保存订阅链接；导入前在本地副本中把 `proxy-providers.Subscribe.url` 的占位地址 `https://my.example.com/your-subscription-url` 替换为你的机场订阅 URL。
+- **App 层设置由 FlClash 管理。** TUN/VPN、端口、系统代理、访问控制与 Android VPN 行为仍在 FlClash UI 中设置。本配置只提供分流规则、代理订阅、策略组、DNS 与嗅探；不包含 `tun:` 块。
+- **规则下载走 GitHub Raw。** 首次更新需要可访问规则 URL；与既有 Mihomo 入口一致，provider 下载指定经 `🚫 受限网站`。
+本配置保持仓库固定的 22 个区域 `url-test` 组、33 个业务组（另含 `♻️ 全球自动`）、148 个融合 rule-providers 与 167 条规则。Concord 支持 `smart` 组类型，但本配置仍使用 `url-test` 区域组，以保持与其他静态客户端的选路模型一致。完整特性与差异见 [REFERENCE-concord.zh-CN.md](REFERENCE-concord.zh-CN.md)。
+<a id="download"></a>
+<a id="下载配置"></a>
+## 下载配置
+[下载 FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+Raw 直链：
+```text
+https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml
+```
+配置文件除你的订阅与远程融合规则外已自包含。请保留 `?scki=v6.0.31` 资产版本号，并让配置与远程规则同步更新。
+<a id="import"></a>
+<a id="导入步骤"></a>
+## 导入步骤
+1. **替换订阅地址。** 在本地保存的 `FlClash(concord).yaml` 中，把 `proxy-providers.Subscribe.url` 的占位 URL 替换为你的 Clash 兼容订阅链接。
+2. **打开 FlClash v0.9.6-pre.4。** 从[官方预发布页](https://github.com/concord-net/FlClash/releases/tag/v0.9.6-pre.4)下载对应平台版本；先备份已有配置。
+3. **添加配置。** 在配置页将本地 YAML 文件导入为新配置（或使用 Raw URL）；预发布界面的按钮文案可能略有差异，但配置导入/编辑器入口一致。选中这份配置并应用。
+4. **保留配置内 DNS。** 关闭 FlClash 的 **DNS 覆写** 与 **追加系统 DNS**，不要向 UI 另粘贴一份 DNS YAML，确保本配置的 DNS 段生效。
+5. **核对 App 网络设置。** Android 开启 VPN；除非确实需要额外 HTTP 代理，VPN「系统代理」保持关闭；IPv6 在 App/VPN 与核心配置中分别按要求关闭。桌面端由 FlClash 管理 TUN 与端口。
+6. **启动核心并等待资源下载。** 首次启动会从 `geox-url` 下载 Geo 数据并拉取 148 个冻结 rule-providers；检查日志中的规则下载失败或不支持键警告，再进行分流验收。
+<a id="verification"></a>
+<a id="导入验收"></a>
+## 导入验收
+- 配置中可见统一的全局选择入口、33 个业务组、22 个区域 `url-test` 组与 `♻️ 全球自动`。
+- rule-provider 下载完成；连接日志中的命中业务/区域链符合预期，而不是全部落入 `🐟 漏网之鱼`。
+- 抽查典型路由：`paddle.com`、`stripe.com` → `🏦 金融支付`；`cloudflarestorage.com` → `🌐 国外网站`；`youtube-3rd-party.com` → `📹 YouTube`；`kwai.com` → `📺 国内流媒体`；小米账号/云服务主机 → `DIRECT`。
+- 按[运行验证清单](../../docs/guide/dns-and-verification.zh-CN.md#verification)核对 DNS：fake-IP 模式、国内外 nameserver 策略，以及显式 `fake-ip-filter`（局域网、NTP、联网检测、STUN/TURN、远控与游戏主机）。
+- 仓库已校验配置结构、字段计数、Ruby YAML 解析与产物合同；**尚未在当前环境执行 FlClash v0.9.6-pre.4 实机导入与真实连接测试**。若实际行为有差异，请在 Issue 中附 App 版本、内核版本与告警文本。
+<a id="faq"></a>
+## 常见问题
+**为什么与 `Mihomo内核系/FlClash` 分成两个目录？** 该目录的 JS 覆写面向 FlClash v0.9.5 及旧版 Mihomo 内核；v0.9.6-pre.4 改用 Rust Concord 内核，本目录提供对应的独立静态 YAML 配置。请按「关于」页显示的版本与内核选择入口。
+**可以把旧的 FlClash Mihomo JS 覆写叠加到这份配置上吗？** 不可以。该脚本为 Mihomo 入口编写并会重写配置结构，不属于本 Concord 配置，可能覆盖这里的设置。请直接使用本 YAML。
+**Concord 支持 `format: mrs` 的 rule-provider 吗？** 支持。本配置对 domain/ipcidr provider 显式声明 `format: mrs`，对 classical 残余 provider 声明 `format: yaml`，不依赖自动推断。详见 [Concord 参考](REFERENCE-concord.zh-CN.md#rule-providers-and-rules)。
+**为什么不用 Concord 的 `smart` 组？** Concord 实现了无模型的 smart 评分，但本配置保留 `url-test`，以便与其他静态客户端的 22 个区域/全球自动选路模型一致。可在编辑器中自行评估修改；仓库基线仍为 `url-test`。
+**为什么核心提示不支持或忽略某些键？** Concord 会有意忽略部分 mihomo 专属字段。本配置已省略 `geodata-mode`、`geox-url.geoip` 与 `profile.tracing`，仅保留 2026-12-15 复核的 Concord `schema/mihomo-keys.json` 与 `schema/config-schema.json` 所列字段。
+**规则下载失败或缺少 Geo 数据怎么办？** 检查 GitHub Raw 可达性及 `🚫 受限网站` 当前选择的节点；首次启动还会从 `geox-url` 下载 `Country.mmdb`、`GeoLite2-ASN.mmdb` 与 `geosite.dat`。若 App 的 DNS 覆写或系统代理干扰，先关闭这些二次覆写，再排查规则。
+<a id="advanced"></a>
+<a id="进阶参考"></a>
+## 进阶参考
+<details>
+<summary>维护命令与源文件</summary>
+### 维护
+本配置由仓库构建链同步：
+```sh
+node tools/sync-mihomo-mrs-rule-providers.js
+node tools/apply-mihomo-mrs-overrides.js
+node tools/build-fused-rule-sets.js
+node tools/sync-business-dns-policy.js
+node --test tools/tests/flclash-concord-profile.test.js
+node tools/validate-artifact-contracts.js --strict-ruby
+```
+`build-fused-rule-sets.js` 会刷新 `rule-providers`、`rules` 两段以及区域组/健康检查间隔；`sync-business-dns-policy.js` 刷新 `nameserver-policy`。请修改源规则图或共享 DNS 策略，不要只手改生成后的配置。
+文件：[FlClash(concord).yaml](FlClash(concord).yaml) · [REFERENCE-concord.zh-CN.md](REFERENCE-concord.zh-CN.md) · [CHANGELOG.md](CHANGELOG.md)
+</details>
+[客户端支持](../../docs/guide/client-support.zh-CN.md) · [分流策略](../../docs/guide/routing-policy.zh-CN.md) · [下载目录](../../docs/guide/downloads.zh-CN.md) · [反馈问题](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)

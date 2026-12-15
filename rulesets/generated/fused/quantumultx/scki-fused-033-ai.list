@@ -113,12 +113,10 @@ ip-cidr, 172.253.63.188/32, no-resolve
 ip-cidr, 172.253.122.188/32, no-resolve
 ip-cidr, 209.85.233.188/32, no-resolve
 ip-cidr, 23.41.4.0/22, no-resolve
-host-keyword, openai
 host-keyword, chatgpt
 host-keyword, datadoghq
 host-keyword, anthropic
 host-keyword, claude
-host-keyword, grok
 host-keyword, edgeassetservice
 host-keyword, gmail
 host-keyword, antigravity

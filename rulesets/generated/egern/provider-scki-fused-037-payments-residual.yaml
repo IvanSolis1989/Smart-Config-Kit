@@ -3,9 +3,4 @@
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml
 domain_keyword_set:
   - "bankofamerica"
-  - "monzo"
   - "paypal"
-  - "revolut"
-  - "stripe"
-  - "transferwise"
-  - "zelle"

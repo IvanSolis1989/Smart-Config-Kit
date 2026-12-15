@@ -1462,8 +1462,13 @@ function applyMobileTrafficOptions(source, platform, options) {
 }
 
 function applyTrafficOptionsToStaticArtifacts(options) {
-  const cmfa = path.join(REPO_ROOT, 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml');
-  writeText(cmfa, applyCmfaTrafficOptions(readText(cmfa), options));
+  for (const relative of [
+    'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml',
+    'Concord内核系/FlClash/FlClash(concord).yaml',
+  ]) {
+    const file = path.join(REPO_ROOT, relative);
+    writeText(file, applyCmfaTrafficOptions(readText(file), options));
+  }
   for (const [platform, relative] of [
     ['shadowrocket', '独立内核系/Shadowrocket/Shadowrocket.conf'],
     ['surge', '独立内核系/Surge/Surge.conf'],
@@ -1636,7 +1641,12 @@ function writeClientArtifacts(timeline, assetRevision, fused) {
   for (const file of ['Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js', 'Mihomo内核系/Clash Party/ClashParty(mihomo).js', 'Mihomo内核系/FlClash/FlClash(mihomo).js']) {
     applyJsFusedBlock(file, fused.providers, fused.rules);
   }
-  for (const file of ['Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh']) {
+  for (const file of [
+    'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml',
+    'Concord内核系/FlClash/FlClash(concord).yaml',
+    'Mihomo内核系/OpenClash/OpenClash(mihomo).sh',
+    'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh',
+  ]) {
     replaceOpenClashYaml(file, fused.providers, fused.rules);
   }
   applyMobileConfigs(timeline, assetRevision);

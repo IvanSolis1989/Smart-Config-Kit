@@ -78,6 +78,9 @@ host-suffix, xoom.net.cn
 host-suffix, xoom.us
 host-suffix, xoomcom.com
 host-suffix, wise.com
+host-suffix, transferwise.com
+host-suffix, revolut.com
+host-suffix, revolut.me
 host-suffix, braintree-api.com
 host-suffix, cash.app
 host-suffix, squareup.com
@@ -94,6 +97,14 @@ host-suffix, dana.id
 host-suffix, shopeepay.co.id
 host-suffix, xendit.co
 host-suffix, doku.com
+host-suffix, stripe.network
+host-suffix, stripecdn.com
+host-suffix, stripeassets.com
+host-suffix, stripe-terminal-local-reader.net
+host-suffix, stripe.dev
+host-suffix, stripe.events
+host-suffix, stripe.jobs
+host-suffix, stripe.partners
 host-suffix, visa.be
 host-suffix, visa.ca
 host-suffix, visa.cl
@@ -214,6 +225,8 @@ host-suffix, zhijianfengyi.cn
 host-suffix, zhijianfengyi.com
 host-suffix, hsbc.com.us
 host-suffix, us.hsbc.com
+host-suffix, zellepay.com
+host-suffix, zelle.com
 host-suffix, chase.com
 host-suffix, wellsfargo.com
 host-suffix, citi.com
@@ -365,7 +378,11 @@ host-suffix, labanquepostale.fr
 host-suffix, caisse-epargne.fr
 host-suffix, banquepopulaire.fr
 host-suffix, cic.fr
+host-suffix, monzo.com
+host-suffix, monzo.statuspage.io
 host-suffix, ws-eu.pusher.com
+host-suffix, monzo.me
+host-suffix, aqueduct.revolutlabs.com
 host-suffix, chime.com
 host-suffix, affirm.com
 host-suffix, robinhood.com
@@ -376,9 +393,4 @@ host-suffix, etrade.com
 host-suffix, merrilledge.com
 host-suffix, interactivebrokers.com
 host-keyword, paypal
-host-keyword, stripe
-host-keyword, zelle
 host-keyword, bankofamerica
-host-keyword, transferwise
-host-keyword, monzo
-host-keyword, revolut

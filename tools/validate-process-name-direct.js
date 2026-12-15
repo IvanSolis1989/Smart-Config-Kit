@@ -32,6 +32,7 @@ const mihomoJsTargets = [
 
 const mihomoRuleTextTargets = [
   'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml',
+  'Concord内核系/FlClash/FlClash(concord).yaml',
   'Mihomo内核系/OpenClash/OpenClash(mihomo).sh',
   'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh',
 ];

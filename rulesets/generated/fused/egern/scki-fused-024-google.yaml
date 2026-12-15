@@ -11,7 +11,8 @@ domain_suffix_set:
   - "generativeai.google"
   - "proactivebackend-pa.googleapis.com"
   - "apis.google.com"
+  - "colab.google"
+  - "colab.research.google.com"
 domain_keyword_set:
-  - "colab"
   - "developerprofiles"
   - "generativelanguage"

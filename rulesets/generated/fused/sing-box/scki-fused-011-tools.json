@@ -38,7 +38,16 @@
         "sync.com",
         "jellyfin.org",
         "emby.media",
-        "qualtrics.com"
+        "qualtrics.com",
+        "ngrok.com",
+        "ngrok.io",
+        "ngrok.app",
+        "ngrok-free.app",
+        "ngrok-free.dev",
+        "ngrok-agent.com",
+        "ngrok-cname.com",
+        "announcekit.app",
+        "announcekit.co"
       ]
     }
   ]

@@ -47,6 +47,7 @@ Choose a client family for **raw downloads, version selection, and import instru
   <a href="docs/guide/downloads.md#mihomo">CMFA / ClashMi</a> ·
   <a href="docs/guide/downloads.md#mihomo">OpenClash</a> ·
   <a href="docs/guide/downloads.md#mihomo">FlClash</a> ·
+  <a href="Concord内核系/FlClash/README.md">FlClash Concord</a> ·
   <a href="docs/guide/downloads.md#sing-box">SingBox / Hiddify / HomeProxy</a> ·
   <a href="docs/guide/downloads.md#sing-box">Karing</a> ·
   <a href="docs/guide/downloads.md#xray">v2rayN</a> ·

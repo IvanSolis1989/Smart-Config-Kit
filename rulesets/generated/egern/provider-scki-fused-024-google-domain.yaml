@@ -8,6 +8,8 @@ domain_set:
 domain_suffix_set:
   - "apis.google.com"
   - "bard.google.com"
+  - "colab.google"
+  - "colab.research.google.com"
   - "deepmind.google"
   - "gemini.google.com"
   - "generativeai.google"

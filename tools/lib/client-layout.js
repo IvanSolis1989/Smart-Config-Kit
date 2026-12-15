@@ -2,7 +2,8 @@
 
 const { families } = require('../client-layout.json');
 const { spawnSync } = require('node:child_process');
-const directories = new Map(families.flatMap(family => family.clients.map(id => [id, `${family.directory}/${id}`])));
+const directories = new Map(families.flatMap(family => family.clients.map(id => [id,
+  family.paths && typeof family.paths[id] === 'string' ? family.paths[id] : `${family.directory}/${id}`])));
 
 function clientDirectory(id) {
   if (!directories.has(id)) throw new Error(`Unknown client: ${id}`);

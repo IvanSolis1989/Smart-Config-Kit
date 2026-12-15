@@ -19,7 +19,7 @@
 
 > 此文件由 `docs/client-capability-matrix.json` 生成。修改能力声明或证据后运行 `node tools/generate-client-capability-matrix.js`；CI 使用 `--check` 拒绝漂移。
 
-本矩阵收录 15 个产品。Meow 与 AEROVE Lite 的适配及 App 验收进度见[支持队列](support-queue.zh-CN.md)。
+本矩阵收录 16 个产品。Meow 与 AEROVE Lite 的适配及 App 验收进度见[支持队列](support-queue.zh-CN.md)。
 
 这张矩阵描述的是**本仓库交付物拥有的适配 seam**，不是客户端宣传的协议支持列表：客户端能导入订阅，不等于本仓库可以在运行时读取、重写或投影该订阅。
 
@@ -30,6 +30,7 @@
 ## 按系列查阅
 
 - **Mihomo 内核系列**：[Clash Party（Smart / Normal）](#clash-party) · [Clash Meta for Android（CMFA）](#cmfa) · [OpenClash（Normal / Smart）](#openclash) · [FlClash 覆写脚本](#flclash)
+- **Concord 内核系列**：[FlClash Concord（静态 YAML）](#flclash-concord)
 - **Sing-box 内核系列**：[sing-box（1.14 / 1.13 静态配置）](#sing-box) · [Karing（原生自定义分流适配）](#karing)
 - **Xray 内核系列**：[v2rayN Xray 路由 fallback](#v2rayn-xray)
 - **双内核系列**：[Passwall](#passwall) · [Passwall2](#passwall2)
@@ -140,6 +141,34 @@
   profile 内置于覆写，不能由订阅篡改。
 
   `optional_node_dns_sidecar` → `integrated_runtime_profile`。证据：[FlClash(mihomo).js](../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js)
+
+## Concord 内核系列
+
+<a id="flclash-concord"></a>
+
+### FlClash Concord（静态 YAML）
+
+产物：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+
+- **订阅输入 · 手工文档**
+  编辑 Subscribe provider 的 URL 后由客户端拉取。
+
+  `subscription_input` → `provider_node_feed`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+
+- **动态分组 · 内置自动**
+  url-test 与业务选择组由 Concord 直接按 YAML 配置运行。
+
+  `dynamic_grouping` → `engine_filter`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)、[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+
+- **节点 DNS 提示 · 手工文档**
+  静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。
+
+  `node_dns_hint` → `manual_native_config`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)、[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+
+- **可选 Node-DNS sidecar · 无 / 不适用**
+  不交付读取机场源配置的自动 sidecar。
+
+  `optional_node_dns_sidecar` → `none`。证据：[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
 
 ## Sing-box 内核系列
 
@@ -441,6 +470,6 @@
 - `runtime_hook` / `restricted_projection` 仅在 Clash Party、OpenClash、FlClash 的本仓库覆写入口中存在；其 profile 是本地受信任设置，不从订阅读取。
 - `engine_filter`、`client_regex_filter` 与 `engine_smart_filter` 说明客户端可以用本产物已声明的正则 / smart 机制选择节点；它们不表示拥有订阅 DNS 的运行时写入权。
 - `manual_mihomo_overlay` / `manual_native_config` 都要求用户在客户端自己的本地配置层合并 DNS；不能覆盖仓库的全局 DNS 基线，也不能把 Mihomo 字段直接复制到 Apple 私有配置、sing-box 或 Passwall。
-- 每项能力的“证据”都是仓库内可机械校验的文件与 marker；`tools/validate-artifact-contracts.js` 会验证 schema、15 个产品、4 个固定列、文件存在性与 marker。
+- 每项能力的“证据”都是仓库内可机械校验的文件与 marker；`tools/validate-artifact-contracts.js` 会验证 schema、16 个产品、4 个固定列、文件存在性与 marker。
 
 延伸阅读：[私有节点 DNS：受限投影与跨端边界](./private-node-dns.md)。

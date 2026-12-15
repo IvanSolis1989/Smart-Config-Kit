@@ -73,6 +73,7 @@ DOMAIN-SUFFIX,deepwiki.org
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN,gateway.ai.cloudflare.com
+DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,civitai.com
 IP-CIDR,24.199.123.28/32
 IP-CIDR,64.23.132.171/32

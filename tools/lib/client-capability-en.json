@@ -91,5 +91,9 @@
   "`manual_mihomo_overlay` / `manual_native_config` 都要求用户在客户端自己的本地配置层合并 DNS；不能覆盖仓库的全局 DNS 基线，也不能把 Mihomo 字段直接复制到 Apple 私有配置、sing-box 或 Passwall。": "`manual_mihomo_overlay` / `manual_native_config` require DNS merging in the client's local configuration layer. Do not overwrite the global DNS baseline or copy Mihomo fields into Apple-client, sing-box or Passwall formats.",
   "每项能力的“证据”都是仓库内可机械校验的文件与 marker；`tools/validate-artifact-contracts.js` 会验证 schema、15 个产品、4 个固定列、文件存在性与 marker。": "Every evidence entry is a repository file and mechanically checked marker. `tools/validate-artifact-contracts.js` verifies the schema, 15 products, four fixed columns, file existence and exact markers.",
   "延伸阅读：": "Further reading: ",
-  "私有节点 DNS：受限投影与跨端边界": "Private endpoint DNS: restricted projection and client boundaries"
+  "私有节点 DNS：受限投影与跨端边界": "Private endpoint DNS: restricted projection and client boundaries",
+  "FlClash Concord（静态 YAML）": "FlClash Concord (static YAML)",
+  "Concord 内核系列": "Concord family",
+  "url-test 与业务选择组由 Concord 直接按 YAML 配置运行。": "Concord runs url-test and business selection groups directly from the YAML profile.",
+  "静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。": "The static YAML resolves node and service DNS through its own DNS section and does not read provider source configuration."
 }

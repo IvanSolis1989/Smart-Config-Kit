@@ -34,3 +34,12 @@ host-suffix, sync.com
 host-suffix, jellyfin.org
 host-suffix, emby.media
 host-suffix, qualtrics.com
+host-suffix, ngrok.com
+host-suffix, ngrok.io
+host-suffix, ngrok.app
+host-suffix, ngrok-free.app
+host-suffix, ngrok-free.dev
+host-suffix, ngrok-agent.com
+host-suffix, ngrok-cname.com
+host-suffix, announcekit.app
+host-suffix, announcekit.co

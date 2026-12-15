@@ -14,6 +14,8 @@ test('client identity remains distinct inside a shared kernel family', () => {
     assert.equal(clientIdForPath(directory.split('/')[0] + '/unknown/profile.conf'), null);
     assert.deepEqual(historicalClientPaths(`${directory}/profile.conf`), [`${directory}/profile.conf`, `${id}/profile.conf`]);
   }
+  assert.equal(clientDirectory('FlClash Concord'), 'Concord内核系/FlClash');
+  assert.equal(clientIdForPath('Concord内核系/FlClash/FlClash(concord).yaml'), 'FlClash Concord');
   assert.throws(() => clientDirectory('unknown'), /Unknown client/);
   assert.equal(clientIdForPath('../Surge/Surge.conf'), null);
   assert.deepEqual(historicalClientPaths('rulesets/generated/fused/manifest.json'), ['rulesets/generated/fused/manifest.json']);

@@ -15,3 +15,5 @@ DOMAIN-SUFFIX,ko-fi.com
 DOMAIN-SUFFIX,fantia.jp
 # v6.0.29: Reddit email-link redirector was sitting in the PreRepair ad block.
 DOMAIN-SUFFIX,click.redditmail.com
+# v6.0.31: legacy VK domain was swept into the phishing/ad feed; keep it social.
+DOMAIN-SUFFIX,vkontakte.ru

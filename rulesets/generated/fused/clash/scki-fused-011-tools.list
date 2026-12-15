@@ -34,3 +34,12 @@ DOMAIN-SUFFIX,sync.com
 DOMAIN-SUFFIX,jellyfin.org
 DOMAIN-SUFFIX,emby.media
 DOMAIN-SUFFIX,qualtrics.com
+DOMAIN-SUFFIX,ngrok.com
+DOMAIN-SUFFIX,ngrok.io
+DOMAIN-SUFFIX,ngrok.app
+DOMAIN-SUFFIX,ngrok-free.app
+DOMAIN-SUFFIX,ngrok-free.dev
+DOMAIN-SUFFIX,ngrok-agent.com
+DOMAIN-SUFFIX,ngrok-cname.com
+DOMAIN-SUFFIX,announcekit.app
+DOMAIN-SUFFIX,announcekit.co

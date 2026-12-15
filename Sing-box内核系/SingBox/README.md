@@ -15,7 +15,7 @@ Complete same-source sing-box configuration with 20 regional groups, 33 service 
 
 [Preparation](#before-start) · [Import](#import) · [Hiddify](#hiddify) · [v2rayN](#v2rayn) · [HomeProxy](#homeproxy) · [Troubleshooting](#faq) · [Advanced](#advanced)
 
-> Version: `v6.0.30-sing.21` · Build: 2026-12-15 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.30. See [CHANGELOG](CHANGELOG.md).
+> Version: `v6.0.31-sing.22` · Build: 2026-12-15 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.31. See [CHANGELOG](CHANGELOG.md).
 
 Private names keep their direct DNS route. The primary advertising rule rejects matches before the ordinary DNS lookup, with the same early service exceptions used by routing.
 
@@ -104,6 +104,7 @@ Passwall / Passwall2 support sing-box and Xray backends. Use controlled scripts 
 **Does a secondary DNS server automatically fail over?** `dns_direct2` / `dns_proxy2` are reserved servers. Their existence does not imply automatic core failover; see below.
 
 **Rule downloads fail?** Confirm real nodes and the rule-download exit work, then consult [rule downloads](../../docs/rule-asset-delivery.md). Keep download errors and final configuration for diagnosis.
+**Should every IP rule use `action: resolve`?** No. This repository targets TUN inbounds; some mixed-inbound layouts rely on `action: resolve`, but TUN does not. Do not copy mixed-inbound snippets into `route.rules`; keep the generated DNS and routing stages intact.
 
 <a id="advanced"></a>
 

@@ -17,11 +17,13 @@ const knownCopilot = [
 const dedicatedMicrosoftHosts = ['copilot.cloud.microsoft', 'cr.m365copilotapp.svc.cloud.microsoft'];
 const read = relative => fs.readFileSync(path.join(generated, relative), 'utf8');
 
-test('szkane refresh preserves scoped Copilot domains and drops the bare keyword', () => {
+test('szkane refresh preserves scoped Copilot domains and drops the bare keywords', () => {
   assert.deepEqual(normalizeMihomoMrsProviderEntries('szkane-ai', [
     'domain-keyword, COPILOT', ...knownCopilot, 'DOMAIN-KEYWORD,openai',
-  ]), [...knownCopilot, 'DOMAIN-KEYWORD,openai']);
-  assert.doesNotMatch(read('mihomo-mrs/szkane-ai-classical.yaml'), /DOMAIN-KEYWORD,copilot"/i);
+  ]), [...knownCopilot]);
+  const residual = read('mihomo-mrs/szkane-ai-classical.yaml');
+  assert.doesNotMatch(residual, /DOMAIN-KEYWORD,copilot"/i);
+  assert.doesNotMatch(residual, /DOMAIN-KEYWORD,openai"/i);
 });
 
 test('the ordered domain projection still routes real Copilot and removes the unintended AI hit', () => {

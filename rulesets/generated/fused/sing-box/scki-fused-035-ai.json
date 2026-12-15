@@ -216,7 +216,6 @@
       ],
       "domain_keyword": [
         "datadog",
-        "sift",
         "chatgpt-async-webps-prod"
       ],
       "domain_regex": [

@@ -124,12 +124,10 @@
         "23.41.4.0/22"
       ],
       "domain_keyword": [
-        "openai",
         "chatgpt",
         "datadoghq",
         "anthropic",
         "claude",
-        "grok",
         "edgeassetservice",
         "gmail",
         "antigravity",

@@ -24,6 +24,7 @@ const PRODUCT_IDS = [
   'passwall',
   'passwall2',
   'flclash',
+  'flclash-concord',
   'stash',
   'egern',
   'karing',
@@ -249,6 +250,7 @@ function renderClientCapabilityMatrix(matrix, locale = 'en') {
 
   const families = [
     ['Mihomo 内核系列', ['clash-party', 'cmfa', 'openclash', 'flclash']],
+    ['Concord 内核系列', ['flclash-concord']],
     ['Sing-box 内核系列', ['sing-box', 'karing']],
     ['Xray 内核系列', ['v2rayn-xray']],
     ['双内核系列', ['passwall', 'passwall2']],

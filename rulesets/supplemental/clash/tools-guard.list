@@ -41,3 +41,14 @@ DOMAIN-SUFFIX,jellyfin.org
 DOMAIN-SUFFIX,emby.media
 # v6.0.29: Qualtrics is a survey SaaS that the Intel provider misrouted to downloads.
 DOMAIN-SUFFIX,qualtrics.com
+# v6.0.31 TOOLS-GUARD: ngrok tunneling and AnnounceKit SaaS were captured by the
+# bare grok/announce keywords.
+DOMAIN-SUFFIX,ngrok.com
+DOMAIN-SUFFIX,ngrok.io
+DOMAIN-SUFFIX,ngrok.app
+DOMAIN-SUFFIX,ngrok-free.app
+DOMAIN-SUFFIX,ngrok-free.dev
+DOMAIN-SUFFIX,ngrok-agent.com
+DOMAIN-SUFFIX,ngrok-cname.com
+DOMAIN-SUFFIX,announcekit.app
+DOMAIN-SUFFIX,announcekit.co

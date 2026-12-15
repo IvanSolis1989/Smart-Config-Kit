@@ -28,7 +28,7 @@ Choose a path from configuration selection and complete import instructions to r
 ## Understand the routing design
 
 - **[Policy and rule sources](guide/routing-policy.md):** architecture, 33 service groups, regional choices, and sources.
-- [Cross-client capability matrix](client-capability-matrix.md): subscription input, dynamic grouping, node DNS, and optional capabilities for 15 existing semantic products. Meow candidate boundaries are documented separately above.
+- [Cross-client capability matrix](client-capability-matrix.md): subscription input, dynamic grouping, node DNS, and optional capabilities for 16 published products. Meow candidate boundaries are documented separately above.
 - [Rule quality and source ledger](rule-quality.md): source receipts, ordered semantics, exceptions, and release constraints.
 - [GEOSITE coverage ledger](GEOSITE_COVERAGE_LEDGER.md): categories, supplemental rules, and coverage evidence.
 
@@ -53,7 +53,7 @@ Choose a path from configuration selection and complete import instructions to r
 - [Mihomo connection evidence](mihomo-connection-evidence.md) for bounded local observation of rule matches and outbound chains.
 - [Blackmatrix7 source resilience](research/2026-11-28-blackmatrix7-source-resilience.md) for the provider inventory and a Claude replacement pilot.
 - [Deep routing research (2026-12-14)](research/2026-12-14-deep-routing-research.md): upstream-repository survey, client versions, adopted and rejected v6.0.27 changes.
-- [Routing re-audit (2026-12-15)](research/2026-12-15-routing-reaudit.md): provider-normalization fixes, shared-infra guards, optimizer/Xray fixes and v6.0.28–v6.0.30 evidence.
+- [Routing re-audit (2026-12-15)](research/2026-12-15-routing-reaudit.md): provider-normalization fixes, shared-infra guards, optimizer/Xray fixes, v6.0.31 keyword-root fixes, Tranco audit and the FlClash Concord profile (v6.0.28–v6.0.31 evidence).
 - [Release batches](release-batch.md): generated artifacts, versions, and release checks.
 - [Official references and historical reviews](archive/README.md): client references, dated upstream checks, and original topic-validation records.
 - [AI issue replies](ai-issue-responder.md) · [Notifications](telegram.md) · [Changelog](../CHANGELOG.md)

@@ -101,12 +101,10 @@ domain_suffix_set:
   - "featureassets.org"
   - "xai.chronosphere.io"
 domain_keyword_set:
-  - "openai"
   - "chatgpt"
   - "datadoghq"
   - "anthropic"
   - "claude"
-  - "grok"
   - "edgeassetservice"
   - "gmail"
   - "antigravity"

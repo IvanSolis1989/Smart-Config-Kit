@@ -346,7 +346,7 @@ async function publish(plan, { temporary, mihomoBin, singBoxBin, receiptPath, re
   manifest.traffic_source_fingerprint = staged.trafficSourceFingerprint();
   manifest.payload_fingerprint = staged.fusedPayloadReceipt().digest;
   fs.writeFileSync(path.join(stage, FUSED, 'manifest.json'), json(manifest));
-  const clients = ['Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js', 'Mihomo内核系/Clash Party/ClashParty(mihomo).js', 'Mihomo内核系/FlClash/FlClash(mihomo).js', 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh', '独立内核系/Shadowrocket/Shadowrocket.conf', '独立内核系/Surge/Surge.conf', '独立内核系/Loon/Loon.conf', '独立内核系/Quantumult X/QuantumultX.conf'];
+  const clients = ['Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js', 'Mihomo内核系/Clash Party/ClashParty(mihomo).js', 'Mihomo内核系/FlClash/FlClash(mihomo).js', 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Concord内核系/FlClash/FlClash(concord).yaml', 'Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh', '独立内核系/Shadowrocket/Shadowrocket.conf', '独立内核系/Surge/Surge.conf', '独立内核系/Loon/Loon.conf', '独立内核系/Quantumult X/QuantumultX.conf'];
   const clientHashes = new Map(), clientBefore = new Map();
   for (const file of clients) { const bytes = read(ROOT, file); clientBefore.set(file, bytes); clientHashes.set(file, sha(bytes)); fs.mkdirSync(path.dirname(path.join(stage, file)), { recursive: true }); fs.writeFileSync(path.join(stage, file), bytes); }
   staged.writeClientArtifacts(plan.timeline, plan.after.version, fused);

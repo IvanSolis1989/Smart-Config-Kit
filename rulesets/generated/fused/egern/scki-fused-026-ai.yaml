@@ -76,6 +76,7 @@ domain_suffix_set:
   - "deepwiki.org"
   - "clipdrop.co"
   - "lovart.ai"
+  - "grokipedia.com"
   - "civitai.com"
 domain_keyword_set:
   - "openaicom-api"

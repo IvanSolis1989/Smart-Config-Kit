@@ -73,6 +73,7 @@ host-suffix, deepwiki.org
 host-suffix, clipdrop.co
 host-suffix, lovart.ai
 host, gateway.ai.cloudflare.com
+host-suffix, grokipedia.com
 host-suffix, civitai.com
 ip-cidr, 24.199.123.28/32
 ip-cidr, 64.23.132.171/32

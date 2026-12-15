@@ -3335,7 +3335,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -3344,7 +3344,7 @@
             },
             "hit": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -3363,7 +3363,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -4680,7 +4680,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -4689,7 +4689,7 @@
             },
             "hit": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -4708,7 +4708,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,claude",
-              "entryIndex": 4,
+              "entryIndex": 3,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -5661,7 +5661,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
-              "entryIndex": 2,
+              "entryIndex": 1,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -5670,7 +5670,7 @@
             },
             "hit": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
-              "entryIndex": 2,
+              "entryIndex": 1,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -5689,7 +5689,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN-KEYWORD,datadoghq",
-              "entryIndex": 2,
+              "entryIndex": 1,
               "index": 67,
               "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
               "policy": "🤖 AI 服务",
@@ -6015,7 +6015,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355667,
+              "entryIndex": 355666,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6024,7 +6024,7 @@
             },
             "hit": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355667,
+              "entryIndex": 355666,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6043,7 +6043,7 @@
             "evidenceTruncated": false,
             "firstDecidableMatch": {
               "entry": "DOMAIN,browser-intake-us5-datadoghq.com",
-              "entryIndex": 355667,
+              "entryIndex": 355666,
               "index": 12,
               "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.yaml",
               "policy": "🛑 广告拦截",
@@ -6567,7 +6567,7 @@
               },
               {
                 "entry": "PROCESS-NAME,LM Studio",
-                "entryIndex": 9,
+                "entryIndex": 7,
                 "index": 67,
                 "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
                 "policy": "🤖 AI 服务",
@@ -7067,10 +7067,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "965082dad1054e9f9ac07af37453f74203755007862bc8efd02b3f40ab9029ec",
+  "report_identity": "75fca17c8079dbec41ec5d2d1079f835b82422b169610b2d250a4dc124ba00f6",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "e7f58c6d3c2d2a9e53a1d94af207c65dce2e51f2ea114b2366e60d647d1385be",
+  "semantic_identity": "41a65636a533429e2be6725f4851c189d6a78b823006029a00c6e64e560f2d8e",
   "sources": [
     {
       "authority": "anthropic",

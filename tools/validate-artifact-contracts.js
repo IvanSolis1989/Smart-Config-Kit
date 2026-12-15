@@ -270,6 +270,7 @@ const ARTIFACT_FILES = [
   'Mihomo内核系/Clash Party/ClashParty(mihomo).js',
   'Mihomo内核系/FlClash/FlClash(mihomo).js',
   'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml',
+  'Concord内核系/FlClash/FlClash(concord).yaml',
   '独立内核系/Stash/Stash.yaml',
   'Mihomo内核系/OpenClash/OpenClash(mihomo).conf',
   'Mihomo内核系/OpenClash/OpenClash(mihomo).sh',
@@ -1460,6 +1461,100 @@ function validateClashYaml(record, baselineVersion, options) {
     record.check(`cmfa.stun-port.${port}`, hasPortRule, failureMessage(hasPortRule, `missing DST-PORT,${port},DIRECT`));
   }
   checkNeedleBefore(record, 'cmfa.cn-game-before-intl-game-fused', rulesBlock, `RULE-SET,${CONTRACT_SEGMENTS["scki-fused-060-game-cn"]}-domain,🕹️ 国内游戏`, `RULE-SET,${CONTRACT_SEGMENTS["scki-fused-061-game-intl"]}-domain,🎮 国外游戏`);
+}
+
+function validateConcordYaml(record, baselineVersion, options) {
+  const file = 'Concord内核系/FlClash/FlClash(concord).yaml';
+  const source = readText(file);
+  validateYamlGroupFilterSyntax(record, 'concord', extractYamlGroupFilters(source));
+  const providersBlock = extractYamlBlock(source, 'rule-providers');
+  const rulesBlock = extractYamlBlock(source, 'rules');
+  const proxyProvidersBlock = extractYamlBlock(source, 'proxy-providers');
+  const groupCount = countMatches(source, /^- name: |^  name: /gm);
+  const providerCount = countMatches(providersBlock, /^  [^ #][^:]+:\s*$/gm);
+  const ruleCount = countMatches(rulesBlock, /^- /gm);
+  const header = source.split(/\r?\n/).slice(0, 12).join('\n');
+  record.check('concord.version-header', /FlClash Concord v\d+\.\d+\.\d+-concord\.\d+/.test(header), {
+    message: 'missing FlClash Concord artifact version header',
+  });
+  record.check('concord.client-prerelease-header', header.includes('FlClash v0.9.6-pre.4') && /Concord Rust Core/.test(header));
+  record.check('concord.baseline-header', source.includes(`Clash Party ${baselineVersion}`), failureMessage(source.includes(`Clash Party ${baselineVersion}`), `missing Clash Party ${baselineVersion}`));
+  record.check('concord.group-count', groupCount === EXPECTED_GROUPS, { value: groupCount });
+  record.check('concord.provider-count', providerCount >= MIN_FULL_PROVIDERS, { value: providerCount });
+  record.check('concord.rule-count', ruleCount === MIN_FULL_RULES, { value: ruleCount });
+  record.check('concord.rule-provider-singleton', countMatches(source, /^rule-providers:$/gm) === 1, { value: countMatches(source, /^rule-providers:$/gm) });
+  record.check('concord.rules-singleton', countMatches(source, /^rules:$/gm) === 1, { value: countMatches(source, /^rules:$/gm) });
+  record.check('concord.proxy-providers-subscribe', /^  Subscribe:\s*$/m.test(proxyProvidersBlock) && /health-check:/.test(proxyProvidersBlock));
+  const selectedIntervalCount = countMatches(source, new RegExp(`^\\s+interval:\\s*${EXPECTED_REGION_TEST_INTERVAL_SECONDS}\\s*$`, 'gm'));
+  const legacyIntervals = (source.match(/^\s+interval:\s*(120|180)\s*$/gm) || []).length;
+  record.check('concord.region-test-interval-selected', selectedIntervalCount === EXPECTED_REGION_GROUPS + 1, {
+    value: selectedIntervalCount,
+    message: `Concord region groups plus provider health-check must use ${EXPECTED_REGION_TEST_INTERVAL_SECONDS}s`,
+  });
+  record.check('concord.no-legacy-fast-region-interval', legacyIntervals === 0, { value: legacyIntervals });
+  const regionGroups = extractYamlBlock(source, 'proxy-groups').split(/(?=^- )/m).filter(block => /^- type: url-test$/m.test(block));
+  record.check('concord.region-health-profile-exact', regionGroups.length === EXPECTED_REGION_GROUPS && regionGroups.every((block) => (
+    new RegExp(`^  interval: ${EXPECTED_REGION_TEST_INTERVAL_SECONDS}$`, 'm').test(block)
+    && /^  lazy: true$/m.test(block)
+  )), { message: 'Each Concord region group must use the selected interval and lazy mode' });
+  record.check('concord.region-excludes-local-outbounds', regionGroups.length === EXPECTED_REGION_GROUPS && regionGroups.every(block => /^  exclude-type: ['"]direct\|reject['"]$/m.test(block)));
+  record.check('concord.region-empty-reject', regionGroups.length === EXPECTED_REGION_GROUPS && regionGroups.every(block => /^  empty-fallback: REJECT$/m.test(block)));
+  const healthCheck = proxyProvidersBlock.match(/^    health-check:\s*\r?\n((?:^      .*\r?\n?)*)/m);
+  record.check('concord.provider-health-profile-exact', Boolean(healthCheck)
+    && new RegExp(`^      interval: ${EXPECTED_REGION_TEST_INTERVAL_SECONDS}$`, 'm').test(healthCheck[1])
+    && /^      lazy: true$/m.test(healthCheck[1]));
+  checkMihomoQuicPolicy(record, 'concord', rulesBlock);
+  record.check('concord.no-direct-provider-downloads', !/proxy:\s*['"]?DIRECT['"]?/.test(source));
+  record.check('concord.no-cloud-cdn-provider-downloads', !source.includes(CLOUD_CDN));
+  record.check('concord.restricted-provider-downloads', countLiteral(source, RESTRICTED_SITE) >= MIN_FULL_PROVIDERS, {
+    value: countLiteral(source, RESTRICTED_SITE),
+  });
+  checkSupplementalProviderRefs(record, 'concord', providersBlock);
+  checkSupplementalMihomoRules(record, 'concord', rulesBlock);
+  record.check('concord.no-foldable-domain-inline-rules', !/^- "DOMAIN(?:-SUFFIX|-KEYWORD)?,/m.test(rulesBlock));
+  const providerBlocks = providersBlock.split(/\n(?=  [^ #][^:\n]+:$)/m).filter(block => /^  [^ #][^:\n]+:$/m.test(block));
+  record.check('concord.rule-providers-mrs-and-yaml', providerBlocks.every((block) => {
+    if (/^    behavior: (?:domain|ipcidr)$/m.test(block)) return /^    format: mrs$/m.test(block);
+    if (/^    behavior: classical$/m.test(block)) return /^    format: yaml$/m.test(block);
+    return true;
+  }), { message: 'Concord rule providers must keep MRS for domain/ipcidr and YAML for classical residual sets' });
+  const fakeIpFilterBlock = extractIndentedListBlock(source, 'fake-ip-filter');
+  record.check('concord.fake-ip-filter-blacklist-mode', /fake-ip-filter-mode:\s*blacklist/.test(source));
+  record.check('concord.fake-ip-filter-no-ruleset-references', !/RULE-SET,/.test(fakeIpFilterBlock));
+  for (const entry of [...STUN_FAKE_IP_FILTER_ENTRIES, ...REQUIRED_FAKE_IP_FILTER_ENTRIES, '+.msftconnecttest.com', '+.msftncsi.com', '+.in-addr.arpa', '+.ip6.arpa']) {
+    const hasEntry = fakeIpFilterBlock.includes(entry);
+    record.check(`concord.fake-ip-filter.${entry}`, hasEntry, failureMessage(hasEntry, `missing ${entry}`));
+  }
+  record.check('concord.dns.prefer-h3-disabled-with-respect-rules', /prefer-h3:\s*false/.test(source));
+  record.check('concord.dns.respect-rules-enabled', /respect-rules:\s*true/.test(source));
+  record.check('concord.dns.cache-arc', /cache-algorithm:\s*arc/.test(source));
+  checkExactList(record, 'concord.dns.policy-geosite-cn', extractYamlListItems(source, 'geosite:cn'), DNS_DOMESTIC_DOH);
+  checkExactList(record, 'concord.dns.policy-geosite-not-cn', extractYamlListItems(source, 'geosite:geolocation-!cn'), DNS_FOREIGN_DOH);
+  record.check('concord.dns.fallback-geosite-gfw', /fallback-filter:[^]*?geosite:[^]*?-\s*gfw/.test(source));
+  record.check('concord.dns.fallback-geosite-not-cn', /fallback-filter:[^]*?geosite:[^]*?-\s*geolocation-!cn/.test(source));
+  record.check('concord.unsupported-keys-omitted', !/^geodata-mode:/m.test(source) && !/^\s+tracing:/m.test(source)
+    && !/^geox-url:\n(?: {2}.*\n)*? {2}geoip:/m.test(source) && !/uselightgbm|lgbm-|path-in-bundle/.test(source));
+  record.check('concord.geox-url-mmdb-asn-geosite', /^ {2}mmdb:\s/m.test(source) && /^ {2}asn:\s/m.test(source) && /^ {2}geosite:\s/m.test(source));
+  record.check('concord.profile-keys-supported', /^profile:\n(?: {2}(?:store-selected|store-fake-ip): true\n){2}/m.test(source));
+  const rubyPath = findRuby();
+  if (!rubyPath) {
+    const message = 'Ruby not found; exact Concord YAML parsing skipped';
+    if (options.strictRuby) record.check('concord.ruby-available', false, { message });
+    else record.warn('concord.ruby-available', message);
+  } else {
+    try {
+      const parsed = rubyYamlFileProbe(file, rubyPath);
+      record.check('concord.ruby-top-provider-singleton', parsed.top_providers === 1, { value: parsed.top_providers });
+      record.check('concord.ruby-top-rules-singleton', parsed.top_rules === 1, { value: parsed.top_rules });
+      record.check('concord.ruby-group-count', parsed.groups === EXPECTED_GROUPS, { value: parsed.groups });
+      checkGlobalSelector(record, 'concord', parsed.proxy_groups, 'url-test');
+      record.check('concord.ruby-provider-count', parsed.providers >= MIN_FULL_PROVIDERS, { value: parsed.providers });
+      record.check('concord.ruby-rule-count', parsed.rules === MIN_FULL_RULES, { value: parsed.rules });
+    } catch (error) {
+      record.check('concord.ruby-parse', false, { message: error.message });
+    }
+  }
+  checkNeedleBefore(record, 'concord.cn-game-before-intl-game-fused', rulesBlock, `RULE-SET,${CONTRACT_SEGMENTS["scki-fused-060-game-cn"]}-domain,🕹️ 国内游戏`, `RULE-SET,${CONTRACT_SEGMENTS["scki-fused-061-game-intl"]}-domain,🎮 国外游戏`);
 }
 
 function validateStashYaml(record, baselineVersion, options) {
@@ -2701,6 +2796,9 @@ function main() {
     record.check('stash.dns.business-policy-source', readText('独立内核系/Stash/Stash.yaml').includes(renderBusinessDnsBlock(projection.yaml, 'yaml')), {
       message: 'Stash must inherit the source-generated business DNS policy from CMFA',
     });
+    record.check('concord.dns.business-policy-source', readText('Concord内核系/FlClash/FlClash(concord).yaml').includes(renderBusinessDnsBlock(projection.yaml, 'yaml')), {
+      message: 'FlClash Concord profile must inherit the source-generated business DNS policy',
+    });
   } catch (error) {
     record.check('business-dns.source-bound-projections', false, { message: error.message });
   }
@@ -2708,6 +2806,7 @@ function main() {
   validateMihomoMrsRuleSets(record);
   validateFusedRuleSets(record);
   validateClashYaml(record, baselineVersion, options);
+  validateConcordYaml(record, baselineVersion, options);
   validateStashYaml(record, baselineVersion, options);
   validateOpenClash(record, baselineVersion, options);
   validateConfProducts(record, baselineVersion);

@@ -2,6 +2,7 @@
   "schema_version": 1,
   "families": [
     { "directory": "Mihomo内核系", "clients": ["Clash Party", "Clash Meta For Android", "OpenClash", "FlClash"] },
+    { "directory": "Concord内核系", "clients": ["FlClash Concord"], "paths": { "FlClash Concord": "Concord内核系/FlClash" } },
     { "directory": "Sing-box内核系", "clients": ["SingBox", "Karing"] },
     { "directory": "Xray内核系", "clients": ["v2rayN"] },
     { "directory": "双内核系", "clients": ["Passwall", "Passwall2"] },

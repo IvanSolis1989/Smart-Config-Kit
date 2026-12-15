@@ -13,6 +13,7 @@ const TARGETS = [
   ['Mihomo内核系/Clash Party/ClashParty(mihomo).js', 'javascript'],
   ['Mihomo内核系/FlClash/FlClash(mihomo).js', 'javascript'],
   ['Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'yaml'],
+  ['Concord内核系/FlClash/FlClash(concord).yaml', 'yaml'],
   ['Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'yaml'],
   ['Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh', 'yaml'],
 ];

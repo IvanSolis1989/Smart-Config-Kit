@@ -8,6 +8,7 @@ host-suffix, gemini.google.com
 host-suffix, generativeai.google
 host-suffix, proactivebackend-pa.googleapis.com
 host-suffix, apis.google.com
-host-keyword, colab
+host-suffix, colab.google
+host-suffix, colab.research.google.com
 host-keyword, developerprofiles
 host-keyword, generativelanguage

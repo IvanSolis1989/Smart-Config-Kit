@@ -53,3 +53,5 @@ DOMAIN-SUFFIX,deepwiki.org
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN,gateway.ai.cloudflare.com
+# v6.0.31 AI-GUARD: keep xAI's Grokipedia on AI after removing the bare grok keyword.
+DOMAIN-SUFFIX,grokipedia.com

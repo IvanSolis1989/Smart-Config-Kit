@@ -17,7 +17,7 @@
 
 [开始前](#before-start) · [分步导入](#import) · [Hiddify](#hiddify) · [v2rayN](#v2rayn) · [HomeProxy](#homeproxy) · [常见问题](#faq) · [进阶参考](#advanced)
 
-> 配置版本：`v6.0.30-sing.21` · Build：2026-12-15 · 规则基线：`rulesets/source/routing-graph.js` v6.0.30。历史见 [CHANGELOG](CHANGELOG.md)。
+> 配置版本：`v6.0.31-sing.22` · Build：2026-12-15 · 规则基线：`rulesets/source/routing-graph.js` v6.0.31。历史见 [CHANGELOG](CHANGELOG.md)。
 
 私有域名继续使用直连 DNS。主广告规则在普通 DNS 查询前拒绝匹配项，并沿用分流规则中优先匹配的业务例外。
 
@@ -107,6 +107,7 @@ Passwall / Passwall2 都支持 sing-box 与 Xray 后端，使用各自目录的�
 **有备用 DNS 就会自动切换吗？** `dns_direct2` / `dns_proxy2` 是预留服务器，存在备用项不代表内核自动故障切换，详见下方 DNS 说明。
 
 **规则下载失败怎么办？** 先确认真实节点可用、规则下载出口可连接，再检查[规则下载说明](../../docs/rule-asset-delivery.zh-CN.md)；保存下载错误和最终配置有助于定位问题。
+**每条 IP 规则都要加 `action: resolve` 吗？** 不需要。本仓库面向 TUN 入站；部分 mixed 入站写法依赖 `action: resolve`，TUN 不需要。不要照抄 mixed 入站片段覆盖 `route.rules`，保持生成的 DNS 与路由阶段即可。
 
 <a id="advanced"></a>
 

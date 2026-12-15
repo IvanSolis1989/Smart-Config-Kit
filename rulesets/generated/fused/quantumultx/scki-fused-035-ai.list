@@ -204,7 +204,6 @@ ip-cidr, 24.199.123.28/32, no-resolve
 ip-cidr, 64.23.132.171/32, no-resolve
 ip6-cidr, 2604:f20::/32, no-resolve
 host-keyword, datadog
-host-keyword, sift
 host-keyword, chatgpt-async-webps-prod
 ip-asn, 399358, no-resolve
 ip-asn, 14061, no-resolve
