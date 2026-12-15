@@ -4,10 +4,6 @@
 # Skipped unsupported source rule types: PROCESS-NAME
 domain_keyword_set:
   - "anthropic"
-  - "antigravity"
   - "chatgpt"
   - "ciciai"
-  - "claude"
-  - "datadoghq"
   - "edgeassetservice"
-  - "gmail"

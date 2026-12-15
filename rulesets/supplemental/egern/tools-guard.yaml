@@ -46,3 +46,5 @@ domain_suffix_set:
   - "ngrok-cname.com"
   - "announcekit.app"
   - "announcekit.co"
+  - "datadoghq.com"
+  - "helm.sh"

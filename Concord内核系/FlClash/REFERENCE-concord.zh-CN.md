@@ -44,14 +44,14 @@
 - **Smart 组字段：** `uselightgbm`、`collectdata`、`sample-rate`、`prefer-asn` 及顶层 `lgbm-*` / `profile.smart-collector-size` 均被忽略；本配置未使用。
 - **无 relay 组：** 使用 `dialer-proxy`；本配置未使用 `relay`。
 - **Rule-provider bundle：** `path-in-bundle` 被忽略；本配置只使用远程/缓存 provider。
-- **Provider 本地路径：** 相对路径位于 Concord home 目录内；越出 home 或经过符号链接的路径会被拒绝。本配置使用 `./proxy_providers/subscribe.yaml` 与 `./ruleset/v6.0.31/...` 远程缓存路径；home 目录由 FlClash 管理。
+- **Provider 本地路径：** 相对路径位于 Concord home 目录内；越出 home 或经过符号链接的路径会被拒绝。本配置使用 `./proxy_providers/subscribe.yaml` 与 `./ruleset/v6.0.32/...` 远程缓存路径；home 目录由 FlClash 管理。
 - **DNS / TUN 差异：** `dhcp://` 服务器变为 `system://`；Tailscale 的 `ts://`/`tailscale://` DNS 服务器会被跳过（Tailscale 使用 `mesh.tailscale`）；TUN `stack` 始终为 sing-box 栈；TUN 路由/应用过滤被忽略。本配置避开这些不支持字段。
 - **规则集缓存：** Concord 将解析后的域名规则集缓存在 `rule-set-cache/`；删除缓存安全，之后会重新解析。
 - **App 验收：** 仓库已验证 YAML 结构、schema 键集合、MRS/YAML provider 格式、组数量、DNS 同步与 Ruby YAML 解析，但尚未在真机执行 FlClash v0.9.6-pre.4 导入与真实连接测试。反馈行为差异时请附 App/内核版本与告警。
 <a id="rule-providers-and-rules"></a>
 ## Rule provider 与规则说明
 - `behavior: domain` / `behavior: ipcidr` provider 使用 `format: mrs`；classical 残余 provider 使用 `format: yaml`。Concord 接受显式声明的格式，并缓存域名文本/YAML；远程 MRS 下载受默认上限与 provider `size-limit` 限制。
-- 冻结 provider URL 带 `?scki=v6.0.31`；配置的 `rule-providers` 与 `rules` 段由 `tools/build-fused-rule-sets.js` 刷新，`nameserver-policy` 由 `tools/sync-business-dns-policy.js` 刷新。
+- 冻结 provider URL 带 `?scki=v6.0.32`；配置的 `rule-providers` 与 `rules` 段由 `tools/build-fused-rule-sets.js` 刷新，`nameserver-policy` 由 `tools/sync-business-dns-policy.js` 刷新。
 - `AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT` 与 Google/YouTube/Microsoft/Apple 四条 QUIC 守卫依赖 Concord 从 `geosite` geox URL 读取 `GeoSite.dat`。若 GeoSite 数据缺失，请等待后台下载或预先放入 Concord home 目录。
 <a id="verification"></a>
 ## 仓库检查与待完成 App 验收

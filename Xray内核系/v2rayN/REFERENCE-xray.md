@@ -6,6 +6,7 @@
 
 
 > Reviewed 2026-12-15: v2rayN stable remains 7.25.6 and Xray-core v26.11.9. The 8.0.x prerelease changes routing rule conditions to AND semantics; the generated stable Xray routing rules are unchanged.
+> Rechecked 2026-12-15 (v6.0.32): v2rayN 8.0.5 prerelease adds WebUI/headless WebAPI, subscription domain pre-resolution, MASQUE/WARP, XDRIVE transport and SRS rule-set-name path-traversal validation; Xray-core main adds XDRIVE transfer fixes. These do not alter the stable 7.25.6/Xray v26.11.9 routing JSON; `keyword:` remains the Xray substring form for `DOMAIN-KEYWORD`.
 > Updated on 2026-11-28. This review covers app import, native Xray routing, and the Hysteria 2 outbound.
 
 <a id="current-review"></a>

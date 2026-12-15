@@ -16,6 +16,13 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.32 (2026-12-15)
+- ★ TLD-GUARD：修复 `mirrors/UK.list` 的裸 `DOMAIN-SUFFIX,uk`/`co.uk` 误将全部英国站点（gov.uk、ac.uk、银行、媒体等）送入 `🇪🇺 欧洲流媒体`；移除后由 `routing-graph.js` 的国际兜底线在流媒体规则之后接管。`geosite:cn` 的裸 `+.ms`/`+.full` 同样会吞掉 `.ms` 站点，已剔除并让通用 `.ms` 回到国外网站；BBC/ITV/Sky Go 与 Microsoft/Google 短链仍由更早规则命中。
+- ★ KEYWORD-ROOT-FIX：融合去重与语义分析器统一保留 `DOMAIN-KEYWORD` 尾点（`analytics.` 不再放宽成 `analytics`）；`szkane-ai`/`vpsdance-ai-coding` 清除 `datadoghq`/`datadog`/`gmail`/`antigravity` 裸关键词并保留 Claude 静态资源后缀；`szkane-developer` 移除 `registry`，`advertising` 移除 `pancakeswap`，`skygo` 改为官方后缀，工具守卫固定 Datadog/Helm。
+- ★ FAKEIP-REALIP：fake-ip-filter 新增 `+.argotunnel.com`、`+.tailscale.com`、`+.tailscale.io`，修复 TUN+Fake-IP 下 cloudflared/Tailscale 控制面被假 IP 劫持的问题。
+- ★ RESEARCH/CLIENTS：复核 mihomo 1.19.35/Alpha、Clash Party 2.0.5、CMFA 2.11.38、sing-box 1.14.9/1.15.0-beta.1、Xray 26.11.9、v2rayN 8.0.5 预发布、Passwall 26.12.13-1 等官方版本与文档；整理 GitHub/Reddit/linux.do/Google 规则仓库与社区调研。
+- 详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
+- ★ AISOULER-MERGE：查阅 AIsouler/MyClash（MIT，1472★）脚本/配置/DNS 与 Concord 文档，并入归档 Download 提供者缺失的下载进程名与国内 `ctaiot.com`；其余动态私有 DNS/hosts 重写与后置 UDP 拒绝规则因跨端契约/安全边界未直接并入。
 ## v6.0.31 (2026-12-15)
 - ★ KEYWORD-ROOT-FIX：修复上游裸关键词误捕：`acc-vf-revolut` 移除 `revolut`、`acc-vf-monzo`/`acc-vf-wise`/`acc-bank-us`/`gemini`/`stripe` 将 `monzo`/`transferwise`/`zelle`/`colab`/`stripe` 换为官方后缀；`szkane-ai`、`vpsdance-ai-coding` 移除 `grok`/`openai`/`colab`/`sift` 裸关键词。
 - ★ TRANCO-TOP100K：按 Tranco 前十万域名审计补齐误捕守卫：`headspace.com`、`koodomobile.com`、`portalinmobiliario.com`、`adverts.ie` 与报纸域、`stripes.com`、`3stripes.net`、`stripe-club.com`、`groklaw.net` 归国外网站；`ngrok`、`announcekit` 归工具；`grokipedia.com` 归 AI；`vkontakte.ru` 归社交；`kwai.com` 归国内流媒体；`youtube-3rd-party.com` 归 YouTube。

@@ -52,3 +52,8 @@ DOMAIN-SUFFIX,ngrok-agent.com
 DOMAIN-SUFFIX,ngrok-cname.com
 DOMAIN-SUFFIX,announcekit.app
 DOMAIN-SUFFIX,announcekit.co
+# v6.0.32 TOOLS-GUARD: Datadog is observability tooling (not AI; the verified
+# ChatGPT browser intake host remains exact in scki-adfp-ai), and Helm is a
+# developer chart registry whose `registry` keyword was dropped.
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,helm.sh

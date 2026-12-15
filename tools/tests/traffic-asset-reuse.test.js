@@ -60,7 +60,10 @@ test('asset reuse rejects unrelated provider, rule and segment ownership changes
 test('traffic-only reuse rejects a changed upstream predicate filter', () => {
   const sourceFile = path.join(root, 'rulesets/source/routing-graph.js');
   const original = fs.readFileSync(sourceFile, 'utf8');
-  const amended = original.replace("dropDomainKeywords: ['copilot', 'bing', 'google', 'goog', 'grok', 'openai', 'colab']", "dropDomainKeywords: ['copilot', 'bing', 'google', 'goog', 'grok', 'openai', 'colab', 'fixture-filter']");
+  const amended = original.replace(
+    "'datadoghq', 'gmail', 'antigravity',",
+    "'datadoghq', 'gmail', 'antigravity', 'fixture-filter',",
+  );
   assert.notEqual(amended, original);
   try {
     fs.writeFileSync(sourceFile, amended);

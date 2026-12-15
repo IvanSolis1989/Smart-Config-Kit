@@ -47,7 +47,9 @@
         "ngrok-agent.com",
         "ngrok-cname.com",
         "announcekit.app",
-        "announcekit.co"
+        "announcekit.co",
+        "datadoghq.com",
+        "helm.sh"
       ]
     }
   ]

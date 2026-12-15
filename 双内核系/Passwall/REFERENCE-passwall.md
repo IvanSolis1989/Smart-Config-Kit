@@ -6,6 +6,7 @@
 
 
 > Reviewed 2026-12-15: the latest Passwall release is 26.12.13-1 (2026-12-13); `shunt_rules.lua` has no commits since 2026-12-01. Its shunt syntax still accepts plaintext/`domain:`/`full:`/`regexp:`/`geosite:`/`rule-set:local|remote:` and IP/CIDR/`geoip:`/`rule-set:local|remote:`; fused `.srs` rules require the installed sing-box backend and `protocol=_shunt`, and Xray does not parse SRS. The generated apply script keeps its backend preflight and generated rule set unchanged.
+> Rechecked 2026-12-15 (v6.0.32): Passwall 26.12.13 includes dev commits adding a QUIC sniff fallback rule in its sing-box configuration and Xray mux compatibility; these touch plugin-managed sing-box config, not the fused SRS shunt rule files generated here.
 > Updated on 2026-11-28. The current review covers 26.11.23-1 and the subscription DNS and shunt backends used by that release.
 
 <a id="current-review"></a>

@@ -31,7 +31,7 @@ v6.0.19 将本仓库自有生成规则资产的 runtime URL 改为 `https://raw.
 
 平台空内容引用按客户端能力处理：`scki-fused-019-work.list` 仅包含换行，在 Shadowrocket、Loon、Quantumult X 中删除对应的空 `RULE-SET` 引用；Surge 对应的四条 `PROCESS-NAME` 规则有实际内容并继续保留。
 
-生成器只剔除平台不支持或没有有效内容的远程引用；原规则 payload 与有效策略顺序不变。按 v6.0.31 当前配置中的远程融合规则行计数：Shadowrocket 77 条、Surge 78 条、Loon 77 条、Quantumult X 77 条（与 v6.0.19 记录一致）。
+生成器只剔除平台不支持或没有有效内容的远程引用；原规则 payload 与有效策略顺序不变。按 v6.0.32 当前配置中的远程融合规则行计数：Shadowrocket 77 条、Surge 78 条、Loon 77 条、Quantumult X 77 条（与 v6.0.19 记录一致）。
 
 其他客户端应按各自实际配置统计，不从这些客户端推算。
 

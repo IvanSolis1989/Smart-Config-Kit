@@ -3,6 +3,6 @@
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml
 no_resolve: true
 domain_keyword_set:
-  - "aqara-camera-cn"
+  - "aqara-camera-cn."
 geoip_set:
   - "CN"

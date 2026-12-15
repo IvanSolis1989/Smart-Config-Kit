@@ -28,6 +28,8 @@ test('opaque MRS source mapping preserves the exact HaGeZi Ultimate identity', (
 test('classical entries are canonicalized before deduplication', () => {
   assert.equal(canonicalizeEntry(' GEOIP   , us '), 'GEOIP,US');
   assert.equal(canonicalizeEntry('domain-suffix,Example.COM.'), 'DOMAIN-SUFFIX,example.com');
+  assert.equal(canonicalizeEntry('DOMAIN-KEYWORD,Analytics.'), 'DOMAIN-KEYWORD,analytics.');
+  assert.equal(canonicalizeEntry('DOMAIN-KEYWORD,analytics'), 'DOMAIN-KEYWORD,analytics');
   assert.equal(canonicalizeEntry('IP-CIDR , 192.0.2.7/24'), 'IP-CIDR,192.0.2.0/24');
   assert.equal(canonicalizeEntry('IP-CIDR6,2001:0DB8::1/32'), 'IP-CIDR6,2001:db8::/32');
   assert.equal(canonicalizeEntry('DOMAIN-SUFFIX,example.com,DIRECT'), 'DOMAIN-SUFFIX,example.com');

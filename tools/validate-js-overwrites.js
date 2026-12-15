@@ -772,7 +772,7 @@ function validateGeneral(output, record) {
   record.expect(!fakeIpFilter.includes('+.fixture.local'), 'source rule-mode domain is not reinterpreted as a blacklist exemption');
   record.expect(!fakeIpFilter.includes('rule-set:cn domain'), 'Issue #182 legacy rule-set entry is removed');
   record.expect(!fakeIpFilter.some((entry) => /^(?:rule-set:|RULE-SET,)/i.test(String(entry))), 'source rule-set references are not carried into the rebuilt provider graph');
-  for (const entry of ['+.msftconnecttest.com', '+.msftncsi.com', '+.in-addr.arpa', '+.ip6.arpa', '+.ntp.org.cn', '+.time.edu.cn', 'time1.cloud.tencent.com', 'captive.apple.com']) {
+  for (const entry of ['+.msftconnecttest.com', '+.msftncsi.com', '+.in-addr.arpa', '+.ip6.arpa', '+.ntp.org.cn', '+.time.edu.cn', 'time1.cloud.tencent.com', 'captive.apple.com', '+.argotunnel.com', '+.tailscale.com', '+.tailscale.io']) {
     record.expect(Array.isArray(output.dns['fake-ip-filter']) && output.dns['fake-ip-filter'].includes(entry), `split DNS fake-ip bypass includes ${entry}`);
   }
   for (const entry of STUN_FAKE_IP_FILTER_ENTRIES) {

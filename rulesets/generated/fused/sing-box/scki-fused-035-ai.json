@@ -215,7 +215,6 @@
         "48.101.204.0/23"
       ],
       "domain_keyword": [
-        "datadog",
         "chatgpt-async-webps-prod"
       ],
       "domain_regex": [

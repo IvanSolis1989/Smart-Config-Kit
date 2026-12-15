@@ -814,7 +814,6 @@ domain_suffix_set:
   - "lmstudio.ai"
   - "static.libnnc.org"
 domain_keyword_set:
-  - "registry"
   - "huggingface"
 ip_cidr_set:
   - "100.43.64.0/19"

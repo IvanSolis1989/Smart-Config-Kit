@@ -839,7 +839,6 @@
         "2a02:6b8::/29"
       ],
       "domain_keyword": [
-        "registry",
         "huggingface"
       ]
     },

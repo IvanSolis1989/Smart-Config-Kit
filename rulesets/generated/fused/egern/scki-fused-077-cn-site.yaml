@@ -8,6 +8,6 @@ domain_suffix_set:
   - "rpc-cn.aqara.com"
   - "open-cn.aqara.com"
 domain_keyword_set:
-  - "aqara-camera-cn"
+  - "aqara-camera-cn."
 geoip_set:
   - "CN"

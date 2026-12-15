@@ -6,14 +6,14 @@
     {
       "english": "Meow内核系/Aerove Lite/README.md",
       "chinese": "Meow内核系/Aerove Lite/README.zh-CN.md",
-      "english_sha256": "b0727179fc127630f4b7f9f37f70ff195199bddf2e8c3eb1a3f11df3e8f96ad4",
-      "chinese_sha256": "f1e62b5de71c5801678836d22dcbedd1b0c37f0949af10553eada6f1ce0d4420"
+      "english_sha256": "192f076192303301fe4d824d6642b9c90e0c4d7ecef0cee3bc48cab2cf9494c7",
+      "chinese_sha256": "133dcfb030ddae572532ba5153ea174acce3dd4875b595fd90bc19aa0556cf8a"
     },
     {
       "english": "Meow内核系/Meow/README.md",
       "chinese": "Meow内核系/Meow/README.zh-CN.md",
-      "english_sha256": "0a39ae3d560911f9f2cf1554caf8755127ab1982e483edf519d468cd60cf4961",
-      "chinese_sha256": "5beab2c61eaedb2e735f541902931bf5e5166329f5e6040794f61177f124789d"
+      "english_sha256": "d7a9b93ed9bd8671dd554e61f581c708f2e26073014ddbe23f1ea95e1208d3ee",
+      "chinese_sha256": "d5d37df5ec8714a531aa5b3bf8f044f97c10bfd7e15268d76a5a95d4796e2398"
     },
     {
       "english": "Meow内核系/README.md",
@@ -60,8 +60,8 @@
     {
       "english": "Sing-box内核系/Karing/README.md",
       "chinese": "Sing-box内核系/Karing/README.zh-CN.md",
-      "english_sha256": "0524cb779d30ed144dcaff0b33fc934a98aa30704845d07741a8ed70bb07f6a3",
-      "chinese_sha256": "d3d819056de492740ba82afb3e1720ddb180173ec97d001e2dae5d815680a719"
+      "english_sha256": "8dd05a801178cdef58847fc335d6101709cd5a8b13bfa1e26b56dc44e273296c",
+      "chinese_sha256": "709fdd777cb585cfcae56009797b36c54f23194b71be6d1e69b57774880c504e"
     },
     {
       "english": "Sing-box内核系/README.md",
@@ -72,8 +72,8 @@
     {
       "english": "Sing-box内核系/SingBox/README.md",
       "chinese": "Sing-box内核系/SingBox/README.zh-CN.md",
-      "english_sha256": "eb299f5b3bfd48708edccbe37637f0a279b266f5855787e7af53bef1826bda81",
-      "chinese_sha256": "0a84e5a4c6daceaa38eafce7dd49492be22bd6831fc411e98a3017e82e453af2"
+      "english_sha256": "cc17ddc6a36692a0ed095be16ae6c5a37033b58bf28324089ce2c637859ba3e2",
+      "chinese_sha256": "bdd1286a91035070d174fef269d301fd1520aa6243feb9a8d8e1d439932c396f"
     },
     {
       "english": "SubStore/README.md",
@@ -108,14 +108,14 @@
     {
       "english": "Xray内核系/v2rayN/README.md",
       "chinese": "Xray内核系/v2rayN/README.zh-CN.md",
-      "english_sha256": "7396b490dc830546fa46f74bcf88a5ccdf994ecea1e1668eacdb9bf4bab1206e",
-      "chinese_sha256": "be8642a43e62cb8ce28248752eb3d0e73ca5354f1e66131af9a589d4ddc2d257"
+      "english_sha256": "42baeb8442690ea030c10247d193ca9863690bc3393f5b0c04c8ea948f2b378c",
+      "chinese_sha256": "c01c6a848cbabee045b6dbdc6f88da264cbf545c64e0f83d212bd4ac6711327c"
     },
     {
       "english": "docs/README.md",
       "chinese": "docs/README.zh-CN.md",
-      "english_sha256": "62110885164168aa9c15f869c404dd93f77b1788f7f1b051154f1add3550231c",
-      "chinese_sha256": "978e12154c38567eef4d6a1a0e4f9c77a0a9817a4bdf10786d36434754861186"
+      "english_sha256": "b390cdcbc94c4ea8a63d0048e0cc5bfb4d2160428a400e923432edecb5dd12c3",
+      "chinese_sha256": "73b8d272ca743498c281feb05bfccf69df97b0de9bd4826404cbd81340e6e12d"
     },
     {
       "english": "docs/archive/README.md",
@@ -162,14 +162,14 @@
     {
       "english": "双内核系/Passwall/README.md",
       "chinese": "双内核系/Passwall/README.zh-CN.md",
-      "english_sha256": "0477139e55c71bca91ad2ebec480cc14b963ccffebc052a1bf57732363935ced",
-      "chinese_sha256": "a571e5f3a6325836cee9c7d22282050b2324bc18caecdd8753493a860b6c4efb"
+      "english_sha256": "ce1930a2b88781730932d254c298dcda68f94ca986df5d1912cdcf3e9bcf3d45",
+      "chinese_sha256": "482251c1214bb584dd0b475bcd0efcfdccce8911e337cf48b973da91c91c9968"
     },
     {
       "english": "双内核系/Passwall2/README.md",
       "chinese": "双内核系/Passwall2/README.zh-CN.md",
-      "english_sha256": "2ac1d84a91aabce0be4f5a4acf6e4dcaaa7f67ec3599c5b3b610cde1dbd0849d",
-      "chinese_sha256": "2378b5eb7f798fa88c1311228693ea94b0e98914b0e5172a18ecb16b93fb4f7e"
+      "english_sha256": "f655ff2d5c3f32b1ec052d31c9c075b72f4a704b456919c55bb0c190634d8015",
+      "chinese_sha256": "e348dbe20301e48fc0ffe0b08170289b59c56cea326c0cbbf97c0b0f605828af"
     },
     {
       "english": "双内核系/README.md",
@@ -180,20 +180,20 @@
     {
       "english": "独立内核系/Egern/README.md",
       "chinese": "独立内核系/Egern/README.zh-CN.md",
-      "english_sha256": "820a89662dae2fb13f37152ae4747353053aabfc0e6770f1c80eb2c45c8c3e75",
-      "chinese_sha256": "bf98951ba4d72aeadf9955dafda1d90db9534d04eb251d5be492457367a85f69"
+      "english_sha256": "2f6b784d157314c2ef5ec67348a1b3118799c9cf10cdb5c505870db06564b6fe",
+      "chinese_sha256": "00765458cb8edabe4b4f1112cd031bd835e93ed7e01d67f597ab6b487d0cff04"
     },
     {
       "english": "独立内核系/Loon/README.md",
       "chinese": "独立内核系/Loon/README.zh-CN.md",
-      "english_sha256": "b9be42d9fd6635e3fcf9330729ee432979f08dfc244e03cd5d4053307764c5d3",
-      "chinese_sha256": "cdee81fbe8c83f7be7dacafaaae6ee1d7ce9849214ac60e869881fe18fe02fd3"
+      "english_sha256": "3ea245e4fafe44e11d5f903903a87973c4ea8dbec7baffb6ff1d4f2466fcf923",
+      "chinese_sha256": "511f935d11bee9924d5d6f310cd1c5019308f79ce653292171b65b7c9fbe3cf1"
     },
     {
       "english": "独立内核系/Quantumult X/README.md",
       "chinese": "独立内核系/Quantumult X/README.zh-CN.md",
-      "english_sha256": "7afe50302e8518b725c828202c88d37db3a2825ed2404a405dd3055adfd54221",
-      "chinese_sha256": "aa50cd48e41db89b339b15dbbd6abaf3ad100661f64d9c1a907f4f2dc681b73a"
+      "english_sha256": "0e1d81a4aa2997d13a471d3365c81f7960d699534a36ad41069078b62d59e82c",
+      "chinese_sha256": "ab86ebc6161792a58a7c5ed43bb65f48a269c94ef326264a1ef9139437d04c14"
     },
     {
       "english": "独立内核系/README.md",
@@ -204,26 +204,26 @@
     {
       "english": "独立内核系/Shadowrocket/README.md",
       "chinese": "独立内核系/Shadowrocket/README.zh-CN.md",
-      "english_sha256": "0a5499bdd9a4a767ccbedcbae86f3ac549eac34d0c9155d2adbf2607e1af4b53",
-      "chinese_sha256": "6ad12888c323a377587beabc6af2954b462169f1411ab41536d66f483eaab3ba"
+      "english_sha256": "d89b7cdb3cb55de99cf5c420469417e38911c52c661dcab0f365a588a74c610e",
+      "chinese_sha256": "ce7216e908cef72d0f78a4e44c1ed48f599fd1720916656ba8ab1137df334a2a"
     },
     {
       "english": "独立内核系/Stash/README.md",
       "chinese": "独立内核系/Stash/README.zh-CN.md",
-      "english_sha256": "065b62a2ccd57d851f85e16a50c1afe0a2dd505fb61484113454d6946e6791f3",
-      "chinese_sha256": "a178a494152e1c4af0cd83ef37e6dd6c724d8ca94b461818e59f0c60ac9a11b0"
+      "english_sha256": "417a884413d9fa874da4215e20334b414f7ac3f98bf7bf30d682ed6d089943f7",
+      "chinese_sha256": "279c8215a5f2d29ba6ebfaea92f5e5cb127f95c26b7b0c7ddb2cc308b4250a93"
     },
     {
       "english": "独立内核系/Surge/README.md",
       "chinese": "独立内核系/Surge/README.zh-CN.md",
-      "english_sha256": "36fd037f736e7becf39ceaf6bc7793b2be9d38efa5d6d109375e75b0accdd136",
-      "chinese_sha256": "7b8a29507fd684f82d3cbae8b2ddc03da1a353ba6a23fcb027c6a769dca050ee"
+      "english_sha256": "855917765ee71e809085cfd9d25d60a095d5490d5de87d1a334e953810a1293b",
+      "chinese_sha256": "9aca54645c3765e7916c0982f8939a640784995c8a785afda0374e307c6831e1"
     },
     {
       "english": "Concord内核系/FlClash/README.md",
       "chinese": "Concord内核系/FlClash/README.zh-CN.md",
-      "english_sha256": "669716ac98f093fb9ee7b2e73288ab749c8e33be4b3deeda40c8013f0708602a",
-      "chinese_sha256": "819973f5b9733f14656b0e60cab1eb4d80c60994b7c3aabc5f0ddf6676151941"
+      "english_sha256": "79701bed085a3a3b874f83296a0dbb97f5e5644ec3cc08b52f9314cbd0682740",
+      "chinese_sha256": "61eb30a396a234c7a4b498c3e4e98cf4588b7332069648d6333530e0f082bf86"
     }
   ]
 }

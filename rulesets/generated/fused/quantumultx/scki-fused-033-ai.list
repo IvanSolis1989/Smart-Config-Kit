@@ -1,5 +1,9 @@
 host-suffix, cerebras.ai
 host-suffix, a.nel.cloudflare.com
+host-suffix, claudeassets.com
+host-suffix, claudecdn.com
+host-suffix, claude.com
+host-suffix, claudeusercontent.com
 host-suffix, muse.ai
 host-suffix, recraft.ai
 host-suffix, lmsudio.ai
@@ -37,6 +41,8 @@ host-suffix, clients6.google.com
 host-suffix, app-measurement.net
 host-suffix, c.gle
 host-suffix, fp-us-tmobile.rcs.telephony.goog
+host-suffix, antigravity-unleash.goog
+host-suffix, antigravity.google
 host-suffix, alt1-mtalk.google.com
 host-suffix, alt2-mtalk.google.com
 host-suffix, alt3-mtalk.google.com
@@ -114,10 +120,6 @@ ip-cidr, 172.253.122.188/32, no-resolve
 ip-cidr, 209.85.233.188/32, no-resolve
 ip-cidr, 23.41.4.0/22, no-resolve
 host-keyword, chatgpt
-host-keyword, datadoghq
 host-keyword, anthropic
-host-keyword, claude
 host-keyword, edgeassetservice
-host-keyword, gmail
-host-keyword, antigravity
 host-keyword, ciciai

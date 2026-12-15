@@ -96,7 +96,7 @@ Clash / OpenClash / CMFA / FlClash / Stash 里 `rule-providers` 不应有大面�
 `geosite:private` / 局域网应直连，`geosite:gfw` 应进入 `🚫 受限网站`，`geosite:category-ads-all` 应进入广告拦截。若客户端消费的是编译后规则集，检查等价分类命中，无需出现字面的 GEOSITE 规则。
 ### 5. DNS 路径
 
-核对具体查询域名、解析器及出站；国内 DoH 是本仓库有意保留的路径，随机未分类域名也可能进入默认国内解析器。国家标签或 DoH 加密本身不证明“零泄漏”；排除 VPN 的 APP、浏览器安全 DNS 与 bootstrap 需分别检查。同时检查 Android Private DNS、浏览器安全 DNS/DoH 等系统级解析器是否绕过客户端；确认 IPv6/AAAA 行为（例如 AAAA 空响应或设备无 IPv6 路由是否符合预期，存在 IPv6 路径时可用 `curl -6 -s https://ifconfig.co` 复核）。SVCB/HTTPS 记录可能携带 HTTP/3 或 ECH 信息，未经验证客户端与网络路径前不要全局阻断。本仓库 DNS 基线的 fake-ip-filter 已包含联网检测、NTP 与 STUN/TURN 条目，修改配置后应重新核对这些例外。
+核对具体查询域名、解析器及出站；国内 DoH 是本仓库有意保留的路径，随机未分类域名也可能进入默认国内解析器。国家标签或 DoH 加密本身不证明“零泄漏”；排除 VPN 的 APP、浏览器安全 DNS 与 bootstrap 需分别检查。同时检查 Android Private DNS、浏览器安全 DNS/DoH 等系统级解析器是否绕过客户端；确认 IPv6/AAAA 行为（例如 AAAA 空响应或设备无 IPv6 路由是否符合预期，存在 IPv6 路径时可用 `curl -6 -s https://ifconfig.co` 复核）。SVCB/HTTPS 记录可能携带 HTTP/3 或 ECH 信息，未经验证客户端与网络路径前不要全局阻断。本仓库 DNS 基线的 fake-ip-filter 已包含联网检测、NTP、STUN/TURN、远程桌面、Cloudflare Tunnel（`+.argotunnel.com`）与 Tailscale（`+.tailscale.com`、`+.tailscale.io`）条目，修改配置后应重新核对这些例外。
 ### 6. 最终兜底
 
 连接日志里落到 `🐟 漏网之鱼` 的域名要能解释；如果某个新服务长期落入 FINAL，再按 [GEOSITE 覆盖台账](../GEOSITE_COVERAGE_LEDGER.md) 判断是否补 provider。

@@ -40,9 +40,43 @@ test('replaceDomainKeywords expands broad fintech keywords into explicit officia
     'DOMAIN-SUFFIX,colab.google', 'DOMAIN-SUFFIX,colab.research.google.com', 'DOMAIN-SUFFIX,gemini.google.com',
   ]);
   assert.deepEqual(normalizeMihomoMrsProviderEntries('szkane-ai', ['DOMAIN-KEYWORD,grok', 'DOMAIN-KEYWORD,openai', 'DOMAIN-KEYWORD,colab', 'bing.com.', '+.bing.com.', '*.bing.com.']), []);
-  assert.deepEqual(normalizeMihomoMrsProviderEntries('vpsdance-ai-coding', ['DOMAIN-KEYWORD,sift', 'DOMAIN-KEYWORD,openai', 'DOMAIN-SUFFIX,example.test']), [
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('vpsdance-ai-coding', ['DOMAIN-KEYWORD,sift', 'DOMAIN-KEYWORD,openai', 'DOMAIN-KEYWORD,datadog', 'DOMAIN-SUFFIX,example.test']), [
     'DOMAIN-SUFFIX,example.test',
   ]);
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('szkane-ai', [
+    'DOMAIN-KEYWORD,gmail', 'DOMAIN-KEYWORD,datadoghq', 'DOMAIN-KEYWORD,antigravity', 'DOMAIN-KEYWORD,claude',
+  ]), ['DOMAIN-SUFFIX,claudeassets.com', 'DOMAIN-SUFFIX,claudecdn.com']);
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('cn', ['+.ms', '+.full', '+.cn']), ['+.cn']);
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('advertising', ['DOMAIN-KEYWORD,pancakeswap', 'DOMAIN-SUFFIX,example.test']), [
+    'DOMAIN-SUFFIX,example.test',
+  ]);
+});
+test('v6.0.32 TLD and keyword roots keep generic domains out of unrelated business buckets', () => {
+  const expected = [
+    ['datadoghq.com', '🔧 工具与服务'], ['www.datadoghq.com', '🔧 工具与服务'],
+    ['browser-intake-datadoghq.com', '🤖 AI 服务'],
+    ['registry.helm.sh', '🔧 工具与服务'],
+    ['pancakeswap.finance', '💰 加密货币'], ['pancakeswap.com', '💰 加密货币'],
+    ['claude.app', '🤖 AI 服务'], ['claude.ai', '🤖 AI 服务'], ['claude.com', '🤖 AI 服务'],
+    ['claudeassets.com', '🤖 AI 服务'], ['claudecdn.com', '🤖 AI 服务'],
+    ['antigravity.google', '🔍 Google 服务'],
+    ['skygo.co.nz', '🇪🇺 欧洲流媒体'], ['skygo.sky.de', '🇪🇺 欧洲流媒体'],
+    ['skygo.sky.it', '🇪🇺 欧洲流媒体'], ['skygo.com', '🇪🇺 欧洲流媒体'],
+    ['bbc.co.uk', '🇪🇺 欧洲流媒体'],
+    ['landregistry.gov.uk', '🌐 国外网站'], ['gov.uk', '🌐 国外网站'], ['ac.uk', '🌐 国外网站'],
+    ['voip.ms', '🌐 国外网站'], ['whiteboard.ms', '🌐 国外网站'], ['1u.ms', '🌐 国外网站'],
+    ['aka.ms', 'Ⓜ️ 微软服务'], ['google.ms', '🔍 Google 服务'],
+  ];
+  for (const [host, expectedPolicy] of expected) assert.equal(policy(host), expectedPolicy, host);
+  for (const host of ['analyticsinsight.net', 'analyticsindiamag.com', 'analyticsvidhya.com']) {
+    assert.ok(!['🛑 广告拦截', '🤖 AI 服务'].includes(policy(host)), `${host} -> ${policy(host)}`);
+  }
+  for (const host of ['gmail.org', 'christojeanneclaude.net', 'antigravity.tech', 'myregistry.com',
+    'dupontregistry.com', 'skygolf.com', 'seatoskygondola.com']) {
+    assert.ok(!['🤖 AI 服务', '🔧 工具与服务', '🇪🇺 欧洲流媒体', '🔍 Google 服务'].includes(policy(host)), `${host} -> ${policy(host)}`);
+  }
+  assert.equal(policy('datadog.com'), '🛑 广告拦截');
+  assert.equal(policy('datadoghq.eu'), '🛑 广告拦截');
 });
 
 test('keyword overreach fixes keep official services and guard unrelated brands', () => {

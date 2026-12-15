@@ -43,3 +43,5 @@ DOMAIN-SUFFIX,ngrok-agent.com
 DOMAIN-SUFFIX,ngrok-cname.com
 DOMAIN-SUFFIX,announcekit.app
 DOMAIN-SUFFIX,announcekit.co
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,helm.sh

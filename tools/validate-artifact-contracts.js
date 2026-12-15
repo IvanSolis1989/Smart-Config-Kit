@@ -147,6 +147,9 @@ const REQUIRED_FAKE_IP_FILTER_ENTRIES = [
   '+.xiaomi.net',
   '+.mijia.tech',
   '+.gotui.com',
+  '+.argotunnel.com',
+  '+.tailscale.com',
+  '+.tailscale.io',
 ];
 const DOUYIN_CNMEDIA_DOMAINS = [
   'douyin.com',

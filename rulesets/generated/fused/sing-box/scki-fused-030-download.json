@@ -36,6 +36,19 @@
       "domain_keyword": [
         "lol-wegame-client-"
       ]
+    },
+    {
+      "process_name": [
+        "aria2",
+        "aria2.exe",
+        "DownloadSDKServer.exe",
+        "nvcontainer.exe",
+        "qbittorrent-nox",
+        "ThunderVIP.exe",
+        "transmission-daemon",
+        "transmission-daemon.exe",
+        "transmission-qt.exe"
+      ]
     }
   ]
 }

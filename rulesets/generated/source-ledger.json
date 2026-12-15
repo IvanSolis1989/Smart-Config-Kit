@@ -12363,7 +12363,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 278,
+          "domain": 277,
           "ipcidr": 489
         },
         "reason": null,
@@ -12436,7 +12436,7 @@
           {
             "behavior": "classical",
             "file": "advertising-classical.yaml",
-            "entries": 278,
+            "entries": 277,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -12447,8 +12447,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "c69f8ffe9387b5c1111c0e30c9ee6f720c53dcdea9b54bf12226b47e11f0b3cf",
-                "bytes": 9746
+                "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
+                "bytes": 9713
               },
               "source": {
                 "id": "repository-local",
@@ -12477,8 +12477,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "c69f8ffe9387b5c1111c0e30c9ee6f720c53dcdea9b54bf12226b47e11f0b3cf",
-                "bytes": 9746
+                "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
+                "bytes": 9713
               },
               "source": {
                 "id": "repository-local",
@@ -44442,8 +44442,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "a8c57928845e60ea340e3dc5a51ecff724ccbe2eace8b0854ff9d2108aed4b83",
-          "bytes": 364
+          "sha256": "5c189d5abc1474ed344c06e49a8976bc97935d7bb721f068e5e2937a8509d849",
+          "bytes": 478
         },
         "source": {
           "id": "scki",
@@ -44466,14 +44466,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 8
+          "domain": 9
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-cnsite-guard.mrs",
-            "entries": 8,
+            "entries": 9,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -44484,8 +44484,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
-                "bytes": 161
+                "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
+                "bytes": 162
               },
               "source": {
                 "id": "repository-local",
@@ -44514,8 +44514,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
-                "bytes": 161
+                "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
+                "bytes": 162
               },
               "source": {
                 "id": "repository-local",
@@ -44572,8 +44572,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "c184edbea128f744ea25c91b26ed5c5d03209c5d38290c8480e7b1f8fd087753",
-          "bytes": 887
+          "sha256": "195415ceb2ac0f335889abe6f5d00ead335ae39561f06f395e5167637b9f9fdb",
+          "bytes": 1317
         },
         "source": {
           "id": "scki",
@@ -44596,7 +44596,8 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 28
+          "domain": 28,
+          "PROCESS-NAME": 9
         },
         "reason": null,
         "outputs": [
@@ -44668,7 +44669,7 @@
           {
             "behavior": "classical",
             "file": "scki-download-guard-classical.yaml",
-            "entries": 1,
+            "entries": 10,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -44679,8 +44680,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-                "bytes": 49
+                "sha256": "6bdaef3e875ee829b6466e79042e191ac018c3d462b17b40b30de3c0fb341494",
+                "bytes": 369
               },
               "source": {
                 "id": "repository-local",
@@ -44709,8 +44710,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-                "bytes": 49
+                "sha256": "6bdaef3e875ee829b6466e79042e191ac018c3d462b17b40b30de3c0fb341494",
+                "bytes": 369
               },
               "source": {
                 "id": "repository-local",
@@ -46653,8 +46654,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4da4a1ef8b2f2a5cff2e909e90d08fd55b09d65285608894a4baf59b423ae487",
-          "bytes": 1927
+          "sha256": "f52d0ebc0ef530f43d74db81d863c5c393fc656916acc472d044ed323d9066d7",
+          "bytes": 2196
         },
         "source": {
           "id": "scki",
@@ -46677,14 +46678,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 45
+          "domain": 47
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-tools-guard.mrs",
-            "entries": 45,
+            "entries": 47,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -46695,8 +46696,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
-                "bytes": 519
+                "sha256": "020bc6e7183ced7470328184660d705eb3a3a6ce9bf0039a740bf5c4def97f04",
+                "bytes": 538
               },
               "source": {
                 "id": "repository-local",
@@ -46725,8 +46726,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
-                "bytes": 519
+                "sha256": "020bc6e7183ced7470328184660d705eb3a3a6ce9bf0039a740bf5c4def97f04",
+                "bytes": 538
               },
               "source": {
                 "id": "repository-local",
@@ -47421,14 +47422,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 16
+          "domain": 18
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "skygo-domain.mrs",
-            "entries": 13,
+            "entries": 16,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -47439,8 +47440,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "27707bf974ea0c32c270fcf2dc82356944ccca547ef770c1a5f8b17e55af3aba",
-                "bytes": 288
+                "sha256": "5c68c7f099da1da7c2b3c89f9913a9eca1d21a9978fb5a8542bb0c3177092683",
+                "bytes": 318
               },
               "source": {
                 "id": "repository-local",
@@ -47469,8 +47470,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "27707bf974ea0c32c270fcf2dc82356944ccca547ef770c1a5f8b17e55af3aba",
-                "bytes": 288
+                "sha256": "5c68c7f099da1da7c2b3c89f9913a9eca1d21a9978fb5a8542bb0c3177092683",
+                "bytes": 318
               },
               "source": {
                 "id": "repository-local",
@@ -47493,7 +47494,7 @@
           {
             "behavior": "classical",
             "file": "skygo-classical.yaml",
-            "entries": 3,
+            "entries": 2,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -47504,8 +47505,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "98fca6c79a35898712225ffc1411c143456a4090602b5eb2934b3d2033ddfcab",
-                "bytes": 94
+                "sha256": "e4bb7afca3864ff134d6e740e863ce1f4d25650cd22c0fb3ddcc6a0a088d78d2",
+                "bytes": 67
               },
               "source": {
                 "id": "repository-local",
@@ -47534,8 +47535,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "98fca6c79a35898712225ffc1411c143456a4090602b5eb2934b3d2033ddfcab",
-                "bytes": 94
+                "sha256": "e4bb7afca3864ff134d6e740e863ce1f4d25650cd22c0fb3ddcc6a0a088d78d2",
+                "bytes": 67
               },
               "source": {
                 "id": "repository-local",
@@ -49935,7 +49936,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 181,
+          "domain": 179,
           "PROCESS-NAME": 10,
           "ipcidr": 28
         },
@@ -49944,7 +49945,7 @@
           {
             "behavior": "domain",
             "file": "szkane-ai-domain.mrs",
-            "entries": 172,
+            "entries": 174,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -49955,8 +49956,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "73f4d790bac0a125bc16a3b3df7b1a31f0e1b6e024fd0e13e0ae053c88ab5304",
-                "bytes": 1738
+                "sha256": "6afb4c784d5530a4d598e5bc8ea4d8bc8ed62fbc150a2853b7c5b8b6b8392da7",
+                "bytes": 1768
               },
               "source": {
                 "id": "repository-local",
@@ -49985,8 +49986,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "73f4d790bac0a125bc16a3b3df7b1a31f0e1b6e024fd0e13e0ae053c88ab5304",
-                "bytes": 1738
+                "sha256": "6afb4c784d5530a4d598e5bc8ea4d8bc8ed62fbc150a2853b7c5b8b6b8392da7",
+                "bytes": 1768
               },
               "source": {
                 "id": "repository-local",
@@ -50074,7 +50075,7 @@
           {
             "behavior": "classical",
             "file": "szkane-ai-classical.yaml",
-            "entries": 19,
+            "entries": 15,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -50085,8 +50086,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
-                "bytes": 674
+                "sha256": "11ce87094b5d7f1e778af633b9059f0fd212ca0d9eb5bbb6ad0648a80901fb30",
+                "bytes": 555
               },
               "source": {
                 "id": "repository-local",
@@ -50115,8 +50116,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
-                "bytes": 674
+                "sha256": "11ce87094b5d7f1e778af633b9059f0fd212ca0d9eb5bbb6ad0648a80901fb30",
+                "bytes": 555
               },
               "source": {
                 "id": "repository-local",
@@ -50675,7 +50676,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 40,
+          "domain": 39,
           "PROCESS-NAME": 2
         },
         "reason": null,
@@ -50748,7 +50749,7 @@
           {
             "behavior": "classical",
             "file": "szkane-developer-classical.yaml",
-            "entries": 4,
+            "entries": 3,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -50759,8 +50760,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "abf785d7abfc4cf0c78046549cc00660060b83437e34583904f15d31ffbe4fbe",
-                "bytes": 135
+                "sha256": "c3da2771c2c35f99b4f3e798901c426553366185a8f1c8897c6f7d6445e0f865",
+                "bytes": 105
               },
               "source": {
                 "id": "repository-local",
@@ -50789,8 +50790,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "abf785d7abfc4cf0c78046549cc00660060b83437e34583904f15d31ffbe4fbe",
-                "bytes": 135
+                "sha256": "c3da2771c2c35f99b4f3e798901c426553366185a8f1c8897c6f7d6445e0f865",
+                "bytes": 105
               },
               "source": {
                 "id": "repository-local",
@@ -51668,8 +51669,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4115e9afb30dd4898ec3abb09d1914db1d57dfbb599f9297ad0ae1b4a3ce8e81",
-          "bytes": 1019
+          "sha256": "4c8e9e54e7e39391283db4b0b15176b8529068fb4cbc3c6a1c19f11e54516961",
+          "bytes": 1381
         },
         "source": {
           "id": "scki",
@@ -51692,14 +51693,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 21
+          "domain": 19
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "szkane-uk-domain.mrs",
-            "entries": 19,
+            "entries": 17,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -51710,8 +51711,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6673503d8557639d02e67fed629f66d2595df2a0c0bbf72a7f7fc4293cfb7990",
-                "bytes": 237
+                "sha256": "91385a80cf51d770f28895f80d06fd12aa40f1db24425a0fcbc6764d0b0bc8c9",
+                "bytes": 229
               },
               "source": {
                 "id": "repository-local",
@@ -51740,8 +51741,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6673503d8557639d02e67fed629f66d2595df2a0c0bbf72a7f7fc4293cfb7990",
-                "bytes": 237
+                "sha256": "91385a80cf51d770f28895f80d06fd12aa40f1db24425a0fcbc6764d0b0bc8c9",
+                "bytes": 229
               },
               "source": {
                 "id": "repository-local",
@@ -56689,7 +56690,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 287,
+          "domain": 286,
           "PROCESS-NAME": 16,
           "ipcidr": 6,
           "IP-ASN": 3
@@ -56829,7 +56830,7 @@
           {
             "behavior": "classical",
             "file": "vpsdance-ai-coding-classical.yaml",
-            "entries": 22,
+            "entries": 21,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -56840,8 +56841,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
-                "bytes": 723
+                "sha256": "17c25728373f734311b0ae4188d4421c4e15834567219437d9214769ec9828a5",
+                "bytes": 694
               },
               "source": {
                 "id": "repository-local",
@@ -56870,8 +56871,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
-                "bytes": 723
+                "sha256": "17c25728373f734311b0ae4188d4421c4e15834567219437d9214769ec9828a5",
+                "bytes": 694
               },
               "source": {
                 "id": "repository-local",
@@ -74241,7 +74242,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 278,
+          "domain": 277,
           "ipcidr": 489
         },
         "reason": null,
@@ -74249,7 +74250,7 @@
           {
             "behavior": "classical",
             "file": "advertising-classical.yaml",
-            "entries": 278,
+            "entries": 277,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -74260,8 +74261,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "c69f8ffe9387b5c1111c0e30c9ee6f720c53dcdea9b54bf12226b47e11f0b3cf",
-                "bytes": 9746
+                "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
+                "bytes": 9713
               },
               "source": {
                 "id": "repository-local",
@@ -74290,8 +74291,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "c69f8ffe9387b5c1111c0e30c9ee6f720c53dcdea9b54bf12226b47e11f0b3cf",
-                "bytes": 9746
+                "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
+                "bytes": 9713
               },
               "source": {
                 "id": "repository-local",
@@ -74382,7 +74383,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 278,
+          "domain": 277,
           "ipcidr": 489
         },
         "reason": null,
@@ -111105,8 +111106,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "a8c57928845e60ea340e3dc5a51ecff724ccbe2eace8b0854ff9d2108aed4b83",
-          "bytes": 364
+          "sha256": "5c189d5abc1474ed344c06e49a8976bc97935d7bb721f068e5e2937a8509d849",
+          "bytes": 478
         },
         "source": {
           "id": "scki",
@@ -111129,14 +111130,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 8
+          "domain": 9
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-cnsite-guard.mrs",
-            "entries": 8,
+            "entries": 9,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -111147,8 +111148,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
-                "bytes": 161
+                "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
+                "bytes": 162
               },
               "source": {
                 "id": "repository-local",
@@ -111177,8 +111178,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
-                "bytes": 161
+                "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
+                "bytes": 162
               },
               "source": {
                 "id": "repository-local",
@@ -111235,8 +111236,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "c184edbea128f744ea25c91b26ed5c5d03209c5d38290c8480e7b1f8fd087753",
-          "bytes": 887
+          "sha256": "195415ceb2ac0f335889abe6f5d00ead335ae39561f06f395e5167637b9f9fdb",
+          "bytes": 1317
         },
         "source": {
           "id": "scki",
@@ -111259,14 +111260,15 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 28
+          "domain": 28,
+          "PROCESS-NAME": 9
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "classical",
             "file": "scki-download-guard-classical.yaml",
-            "entries": 1,
+            "entries": 10,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -111277,8 +111279,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-                "bytes": 49
+                "sha256": "6bdaef3e875ee829b6466e79042e191ac018c3d462b17b40b30de3c0fb341494",
+                "bytes": 369
               },
               "source": {
                 "id": "repository-local",
@@ -111307,8 +111309,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-                "bytes": 49
+                "sha256": "6bdaef3e875ee829b6466e79042e191ac018c3d462b17b40b30de3c0fb341494",
+                "bytes": 369
               },
               "source": {
                 "id": "repository-local",
@@ -111365,8 +111367,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "c184edbea128f744ea25c91b26ed5c5d03209c5d38290c8480e7b1f8fd087753",
-          "bytes": 887
+          "sha256": "195415ceb2ac0f335889abe6f5d00ead335ae39561f06f395e5167637b9f9fdb",
+          "bytes": 1317
         },
         "source": {
           "id": "scki",
@@ -111389,7 +111391,8 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 28
+          "domain": 28,
+          "PROCESS-NAME": 9
         },
         "reason": null,
         "outputs": [
@@ -113643,8 +113646,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4da4a1ef8b2f2a5cff2e909e90d08fd55b09d65285608894a4baf59b423ae487",
-          "bytes": 1927
+          "sha256": "f52d0ebc0ef530f43d74db81d863c5c393fc656916acc472d044ed323d9066d7",
+          "bytes": 2196
         },
         "source": {
           "id": "scki",
@@ -113667,14 +113670,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 45
+          "domain": 47
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-tools-guard.mrs",
-            "entries": 45,
+            "entries": 47,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -113685,8 +113688,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
-                "bytes": 519
+                "sha256": "020bc6e7183ced7470328184660d705eb3a3a6ce9bf0039a740bf5c4def97f04",
+                "bytes": 538
               },
               "source": {
                 "id": "repository-local",
@@ -113715,8 +113718,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
-                "bytes": 519
+                "sha256": "020bc6e7183ced7470328184660d705eb3a3a6ce9bf0039a740bf5c4def97f04",
+                "bytes": 538
               },
               "source": {
                 "id": "repository-local",
@@ -114411,14 +114414,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 16
+          "domain": 18
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "classical",
             "file": "skygo-classical.yaml",
-            "entries": 3,
+            "entries": 2,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -114429,8 +114432,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "98fca6c79a35898712225ffc1411c143456a4090602b5eb2934b3d2033ddfcab",
-                "bytes": 94
+                "sha256": "e4bb7afca3864ff134d6e740e863ce1f4d25650cd22c0fb3ddcc6a0a088d78d2",
+                "bytes": 67
               },
               "source": {
                 "id": "repository-local",
@@ -114459,8 +114462,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "98fca6c79a35898712225ffc1411c143456a4090602b5eb2934b3d2033ddfcab",
-                "bytes": 94
+                "sha256": "e4bb7afca3864ff134d6e740e863ce1f4d25650cd22c0fb3ddcc6a0a088d78d2",
+                "bytes": 67
               },
               "source": {
                 "id": "repository-local",
@@ -114551,14 +114554,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 16
+          "domain": 18
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "skygo-domain.mrs",
-            "entries": 13,
+            "entries": 16,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -114569,8 +114572,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "27707bf974ea0c32c270fcf2dc82356944ccca547ef770c1a5f8b17e55af3aba",
-                "bytes": 288
+                "sha256": "5c68c7f099da1da7c2b3c89f9913a9eca1d21a9978fb5a8542bb0c3177092683",
+                "bytes": 318
               },
               "source": {
                 "id": "repository-local",
@@ -114599,8 +114602,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "27707bf974ea0c32c270fcf2dc82356944ccca547ef770c1a5f8b17e55af3aba",
-                "bytes": 288
+                "sha256": "5c68c7f099da1da7c2b3c89f9913a9eca1d21a9978fb5a8542bb0c3177092683",
+                "bytes": 318
               },
               "source": {
                 "id": "repository-local",
@@ -117228,7 +117231,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 181,
+          "domain": 179,
           "PROCESS-NAME": 10,
           "ipcidr": 28
         },
@@ -117237,7 +117240,7 @@
           {
             "behavior": "classical",
             "file": "szkane-ai-classical.yaml",
-            "entries": 19,
+            "entries": 15,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -117248,8 +117251,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
-                "bytes": 674
+                "sha256": "11ce87094b5d7f1e778af633b9059f0fd212ca0d9eb5bbb6ad0648a80901fb30",
+                "bytes": 555
               },
               "source": {
                 "id": "repository-local",
@@ -117278,8 +117281,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
-                "bytes": 674
+                "sha256": "11ce87094b5d7f1e778af633b9059f0fd212ca0d9eb5bbb6ad0648a80901fb30",
+                "bytes": 555
               },
               "source": {
                 "id": "repository-local",
@@ -117370,7 +117373,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 181,
+          "domain": 179,
           "PROCESS-NAME": 10,
           "ipcidr": 28
         },
@@ -117379,7 +117382,7 @@
           {
             "behavior": "domain",
             "file": "szkane-ai-domain.mrs",
-            "entries": 172,
+            "entries": 174,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -117390,8 +117393,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "73f4d790bac0a125bc16a3b3df7b1a31f0e1b6e024fd0e13e0ae053c88ab5304",
-                "bytes": 1738
+                "sha256": "6afb4c784d5530a4d598e5bc8ea4d8bc8ed62fbc150a2853b7c5b8b6b8392da7",
+                "bytes": 1768
               },
               "source": {
                 "id": "repository-local",
@@ -117420,8 +117423,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "73f4d790bac0a125bc16a3b3df7b1a31f0e1b6e024fd0e13e0ae053c88ab5304",
-                "bytes": 1738
+                "sha256": "6afb4c784d5530a4d598e5bc8ea4d8bc8ed62fbc150a2853b7c5b8b6b8392da7",
+                "bytes": 1768
               },
               "source": {
                 "id": "repository-local",
@@ -117512,7 +117515,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 181,
+          "domain": 179,
           "PROCESS-NAME": 10,
           "ipcidr": 28
         },
@@ -118332,7 +118335,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 40,
+          "domain": 39,
           "PROCESS-NAME": 2
         },
         "reason": null,
@@ -118340,7 +118343,7 @@
           {
             "behavior": "classical",
             "file": "szkane-developer-classical.yaml",
-            "entries": 4,
+            "entries": 3,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -118351,8 +118354,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "abf785d7abfc4cf0c78046549cc00660060b83437e34583904f15d31ffbe4fbe",
-                "bytes": 135
+                "sha256": "c3da2771c2c35f99b4f3e798901c426553366185a8f1c8897c6f7d6445e0f865",
+                "bytes": 105
               },
               "source": {
                 "id": "repository-local",
@@ -118381,8 +118384,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "abf785d7abfc4cf0c78046549cc00660060b83437e34583904f15d31ffbe4fbe",
-                "bytes": 135
+                "sha256": "c3da2771c2c35f99b4f3e798901c426553366185a8f1c8897c6f7d6445e0f865",
+                "bytes": 105
               },
               "source": {
                 "id": "repository-local",
@@ -118473,7 +118476,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 40,
+          "domain": 39,
           "PROCESS-NAME": 2
         },
         "reason": null,
@@ -119703,8 +119706,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4115e9afb30dd4898ec3abb09d1914db1d57dfbb599f9297ad0ae1b4a3ce8e81",
-          "bytes": 1019
+          "sha256": "4c8e9e54e7e39391283db4b0b15176b8529068fb4cbc3c6a1c19f11e54516961",
+          "bytes": 1381
         },
         "source": {
           "id": "scki",
@@ -119727,7 +119730,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 21
+          "domain": 19
         },
         "reason": null,
         "outputs": [
@@ -119833,8 +119836,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "4115e9afb30dd4898ec3abb09d1914db1d57dfbb599f9297ad0ae1b4a3ce8e81",
-          "bytes": 1019
+          "sha256": "4c8e9e54e7e39391283db4b0b15176b8529068fb4cbc3c6a1c19f11e54516961",
+          "bytes": 1381
         },
         "source": {
           "id": "scki",
@@ -119857,14 +119860,14 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 21
+          "domain": 19
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "szkane-uk-domain.mrs",
-            "entries": 19,
+            "entries": 17,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -119875,8 +119878,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6673503d8557639d02e67fed629f66d2595df2a0c0bbf72a7f7fc4293cfb7990",
-                "bytes": 237
+                "sha256": "91385a80cf51d770f28895f80d06fd12aa40f1db24425a0fcbc6764d0b0bc8c9",
+                "bytes": 229
               },
               "source": {
                 "id": "repository-local",
@@ -119905,8 +119908,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "6673503d8557639d02e67fed629f66d2595df2a0c0bbf72a7f7fc4293cfb7990",
-                "bytes": 237
+                "sha256": "91385a80cf51d770f28895f80d06fd12aa40f1db24425a0fcbc6764d0b0bc8c9",
+                "bytes": 229
               },
               "source": {
                 "id": "repository-local",
@@ -125398,7 +125401,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 287,
+          "domain": 286,
           "PROCESS-NAME": 16,
           "ipcidr": 6,
           "IP-ASN": 3
@@ -125408,7 +125411,7 @@
           {
             "behavior": "classical",
             "file": "vpsdance-ai-coding-classical.yaml",
-            "entries": 22,
+            "entries": 21,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -125419,8 +125422,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
-                "bytes": 723
+                "sha256": "17c25728373f734311b0ae4188d4421c4e15834567219437d9214769ec9828a5",
+                "bytes": 694
               },
               "source": {
                 "id": "repository-local",
@@ -125449,8 +125452,8 @@
               "verification": "content-sha256",
               "content_normalization": "LF",
               "content": {
-                "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
-                "bytes": 723
+                "sha256": "17c25728373f734311b0ae4188d4421c4e15834567219437d9214769ec9828a5",
+                "bytes": 694
               },
               "source": {
                 "id": "repository-local",
@@ -125541,7 +125544,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 287,
+          "domain": 286,
           "PROCESS-NAME": 16,
           "ipcidr": 6,
           "IP-ASN": 3
@@ -125684,7 +125687,7 @@
       "conversion": {
         "status": "partial",
         "type_counts": {
-          "domain": 287,
+          "domain": 286,
           "PROCESS-NAME": 16,
           "ipcidr": 6,
           "IP-ASN": 3
@@ -129626,11 +129629,11 @@
   },
   "source_graph": {
     "path": "rulesets/source/routing-graph.js",
-    "sha256": "b56a181496be9abe45b9c967302f4bc226f97d867a9e7099f6e3b77dc7dd29ea",
-    "bytes": 134426,
+    "sha256": "563c6ab3d4ca4f81f0ddc490997318b0cd5a223dbf8079625a408bc0f50dc9bd",
+    "bytes": 136530,
     "text_normalization": "LF",
-    "version": "v6.0.31",
-    "semantic_fingerprint": "db22b4bc7504852e6420301346d0921e4108caee93f1565b26d475b5b1c0a145"
+    "version": "v6.0.32",
+    "semantic_fingerprint": "9975ff50a518840c762b9a310be5c8b0655a1d48a74c2c7310f9cef94933860b"
   },
   "registry": {
     "path": "rulesets/source/upstream-sources.json",
@@ -129683,8 +129686,8 @@
     },
     {
       "path": "tools/lib/ordered-rule-semantics.js",
-      "sha256": "ad9d5739e0c31a1c1a441c9ba6742ad276d40dbad75072f6cf011462f835b635",
-      "bytes": 30642,
+      "sha256": "40c115478acfa24d2ce2b3d960fe3a38ac19228ad3a5036773e1ac6f95e88ef9",
+      "bytes": 30927,
       "text_normalization": "LF"
     },
     {
@@ -129695,8 +129698,8 @@
     },
     {
       "path": "tools/lib/fused-rule-optimizer.js",
-      "sha256": "a626a7fb0d7aa316acb2a39fb6b6d4b34e47bcc3a03bd5738614dba8861b6b38",
-      "bytes": 18078,
+      "sha256": "7b7edcdbe9f8812f09cae8fdb2d36f68e43634fb2f9e495062bc09515dba54e2",
+      "bytes": 18345,
       "text_normalization": "LF"
     },
     {
@@ -129713,7 +129716,7 @@
     },
     {
       "path": "tools/generate-stash-from-cmfa.js",
-      "sha256": "2c98019764f40bf0be84481a42dd26cf7e4b7121ee0966fa86243f4582cab7b4",
+      "sha256": "dc2a9f577a5912e05df7f61687bfdd7b7f46b9681694c3d8ffbce996dfb8f796",
       "bytes": 9197,
       "text_normalization": "LF"
     },
@@ -129725,25 +129728,25 @@
     },
     {
       "path": "tools/generate-egern-from-cmfa.js",
-      "sha256": "f29fc2cfa97a1fd7aa0db834f1f07bccd17a1c23a45b6d7734fcb547f104a3b1",
+      "sha256": "04f553ab2b736470e16a70994bf8897b75df97912c8bd7c862ca307edcf58448",
       "bytes": 53532,
       "text_normalization": "LF"
     },
     {
       "path": "Sing-box内核系/SingBox/SingBox(sing-box)-generator.js",
-      "sha256": "1e4e50ff2ccceac2b5a650eec6f9f44c84d2aeb360494b9280b8f819bd89c3b9",
+      "sha256": "2103ea35b995b6108f71adf873a87df791971d079e2aa6d60d805b6a4e7e2625",
       "bytes": 31291,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-fused-fallback-artifacts.js",
-      "sha256": "fb55b5f43db9005c89ac84e45c4b3f55f1136c1a7384c840514bf711d8434de9",
+      "sha256": "b1f830750663e1992becd7df983960a24d277be849841cb92d104bb1e5c943b7",
       "bytes": 28080,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-karing.js",
-      "sha256": "4925904b40753c828bdb072ddd682b8d7196d24a6aff9aab8abf8a6e58803e89",
+      "sha256": "3171a6931cbe59fc050f8f11426a45c8d7860711324dc2b0e86414ff4c467291",
       "bytes": 24473,
       "text_normalization": "LF"
     },
@@ -129786,8 +129789,8 @@
   ],
   "mrs_manifest": {
     "path": "rulesets/generated/mihomo-mrs/manifest.json",
-    "sha256": "bcbe214bcb6896efcc306b1761137c5a7c16a4ca7b909d086bb16a401910aa86",
-    "bytes": 1440446,
+    "sha256": "daf05a36104796ec29d39147a65ad9e4e876d752eb228f49bcd9199434b05e33",
+    "bytes": 1440420,
     "text_normalization": "LF"
   },
   "fused_inputs": [
@@ -142376,8 +142379,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "4115e9afb30dd4898ec3abb09d1914db1d57dfbb599f9297ad0ae1b4a3ce8e81",
-        "bytes": 1019
+        "sha256": "4c8e9e54e7e39391283db4b0b15176b8529068fb4cbc3c6a1c19f11e54516961",
+        "bytes": 1381
       },
       "source": {
         "id": "scki",
@@ -142673,8 +142676,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "a8c57928845e60ea340e3dc5a51ecff724ccbe2eace8b0854ff9d2108aed4b83",
-        "bytes": 364
+        "sha256": "5c189d5abc1474ed344c06e49a8976bc97935d7bb721f068e5e2937a8509d849",
+        "bytes": 478
       },
       "source": {
         "id": "scki",
@@ -142706,8 +142709,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "c184edbea128f744ea25c91b26ed5c5d03209c5d38290c8480e7b1f8fd087753",
-        "bytes": 887
+        "sha256": "195415ceb2ac0f335889abe6f5d00ead335ae39561f06f395e5167637b9f9fdb",
+        "bytes": 1317
       },
       "source": {
         "id": "scki",
@@ -143136,8 +143139,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "4da4a1ef8b2f2a5cff2e909e90d08fd55b09d65285608894a4baf59b423ae487",
-        "bytes": 1927
+        "sha256": "f52d0ebc0ef530f43d74db81d863c5c393fc656916acc472d044ed323d9066d7",
+        "bytes": 2196
       },
       "source": {
         "id": "scki",
@@ -154034,7 +154037,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "414f5e50bf060a10bf593c6da2d88c721038c39210b7f2accde8c862490646f2",
+        "sha256": "b3d538e827710c9041eb72a96a382a26341e065f445e719d0e6ca8d7f2f09420",
         "bytes": 101473
       },
       "source": {
@@ -154065,8 +154068,8 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "458672d9952ff399748574efa5864ebea8ca228c6fba5392f9a03186e7165f3b",
-        "bytes": 365267
+        "sha256": "420031f9f977e66b9c63389d9593a708d3d236fabc665d27393fad81941cfee2",
+        "bytes": 358529
       },
       "source": {
         "id": "unregistered-source",
@@ -154096,7 +154099,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "0a10ac291ba23e044912b5fb423e45d8ded58806ff26be723060206f204de471",
+        "sha256": "bd3bba3df5b860ba5f70ad1e62bad7003f531f6c8bdb087f34bc8d81f99f9d1e",
         "bytes": 63901
       },
       "source": {
@@ -154127,7 +154130,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "9ab9a8bfedd695b8dc5c3fb4f45e75cea46daaf95345db7d98b534c90d7b1951",
+        "sha256": "f5992f119dcd4a5d1c23c3cf663aa49bd3bbd10d2a1cfac9659011a1922ff047",
         "bytes": 1024
       },
       "source": {
@@ -154158,7 +154161,7 @@
       "verification": "content-sha256",
       "content_normalization": "raw-bytes",
       "content": {
-        "sha256": "e0d8a6b84009bf3ea68b9a55dccac59d2325cb37bb62a5c51b21f40f3b2e81d6",
+        "sha256": "bc25a744757466593149ce7e5c8462fade479bde63d08409887838acaf9b271a",
         "bytes": 1689
       },
       "source": {
@@ -154552,8 +154555,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "c69f8ffe9387b5c1111c0e30c9ee6f720c53dcdea9b54bf12226b47e11f0b3cf",
-        "bytes": 9746
+        "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
+        "bytes": 9713
       },
       "source": {
         "id": "repository-local",
@@ -155773,8 +155776,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-        "bytes": 49
+        "sha256": "6bdaef3e875ee829b6466e79042e191ac018c3d462b17b40b30de3c0fb341494",
+        "bytes": 369
       },
       "source": {
         "id": "repository-local",
@@ -155905,8 +155908,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "98fca6c79a35898712225ffc1411c143456a4090602b5eb2934b3d2033ddfcab",
-        "bytes": 94
+        "sha256": "e4bb7afca3864ff134d6e740e863ce1f4d25650cd22c0fb3ddcc6a0a088d78d2",
+        "bytes": 67
       },
       "source": {
         "id": "repository-local",
@@ -155971,8 +155974,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "6442330df10a7fc2ea3614fada443268f964e2592f75ea249edb9cef2062e059",
-        "bytes": 674
+        "sha256": "11ce87094b5d7f1e778af633b9059f0fd212ca0d9eb5bbb6ad0648a80901fb30",
+        "bytes": 555
       },
       "source": {
         "id": "repository-local",
@@ -156037,8 +156040,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "abf785d7abfc4cf0c78046549cc00660060b83437e34583904f15d31ffbe4fbe",
-        "bytes": 135
+        "sha256": "c3da2771c2c35f99b4f3e798901c426553366185a8f1c8897c6f7d6445e0f865",
+        "bytes": 105
       },
       "source": {
         "id": "repository-local",
@@ -156367,8 +156370,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "7ae4f5f00d283db3eab70224b9daafc880b78cb702f58b21ee4f9b0a5fadb8e4",
-        "bytes": 723
+        "sha256": "17c25728373f734311b0ae4188d4421c4e15834567219437d9214769ec9828a5",
+        "bytes": 694
       },
       "source": {
         "id": "repository-local",
@@ -156589,8 +156592,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-006-cn-site.list",
-      "sha256": "e340e84b47d73b290d8859c529da53a505a11a28ba4a8d59c7d4d61c0203e4a8",
-      "bytes": 222,
+      "sha256": "74a8bcd82d01c5cf4b2966946bf123c1376b08e5cade73ac2acc2fc9ac082a6e",
+      "bytes": 247,
       "text_normalization": "LF"
     },
     {
@@ -156613,14 +156616,14 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-010-ad.list",
-      "sha256": "059409dec74328aa3e82af944fd0ee6fc1cc4b72b34fb6fe94ce60603ab69bb1",
-      "bytes": 13001472,
+      "sha256": "7de646d66f400dd61829b3d3e2bdbd592aeae0ce63d1581aba03268ac7617771",
+      "bytes": 13062304,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-011-tools.list",
-      "sha256": "269875131d130f1520d1387bd1b861953f31ef459940254a42e84b37e3f6384c",
-      "bytes": 1235,
+      "sha256": "c21455573447c0d096bef176190bd4e4c2ffddf441ce0119d0f49aba6661a46d",
+      "bytes": 1285,
       "text_normalization": "LF"
     },
     {
@@ -156649,8 +156652,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-016-ad.list",
-      "sha256": "a2ab0e597e047faa7b041a7b962ce7aacce7dbcae9c703b0481fb521175e4c1f",
-      "bytes": 36191,
+      "sha256": "b5f387f0f97c364a5f6c1eae87e7e4dcd132813eeb610862e44ceac4a926948e",
+      "bytes": 36255,
       "text_normalization": "LF"
     },
     {
@@ -156751,8 +156754,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-033-ai.list",
-      "sha256": "f8cce63f73dfa4e2feb1f348414776eb4aeb6a82b8a92b1e10298bc09f9ea906",
-      "bytes": 4117,
+      "sha256": "2f446e8df13e0814a2ef26272dc356f5a0194dd5f576c0975138e6995acd4ca4",
+      "bytes": 4214,
       "text_normalization": "LF"
     },
     {
@@ -156763,8 +156766,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-035-ai.list",
-      "sha256": "73f7db12547a9ea5ead8e93bf584e2b67230adac298300b259b53aafcf03a542",
-      "bytes": 6815,
+      "sha256": "869de65228b4a5cabc402c0d5924e8888bbcc42c2c2507ac8953c84a119258f3",
+      "bytes": 6792,
       "text_normalization": "LF"
     },
     {
@@ -156907,8 +156910,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-060-stream-eu.list",
-      "sha256": "e165f67634388b96a4fb3ae649755cedc16000ff149a3feed2b174f92fee021b",
-      "bytes": 1801,
+      "sha256": "073e75eea16494b8c2ee15822f4f0d8bcfe1077ddae135b1051fbce13fe8b42c",
+      "bytes": 2038,
       "text_normalization": "LF"
     },
     {
@@ -156931,8 +156934,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-064-tools.list",
-      "sha256": "1c13e9517cab1ffde9e66d190b3129305188cdef6e27f1706cc4c88514fa0751",
-      "bytes": 24333,
+      "sha256": "c03b7c5502d05e315966c7f2be5a6f84c0da23c4cf39f8d57307682daf77f696",
+      "bytes": 24309,
       "text_normalization": "LF"
     },
     {
@@ -156961,8 +156964,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-069-gfw.list",
-      "sha256": "772e24c17229ea4c5c551dfa74e31ac3f14b433f3ee9a9800c0725b9a633afc7",
-      "bytes": 173977,
+      "sha256": "46ce9d709e8630b90dce95657bfc019aa1a086cd3cba793fb8da0fcd0ae80014",
+      "bytes": 173928,
       "text_normalization": "LF"
     },
     {
@@ -156979,8 +156982,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-072-intl-site.list",
-      "sha256": "60c511a47b5771f8ed4b83de6a3c7776dd272bdf75b90a42c4d62325ced80f7d",
-      "bytes": 13808,
+      "sha256": "ebab10cc86dc22d39b49a88ea4b58c349e6a165d26d4a8513cda7f120706223b",
+      "bytes": 13815,
       "text_normalization": "LF"
     },
     {
@@ -156997,8 +157000,8 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-075-cn-site.list",
-      "sha256": "acfeffaa3cc1d055a67fff41b7d00b160f47ad6ca2171fc9ed1a894662b73f55",
-      "bytes": 3267859,
+      "sha256": "a57faa4dce05a29c04d3b328cbd95d77efe789a8fdab9f5507e97704325970ce",
+      "bytes": 3267823,
       "text_normalization": "LF"
     },
     {
@@ -157009,14 +157012,14 @@
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-077-cn-site.list",
-      "sha256": "622a4b003d252b062b6ef8610e6fe3a8012dc553274c71a72d15a344b044b9ec",
-      "bytes": 252,
+      "sha256": "fd5524e5cedee98baf133c854869093c43736abf88d9e46dd7235a49f8247e4f",
+      "bytes": 253,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/clash/scki-fused-078-intl-site.list",
-      "sha256": "600061c368dbb57fcece024a4700e1ab48b6710ee54de5160ce349272ed88205",
-      "bytes": 381131,
+      "sha256": "c16577eb93a30391c02d0dd4b34aa5d70da3a612859a8bf89619378fc89273ed",
+      "bytes": 381098,
       "text_normalization": "LF"
     },
     {
@@ -157057,8 +157060,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-006-cn-site.yaml",
-      "sha256": "95bb8df4fc412acaee6695c652c2949a4c6c28f3c9509fa417d976d666f292af",
-      "bytes": 223,
+      "sha256": "e83fd2a5b0e37b771f9b5a1d6f3e865d91cafa4daac04efc6e2199288f4f841b",
+      "bytes": 240,
       "text_normalization": "LF"
     },
     {
@@ -157081,14 +157084,14 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-010-ad.yaml",
-      "sha256": "a8b0b3f3368053b490e36b6195bfdf8069ea30838082c94d3266e884eb9f7450",
-      "bytes": 10973987,
+      "sha256": "da8ce4d4dcb63ed397939e965767fd2d0ee4c55fe374a61bf5318a41d58529ee",
+      "bytes": 11032579,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-011-tools.yaml",
-      "sha256": "075ac75e604978f58eea1e5c04a097835caaab74fc693bd661ed5a73de99383c",
-      "bytes": 940,
+      "sha256": "a107d4086fb9a09eaec1a8817eaa9f14e6e5ca45e6bd34f646f296505abb1a5a",
+      "bytes": 974,
       "text_normalization": "LF"
     },
     {
@@ -157117,8 +157120,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-016-ad.yaml",
-      "sha256": "c4d93a8cda2f6ce347b86243b37287411e4d5e04d82679b92448ee76788dbd64",
-      "bytes": 30941,
+      "sha256": "1e76b25b7af80d766b9d20f34ff7a54885d87d96c888a7a0ca3f0f52b8b27c58",
+      "bytes": 30996,
       "text_normalization": "LF"
     },
     {
@@ -157219,8 +157222,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-033-ai.yaml",
-      "sha256": "883f59b871f4fa2a0494ee36c058756e6545ce6b64048f6b97387de1c2dfd44e",
-      "bytes": 3216,
+      "sha256": "0aa8e0912a7ebeda0bc7e42def471efff6cdf02e24b08f51fdf6f27f79fce013",
+      "bytes": 3301,
       "text_normalization": "LF"
     },
     {
@@ -157231,8 +157234,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-035-ai.yaml",
-      "sha256": "667f69bc61fda838d9430abf61713e0a723cabed21b100bf7d4293e92d5c5aff",
-      "bytes": 5678,
+      "sha256": "af70c7b8c87d8fa70ad9856ea1132d154b5b10f146b1ad004f66f08eab72eb78",
+      "bytes": 5664,
       "text_normalization": "LF"
     },
     {
@@ -157375,8 +157378,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-060-stream-eu.yaml",
-      "sha256": "ab189f5575374172f207a3dc0144fbfc4f115289626656d2f04728983111e311",
-      "bytes": 1435,
+      "sha256": "19cf420c71411f66be92e422edc6ea03885f5997e993343eb764e25f5c2e602d",
+      "bytes": 1601,
       "text_normalization": "LF"
     },
     {
@@ -157399,8 +157402,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-064-tools.yaml",
-      "sha256": "018625217c152a7e737530adc9decd4b59fc625eaad4fc151a54228505edfa18",
-      "bytes": 18360,
+      "sha256": "59263997bb782b836fac767718e808a82a2544c673ff0a5206e6afe18e701db4",
+      "bytes": 18345,
       "text_normalization": "LF"
     },
     {
@@ -157429,8 +157432,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-069-gfw.yaml",
-      "sha256": "4dd694eb0d822ef39ebdf4971ab31a2d75abbb8306672ef5d31573ab1cbb0c19",
-      "bytes": 123018,
+      "sha256": "879f6a92d9fc9404f01a8fb9120ae7a39a83d9dc9c8ae82bc55dc2f880f6d30d",
+      "bytes": 122985,
       "text_normalization": "LF"
     },
     {
@@ -157447,8 +157450,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-072-intl-site.yaml",
-      "sha256": "c2193d39333b27b3c1ecce843237852eb9ea4e0dc8f6131055aed737edfbc42d",
-      "bytes": 10221,
+      "sha256": "11632a42ef61792703292ba360676b9fe257dfa7ece59a8b7dfdfb1537530f3c",
+      "bytes": 10228,
       "text_normalization": "LF"
     },
     {
@@ -157465,8 +157468,8 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-075-cn-site.yaml",
-      "sha256": "ee9150c22cca185e903f0d379b57b4427546c4cefb609a228e80f7810cb9057c",
-      "bytes": 2272206,
+      "sha256": "4594bf517f3b46c953d0b4eb00aa7173f112f149acdd3f56f68c81cd293344ed",
+      "bytes": 2272186,
       "text_normalization": "LF"
     },
     {
@@ -157477,14 +157480,14 @@
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-077-cn-site.yaml",
-      "sha256": "fe39fa0709faf3fb201f3fe4838cfe1b5153ffdb1a89e76a345b5f19bfe4fbb8",
-      "bytes": 297,
+      "sha256": "d755ba3d51d9ead3c172fbc5fb100927bad439f765c1d50394058eee0559eff8",
+      "bytes": 298,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/egern/scki-fused-078-intl-site.yaml",
-      "sha256": "caefb9051ebc0794ae1a1e4886b852ff62b183b192845478d2142e5267f54fe2",
-      "bytes": 269535,
+      "sha256": "8ca881827bd824c3871fd2b76fad9435814da6a06522250b212fe2340617fa7d",
+      "bytes": 269510,
       "text_normalization": "LF"
     },
     {
@@ -157567,14 +157570,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs",
-      "sha256": "1d1368c9e9b7b0862608042390489d4cdc934d50eff5a3fb9df46191eeec6947",
-      "bytes": 161,
+      "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
+      "bytes": 162,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.yaml",
-      "sha256": "a640afa717525b498eed4751ee039a17876c299c998d53b636fd0b0f7ff67a25",
-      "bytes": 183,
+      "sha256": "2e24cb39cab9d4ef50bee5b3ccbc20dcf4316b7fa7a316214dc2cdf9344ca1ac",
+      "bytes": 202,
       "text_normalization": "LF"
     },
     {
@@ -157651,20 +157654,20 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml",
-      "sha256": "f7cb5e38794b8eb389a99faa5857145068952add7ec12ec1ba2ecac6a564a18c",
-      "bytes": 702,
+      "sha256": "e6dbb1c8368d8b63a7915c24e01188eb7e4db9ee0f928ef4fa7a8434917526f9",
+      "bytes": 744,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs",
-      "sha256": "f6a488ae776299409760865cfa5327a70559007f5391c09ce5229dca46f31f44",
-      "bytes": 519,
+      "sha256": "020bc6e7183ced7470328184660d705eb3a3a6ce9bf0039a740bf5c4def97f04",
+      "bytes": 538,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.yaml",
-      "sha256": "cf55cb7262b049126e7a8b3a09e190063d63150ae636dd0843ddb289204e823e",
-      "bytes": 974,
+      "sha256": "85c9ee13d2e876aa71be691a2181e132e1bd873af68e02047b4be2ba6ca1dbb7",
+      "bytes": 1012,
       "text_normalization": "LF"
     },
     {
@@ -157747,8 +157750,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml",
-      "sha256": "714f5fd0b23dbe8c56315e8eb39fae22dd1bbd701d8e96e8463679667ae75c0d",
-      "bytes": 9375,
+      "sha256": "307477c782fcad2e34ee48e1a057d3d6474a526f80f38ee45db57e2ec4c90f10",
+      "bytes": 9445,
       "text_normalization": "LF"
     },
     {
@@ -157945,8 +157948,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml",
-      "sha256": "3ad3d6555396e3cf84b5af8020ffba8613d7a349990ef9afdcb755ea5469d7a9",
-      "bytes": 49,
+      "sha256": "ebe71f14037569140d80bb82fa4f692ac38f8d598d94fde3d5d471a125b77ecc",
+      "bytes": 369,
       "text_normalization": "LF"
     },
     {
@@ -157999,14 +158002,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs",
-      "sha256": "aa9b56c9b5858eee9caeb85a1f192a2505bb32b4f8c1cd1ff296d74e536242c1",
-      "bytes": 1320,
+      "sha256": "ca7e8898190df3801f6c8f70d91b041b46d0dfffe1efe68a82a43ce44d610696",
+      "bytes": 1331,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.yaml",
-      "sha256": "f5385f75d1063b77f101fa7c878e433fb969b53e0c759c8f2a8e7c6e11de1617",
-      "bytes": 2898,
+      "sha256": "d20fac269f12ab26d19b0281685200a61621d0a03b0b1879914d7f50525e676a",
+      "bytes": 2945,
       "text_normalization": "LF"
     },
     {
@@ -158023,8 +158026,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml",
-      "sha256": "73a1786e2afcf1e058cebf2bd8111c78615f9188cf22686cbf40510fab689128",
-      "bytes": 874,
+      "sha256": "cb2dc3b8a4e06932b6a060e9cec0b23a628e9f6ee447a5fd49baf58183beb946",
+      "bytes": 755,
       "text_normalization": "LF"
     },
     {
@@ -158071,8 +158074,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml",
-      "sha256": "ced9234bfbbbec8da62fa7594a78ecf35c09ed025455b4f3de69e8004b16e6e3",
-      "bytes": 815,
+      "sha256": "7cddfe5c0d27a70a12770125b50e10978051c224580d86455f1f6cbca07a17f0",
+      "bytes": 786,
       "text_normalization": "LF"
     },
     {
@@ -158551,20 +158554,20 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs",
-      "sha256": "599e5b3ec028211304e9cc5be9ae1346146ffe943ca77e074e0502895396cba0",
-      "bytes": 891,
+      "sha256": "cbb30a9d59f8f4b38e534a798aaa89400fe3546a9ddad140d0f1b98ce649df15",
+      "bytes": 956,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.yaml",
-      "sha256": "38a8881f3b2f21eae95c74189553bec21aa34c356aca8268dba7a3e1884f6f76",
-      "bytes": 1982,
+      "sha256": "d2cbf3c8705dfdaaf7fd92c8ee38f31997e00025c1e32ee00b4042ee22150e23",
+      "bytes": 2160,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml",
-      "sha256": "f0472300e8dacec9439716ff6b68e2a7ffe1e4d03944d32a5ba330abb6f4ab62",
-      "bytes": 151,
+      "sha256": "16f7bc854369d2f6a577efe72a2fc355533c0ee70f427440ca5a3c8d11e099c9",
+      "bytes": 124,
       "text_normalization": "LF"
     },
     {
@@ -158647,8 +158650,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml",
-      "sha256": "396f0fa5f57b76afca3820161bbc8254717b7bc214494abd8c141925560ba7c5",
-      "bytes": 167,
+      "sha256": "fc5e9bb28fdad6e2d9cb1926953ba5f779e5cd546d0575df0552c56f77ea71fb",
+      "bytes": 137,
       "text_normalization": "LF"
     },
     {
@@ -158755,14 +158758,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs",
-      "sha256": "45147fdcbd7efd5d25f442b64a191a867173e0a6772119b7d662ec487b603533",
-      "bytes": 47869,
+      "sha256": "1882c1126cdb08e9452b5fdb65ec276a4b5a9211de2fde3eb099d2546a255431",
+      "bytes": 48070,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.yaml",
-      "sha256": "0ec504933b3118dce12f3330bbb0a56741e6204efad122e430a97864ca33c481",
-      "bytes": 136400,
+      "sha256": "44e766266f7e5074c6f120b7cdc012a51536679e1886088610212f6d8959d5be",
+      "bytes": 136363,
       "text_normalization": "LF"
     },
     {
@@ -158851,8 +158854,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml",
-      "sha256": "a3d3da7a19d623ac6604a0711fdfb81137d3020507baf2e9c5904454fa00c7ea",
-      "bytes": 3635,
+      "sha256": "78b029654f14cba52376b8759f179885a82d76baeaf258333c9cd63bd05cd412",
+      "bytes": 3642,
       "text_normalization": "LF"
     },
     {
@@ -158899,14 +158902,14 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs",
-      "sha256": "714dc2ced5d49349982aaecfc43f70e505c302cb3373eb6938c5217a188d0421",
-      "bytes": 552717,
+      "sha256": "ebba67a4e337d38f7140821781ddb468c862db3406e55c15959263b0a8f06c05",
+      "bytes": 553051,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.yaml",
-      "sha256": "b1d50b9b5a79d3d8d602d572b5e75ca61ac22d7aaccffe4d215f28a13373a1e7",
-      "bytes": 2383208,
+      "sha256": "79b3596997e556b45f2644b2f614f1f39890b03937dc3c36cbdf18b2a8c016a7",
+      "bytes": 2383184,
       "text_normalization": "LF"
     },
     {
@@ -158947,20 +158950,20 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml",
-      "sha256": "6133b8fe15b7d219c7f66daf70bec0913d002bfbb4a82ff3202e2acdaf359f61",
-      "bytes": 72,
+      "sha256": "47547955eec2399764cd3c95653e3b8f77d063cc802b771c9b34f7df2010bc35",
+      "bytes": 73,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs",
-      "sha256": "1f86c0a7b1295bfa35ebf3d59e06e31413036160d4bc3634e3e7ae0507ca50c0",
-      "bytes": 91866,
+      "sha256": "902a069108baa1a5f05469c71749175871cd805695326b4922656755a2d320c2",
+      "bytes": 91779,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.yaml",
-      "sha256": "1cff0eadcfc6bfd6aad86bc9193ac6e50d8f765ea55cd2a0d0bd47abae4d861c",
-      "bytes": 263975,
+      "sha256": "a33b2a94c38dc6b4401edde1b498576126dd3a79b622ee341371ad6f36d10493",
+      "bytes": 263948,
       "text_normalization": "LF"
     },
     {
@@ -159049,8 +159052,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-006-cn-site.list",
-      "sha256": "c5433d6f01869c23de50eecb5fd8f2a8c9e21689a3f2fe36788b02a8d3426184",
-      "bytes": 214,
+      "sha256": "7bdd3ba40ebf7776cf7f9f5a00e26ccc518ce55a4ff664b86b110d9968b5532b",
+      "bytes": 238,
       "text_normalization": "LF"
     },
     {
@@ -159073,14 +159076,14 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-010-ad.list",
-      "sha256": "63182206d61b016525920d0f398e1a075006083f62cb492493d0062c47af2d50",
-      "bytes": 12577341,
+      "sha256": "c86658c3ac77b7caee23954de154d6973ede1a9d51069c9ad8fee6aaf42cbcc4",
+      "bytes": 12636732,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-011-tools.list",
-      "sha256": "8c2f3d49607f37c663539bd45e92afbf881051be3a220877416b5701782785ad",
-      "bytes": 1190,
+      "sha256": "99af58cf4ce50db286aa216ae9438241771c4fbbf2f87f5f76165cb4016ab081",
+      "bytes": 1238,
       "text_normalization": "LF"
     },
     {
@@ -159109,8 +159112,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-016-ad.list",
-      "sha256": "b235ecf69b82cef4874deaea6642b72c23754538073a90315c13420860d9ee10",
-      "bytes": 35940,
+      "sha256": "2d8b4c169c8ee7a07991bcdb96d773b8925d1e31bb0eff6417f7d731be4e6570",
+      "bytes": 36003,
       "text_normalization": "LF"
     },
     {
@@ -159211,8 +159214,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-033-ai.list",
-      "sha256": "8eb06b8bf65d96726250a24d17bbc5b7b86e5041160a4f3d71424a15cd218526",
-      "bytes": 4045,
+      "sha256": "bfeddc631b764d4511fe7a833cfe316f02e82799df8ef79a52779ae5b86f13ff",
+      "bytes": 4140,
       "text_normalization": "LF"
     },
     {
@@ -159223,8 +159226,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-035-ai.list",
-      "sha256": "1955cb5469cf04c9d51a4d650c198f9f81ebe99fc88f5e967df3ec3335b8763c",
-      "bytes": 6485,
+      "sha256": "4038fb5be16ca216d3120cadd3b21989883c067afc5b7f045f0e4186551d2eaa",
+      "bytes": 6463,
       "text_normalization": "LF"
     },
     {
@@ -159367,8 +159370,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-060-stream-eu.list",
-      "sha256": "f2b2deabd0557d740832e63bb0db880936c1a8b3fc33225587974a279e5d21db",
-      "bytes": 1735,
+      "sha256": "2ba90d3abab70e31f3cd610ea4b6ca478c1ebcb4fcd04eeb95a98ef34b31548d",
+      "bytes": 1963,
       "text_normalization": "LF"
     },
     {
@@ -159391,8 +159394,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-064-tools.list",
-      "sha256": "070704dd37774ae5d3e803714866db0eda2b24165fc7e995d1dfadc12cc283fd",
-      "bytes": 23537,
+      "sha256": "300df9eb31b1b2d925f61a7dbbc02efa948e15770d4ed43e65a24d273ea57187",
+      "bytes": 23514,
       "text_normalization": "LF"
     },
     {
@@ -159421,8 +159424,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-069-gfw.list",
-      "sha256": "6f6d19d9bdf0dae754f591414e3016ff035b442d45502c8ee94273992474dc3a",
-      "bytes": 167743,
+      "sha256": "218690429814aa075785f4f7ac08d6c6536363da320b471d9f19ff3a05157f65",
+      "bytes": 167696,
       "text_normalization": "LF"
     },
     {
@@ -159439,8 +159442,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-072-intl-site.list",
-      "sha256": "40fc205df99d9caa16e4f5a4dfd89123c346cd5e0c2ed03744d58a9c20c0f0fd",
-      "bytes": 13412,
+      "sha256": "abc7233475a2f05829ccd18375593190f86a7e32e745e0c20a3ca280e0e6d3b7",
+      "bytes": 13419,
       "text_normalization": "LF"
     },
     {
@@ -159457,8 +159460,8 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-075-cn-site.list",
-      "sha256": "5e3dad5b3e8ede71786262b4bec3fe99ec3ebf9153846b7d8c557100c18da4e5",
-      "bytes": 3163160,
+      "sha256": "ef249e1a8387fe36e6e1a8140ec4b4a36fe071adf95b99a3577410ccd4cdfcf6",
+      "bytes": 3163126,
       "text_normalization": "LF"
     },
     {
@@ -159469,14 +159472,14 @@
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-077-cn-site.list",
-      "sha256": "8966148c270a7a14be92a53e2140cc400d6469260a1e5d8abf1a3300f18cf0eb",
-      "bytes": 247,
+      "sha256": "e4f2f3615e94782d3c245ea8b5151fc0722a640510054f899dfaaa1d9e5ad3f6",
+      "bytes": 248,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/quantumultx/scki-fused-078-intl-site.list",
-      "sha256": "8f73cc9846a21b66ea4a2f325c86683421afd51af726d29387fd20acc19d9c42",
-      "bytes": 372453,
+      "sha256": "2ff935bc1e10cf5a21cc8cee2bc5ba1a4ca13bb1d465197ba4744d219cbb390b",
+      "bytes": 372421,
       "text_normalization": "LF"
     },
     {
@@ -159547,14 +159550,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-006-cn-site.json",
-      "sha256": "408ca11e91b2cef39727e21d15732cfeee2f558eb22cabaf9e7922ac31f65655",
-      "bytes": 279,
+      "sha256": "c4824a6839084313fe4b5d5818aa2c81e3c42d6af8ba169b39b869ba5a486ffe",
+      "bytes": 301,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-006-cn-site.srs",
-      "sha256": "59dfb168cc5025888ff8d6e8ff84bc3f9b3a69d6798d0d446e825e95d4b0139b",
-      "bytes": 142,
+      "sha256": "963d98852443e4095b871b23af81e4059b47a2b14bbcc02aa7cff4019cc4ef6f",
+      "bytes": 141,
       "text_normalization": null
     },
     {
@@ -159595,26 +159598,26 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-010-ad.json",
-      "sha256": "a63f52d778e820c492690e973d19ec39171261c33c01b8f0a95dfc0235a79689",
-      "bytes": 13094720,
+      "sha256": "97c0d60bb8042c12b11f7304f1087fc7ce3d75ee9989a853aa3a129415810abc",
+      "bytes": 13160517,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-010-ad.srs",
-      "sha256": "c670e33da6c77d27b64b3c324ef22c48fdc3d0237f563a3b326a146f20fc46a5",
-      "bytes": 3107881,
+      "sha256": "145b1d76ec649e9e7f65b298b206c3e49840d0261176f559770bce88f4cbb52d",
+      "bytes": 3127765,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-011-tools.json",
-      "sha256": "71a8f3a608c0348394c838855df262dbbf1023c1c14806b16d7358117859a2b3",
-      "bytes": 1181,
+      "sha256": "d5fdf9479948d39fbac196e8d4f8b93781d06b1b6db729443e4cb582fae6cd4c",
+      "bytes": 1225,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-011-tools.srs",
-      "sha256": "1c8bd00786df403239c5b1073f555a32eb41ce5cb8aa7d36f197b6263044cfcc",
-      "bytes": 478,
+      "sha256": "3df2f431e29b67be7cf3487ab215a2adf5f7ce703a5172a85b584cdb212e201a",
+      "bytes": 487,
       "text_normalization": null
     },
     {
@@ -159667,14 +159670,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-016-ad.json",
-      "sha256": "87c53c59a66315b8dabe7077ddbe7c74c7ecac50ac33835317730f35ee1dc76f",
-      "bytes": 37610,
+      "sha256": "c7f3683ab986bffe311de8563fc91bd57bab3aa215edf2e803fde58757d1ea56",
+      "bytes": 37670,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-016-ad.srs",
-      "sha256": "3de5e835606885cf636438a5bfaff2b4efc54c74a7cee79292d9417c3f268782",
-      "bytes": 8861,
+      "sha256": "a2601aa66b8f491fdce41797bf7183e1eee566d21575f3c9ddc9f36851952309",
+      "bytes": 8878,
       "text_normalization": null
     },
     {
@@ -159787,14 +159790,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-026-ai.json",
-      "sha256": "27fe4166588c8e588a2a26cec7dd8b34ce11d65af5e11b032dfe9297d52ee012",
-      "bytes": 53041,
+      "sha256": "0af60117ca1e691d4e93b8cc1c6b5f4d4de1554e42a523f818cc2531b43fafa5",
+      "bytes": 52979,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-026-ai.srs",
-      "sha256": "ffe041e06fe3574cdbef6da9203ea9706a18ed6e9fcfe7999bd2cb705af2c68b",
-      "bytes": 10198,
+      "sha256": "bc3b23d1e374fd8a26ab512262da0fd94025bbee4f27cb837372149c7adbc5d5",
+      "bytes": 10193,
       "text_normalization": null
     },
     {
@@ -159835,14 +159838,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-030-download.json",
-      "sha256": "6f8fff85a156e0ed34ed142657ea2fa8290d623809b47c5e539bddfd2060bdb8",
-      "bytes": 957,
+      "sha256": "954bce828efcfd760ea14781ef81cb98b0004e459e702969aefd0dc004d73dda",
+      "bytes": 1249,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-030-download.srs",
-      "sha256": "b8168383a56620326a287785a8fb4c66d300458bd9c8051b89754c079f1c1b57",
-      "bytes": 388,
+      "sha256": "ef7829d2531913951204e4bbc43492873bd6752dc4ba1829a886bdb0d8958994",
+      "bytes": 475,
       "text_normalization": null
     },
     {
@@ -159871,14 +159874,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-033-ai.json",
-      "sha256": "644113ae0a0824ac8724986d22a10b10b3a073f9f512727078916300839ea54c",
-      "bytes": 4392,
+      "sha256": "9eeafc90a3ea6266d92064f338d96f42788f3cf04b4a64d216509167f141b2a8",
+      "bytes": 4487,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-033-ai.srs",
-      "sha256": "b4120181e3fad815d64f07d8b3f88bdc5f32adedfce45724df55fd48adcf6913",
-      "bytes": 1388,
+      "sha256": "662ac3c2fdc7b2d212aa7ce32dbe3ab237ba710bdc81a481b7872400f58db67d",
+      "bytes": 1429,
       "text_normalization": null
     },
     {
@@ -159895,14 +159898,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-035-ai.json",
-      "sha256": "4610b32ce54bf15de74aece69eed232e460b62e8df080a9549b0ffb230698a92",
-      "bytes": 7123,
+      "sha256": "75e9910e7af7e91bffa6088f72d7f661ec490e2cc9ad946dbd993258fa5ccc53",
+      "bytes": 7104,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-035-ai.srs",
-      "sha256": "db50a692cf39e0d732594943ddfcd5806e2c59192741db798d64e5e9ef212267",
-      "bytes": 2383,
+      "sha256": "965686090bf21ec3b4c199e3a1a1476a93f4b93d88025c3053e3ce80be6ff0f1",
+      "bytes": 2378,
       "text_normalization": null
     },
     {
@@ -160183,14 +160186,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.json",
-      "sha256": "f383d55b64c000e031553a53c7b0071f277a07380a1df0ce4d8c197fba563f87",
-      "bytes": 1809,
+      "sha256": "da46962624145e26f8d0e5b048fbce62ae9d747943a438b8bd01def2c791ba83",
+      "bytes": 2020,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-060-stream-eu.srs",
-      "sha256": "ea1830e06c64d3a08bf2486f6efed3b0aab7e70a26618c2b547ab33edaa2c7bf",
-      "bytes": 725,
+      "sha256": "ab4a38398af6203b09b1d20f1e19ac1dfe89c1f2880f26e203a0acb43762c755",
+      "bytes": 789,
       "text_normalization": null
     },
     {
@@ -160231,14 +160234,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-064-tools.json",
-      "sha256": "2612f8be2393db0beb0afb54f1d9ba11f7ef1c68c73a3ba64825485ca8567065",
-      "bytes": 22679,
+      "sha256": "badb1c3d4ff2e3ec5fb242a6e4deea76641b87cc0bda72daecbc9278022d3a6d",
+      "bytes": 22659,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-064-tools.srs",
-      "sha256": "7d305bd4fc3eddd0bfaf6b1a55dd6f57f319aef6c7385ad97b21f100f73c01b1",
-      "bytes": 7113,
+      "sha256": "4fe807e92dd67689c899267a462ada4b5dcd486e9cd05a1256454f998fa53c4f",
+      "bytes": 7107,
       "text_normalization": null
     },
     {
@@ -160291,14 +160294,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-069-gfw.json",
-      "sha256": "bad63b7e5b2b8e4164cae495886c9b71dfbc370953444af9768c98708567f97c",
-      "bytes": 153902,
+      "sha256": "074550bc8b26b97bf743ea22df7d281f25ef539f1f89cde89ecc7aa7f63124fc",
+      "bytes": 153859,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-069-gfw.srs",
-      "sha256": "0a29216a21915a7c8643169284de9e7df218c7193eaa7944e2d97016d7de3bcd",
-      "bytes": 38216,
+      "sha256": "3a3c8d8c1d0fb4aa471998e556e730a023734797af711a48b45a37f86d6a4e72",
+      "bytes": 38196,
       "text_normalization": null
     },
     {
@@ -160327,14 +160330,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-072-intl-site.json",
-      "sha256": "54a5496b5a22247e3ee05710fa8243b08454c670ffd740f2863a4e71c3bb6c19",
-      "bytes": 12715,
+      "sha256": "f033f24fed379a6ed67b573d74cf7320585725b6dfc04651ceca803434af3a24",
+      "bytes": 12722,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-072-intl-site.srs",
-      "sha256": "88721518be358a3857dc86209653b44d7b9625936a8aec65600fda65c3fc39a4",
-      "bytes": 3900,
+      "sha256": "06aba574112a3534c8b91fba7898969904e2aebd481bae7b42fd0a24ee6400d2",
+      "bytes": 3903,
       "text_normalization": null
     },
     {
@@ -160363,14 +160366,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-075-cn-site.json",
-      "sha256": "7f6116d3097fedfee04f8aa24f16b86bb9a0e4dc2d0fea270bd378213dfa92a2",
-      "bytes": 2877023,
+      "sha256": "06a3eb9393202295d454b7a19c2f1dc2a50218c90174e3010eb348a420175366",
+      "bytes": 2876993,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-075-cn-site.srs",
-      "sha256": "1da0cc7bc8849cd5c98134aca82759c6de1201d853b6c8ccc46631af63b0c6a6",
-      "bytes": 477971,
+      "sha256": "f601b73eda9c2eec1336769c12565e65620afe7a87417440c5ac265e4bc570ff",
+      "bytes": 477998,
       "text_normalization": null
     },
     {
@@ -160387,26 +160390,26 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-077-cn-site.json",
-      "sha256": "8388e607fbb41517f7b6ee8a984859b35162feecfe244022f9bd3794400937c2",
-      "bytes": 325,
+      "sha256": "44645450b6c231420a49b905e67ba475b5f6384a1670fe60e2f7ac3b8843cd9b",
+      "bytes": 326,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-077-cn-site.srs",
-      "sha256": "1f7c091b224a165c2cfc239ecd0892875179903fe71737da2c9fb8c3393a92c4",
-      "bytes": 107,
+      "sha256": "2fddc903e4efa920cf1c6fd8487973b5401ea00bea0dca8f6ecfb9e332380b67",
+      "bytes": 108,
       "text_normalization": null
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.json",
-      "sha256": "894afffda0dd2109d0f639e0eb0ed08bf1ba7f68ba70c9f973ee0220c9ff131c",
-      "bytes": 4167118,
+      "sha256": "1491aa089ae16cb5327a97cf37905961115825ca9f1a57bc9dc735f59318a972",
+      "bytes": 4167088,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-078-intl-site.srs",
-      "sha256": "e48912d62a65ce36dd769d106616052c70c891499f2816820109eb4dcd78ae58",
-      "bytes": 519942,
+      "sha256": "351274cd99b41a357c04cd1477a5d51a1f05c97f47e26c6eb4015d595fde6716",
+      "bytes": 520077,
       "text_normalization": null
     },
     {
@@ -160453,8 +160456,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-006-cn-site.list",
-      "sha256": "e340e84b47d73b290d8859c529da53a505a11a28ba4a8d59c7d4d61c0203e4a8",
-      "bytes": 222,
+      "sha256": "74a8bcd82d01c5cf4b2966946bf123c1376b08e5cade73ac2acc2fc9ac082a6e",
+      "bytes": 247,
       "text_normalization": "LF"
     },
     {
@@ -160477,14 +160480,14 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-010-ad.list",
-      "sha256": "059409dec74328aa3e82af944fd0ee6fc1cc4b72b34fb6fe94ce60603ab69bb1",
-      "bytes": 13001472,
+      "sha256": "7de646d66f400dd61829b3d3e2bdbd592aeae0ce63d1581aba03268ac7617771",
+      "bytes": 13062304,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-011-tools.list",
-      "sha256": "269875131d130f1520d1387bd1b861953f31ef459940254a42e84b37e3f6384c",
-      "bytes": 1235,
+      "sha256": "c21455573447c0d096bef176190bd4e4c2ffddf441ce0119d0f49aba6661a46d",
+      "bytes": 1285,
       "text_normalization": "LF"
     },
     {
@@ -160513,8 +160516,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-016-ad.list",
-      "sha256": "a2ab0e597e047faa7b041a7b962ce7aacce7dbcae9c703b0481fb521175e4c1f",
-      "bytes": 36191,
+      "sha256": "b5f387f0f97c364a5f6c1eae87e7e4dcd132813eeb610862e44ceac4a926948e",
+      "bytes": 36255,
       "text_normalization": "LF"
     },
     {
@@ -160597,8 +160600,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-030-download.list",
-      "sha256": "c184edbea128f744ea25c91b26ed5c5d03209c5d38290c8480e7b1f8fd087753",
-      "bytes": 887,
+      "sha256": "a57be37723654f735ed5e4b0deea548fbcff6cdcb01eae0af447a52cf00098b7",
+      "bytes": 1153,
       "text_normalization": "LF"
     },
     {
@@ -160615,8 +160618,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-033-ai.list",
-      "sha256": "e8e76c2d4879337001c6eb353cbdc46fcad7bbd91fcc1c87b6b0e6ed16fd5fee",
-      "bytes": 4629,
+      "sha256": "1a5fe9a5f3470961991ad2cba9ace3344d92c310e0fbfb59b8c3dd80f1675aca",
+      "bytes": 4726,
       "text_normalization": "LF"
     },
     {
@@ -160627,8 +160630,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-035-ai.list",
-      "sha256": "7dae9650fd865bc5e5101ba4fb1e5e7f9e90f58d3dd80a681e7422a9601b3fbe",
-      "bytes": 7184,
+      "sha256": "01f25a0fc709d6c2c4c8255b18420e7767dccd2ffd124834f8dd99c3c145cdd3",
+      "bytes": 7161,
       "text_normalization": "LF"
     },
     {
@@ -160771,8 +160774,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-060-stream-eu.list",
-      "sha256": "e165f67634388b96a4fb3ae649755cedc16000ff149a3feed2b174f92fee021b",
-      "bytes": 1801,
+      "sha256": "073e75eea16494b8c2ee15822f4f0d8bcfe1077ddae135b1051fbce13fe8b42c",
+      "bytes": 2038,
       "text_normalization": "LF"
     },
     {
@@ -160795,8 +160798,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-064-tools.list",
-      "sha256": "1044b741f47e4bbeb483a57d440e192ded509ff9c41c6bb3a4a369e3ff0e9111",
-      "bytes": 24410,
+      "sha256": "854bf91c2fa7866e7fcb16b3d25c95f097731cda6c7e443226557db8110be4ff",
+      "bytes": 24386,
       "text_normalization": "LF"
     },
     {
@@ -160825,8 +160828,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-069-gfw.list",
-      "sha256": "772e24c17229ea4c5c551dfa74e31ac3f14b433f3ee9a9800c0725b9a633afc7",
-      "bytes": 173977,
+      "sha256": "46ce9d709e8630b90dce95657bfc019aa1a086cd3cba793fb8da0fcd0ae80014",
+      "bytes": 173928,
       "text_normalization": "LF"
     },
     {
@@ -160843,8 +160846,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-072-intl-site.list",
-      "sha256": "972aabbbfd3c2bc3c1a0a6858dea79869126a73f2a1535b9ad16558fdaeae29b",
-      "bytes": 13846,
+      "sha256": "95f49403e6afded88b1e86bee17c5b84ced213884aecda4a31d90eb5943e5a72",
+      "bytes": 13853,
       "text_normalization": "LF"
     },
     {
@@ -160861,8 +160864,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-075-cn-site.list",
-      "sha256": "acfeffaa3cc1d055a67fff41b7d00b160f47ad6ca2171fc9ed1a894662b73f55",
-      "bytes": 3267859,
+      "sha256": "a57faa4dce05a29c04d3b328cbd95d77efe789a8fdab9f5507e97704325970ce",
+      "bytes": 3267823,
       "text_normalization": "LF"
     },
     {
@@ -160873,14 +160876,14 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-077-cn-site.list",
-      "sha256": "622a4b003d252b062b6ef8610e6fe3a8012dc553274c71a72d15a344b044b9ec",
-      "bytes": 252,
+      "sha256": "fd5524e5cedee98baf133c854869093c43736abf88d9e46dd7235a49f8247e4f",
+      "bytes": 253,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-078-intl-site.list",
-      "sha256": "600061c368dbb57fcece024a4700e1ab48b6710ee54de5160ce349272ed88205",
-      "bytes": 381131,
+      "sha256": "c16577eb93a30391c02d0dd4b34aa5d70da3a612859a8bf89619378fc89273ed",
+      "bytes": 381098,
       "text_normalization": "LF"
     },
     {
@@ -160890,7 +160893,7 @@
       "text_normalization": "LF"
     }
   ],
-  "fused_payload_fingerprint": "c4289bdcd5f99f76c4d7e4bc196b0c1aed1c8ed23c88d49f3e43e3577ac0696a",
+  "fused_payload_fingerprint": "0d3e3e56f5ede91196387736d080bc0fd63ac7c12fc5e743794803dd04d0de51",
   "incremental_build_receipt": {
     "path": "rulesets/generated/supplemental-patch.json",
     "sha256": "823757931661098c78a1cd2ec316ff43ac373bf615b964383c7d6d875125b72a",

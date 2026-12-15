@@ -828,5 +828,4 @@ ip-cidr, 93.158.128.0/18
 ip-cidr, 95.108.128.0/17
 ip6-cidr, 2620:10f:d000::/44
 ip6-cidr, 2a02:6b8::/29
-host-keyword, registry
 host-keyword, huggingface

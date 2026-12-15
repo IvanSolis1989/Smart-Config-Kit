@@ -190,7 +190,11 @@ function canonicalizeEntry(entry) {
   if (!VALUE_TYPES.has(type)) throw new Error(`unsupported fused rule type: ${type || 'EMPTY'}`);
   if (!parts[1]) throw new Error(`${type} requires a value`);
   let value = parts[1].trim();
-  if (DOMAIN_TYPES.has(type)) value = normalizeDomain(value);
+  // DOMAIN-KEYWORD is a raw substring, not an FQDN: retain a trailing dot
+  // (e.g. `analytics.` must not widen into `analytics`). Only normalize actual
+  // domain/suffix/wildcard values as FQDNs.
+  if (type === 'DOMAIN-KEYWORD') value = value.toLowerCase();
+  else if (DOMAIN_TYPES.has(type)) value = normalizeDomain(value);
   else if (type === 'IP-CIDR' || type === 'IP-CIDR6') value = parseCidr(value, type).value;
   else if (type === 'SRC-IP-CIDR') value = parseCidr(value).value;
   else if (type === 'GEOIP') value = value.toUpperCase();

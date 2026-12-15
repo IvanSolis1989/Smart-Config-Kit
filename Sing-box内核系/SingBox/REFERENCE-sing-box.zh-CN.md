@@ -5,6 +5,7 @@
 
 
 > 复核于 2026-12-15：稳定版仍为 1.14.9。1.15.0-beta.1 预发布新增 IKEv2 endpoint 与 DNS server；1.15 迁移页将 TUN stack 标为弃用（1.17 移除）、DNS 地址过滤字段弃用。1.14 产物不变：Full 继续使用命名 http_client、action sniff 与 evaluate/match_response；1.13 变体保留 download_detour。
+> 2026-12-15 复核（v6.0.32）：sing-box main 于 2026-12-14 将 Windows 客户端构建切换到 `sing-box-for-windows`；没有影响 1.14/1.13 生成配置的稳定规则或 DNS 字段变更，`domain_keyword` 仍为字面子串匹配并保留融合条目的尾点。
 > 更新于 2026-11-28（上次复核 2026-10-28）。官方稳定版已到 1.14.6，1.15 预发布改变了默认 TUN 协议栈。版本及导入边界见下文。
 
 <a id="compatibility-review-2026-11-28"></a>

@@ -20,7 +20,7 @@ function count(source, regex) {
   return (source.match(regex) || []).length;
 }
 
-test('FlClash Concord profile is a complete 55-group profile aligned with the v6.0.31 source graph', () => {
+test('FlClash Concord profile is a complete 55-group profile aligned with the current source graph', () => {
   const source = read(concordFile);
   const header = source.split('\n').slice(0, 12).join('\n');
   assert.match(header, new RegExp(`FlClash Concord ${SOURCE_GRAPH_VERSION.replace(/\./g, '\\.')}-concord\\.\\d+`));

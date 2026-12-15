@@ -1,5 +1,9 @@
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,a.nel.cloudflare.com
+DOMAIN-SUFFIX,claudeassets.com
+DOMAIN-SUFFIX,claudecdn.com
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,lmsudio.ai
@@ -37,6 +41,8 @@ DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,app-measurement.net
 DOMAIN-SUFFIX,c.gle
 DOMAIN-SUFFIX,fp-us-tmobile.rcs.telephony.goog
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,alt1-mtalk.google.com
 DOMAIN-SUFFIX,alt2-mtalk.google.com
 DOMAIN-SUFFIX,alt3-mtalk.google.com
@@ -114,12 +120,8 @@ IP-CIDR,172.253.122.188/32,no-resolve
 IP-CIDR,209.85.233.188/32,no-resolve
 IP-CIDR,23.41.4.0/22,no-resolve
 DOMAIN-KEYWORD,chatgpt
-DOMAIN-KEYWORD,datadoghq
 DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,edgeassetservice
-DOMAIN-KEYWORD,gmail
-DOMAIN-KEYWORD,antigravity
 PROCESS-NAME,LM Studio
 PROCESS-NAME,grok
 PROCESS-NAME,Code Helper

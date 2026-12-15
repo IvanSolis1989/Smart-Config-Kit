@@ -20,6 +20,8 @@ function model(rows) {
 test('domain boundary and a single legal DNS tail dot preserve exact/suffix meaning', () => {
   assert.equal(matchEntry('DOMAIN-SUFFIX,me.com', { host: 'www.wegame.com.cn' }).status, 'no-match');
   assert.equal(matchEntry('DOMAIN-KEYWORD,me.com', { host: 'www.wegame.com.cn' }).status, 'match');
+  assert.equal(matchEntry('DOMAIN-KEYWORD,analytics.', { host: 'analyticsvidhya.com' }).status, 'no-match');
+  assert.equal(matchEntry('DOMAIN-KEYWORD,analytics.', { host: 'www.analytics.google.com' }).status, 'match');
   assert.equal(matchEntry('DOMAIN-SUFFIX,example.com', { host: 'notexample.com' }).status, 'no-match');
   assert.equal(matchEntry('DOMAIN,example.com', { host: 'EXAMPLE.COM.' }).status, 'match');
   assert.equal(matchEntry('DOMAIN,example.com', { host: 'child.example.com' }).status, 'no-match');

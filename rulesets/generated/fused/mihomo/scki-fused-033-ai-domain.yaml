@@ -1,6 +1,8 @@
 payload:
   - "+.cerebras.ai"
   - "+.a.nel.cloudflare.com"
+  - "+.claudeassets.com"
+  - "+.claudecdn.com"
   - "+.claude.com"
   - "+.claudeusercontent.com"
   - "+.muse.ai"

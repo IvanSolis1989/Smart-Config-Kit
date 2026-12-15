@@ -202,7 +202,6 @@ domain_suffix_set:
   - "windsurf.com"
   - "zed.dev"
 domain_keyword_set:
-  - "datadog"
   - "chatgpt-async-webps-prod"
 domain_regex_set:
   - "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"

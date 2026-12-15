@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.31';
+const SOURCE_GRAPH_VERSION = 'v6.0.32';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -158,6 +158,11 @@ const GENERIC_INTL_EDGE_FALLBACK_RULES = [
   `RULE-SET,jwplayer,${BIZ.INTL_SITE}`,
   `DOMAIN-SUFFIX,letsencrypt.org,${BIZ.INTL_SITE}`,
   `DOMAIN-SUFFIX,lencr.org,${BIZ.INTL_SITE}`,
+  // v6.0.32 TLD-GUARD: keep generic UK and Montserrat `.ms` domains in the
+  // international fallback instead of inheriting the UK streaming mirror or the
+  // geosite:cn `+.ms` catch-all; specific streaming/Microsoft/Google rules win earlier.
+  `DOMAIN-SUFFIX,uk,${BIZ.INTL_SITE}`,
+  `DOMAIN-SUFFIX,ms,${BIZ.INTL_SITE}`,
   `RULE-SET,proxy,${BIZ.INTL_SITE}`,
 ];
 const GENERIC_INTL_NETWORK_FALLBACK_RULES = [
@@ -274,8 +279,8 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
   },
   'vpsdance-ai-coding': {
     // Bare telemetry/vendor keywords matched unrelated hosts: certsentry.com,
-    // twistedsifter.com/sifted.eu (sift) and openaire.eu (openai).
-    dropDomainKeywords: ['sentry', 'sift', 'openai'],
+    // twistedsifter.com/sifted.eu (sift), openaire.eu (openai) and datadog.*.
+    dropDomainKeywords: ['sentry', 'sift', 'openai', 'datadog'],
     dropEntriesExact: [
       '+.byteoversea.com', 'DOMAIN-SUFFIX,byteoversea.com',
       '+.awsstatic.com', 'DOMAIN-SUFFIX,awsstatic.com',
@@ -296,13 +301,49 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
       'staging-bing-int.com', 'bing.com.cn',
     ],
     // grok/openai/colab are likewise too broad (ngrok, openaire.eu, ecolab.com);
-    // explicit provider/mirror suffixes carry the real AI services.
-    dropDomainKeywords: ['copilot', 'bing', 'google', 'goog', 'grok', 'openai', 'colab'],
+    // datadoghq belongs to Datadog tooling (the verified ChatGPT intake host is
+    // kept exact in scki-adfp-ai), gmail is not an AI service and antigravity's
+    // official domains are already explicit in this provider and the Google
+    // guard. Christo/Jeanne-Claude art sites and gmail.org variants also show
+    // the claude/gmail keywords are not production-scoped.
+    dropDomainKeywords: [
+      'copilot', 'bing', 'google', 'goog', 'grok', 'openai', 'colab',
+      'datadoghq', 'gmail', 'antigravity',
+    ],
+    // Keep Claude asset/CDN hosts that relied on the bare `claude` keyword;
+    // claude.app/site/dev/mcpcontent are already explicit in later AI providers.
+    replaceDomainKeywords: {
+      claude: ['DOMAIN-SUFFIX,claudeassets.com', 'DOMAIN-SUFFIX,claudecdn.com'],
+    },
   },
   'szkane-web3': {
     // okx.com stays covered by its explicit suffix; the bare keyword matched
     // unrelated hosts such as gimokxo.org.
     dropDomainKeywords: ['okx'],
+  },
+  'szkane-developer': {
+    // The vendor list already names npm/yarn/terraform/pypi/crates/docker/gitlab
+    // registries explicitly; the bare `registry` keyword only captured
+    // myregistry.com, dupontregistry.com, landregistry.gov.uk and registry.qa.
+    dropDomainKeywords: ['registry'],
+  },
+  'skygo': {
+    // Replace the substring keyword with the official Sky Go/de-brand suffixes
+    // so skygolf.com, seatoskygondola.com and skygo.mn stay out of EU streaming.
+    replaceDomainKeywords: {
+      skygo: ['DOMAIN-SUFFIX,skygo.com', 'DOMAIN-SUFFIX,sky.de', 'DOMAIN-SUFFIX,sky.it'],
+    },
+  },
+  'cn': {
+    // MetaCubeX geosite:cn carries bare TLD-like entries `+.ms` and `+.full`.
+    // `.ms` is Montserrat (Microsoft shortlinks are matched by earlier providers)
+    // and `.full` is not a Chinese service suffix; both leaked into CN site.
+    dropDomainSuffixes: ['ms', 'full'],
+  },
+  'advertising': {
+    // Official PancakeSwap hosts are already mapped to Crypto by the
+    // cryptocurrency provider; the bare keyword blocked the exchange as an ad.
+    dropDomainKeywords: ['pancakeswap'],
   },
   'acc-vf-revolut': {
     // Explicit Revolut suffixes remain; the bare keyword captured unrelated

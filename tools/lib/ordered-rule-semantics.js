@@ -91,7 +91,11 @@ function matchEntry(entry, probe = {}, { mode = 'full', predicate = false, force
     if (!value) return result('unknown', `${type} payload missing`);
     if (type === 'DOMAIN-REGEX') return result('unknown', 'DOMAIN-REGEX requires the core RE2 engine; JS RegExp is not substituted');
     if (value.endsWith('..')) return result('unknown', 'malformed domain payload');
-    const candidate = value.toLowerCase().replace(/\.$/, '');
+    // DOMAIN-KEYWORD is a substring matcher: a trailing dot is significant
+    // (`analytics.` must not match analyticsvidhya.com). Only real domain forms
+    // treat one trailing dot as an absolute-DNS terminator.
+    const lowered = value.toLowerCase();
+    const candidate = type === 'DOMAIN-KEYWORD' ? lowered : lowered.replace(/\.$/, '');
     if (type === 'DOMAIN-PAYLOAD') return matchDomainPayload(candidate, host);
     const matches = type === 'DOMAIN' ? host === candidate
       : type === 'DOMAIN-SUFFIX' ? host === candidate || host.endsWith(`.${candidate}`)

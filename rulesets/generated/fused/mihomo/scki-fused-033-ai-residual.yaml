@@ -1,11 +1,7 @@
 payload:
   - "DOMAIN-KEYWORD,chatgpt"
-  - "DOMAIN-KEYWORD,datadoghq"
   - "DOMAIN-KEYWORD,anthropic"
-  - "DOMAIN-KEYWORD,claude"
   - "DOMAIN-KEYWORD,edgeassetservice"
-  - "DOMAIN-KEYWORD,gmail"
-  - "DOMAIN-KEYWORD,antigravity"
   - "PROCESS-NAME,LM Studio"
   - "PROCESS-NAME,grok"
   - "PROCESS-NAME,Code Helper"

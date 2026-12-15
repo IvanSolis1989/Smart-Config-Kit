@@ -63,7 +63,7 @@ test('all generic CDN, geolocation and region fallbacks stay after domestic auth
     .map(({ index }) => index);
 
   assert.ok(anchorIndex >= 0, 'domestic authority anchor must exist');
-  assert.equal(genericIndexes.length, 43, 'generic fallback inventory must include every shared edge/CDN/geo rule');
+  assert.equal(genericIndexes.length, 45, 'generic fallback inventory must include every shared edge/CDN/geo/TLD-guard rule');
   assert.ok(genericIndexes.every((index, position) => graph.rules.filter((rule) => rule === GENERIC_INTL_FALLBACK_RULES[position]).length === 1), 'generic fallback inventory rules must not be injected twice');
   assert.ok(genericIndexes.every((index) => index > anchorIndex), 'every generic fallback must follow domestic authority');
   assert.equal(regionalIndexes.length, 32, 'all 16 non-China regions must retain domain and IP fallbacks');

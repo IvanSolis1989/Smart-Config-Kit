@@ -2,12 +2,13 @@
 # Source id: provider-scki-fused-010-ad-residual
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml
 domain_keyword_set:
-  - "analytics"
+  - "analytics."
   - "api-dns"
   - "api.dns"
   - "apidns"
-  - "app-log"
-  - "applog"
+  - "app-analytics"
+  - "app-log."
+  - "applog."
   - "chanct"
   - "dns-api"
   - "dns.api"
@@ -22,7 +23,7 @@ domain_keyword_set:
   - "https.dns"
   - "httpsdns"
   - "ifcert.cn"
-  - "ios-log"
-  - "ioslog"
-  - "pc-log"
-  - "pclog"
+  - "ios-log."
+  - "ioslog."
+  - "pc-log."
+  - "pclog."

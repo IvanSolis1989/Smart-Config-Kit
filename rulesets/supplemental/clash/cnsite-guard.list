@@ -8,3 +8,5 @@ DOMAIN-SUFFIX,hexun.com
 DOMAIN-SUFFIX,variflight.com
 # Youdao QAnything is a domestic service; keep it on the domestic policy.
 DOMAIN-SUFFIX,qanything.ai
+# v6.0.32 AISOULER-DOMESTIC: domestic IoT endpoint used in AIsouler/MyClash prefixRules.
+DOMAIN-SUFFIX,ctaiot.com

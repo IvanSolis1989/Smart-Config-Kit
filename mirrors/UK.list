@@ -3,8 +3,11 @@
 # support USER-AGENT rules and emits
 #   `parse classical rule [USER-AGENT,BBCiPlayer*] error: unsupported rule type: USER-AGENT`.
 # BBC iPlayer domain coverage is already provided by MetaCubeX geosite:bbc (metaDomain('bbc')).
-DOMAIN-SUFFIX,uk
-DOMAIN-SUFFIX,co.uk
+# v6.0.32 TLD-GUARD: dropped DOMAIN-SUFFIX,uk and DOMAIN-SUFFIX,co.uk. This mirror
+# belongs to the EU streaming segment; the bare suffixes captured all UK sites
+# (gov.uk, ac.uk, banks, press). Generic `.uk` now falls through to the international
+# fallback rule in routing-graph.js after earlier streaming rules, so BBC/ITV/Sky Go
+# still reach EU streaming while gov.uk/co.uk reach 国外网站.
 
 # BBCiPlayer
 DOMAIN-KEYWORD,bbcfmt

@@ -5,6 +5,7 @@
 
 
 > 复核于 2026-12-15：v2rayN 稳定版仍为 7.25.6，Xray-core 为 v26.11.9。8.0.x 预发布将路由规则条件改为 AND 语义；生成的稳定版 Xray 路由规则不变。
+> 2026-12-15 复核（v6.0.32）：v2rayN 8.0.5 预发布新增 WebUI/无头 WebAPI、订阅域名预解析、MASQUE/WARP、XDRIVE 传输及 SRS rule-set 名称路径穿越校验；Xray-core main 补充 XDRIVE 传输修复。上述变化不改变 7.25.6/Xray v26.11.9 稳定版路由 JSON；`DOMAIN-KEYWORD` 继续映射为 Xray `keyword:` 字面子串形式。
 > 更新于 2026-11-28。本次核对 App 导入格式、Xray 内核规则和 Hysteria 2 出站。
 
 <a id="current-review"></a>

@@ -26,3 +26,14 @@ DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN,down.qq.com
 DOMAIN,dldir1.qq.com
 DOMAIN-KEYWORD,lol-wegame-client-
+# v6.0.32 AISOULER-DOWNLOAD: archived blackmatrix7 Download omitted these
+# download-client processes; reviewed from AIsouler/MyClash Rules/DownloadApps.txt (MIT).
+PROCESS-NAME,aria2
+PROCESS-NAME,aria2.exe
+PROCESS-NAME,DownloadSDKServer.exe
+PROCESS-NAME,nvcontainer.exe
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,ThunderVIP.exe
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,transmission-daemon.exe
+PROCESS-NAME,transmission-qt.exe

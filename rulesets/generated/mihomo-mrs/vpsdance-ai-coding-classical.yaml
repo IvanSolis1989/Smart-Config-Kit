@@ -18,6 +18,5 @@ payload:
   - "PROCESS-NAME,Windsurf"
   - "PROCESS-NAME,Windsurf.exe"
   - "PROCESS-NAME,windsurf"
-  - "DOMAIN-KEYWORD,datadog"
   - "DOMAIN-KEYWORD,chatgpt-async-webps-prod"
   - "DOMAIN-REGEX,^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"

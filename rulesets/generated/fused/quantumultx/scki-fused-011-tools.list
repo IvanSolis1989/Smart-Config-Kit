@@ -43,3 +43,5 @@ host-suffix, ngrok-agent.com
 host-suffix, ngrok-cname.com
 host-suffix, announcekit.app
 host-suffix, announcekit.co
+host-suffix, datadoghq.com
+host-suffix, helm.sh

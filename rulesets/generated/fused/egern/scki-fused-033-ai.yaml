@@ -11,6 +11,10 @@ domain_set:
 domain_suffix_set:
   - "cerebras.ai"
   - "a.nel.cloudflare.com"
+  - "claudeassets.com"
+  - "claudecdn.com"
+  - "claude.com"
+  - "claudeusercontent.com"
   - "muse.ai"
   - "recraft.ai"
   - "lmsudio.ai"
@@ -48,6 +52,8 @@ domain_suffix_set:
   - "app-measurement.net"
   - "c.gle"
   - "fp-us-tmobile.rcs.telephony.goog"
+  - "antigravity-unleash.goog"
+  - "antigravity.google"
   - "alt1-mtalk.google.com"
   - "alt2-mtalk.google.com"
   - "alt3-mtalk.google.com"
@@ -102,12 +108,8 @@ domain_suffix_set:
   - "xai.chronosphere.io"
 domain_keyword_set:
   - "chatgpt"
-  - "datadoghq"
   - "anthropic"
-  - "claude"
   - "edgeassetservice"
-  - "gmail"
-  - "antigravity"
   - "ciciai"
 ip_cidr_set:
   - "64.233.177.188/32"

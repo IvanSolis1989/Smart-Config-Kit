@@ -5,6 +5,10 @@
       "domain_suffix": [
         "cerebras.ai",
         "a.nel.cloudflare.com",
+        "claudeassets.com",
+        "claudecdn.com",
+        "claude.com",
+        "claudeusercontent.com",
         "muse.ai",
         "recraft.ai",
         "lmsudio.ai",
@@ -42,6 +46,8 @@
         "app-measurement.net",
         "c.gle",
         "fp-us-tmobile.rcs.telephony.goog",
+        "antigravity-unleash.goog",
+        "antigravity.google",
         "alt1-mtalk.google.com",
         "alt2-mtalk.google.com",
         "alt3-mtalk.google.com",
@@ -125,12 +131,8 @@
       ],
       "domain_keyword": [
         "chatgpt",
-        "datadoghq",
         "anthropic",
-        "claude",
         "edgeassetservice",
-        "gmail",
-        "antigravity",
         "ciciai"
       ]
     },
