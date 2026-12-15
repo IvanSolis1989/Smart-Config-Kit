@@ -342,7 +342,7 @@ async function publish(plan, { temporary, mihomoBin, singBoxBin, receiptPath, re
     generated_srs_files: rows.filter(row => row.files.sing_box).length, segments: rows };
   manifest.optimization = { ...manifest.optimization, input: rows.reduce((n, row) => n + row.optimization.input, 0), output: rows.reduce((n, row) => n + row.optimization.output, 0) };
   manifest.optimization.removed = manifest.optimization.input - manifest.optimization.output;
-  for (const key of ['exactDuplicates', 'domainSubsumed', 'cidrSubsumed', 'normalized', 'globalExactDuplicates']) manifest.optimization[key] = rows.reduce((n, row) => n + (row.optimization[key] || 0), 0);
+  for (const key of ['exactDuplicates', 'domainSubsumed', 'keywordSubsumed', 'cidrSubsumed', 'cidrMerged', 'normalized', 'globalExactDuplicates']) manifest.optimization[key] = rows.reduce((n, row) => n + (row.optimization[key] || 0), 0);
   manifest.traffic_source_fingerprint = staged.trafficSourceFingerprint();
   manifest.payload_fingerprint = staged.fusedPayloadReceipt().digest;
   fs.writeFileSync(path.join(stage, FUSED, 'manifest.json'), json(manifest));

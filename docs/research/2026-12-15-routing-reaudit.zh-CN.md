@@ -60,3 +60,13 @@ mihomo 1.19.35、Clash Party 2.0.5、CMFA 2.11.38、OpenClash 0.48.002、FlClash
 - **Qualtrics**（`qualtrics.com`）被 Intel provider 误送下载更新，现锚定到工具守卫。
 
 v6.0.29 已重新生成全部产物并刷新 REFERENCE 与 README；17 组客户端 README 现均标注当前产物版本 `v6.0.29-*`、Build `2026-12-15` 及 2026-12-15 客户端版本说明。
+
+## v6.0.30 深度优化器、Xray QUIC 修复与社区调研（2026-12-15）
+- **融合优化器**：新增同族、同类型、同修饰符的 CIDR 兄弟网精确合并（只有单边半网时不合并，不扩大覆盖）与纯字面量  包含去重（跳过通配符）。重建后的 manifest 统计为 、、。
+- **provider 归一化**：裸写法  /  /  /  现同样遵循 ， 中残留的裸 Bing 条目也被剔除。
+- **关键词误捕守卫**：、、、、、（裸关键词  /  /  /  /  / ）锚定到国外网站守卫。
+- **GitHub 下载资产**： 与 5 个 GitHub production S3 桶锚定到工具守卫，优先于更早的  国外网站后缀；探针确认已归工具组。
+- **DNS 基线**：Mihomo 系 fake-ip-filter 补入 、、 与 ；Stash 与 Meow 从 CMFA 继承。
+- **代码复核修复**：v2rayN Xray JSON 中  此前被错误展平为 ，导致 QUIC 阻断语义反转；现改为 ，并补充回归测试与合同检查。
+- **社区调研**：除 GitHub 规则仓库外，复核了 Reddit、linux.do、V2EX 与技术博客，并再次核对 2026-12-15 客户端版本；未发现更新的稳定版客户端或独特规则类别。系统级 Private DNS、浏览器 DoH、IPv6 与 SVCB 的 DNS 验证说明已补入 [DNS 指南](../guide/dns-and-verification.zh-CN.md)。
+- 全部客户端产物、README 与 CHANGELOG 已刷新为 v6.0.30。

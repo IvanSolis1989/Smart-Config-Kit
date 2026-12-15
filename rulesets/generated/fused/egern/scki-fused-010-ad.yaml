@@ -424129,8 +424129,6 @@ domain_keyword_set:
   - "dnsapi"
   - "dns-api"
   - "dns.api"
-  - ".analytics.com"
-  - "app-analytics"
   - "analytics"
   - "pclog"
   - "applog"

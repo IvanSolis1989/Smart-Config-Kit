@@ -63,9 +63,49 @@ test('same-policy optimization removes exact and safely subsumed rules', () => {
     output: 6,
     exactDuplicates: 1,
     domainSubsumed: 3,
+    keywordSubsumed: 0,
     cidrSubsumed: 1,
+    cidrMerged: 0,
     normalized: 4,
   });
+});
+test('exact sibling CIDRs collapse to their supernet without crossing modifiers or families', () => {
+  const result = optimizeEntries([
+    'IP-CIDR,192.0.2.0/25',
+    'DOMAIN,example.com',
+    'IP-CIDR,192.0.2.128/25',
+    'IP-CIDR,198.51.100.0/25,no-resolve',
+    'IP-CIDR,198.51.100.128/25',
+    'IP-CIDR6,2001:db8::/65',
+    'IP-CIDR6,2001:db8:0:0:8000::/65',
+    'IP-CIDR,203.0.113.0/26',
+  ]);
+  assert.deepEqual(result.entries, [
+    'IP-CIDR,192.0.2.0/24',
+    'DOMAIN,example.com',
+    'IP-CIDR,198.51.100.0/25,no-resolve',
+    'IP-CIDR,198.51.100.128/25',
+    'IP-CIDR6,2001:db8::/64',
+    'IP-CIDR,203.0.113.0/26',
+  ]);
+  assert.equal(result.stats.cidrMerged, 2);
+  assert.equal(result.stats.cidrSubsumed, 0);
+  const singleSupernetGuard = optimizeEntries(['IP-CIDR,192.0.2.0/25', 'IP-CIDR,198.51.100.0/27']);
+  assert.deepEqual(singleSupernetGuard.entries, ['IP-CIDR,192.0.2.0/25', 'IP-CIDR,198.51.100.0/27']);
+  assert.equal(singleSupernetGuard.stats.cidrMerged, 0);
+});
+test('pure literal keyword containment removes only provably covered keywords', () => {
+  const result = optimizeEntries([
+    'DOMAIN-KEYWORD,google',
+    'DOMAIN-KEYWORD,googleapis',
+    'DOMAIN-KEYWORD,googleapis-special',
+    'DOMAIN-KEYWORD,goog*',
+  ]);
+  assert.deepEqual(result.entries, [
+    'DOMAIN-KEYWORD,google',
+    'DOMAIN-KEYWORD,goog*',
+  ]);
+  assert.equal(result.stats.keywordSubsumed, 2);
 });
 
 test('GEOIP expansion is target-specific and resolver failures are fatal', async () => {

@@ -18,9 +18,9 @@ const PASSWALL_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall/shunt-rul
 const PASSWALL2_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall2/shunt-rules');
 
 const BUILD_DATE = '2026-12-15';
-const V2RAYN_VERSION = 'v6.0.29-v2n.19';
-const PASSWALL_VERSION = 'v6.0.29-pw.20';
-const PASSWALL2_VERSION = 'v6.0.29-pw2.20';
+const V2RAYN_VERSION = 'v6.0.30-v2n.20';
+const PASSWALL_VERSION = 'v6.0.30-pw.21';
+const PASSWALL2_VERSION = 'v6.0.30-pw2.21';
 
 const DIRECT_POLICIES = new Set([
   'DIRECT',
@@ -333,13 +333,13 @@ function renderInlineXrayRule(rule, index) {
     const policy = parts[2];
     const portMatch = body.match(/DST-PORT,([0-9-]+)/);
     const networkMatch = body.match(/NETWORK,([A-Z]+)/);
-    const geositeMatch = body.match(/GEOSITE,([^)]+)/);
-    const ruleSetMatch = body.match(/RULE-SET,([^)]+)/);
     const isNotCn = /NOT,\(\(GEOSITE,cn\)\)/.test(body);
+    const geositeMatch = isNotCn ? null : body.match(/GEOSITE,([^)]+)/);
+    const ruleSetMatch = body.match(/RULE-SET,([^)]+)/);
     const domain = [];
-    if (geositeMatch) domain.push(`geosite:${geositeMatch[1]}`);
+    if (isNotCn) domain.push('geosite:geolocation-!cn');
+    else if (geositeMatch) domain.push(`geosite:${geositeMatch[1]}`);
     else if (ruleSetMatch && ['apple', 'microsoft'].includes(ruleSetMatch[1])) domain.push(`geosite:${ruleSetMatch[1]}`);
-    else if (isNotCn) domain.push('geosite:geolocation-!cn');
     if (!portMatch || domain.length === 0) return null;
     return {
       id: `scki-inline-${String(index).padStart(3, '0')}-and`,

@@ -50,8 +50,7 @@ host-suffix, mtg.now.com
 ip-cidr, 45.43.32.234/32, no-resolve
 ip-cidr, 103.151.150.0/23, no-resolve
 ip-cidr, 119.29.29.29/32, no-resolve
-ip-cidr, 128.1.62.200/32, no-resolve
-ip-cidr, 128.1.62.201/32, no-resolve
+ip-cidr, 128.1.62.200/31, no-resolve
 ip-cidr, 150.116.92.250/32, no-resolve
 ip-cidr, 164.52.33.178/32, no-resolve
 ip-cidr, 164.52.33.182/32, no-resolve

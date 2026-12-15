@@ -1,3 +1,11 @@
 # api.github.com is a shared GitHub API endpoint, not an AI-only endpoint.
 # Process-scoped Copilot traffic is handled by source-graph AND rules before this set.
 DOMAIN,api.github.com
+# v6.0.30 GITHUB-S3-GUARD: release/asset buckets previously fell through to the
+# earlier amazonaws.com intl-site suffix before the later GitHub provider ran.
+DOMAIN,github-cloud.s3.amazonaws.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
+DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com

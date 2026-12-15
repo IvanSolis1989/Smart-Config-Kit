@@ -15,6 +15,10 @@ const advertising = '🛑 广告拦截';
 
 test('Dola and Trae keep AI routing while unrelated shared domains leave it', () => {
   assert.deepEqual(normalizeMihomoMrsProviderEntries('szkane-ai', [
+    '+.bing.com', '*.bing.com', '.bing.com', 'bing.com',
+    'DOMAIN-SUFFIX,bing.com', 'DOMAIN,bing.com',
+  ]), []);
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('szkane-ai', [
     'DOMAIN-SUFFIX,usefathom.com', '+.usefathom.com', 'DOMAIN-SUFFIX,muse.ai',
   ]), ['DOMAIN-SUFFIX,muse.ai']);
   const mirror = read('mirrors/CiciAi.list');

@@ -16,6 +16,12 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.30 (2026-12-15)
+- ★ OPTIMIZER：融合规则优化器新增同族同修饰符 CIDR 兄弟网精确合并（supernet aggregation）与纯字面量 DOMAIN-KEYWORD 包含去重（跳过通配），manifest 新增 `cidrMerged`/`keywordSubsumed` 统计；全量重建 provider 更瘦且确定性更强；sing-box intl-site 目标规则集由 950,152 条压缩至 149,843 条（801,736 次精确兄弟合并）。
+- ★ KEYWORD-GUARD：`star-telegram.com`、`staradvertiser.com`、`revolutiongolf.com`、`guzelleselim.com`、`fastcolabs.com`、`apnewsregistry.com` 被裸关键词 `telegram`/`advert`/`revolut`/`zelle`/`colab`/`registry` 误捕，已锚定到国外网站守卫。
+- ★ GITHUB-S3 & NTP：GitHub release/asset S3 桶锚定到工具守卫（修复被更早 `amazonaws.com` 国外网站抢走）；Mihomo 系 fake-ip-filter 补入 `+.ntp.org.cn`、`+.time.edu.cn`、`time1.cloud.tencent.com`、`captive.apple.com`。
+- ★ XRAY-QUIC：修复 v2rayN Xray JSON 对  QUIC 守卫的错误展平（原误映射为 ，语义反转），现映射  并补回归测试与合同检查；归一化同步处理裸域名写法的后缀剔除。
+- 全客户端重新生成 v6.0.30 并刷新 README/CHANGELOG；详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.29 (2026-12-15)
 - ★ PREREPAIR-DIRECT：从广告 provider `acc-prerepaireasyprivacy` 移出 Step 1 直连修正 28 条（`msftncsi.com`、`msftconnecttest.com`、`i4.cn`、`byteimg.com`、ByteGecko、淘宝/360/百度/qchannel/sc.com/17track/dmallcdn/todesk/aqara 等）到 `scki-local-direct`；`click.redditmail.com` 归社交守卫。
 - ★ BING-GOOGLE：从 `szkane-ai` 移除 Bing 后缀，Bing 搜索归工具组 `bing` provider（Copilot 主机仍走 AI）；新增内联 `DOMAIN-KEYWORD,google`，Google 国家域名归 Google 组。

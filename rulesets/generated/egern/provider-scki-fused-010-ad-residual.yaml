@@ -2,12 +2,10 @@
 # Source id: provider-scki-fused-010-ad-residual
 # Source URL: https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml
 domain_keyword_set:
-  - ".analytics.com"
   - "analytics"
   - "api-dns"
   - "api.dns"
   - "apidns"
-  - "app-analytics"
   - "app-log"
   - "applog"
   - "chanct"

@@ -45222,8 +45222,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "b5f08e51ef55461fd43d3bdc84e401e8aabbdfe897572686685ecd9c32c8c229",
-          "bytes": 184
+          "sha256": "52e6379a05cf9d8ec79ffd3f881b8452a7fa6daecff537ca0b0d505b63e39531",
+          "bytes": 704
         },
         "source": {
           "id": "scki",
@@ -45246,14 +45246,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 1
+          "domain": 7
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-github-api-tools.mrs",
-            "entries": 1,
+            "entries": 7,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45264,8 +45264,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "fb1fba97ef198c62701935da54b0a4c934828cd674e363a20e96c32ef09a216a",
-                "bytes": 55
+                "sha256": "4f9919bfeccaaae4a1638bf9acb2e3bfccf75e285757e12bb5b087fd2368dec6",
+                "bytes": 264
               },
               "source": {
                 "id": "repository-local",
@@ -45294,8 +45294,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "fb1fba97ef198c62701935da54b0a4c934828cd674e363a20e96c32ef09a216a",
-                "bytes": 55
+                "sha256": "4f9919bfeccaaae4a1638bf9acb2e3bfccf75e285757e12bb5b087fd2368dec6",
+                "bytes": 264
               },
               "source": {
                 "id": "repository-local",
@@ -45807,8 +45807,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "6eb3004467227c137c204911d0d650b2d778d5be08f96a617035b47632a6ce91",
-          "bytes": 528
+          "sha256": "5a5d0ad5aa2507a9605beb106def5cd69407cdd7ee2e384cf178da98c641c643",
+          "bytes": 860
         },
         "source": {
           "id": "scki",
@@ -45831,14 +45831,14 @@
       "conversion": {
         "status": "converted",
         "type_counts": {
-          "domain": 3
+          "domain": 9
         },
         "reason": null,
         "outputs": [
           {
             "behavior": "domain",
             "file": "scki-intl-site-guard.mrs",
-            "entries": 3,
+            "entries": 9,
             "output_receipt": {
               "schema_version": 1,
               "requested_url": null,
@@ -45849,8 +45849,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f3d1c65e72c13a4ae15ea699cfa3f54f013f133b750a801ba43172febab62dae",
-                "bytes": 106
+                "sha256": "d9b4a62f25392bd8121f4ee0be31d4239f930648a77e20d95fa28ba434315a1a",
+                "bytes": 191
               },
               "source": {
                 "id": "repository-local",
@@ -45879,8 +45879,8 @@
               "verification": "content-sha256",
               "content_normalization": "raw-bytes",
               "content": {
-                "sha256": "f3d1c65e72c13a4ae15ea699cfa3f54f013f133b750a801ba43172febab62dae",
-                "bytes": 106
+                "sha256": "d9b4a62f25392bd8121f4ee0be31d4239f930648a77e20d95fa28ba434315a1a",
+                "bytes": 191
               },
               "source": {
                 "id": "repository-local",

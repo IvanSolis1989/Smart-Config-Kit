@@ -124,3 +124,13 @@ systemic bug and several single-domain misroutes:
 All artifacts, REFERENCE files and README files were regenerated or refreshed
 for v6.0.29; all 17 client README pairs now show the current artifact version
 `v6.0.29-*`, Build `2026-12-15` and the 2026-12-15 client version notes.
+
+## v6.0.30 deep optimizer, Xray QUIC fix and community sweep (2026-12-15)
+- **Fused optimizer**: exact sibling CIDR supernet aggregation (same family, type and modifier only; single half-prefixes are left untouched) and pure literal  containment pruning (wildcard tokens skipped). The rebuilt manifest reports , , ; no rule coverage is widened.
+- **Provider normalization**: bare  /  /  /  entries now obey , so the bare Bing entries in  are dropped as well.
+- **Keyword-overreach guards**: , , , ,  and  (bare  /  /  /  /  /  keywords) are pinned to the international-site guard.
+- **GitHub release assets**:  and the five GitHub production S3 buckets are pinned to the Tools guard ahead of the earlier  international-site suffix;  now probes to Tools.
+- **DNS baseline**: Mihomo-family fake-ip-filter adds , ,  and ; Stash and Meow inherit the CMFA list.
+- **Code-review fix**: the  rule previously flattened to  in v2rayN Xray JSON, inverting the QUIC policy. It now maps to  with a regression test and contract check.
+- **Community sweep**: GitHub rule repositories, Reddit, linux.do, V2EX and technical blogs were checked alongside the 2026-12-15 client releases; no newer stable client release or unique rule category was found. DNS verification notes for system-level Private DNS / browser DoH / IPv6 / SVCB were added to the [DNS guide](../guide/dns-and-verification.md).
+- All client artifacts, README files and CHANGELOG entries were refreshed for v6.0.30.

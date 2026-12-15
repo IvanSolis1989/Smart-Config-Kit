@@ -97,6 +97,25 @@ test('unrepresentable headless rows fail without replacing the existing v2rayN f
 });
 
 
+test('NOT GEOSITE,cn QUIC guard flattens to geolocation-!cn instead of geosite:cn', (t) => {
+  const { root, writeSource, output, generate } = createFixture(t);
+  writeSource(fixtureSegment, [{ domain: ['first.example'] }]);
+  const cp = path.join(root, 'Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js');
+  fs.writeFileSync(cp, `const MIHOMO_FUSED_RULES = ${JSON.stringify([
+    `RULE-SET,${fixtureSegment}-domain,DIRECT`,
+    'AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((GEOSITE,cn)))),REJECT',
+    `RULE-SET,${secondSegment}-domain,PROXY`,
+    'MATCH,PROXY',
+  ])}\n`);
+  generate();
+  const rules = JSON.parse(fs.readFileSync(output, 'utf8'));
+  const guard = rules.find((rule) => rule.remarks && rule.remarks.includes('NOT,((GEOSITE,cn))'));
+  assert.ok(guard);
+  assert.equal(guard.outboundTag, 'block');
+  assert.deepEqual(guard.domain, ['geosite:geolocation-!cn']);
+  assert.equal(guard.port, '443');
+  assert.equal(guard.network, 'udp');
+});
 test('Passwall and Passwall2 retain the asset revision and a literal SRS suffix in every output', (t) => {
   const { root, writeSource, generate } = createFixture(t);
   writeSource(fixtureSegment, [{ ip_cidr: ['192.0.2.0/24'] }]);

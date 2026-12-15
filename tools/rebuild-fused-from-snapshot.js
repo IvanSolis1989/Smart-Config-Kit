@@ -1047,7 +1047,9 @@ function simpleTargetOptimization(count) {
     output: count,
     exactDuplicates: 0,
     domainSubsumed: 0,
+    keywordSubsumed: 0,
     cidrSubsumed: 0,
+    cidrMerged: 0,
     normalized: 0,
     globalExactDuplicates: 0,
   };
@@ -1065,12 +1067,14 @@ function simpleRawOptimization(values) {
       output: count,
       exactDuplicates: 0,
       domainSubsumed: 0,
+      keywordSubsumed: 0,
       cidrSubsumed: 0,
+      cidrMerged: 0,
       normalized: 0,
       globalExactDuplicates: 0,
     };
   }
-  return { input: output, output, exactDuplicates: 0, domainSubsumed: 0, cidrSubsumed: 0, normalized: 0, removed: 0, buckets, globalExactDuplicates: 0 };
+  return { input: output, output, exactDuplicates: 0, domainSubsumed: 0, keywordSubsumed: 0, cidrSubsumed: 0, cidrMerged: 0, normalized: 0, removed: 0, buckets, globalExactDuplicates: 0 };
 }
 
 function updateAffectedManifest({ baselineManifest, probeManifest, rawRecords, textRecords, egernRecords, singBoxRecords }) {

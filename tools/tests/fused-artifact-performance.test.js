@@ -311,7 +311,9 @@ test('generated Clash and Surge payloads contain no removable duplicate rules', 
       assert.equal(optimized.stats.normalized, 0, `${platform}/${file} contains non-canonical rules`);
       assert.equal(optimized.stats.exactDuplicates, 0, `${platform}/${file} contains exact duplicates`);
       assert.equal(optimized.stats.domainSubsumed, 0, `${platform}/${file} contains subsumed domains`);
+      assert.equal(optimized.stats.keywordSubsumed, 0, `${platform}/${file} contains subsumed keywords`);
       assert.equal(optimized.stats.cidrSubsumed, 0, `${platform}/${file} contains subsumed CIDRs`);
+      assert.equal(optimized.stats.cidrMerged, 0, `${platform}/${file} contains mergeable sibling CIDRs`);
     }
   }
 });
@@ -456,7 +458,9 @@ test('generated Egern payloads contain no removable duplicate rules', () => {
     const optimized = optimizeEntries(entries);
     assert.equal(optimized.stats.exactDuplicates, 0, `egern/${file} contains exact duplicates`);
     assert.equal(optimized.stats.domainSubsumed, 0, `egern/${file} contains subsumed domains`);
+    assert.equal(optimized.stats.keywordSubsumed, 0, `egern/${file} contains subsumed keywords`);
     assert.equal(optimized.stats.cidrSubsumed, 0, `egern/${file} contains subsumed CIDRs`);
+    assert.equal(optimized.stats.cidrMerged, 0, `egern/${file} contains mergeable sibling CIDRs`);
   }
 });
 

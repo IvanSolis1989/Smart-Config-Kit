@@ -12166,7 +12166,7 @@ ip-cidr, 158.94.212.0/23, no-resolve
 ip-cidr, 159.53.1.0/24, no-resolve
 ip-cidr, 159.53.2.0/24, no-resolve
 ip-cidr, 159.112.235.0/24, no-resolve
-ip-cidr, 159.242.242.0/24, no-resolve
+ip-cidr, 159.242.242.0/23, no-resolve
 ip-cidr, 159.246.55.0/24, no-resolve
 ip-cidr, 160.153.0.0/24, no-resolve
 ip-cidr, 161.115.162.0/24, no-resolve
@@ -12790,7 +12790,6 @@ ip-cidr, 149.143.171.0/24, no-resolve
 ip-cidr, 149.143.184.0/22, no-resolve
 ip-cidr, 151.101.0.0/16, no-resolve
 ip-cidr, 157.52.64.0/18, no-resolve
-ip-cidr, 159.242.243.0/24, no-resolve
 ip-cidr, 162.219.224.0/22, no-resolve
 ip-cidr, 162.247.243.0/24, no-resolve
 ip-cidr, 167.82.0.0/17, no-resolve

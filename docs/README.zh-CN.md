@@ -54,7 +54,7 @@
 - [Mihomo 连接证据](mihomo-connection-evidence.zh-CN.md)说明怎样从本机采集规则命中和出口链。
 - [blackmatrix7 来源韧性](research/2026-11-28-blackmatrix7-source-resilience.zh-CN.md)记录 provider 依赖与 Claude 替代来源试点。
 - [深度分流研究（2026-12-14）](research/2026-12-14-deep-routing-research.zh-CN.md)：上游规则仓库调研、客户端版本与 v6.0.27 采纳/拒绝项。
-- [分流复审（2026-12-15）](research/2026-12-15-routing-reaudit.zh-CN.md)：provider 归一化修复、共享基础设施守卫与 v6.0.28/v6.0.29 证据。
+- [分流复审（2026-12-15）](research/2026-12-15-routing-reaudit.zh-CN.md)：provider 归一化修复、共享基础设施守卫、优化器/Xray 修复与 v6.0.28–v6.0.30 证据。
 - [发布批次](release-batch.zh-CN.md)：生成物、版本与发布验收。
 - [官方参考与历史核验](archive/README.zh-CN.md)：客户端 REFERENCE、注明日期的官方版本复核和专题验收原文。
 - [AI Issue 自动回复](ai-issue-responder.zh-CN.md) · [通知说明](telegram.zh-CN.md) · [变更日志](../CHANGELOG.md)

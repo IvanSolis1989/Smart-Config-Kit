@@ -16,8 +16,6 @@ payload:
   - "DOMAIN-KEYWORD,dnsapi"
   - "DOMAIN-KEYWORD,dns-api"
   - "DOMAIN-KEYWORD,dns.api"
-  - "DOMAIN-KEYWORD,.analytics.com"
-  - "DOMAIN-KEYWORD,app-analytics"
   - "DOMAIN-KEYWORD,analytics"
   - "DOMAIN-KEYWORD,pclog"
   - "DOMAIN-KEYWORD,applog"

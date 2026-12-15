@@ -544,11 +544,11 @@ function addEntriesToSegment(segment, rule, entries, noResolve) {
 
 function sumOptimizationStats(rows) {
   return rows.reduce((total, row) => {
-    for (const key of ['input', 'output', 'exactDuplicates', 'domainSubsumed', 'cidrSubsumed', 'normalized']) {
+    for (const key of ['input', 'output', 'exactDuplicates', 'domainSubsumed', 'keywordSubsumed', 'cidrSubsumed', 'cidrMerged', 'normalized']) {
       total[key] += row[key] || 0;
     }
     return total;
-  }, { input: 0, output: 0, exactDuplicates: 0, domainSubsumed: 0, cidrSubsumed: 0, normalized: 0 });
+  }, { input: 0, output: 0, exactDuplicates: 0, domainSubsumed: 0, keywordSubsumed: 0, cidrSubsumed: 0, cidrMerged: 0, normalized: 0 });
 }
 
 function optimizeSegment(segment) {

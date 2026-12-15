@@ -1,1 +1,7 @@
 host, api.github.com
+host, github-cloud.s3.amazonaws.com
+host, github-production-release-asset-2e65be.s3.amazonaws.com
+host, github-production-repository-file-5c1aeb.s3.amazonaws.com
+host, github-production-repository-image-32fea6.s3.amazonaws.com
+host, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+host, github-production-user-asset-6210df.s3.amazonaws.com

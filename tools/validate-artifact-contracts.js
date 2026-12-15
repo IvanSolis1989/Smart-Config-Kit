@@ -135,6 +135,10 @@ const STUN_FAKE_IP_FILTER_ENTRIES = [
 ];
 const REQUIRED_FAKE_IP_FILTER_ENTRIES = [
   '+.pub.3gppnetwork.org',
+  '+.ntp.org.cn',
+  '+.time.edu.cn',
+  'time1.cloud.tencent.com',
+  'captive.apple.com',
   '+.bing.com',
   '+.miwifi.com',
   '+.courier.push.apple.com',
@@ -2199,6 +2203,13 @@ function validateJsonProducts(record, baselineVersion) {
   record.check('v2rayn.scholar-target-google', v2ScholarGoogle, failureMessage(v2ScholarGoogle, `${CONTRACT_SEGMENTS["scki-fused-022-google"]} must include domain:scholar.google.com`));
   record.check('v2rayn.cloudflarestorage-before-ads', v2CloudflareR2Index !== -1 && v2AdsIndex !== -1 && v2CloudflareR2Index < v2AdsIndex, {
     value: { cloudflarestorage: v2CloudflareR2Index, ads: v2AdsIndex },
+  });
+  const v2ForeignQuicBlock = Array.isArray(v2rayn) && v2rayn.some((rule) => (
+    rule.outboundTag === 'block' && String(rule.port) === '443' && rule.network === 'udp'
+      && Array.isArray(rule.domain) && rule.domain.includes('geosite:geolocation-!cn') && !rule.domain.includes('geosite:cn')
+  ));
+  record.check('v2rayn.quic-not-cn-not-inverted', v2ForeignQuicBlock, {
+    message: 'NOT GEOSITE,cn QUIC guard must block geosite:geolocation-!cn, not geosite:cn',
   });
 }
 

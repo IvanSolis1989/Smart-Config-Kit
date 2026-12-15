@@ -103,7 +103,7 @@ A connection or rule test for `paddle.com` should match `🏦 金融支付` (fin
 <a id="5-dns-路径"></a>
 ### 5. DNS paths
 
-Check the specific query domain, resolver, and outbound. China-based DoH is an intentional path in the existing configuration, and unclassified domains can also reach its default China-based resolver. A country label or DoH encryption alone does not prove “zero leakage.” Check VPN-excluded apps, browser secure DNS, and bootstrap separately.
+Check the specific query domain, resolver, and outbound. China-based DoH is an intentional path in the existing configuration, and unclassified domains can also reach its default China-based resolver. A country label or DoH encryption alone does not prove “zero leakage.” Check VPN-excluded apps, browser secure DNS, and bootstrap separately. Also check system-level bypasses such as Android Private DNS and browser Secure DNS/DoH, which can override the client resolver; confirm IPv6/AAAA behavior (for example whether an empty AAAA response or missing IPv6 route is expected, and test with `curl -6 -s https://ifconfig.co` when an IPv6 path exists). SVCB/HTTPS records can advertise HTTP/3 or ECH; do not block them globally unless the client and network path have been tested. For this repository's DNS baseline, fake-ip-filter includes captive-portal, NTP and STUN/TURN entries; verify them after changing a profile.
 <a id="6-最终兜底"></a>
 ### 6. Final fallback
 

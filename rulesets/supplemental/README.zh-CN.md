@@ -72,3 +72,7 @@ v6.0.28 审计发现上游存在过宽条目，并有少量服务被错分。`cl
 ## v6.0.29 provider 归一化补充
 `acc-prerepaireasyprivacy` 绑定在广告策略上，但其上游文件包含 Step 1 直连修正块。已把 Step 1 的 28 条条目（`msftncsi.com`、`msftconnecttest.com`、`i4.cn`、`byteimg.com`、ByteGecko/淘宝/360/百度/qchannel/sc.com/17track/dmallcdn/todesk/aqara/mairuan/piaohua 及腾讯广告平台开发者主机）移入 `clash/local-direct.list`（广告前 DIRECT），并从广告 provider 剔除。`click.redditmail.com` 移入 `clash/social-guard.list` 而非被拒绝；`clash/tools-guard.list` 锚定 `qualtrics.com`（Intel provider 曾把它送入下载更新）。
 `routing-graph.js` 从 `szkane-ai` 移除 Bing 后缀，使 Copilot 专属主机保留在更早的 copilot provider，而普通 Bing 搜索进入工具组的 `bing` provider；新增 `DOMAIN-KEYWORD,google` 内联规则，使 google provider 漏掉的 Google 国家域名仍归 Google 组；从 AI coding 与 Web3 provider 移除 `sentry`、`okx` 裸关键词，避免误吞 `certsentry.com` 与 `gimokxo.org`。
+
+## v6.0.30 守卫与关键词清理
+ 锚定 、、、、、，这些域名此前被上游裸关键词  /  /  /  /  /  误捕。
+ 另锚定  与 5 个  桶，避免 GitHub 发布下载被更早的  国外网站后缀截走。融合优化器同时只删除可证明被包含的字面量关键词，并合并完全等价的兄弟 CIDR。

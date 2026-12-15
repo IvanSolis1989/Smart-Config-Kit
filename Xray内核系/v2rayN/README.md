@@ -15,7 +15,7 @@ Choose the core before the file. Mihomo / sing-box use complete configurations; 
 
 [Choose core/file](#before-start) · [Download](#download) · [A: mihomo](#2-路径-amihomo-核心) · [B: sing-box](#3-路径-bsing-box-核心) · [C: Xray](#4-路径-cxray-核心-fallback) · [Troubleshooting](#faq) · [Advanced](#advanced)
 
-> Xray routing version: `v6.0.29-v2n.19` · Build: 2026-12-15 · Baseline: Clash Party v6.0.29. See [CHANGELOG](CHANGELOG.md).
+> Xray routing version: `v6.0.30-v2n.20` · Build: 2026-12-15 · Baseline: Clash Party v6.0.30. See [CHANGELOG](CHANGELOG.md).
 
 <a id="before-start"></a>
 <a id="1-先选核心"></a>

@@ -13,7 +13,7 @@ YAML configuration for Stash iOS / macOS / tvOS. Replace the subscription in a l
 
 [Before you start](#before-start) · [Download](#download) · [Import in order](#import) · [Required settings](#settings) · [Verification](#verification) · [Troubleshooting](#faq) · [Advanced reference](#reference)
 
-> Configuration: `Stash.yaml` · **v6.0.29-stash.25** (Build 2026-12-15)
+> Configuration: `Stash.yaml` · **v6.0.30-stash.26** (Build 2026-12-15)
 > Generated from CMFA, with 22 automatic regional/residential groups, one global selector and 33 service groups; no Mihomo Smart / LightGBM.
 
 <a id="before-start"></a>

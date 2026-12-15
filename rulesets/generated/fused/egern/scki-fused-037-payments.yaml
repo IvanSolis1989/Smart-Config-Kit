@@ -381,7 +381,6 @@ domain_suffix_set:
 domain_keyword_set:
   - "paypal"
   - "stripe"
-  - "zellepay"
   - "zelle"
   - "bankofamerica"
   - "transferwise"

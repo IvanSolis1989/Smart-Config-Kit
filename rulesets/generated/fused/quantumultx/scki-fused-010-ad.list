@@ -424127,8 +424127,6 @@ host-keyword, api.dns
 host-keyword, dnsapi
 host-keyword, dns-api
 host-keyword, dns.api
-host-keyword, .analytics.com
-host-keyword, app-analytics
 host-keyword, analytics
 host-keyword, pclog
 host-keyword, applog

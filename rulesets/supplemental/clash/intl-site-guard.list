@@ -6,3 +6,11 @@ DOMAIN-SUFFIX,identrust.com
 # v6.0.28 INTL-GUARD: CBS News is a news site, not an AI-service endpoint; it
 # arrived through the szkane AI list and otherwise falls through to the GFW set.
 DOMAIN-SUFFIX,cbsnews.com
+# v6.0.30 KEYWORD-GUARD: bare upstream keywords (telegram, advert, revolut,
+# zelle, colab, registry) matched unrelated registrable domains.
+DOMAIN-SUFFIX,star-telegram.com
+DOMAIN-SUFFIX,staradvertiser.com
+DOMAIN-SUFFIX,revolutiongolf.com
+DOMAIN-SUFFIX,guzelleselim.com
+DOMAIN-SUFFIX,fastcolabs.com
+DOMAIN-SUFFIX,apnewsregistry.com

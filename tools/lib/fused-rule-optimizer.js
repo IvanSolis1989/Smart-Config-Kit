@@ -296,6 +296,79 @@ function cidrSubsumedIndexes(entries) {
   return covered;
 }
 
+function keywordSubsumedIndexes(entries) {
+  const rows = [];
+  entries.forEach((entry, index) => {
+    const parts = splitTopLevel(entry);
+    if (parts[0] !== 'DOMAIN-KEYWORD') return;
+    const value = parts[1];
+    // Wildcard/regex-like tokens may have client-specific semantics; only pure
+    // literal substring keywords are provably covered by a shorter keyword.
+    if (/[*?]/.test(value)) return;
+    rows.push({ value, index });
+  });
+  const covered = new Set();
+  for (const row of rows) {
+    if (rows.some((other) => other.index !== row.index
+      && other.value.length < row.value.length
+      && row.value.includes(other.value))) {
+      covered.add(row.index);
+    }
+  }
+  return covered;
+}
+
+function collapseSiblingCidrs(entries) {
+  const cells = [];
+  const active = new Map();
+  let merged = 0;
+  const cidrKey = (type, modifier, prefix, network) => `${type}|${modifier}|${prefix}|${network}`;
+  for (const entry of entries) {
+    const parts = splitTopLevel(entry);
+    if (parts[0] !== 'IP-CIDR' && parts[0] !== 'IP-CIDR6') {
+      cells.push({ entry, index: cells.length, removed: false });
+      continue;
+    }
+    const cidr = parseCidr(parts[1], parts[0]);
+    const modifier = parts.slice(2).join(',');
+    let cell = { entry, index: cells.length, removed: false, type: parts[0], modifier, cidr };
+    cells.push(cell);
+    active.set(cidrKey(cell.type, cell.modifier, cell.cidr.prefix, cell.cidr.network), cell);
+    while (cell.cidr.prefix > 0) {
+      const hostBits = BigInt(cell.cidr.bits - cell.cidr.prefix);
+      const siblingNetwork = cell.cidr.network ^ (1n << hostBits);
+      const siblingKey = cidrKey(cell.type, cell.modifier, cell.cidr.prefix, siblingNetwork);
+      const sibling = active.get(siblingKey);
+      if (!sibling || sibling === cell) break;
+      active.delete(cidrKey(cell.type, cell.modifier, cell.cidr.prefix, cell.cidr.network));
+      active.delete(siblingKey);
+      cell.removed = true;
+      sibling.removed = true;
+      const parentPrefix = cell.cidr.prefix - 1;
+      const all = (1n << BigInt(cell.cidr.bits)) - 1n;
+      const parentMask = parentPrefix === 0 ? 0n : (all << BigInt(cell.cidr.bits - parentPrefix)) & all;
+      const parentNetwork = cell.cidr.network & parentMask;
+      const parentValue = `${cell.cidr.family === 6 ? formatIpv6(parentNetwork) : formatIpv4(parentNetwork)}/${parentPrefix}`;
+      const parentEntry = `${cell.type},${parentValue}${cell.modifier ? `,${cell.modifier}` : ''}`;
+      const parentIndex = Math.min(cell.index, sibling.index);
+      const parentCell = {
+        entry: parentEntry,
+        index: parentIndex,
+        removed: false,
+        type: cell.type,
+        modifier: cell.modifier,
+        cidr: { family: cell.cidr.family, bits: cell.cidr.bits, prefix: parentPrefix, network: parentNetwork, value: parentValue },
+      };
+      // Replace the surviving slot with the collapsed parent so rebuilds remain deterministic.
+      cells[parentIndex] = parentCell;
+      active.set(cidrKey(parentCell.type, parentCell.modifier, parentCell.cidr.prefix, parentCell.cidr.network), parentCell);
+      merged += 1;
+      cell = parentCell;
+    }
+  }
+  return { entries: cells.filter((cell) => !cell.removed).map((cell) => cell.entry), merged };
+}
+
 function optimizeEntries(entries) {
   const input = entries.length;
   let normalized = 0;
@@ -330,16 +403,22 @@ function optimizeEntries(entries) {
       domainCovered.add(index);
     }
   });
+  const keywordCovered = keywordSubsumedIndexes(canonical);
   const cidrCovered = cidrSubsumedIndexes(canonical);
-  const output = canonical.filter((_, index) => !domainCovered.has(index) && !cidrCovered.has(index));
+  const surviving = canonical.filter((_, index) => !domainCovered.has(index)
+    && !keywordCovered.has(index)
+    && !cidrCovered.has(index));
+  const collapsed = collapseSiblingCidrs(surviving);
   return {
-    entries: output,
+    entries: collapsed.entries,
     stats: {
       input,
-      output: output.length,
+      output: collapsed.entries.length,
       exactDuplicates,
       domainSubsumed: domainCovered.size,
+      keywordSubsumed: keywordCovered.size,
       cidrSubsumed: cidrCovered.size,
+      cidrMerged: collapsed.merged,
       normalized,
     },
   };

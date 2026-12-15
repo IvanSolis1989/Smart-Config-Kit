@@ -50,8 +50,7 @@ DOMAIN-SUFFIX,mtg.now.com
 IP-CIDR,45.43.32.234/32,no-resolve
 IP-CIDR,103.151.150.0/23,no-resolve
 IP-CIDR,119.29.29.29/32,no-resolve
-IP-CIDR,128.1.62.200/32,no-resolve
-IP-CIDR,128.1.62.201/32,no-resolve
+IP-CIDR,128.1.62.200/31,no-resolve
 IP-CIDR,150.116.92.250/32,no-resolve
 IP-CIDR,164.52.33.178/32,no-resolve
 IP-CIDR,164.52.33.182/32,no-resolve

@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.29';
+const SOURCE_GRAPH_VERSION = 'v6.0.30';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -410,6 +410,7 @@ function normalizeMihomoMrsProviderEntries(id, entries) {
   const droppedSuffixes = new Set((override.dropDomainSuffixes || []).map((value) => value.toLowerCase()))
   const output = []
   for (const entry of entries) {
+    const rawEntry = String(entry).trim()
     const entryParts = String(entry).split(',').map((part) => part.trim().toLowerCase()).filter(Boolean)
     const entryKey = entryParts.join(',')
     const entryPair = entryParts.slice(0, 2).join(',')
@@ -417,8 +418,14 @@ function normalizeMihomoMrsProviderEntries(id, entries) {
     // (`DOMAIN,host,DIRECT`) can be dropped by their canonical two-part key.
     if (droppedEntries.has(entryKey) || (entryParts.length > 2 && droppedEntries.has(entryPair))) continue
     const entryType = entryParts[0] ? entryParts[0].toUpperCase().replace(/\s+/g, '') : ''
-    const entryValue = entryParts[1] || ''
-    if ((entryType === 'DOMAIN' || entryType === 'DOMAIN-SUFFIX') && entryValue
+    let entryValue = entryParts[1] || ''
+    if (!rawEntry.includes(',') && rawEntry) {
+      // Mihomo providers may carry bare domains (`bing.com`, `+.bing.com`,
+      // `*.bing.com`, `.bing.com`) with the same suffix semantics as the fused
+      // canonicalizer. Apply droppedSuffixes to those forms as well.
+      entryValue = rawEntry.toLowerCase().replace(/^(?:\+\.|\*\.|\.)/, '')
+    }
+    if ((entryType === 'DOMAIN' || entryType === 'DOMAIN-SUFFIX' || !rawEntry.includes(',')) && entryValue
       && droppedSuffixes.size && [...droppedSuffixes].some((suffix) => entryValue === suffix || entryValue.endsWith(`.${suffix}`))) continue
     const match = String(entry).trim().match(/^DOMAIN-KEYWORD\s*,\s*([^,\s]+)\s*(?:,.*)?$/i)
     if (!match) {
@@ -1502,8 +1509,6 @@ function injectRules(config, quicPolicy) {
     // ── Google 基础服务（兜底：MetaCubeX geosite:google 覆盖 google.com/co.*/com.*）──
     `RULE-SET,google,${BIZ.GOOGLE}`,
     `RULE-SET,google-ip,${BIZ.GOOGLE},no-resolve`,
-    // v6.0.29: keep Google country domains missed by the google provider on Google.
-    `DOMAIN-KEYWORD,google,${BIZ.GOOGLE}`,
     // api.github.com is shared by ordinary GitHub API traffic and VS Code Copilot.
     // Keep the AI route process-scoped; every other client falls through to Tools.
     `AND,((PROCESS-NAME,Code Helper),(DOMAIN,api.github.com)),${BIZ.AI}`,
@@ -1516,6 +1521,10 @@ function injectRules(config, quicPolicy) {
     `RULE-SET,acc-appleai,${BIZ.AI}`,
     `RULE-SET,acc-grok,${BIZ.AI}`,
     `RULE-SET,acc-gemini,${BIZ.GOOGLE}`,
+    // v6.0.29/v6.0.30: keep Google country domains missed by the google provider
+    // on Google. Kept in the separate acc-gemini Google segment so the broad
+    // keyword does not subsume the frozen googlefcm/google provider entries.
+    `DOMAIN-KEYWORD,google,${BIZ.GOOGLE}`,
     `RULE-SET,acc-copilot,${BIZ.AI}`,
     `RULE-SET,vpsdance-ai-coding,${BIZ.AI}`,
     `DOMAIN-SUFFIX,tradingview.com,${BIZ.CRYPTO}`,
