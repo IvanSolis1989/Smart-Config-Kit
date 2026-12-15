@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
-const { transformBody, extractVersions, extractCounts } = require('../generate-stash-from-cmfa');
+const { transformBody, extractVersions, extractCounts, extractSubscribeField } = require('../generate-stash-from-cmfa');
 
 const source = fs.readFileSync(path.join(__dirname, '../../Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml'), 'utf8');
 const versions = extractVersions(source);
@@ -23,4 +23,23 @@ test('Stash power-save preserves documented lazy while still trimming unsupporte
   assert.equal((rendered.match(/^  lazy: true$/gm) || []).length, 22);
   assert.equal((rendered.match(/^  interval: 900$/gm) || []).length, 22);
   assert.doesNotMatch(rendered, /^  (tolerance|exclude-type|empty-fallback):/m);
+});
+test('Stash Subscribe fields are read only from the named provider block', () => {
+  const lines = [
+    'proxy-providers:',
+    '  Other:',
+    '    type: http',
+    '    url: wrong.example',
+    '    interval: 999',
+    '  Subscribe:',
+    '    interval: 123',
+    '    url: right.example',
+    '    path: ./right.yaml',
+    'proxy-groups:',
+    '- name: test',
+  ];
+  assert.equal(extractSubscribeField(lines, 'url', 'fallback'), 'right.example');
+  assert.equal(extractSubscribeField(lines, 'interval', 'fallback'), '123');
+  assert.equal(extractSubscribeField(lines, 'path', 'fallback'), './right.yaml');
+  assert.equal(extractSubscribeField(lines, 'missing', 'fallback'), 'fallback');
 });

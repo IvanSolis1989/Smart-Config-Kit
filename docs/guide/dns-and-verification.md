@@ -123,6 +123,7 @@ Record the client version, actual core, import mode, failing domain, rule match,
 - Rule download errors: [Rule-asset delivery](../rule-asset-delivery.md).
 - DNS or China-specific app issues: [Private-node DNS](../private-node-dns.md) and the [FlClash guide](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md).
 - Health checks, QUIC, or remote connections: [Traffic options](../traffic-options.md) and [ZeroTier UDP proxy](../zerotier-planet-proxy.md), which is off by default.
+- After reloading a profile or switching configurations, some Mihomo cores can reuse a stale fake-IP mapping and log the wrong domain. Restart TUN or the core before diagnosing rule matches.
 - Still unresolved: [Open an issue](https://github.com/ivansolis1989/Smart-Config-Kit/issues) with reproduction steps and redacted evidence. See [automated reply behavior](../ai-issue-responder.md).
 
 ---

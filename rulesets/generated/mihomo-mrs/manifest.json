@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:42:24.291Z",
+  "generated_at": "2026-12-15T07:17:07.858Z",
   "source": "rulesets/source/routing-graph.js raw provider graph before Mihomo MRS normalization",
   "mihomo_bin": "mihomo-v1.19.32.exe",
   "output_dir": "rulesets/generated/mihomo-mrs",
@@ -56,7 +56,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/56/56.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -138,7 +138,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Alipan/Alipan.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -220,7 +220,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/AppleAI/AppleAI.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -302,7 +302,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/AppleNews/AppleNews.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -384,7 +384,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/BaiduNetDisk/BaiduNetDisk.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -466,7 +466,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankAU.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -548,7 +548,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankCA.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -630,7 +630,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankDE.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -712,7 +712,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankFR.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -794,7 +794,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankHK.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -876,7 +876,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankJP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -958,7 +958,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankNL.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1040,7 +1040,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankSG.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1122,7 +1122,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankUK.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1204,7 +1204,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/ChinaMax/ChinaMax.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1286,7 +1286,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Copilot/Copilot.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1368,7 +1368,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/eMuleServer/eMuleServer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1450,7 +1450,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Fastly/Fastly.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1532,7 +1532,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationXiGua.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1614,7 +1614,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Gemini/Gemini.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1696,7 +1696,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Africa_Central_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1778,7 +1778,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Africa_East_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1860,7 +1860,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Africa_North_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -1942,7 +1942,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Africa_South_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2024,7 +2024,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Africa_West_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2106,7 +2106,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_America_North_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2188,7 +2188,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_America_South_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2270,7 +2270,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Antarctica_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2352,7 +2352,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_Central_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2434,7 +2434,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_China_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2516,7 +2516,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_East_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2598,7 +2598,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_EastSouth_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2680,7 +2680,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_South_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2762,7 +2762,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Asia_West_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2844,7 +2844,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Europe_East_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -2926,7 +2926,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Europe_West_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3008,7 +3008,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_Domain/GeoRouting_Oceania_ccTLD_Domain.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3167,7 +3167,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/HomeIP/HomeIPJP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3249,7 +3249,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Kwai/Kwai.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3331,7 +3331,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/MacAppUpgrade/MacAppUpgrade.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3413,7 +3413,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/MicrosoftAPPs/MicrosoftAPPs.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3495,7 +3495,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Parsec/Parsec.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3577,7 +3577,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/RustDesk/RustDesk.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3659,7 +3659,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Signal/Signal.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3741,7 +3741,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/UnsupportVPN/UnsupportVPN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3823,7 +3823,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Monzo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3905,7 +3905,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Revolut.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -3987,7 +3987,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/VirtualFinance/Wise.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4069,7 +4069,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AdvertisingMiTV/AdvertisingMiTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4151,7 +4151,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Akamai/Akamai.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4233,7 +4233,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/All4/All4.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4315,7 +4315,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Americasvoice/Americasvoice.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4397,7 +4397,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Android/Android.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4479,7 +4479,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Apkpure/Apkpure.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4561,7 +4561,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleDev/AppleDev.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4643,7 +4643,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleNews/AppleNews.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4725,7 +4725,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppStore/AppStore.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4807,7 +4807,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Atlassian/Atlassian.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4889,7 +4889,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ATTWatchTV/ATTWatchTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -4971,7 +4971,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/BesTV/BesTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5053,7 +5053,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Binance/Binance.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5135,7 +5135,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Bing/Bing.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5217,7 +5217,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Bloomberg/Bloomberg.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5299,7 +5299,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Blued/Blued.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5381,7 +5381,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/BrightCove/BrightCove.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5463,7 +5463,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/BritboxUK/BritboxUK.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5545,7 +5545,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CableTV/CableTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5627,7 +5627,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Cake/Cake.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5709,7 +5709,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Canon/Canon.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5791,7 +5791,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CCTV/CCTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5873,7 +5873,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CETV/CETV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -5955,7 +5955,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CHT/CHT.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6037,7 +6037,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CIBN/CIBN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6119,7 +6119,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Cisco/Cisco.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6201,7 +6201,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Civitai/Civitai.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6283,7 +6283,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Claude/Claude.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6365,7 +6365,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Clubhouse/Clubhouse.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6447,7 +6447,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CNN/CNN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6529,7 +6529,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Cryptocurrency/Cryptocurrency.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6611,7 +6611,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Dailymotion/Dailymotion.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6693,7 +6693,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Dandanplay/Dandanplay.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6775,7 +6775,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DanDanZan/DanDanZan.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6857,7 +6857,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Deezer/Deezer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -6939,7 +6939,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Dell/Dell.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7021,7 +7021,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Developer/Developer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7103,7 +7103,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DigiCert/DigiCert.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7185,7 +7185,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Discord/Discord.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7267,7 +7267,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Disqus/Disqus.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7349,7 +7349,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Docker/Docker.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7431,7 +7431,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Domob/Domob.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7513,7 +7513,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Dood/Dood.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7595,7 +7595,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DouYin/DouYin.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7677,7 +7677,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Douyu/Douyu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7759,7 +7759,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Dropbox/Dropbox.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7841,7 +7841,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Duolingo/Duolingo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -7923,7 +7923,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/EA/EA.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8005,7 +8005,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/eBay/eBay.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8087,7 +8087,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Epic/Epic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8169,7 +8169,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Fox/Fox.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8251,7 +8251,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/friDay/friDay.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8333,7 +8333,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/FuboTV/FuboTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8415,7 +8415,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Funshion/Funshion.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8497,7 +8497,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Garena/Garena.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8579,7 +8579,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/GitBook/GitBook.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8661,7 +8661,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/GitLab/GitLab.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8743,7 +8743,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/GlobalSign/GlobalSign.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8825,7 +8825,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Gog/Gog.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8907,7 +8907,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/GoogleVoice/GoogleVoice.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -8989,7 +8989,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HibyMusic/HibyMusic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9071,7 +9071,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Himalaya/Himalaya.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9153,7 +9153,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HoYoverse/HoYoverse.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9235,7 +9235,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HP/HP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9317,7 +9317,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HuaShuTV/HuaShuTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9399,7 +9399,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HunanTV/HunanTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9481,7 +9481,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HuYa/HuYa.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9563,7 +9563,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HWTV/HWTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9645,7 +9645,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/IBM/IBM.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9727,7 +9727,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Imgur/Imgur.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9809,7 +9809,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Intel/Intel.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9891,7 +9891,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Intercom/Intercom.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -9973,7 +9973,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/IPTVMainland/IPTVMainland.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10055,7 +10055,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/IPTVOther/IPTVOther.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10137,7 +10137,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ITV/ITV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10219,7 +10219,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Jfrog/Jfrog.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10301,7 +10301,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/JiGuangTuiSong/JiGuangTuiSong.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10383,7 +10383,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Jwplayer/Jwplayer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10465,7 +10465,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/KKTV/KKTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10547,7 +10547,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Ku6/Ku6.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10629,7 +10629,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/KuaiShou/KuaiShou.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10711,7 +10711,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/KuKeMusic/KuKeMusic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10793,7 +10793,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LastFM/LastFM.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10875,7 +10875,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LeTV/LeTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -10957,7 +10957,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LinkedIn/LinkedIn.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11039,7 +11039,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LiTV/LiTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11121,7 +11121,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LondonReal/LondonReal.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11203,7 +11203,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Mail/Mail.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11285,7 +11285,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Mailru/Mailru.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11367,7 +11367,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Majsoul/Majsoul.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11449,7 +11449,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MeWatch/MeWatch.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11531,7 +11531,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MicrosoftEdge/MicrosoftEdge.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11613,7 +11613,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Migu/Migu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11695,7 +11695,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MIUIPrivacy/MIUIPrivacy.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11777,7 +11777,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MiWu/MiWu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11859,7 +11859,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MOOV/MOOV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -11941,7 +11941,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Mozilla/Mozilla.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12023,7 +12023,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/My5/My5.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12105,7 +12105,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/NBC/NBC.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12187,7 +12187,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Niconico/Niconico.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12269,7 +12269,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Nike/Nike.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12351,7 +12351,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Nikkei/Nikkei.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12433,7 +12433,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Notion/Notion.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12515,7 +12515,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/NowE/NowE.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12597,7 +12597,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Nvidia/Nvidia.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12679,7 +12679,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/NYTimes/NYTimes.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12761,7 +12761,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Oracle/Oracle.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12843,7 +12843,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Overcast/Overcast.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -12925,7 +12925,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Pandora/Pandora.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13007,7 +13007,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PandoraTV/PandoraTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13089,7 +13089,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ParamountPlus/ParamountPlus.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13171,7 +13171,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PBS/PBS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13253,7 +13253,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Peacock/Peacock.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13335,7 +13335,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Pinterest/Pinterest.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13417,7 +13417,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Pixiv/Pixiv.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13499,7 +13499,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Pixnet/Pixnet.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13581,7 +13581,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PlayStation/PlayStation.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13663,7 +13663,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PPTV/PPTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13745,7 +13745,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Protonmail/Protonmail.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13827,7 +13827,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Python/Python.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13909,7 +13909,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Rakuten/Rakuten.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -13991,7 +13991,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Reddit/Reddit.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14073,7 +14073,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Riot/Riot.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14155,7 +14155,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Rockstar/Rockstar.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14237,7 +14237,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/RTHK/RTHK.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14319,7 +14319,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Salesforce/Salesforce.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14401,7 +14401,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Samsung/Samsung.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -14483,7 +14483,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Scholar/Scholar.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -15057,15 +15057,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/cnsite-guard.list",
-      "source_entry_count": 9,
+      "source_entry_count": 13,
       "type_counts": {
-        "domain": 9
+        "domain": 13
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-cnsite-guard.mrs",
-          "entries": 9,
+          "entries": 13,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15076,8 +15076,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "cc42690a0f4ecbedad5bca26e25cbafc6dc646005b5118fd2737575b5bff1e83",
-              "bytes": 162
+              "sha256": "5bf6da49cdd4ad7f984e4946de9385abdd594ce3e1438cfa0e16e9a575c1252e",
+              "bytes": 214
             },
             "source": {
               "id": "repository-local",
@@ -15108,8 +15108,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "5c189d5abc1474ed344c06e49a8976bc97935d7bb721f068e5e2937a8509d849",
-          "bytes": 478
+          "sha256": "77d8649dcfd260793478a7ee71c89789281ecce2249c1e33db8cc54a8b4e98e1",
+          "bytes": 744
         },
         "source": {
           "id": "scki",
@@ -15519,15 +15519,15 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/intl-site-guard.list",
-      "source_entry_count": 24,
+      "source_entry_count": 25,
       "type_counts": {
-        "domain": 24
+        "domain": 25
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-intl-site-guard.mrs",
-          "entries": 24,
+          "entries": 25,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -15538,8 +15538,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "a5ca5c312ed65a92a2ef62fe51433ec6fba05eca8e81e5ba147514ea99f604b1",
-              "bytes": 357
+              "sha256": "1430605aed4bd17460f35b7d0005d9de878c490545a215c83fa63f91943d1d49",
+              "bytes": 365
             },
             "source": {
               "id": "repository-local",
@@ -15570,8 +15570,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "05d66f3999c217e8ce71b8b07225c4c4b73ff7b903eed50b907926c47a978c5e",
-          "bytes": 1547
+          "sha256": "21b086697d72a3e6051c59a81ae0f1f12065ef0aa6ba0faded9691d7fd72bbc7",
+          "bytes": 1659
         },
         "source": {
           "id": "scki",
@@ -16028,7 +16028,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Sectigo/Sectigo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16110,7 +16110,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Siri/Siri.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16192,7 +16192,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Slack/Slack.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16274,7 +16274,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Sling/Sling.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16356,7 +16356,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SMG/SMG.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16438,7 +16438,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Sohu/Sohu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16520,7 +16520,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Sony/Sony.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16602,7 +16602,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SoundCloud/SoundCloud.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16684,7 +16684,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Spark/Spark.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16766,7 +16766,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SteamCN/SteamCN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16848,7 +16848,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Stripe/Stripe.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -16930,7 +16930,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SublimeText/SublimeText.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17012,7 +17012,7 @@
         "effective_url": "https://ruleset.skk.moe/Clash/domainset/reject_phishing.txt",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17101,7 +17101,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SystemOTA/SystemOTA.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17183,7 +17183,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/NetflixIP.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17265,7 +17265,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TaiheMusic/TaiheMusic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17347,7 +17347,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TaiWanGood/TaiWanGood.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17429,7 +17429,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Teams/Teams.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17511,7 +17511,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TelegramNL/TelegramNL.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17593,7 +17593,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TelegramSG/TelegramSG.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17675,7 +17675,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TelegramUS/TelegramUS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17757,7 +17757,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Tesla/Tesla.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17839,7 +17839,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TianTianKanKan/TianTianKanKan.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -17921,7 +17921,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TIDAL/TIDAL.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18003,7 +18003,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TigerFintech/TigerFintech.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18085,7 +18085,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TruthSocial/TruthSocial.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18167,7 +18167,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Tumblr/Tumblr.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18249,7 +18249,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TVB/TVB.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18331,7 +18331,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TVer/TVer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18413,7 +18413,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/UBI/UBI.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18495,7 +18495,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Ubuntu/Ubuntu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18577,7 +18577,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/VidolTV/VidolTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18659,7 +18659,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Viki/Viki.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18741,7 +18741,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Vimeo/Vimeo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18823,7 +18823,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/VISA/VISA.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18905,7 +18905,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/VK/VK.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -18987,7 +18987,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/WanKaHuanJu/WanKaHuanJu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19069,7 +19069,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/WanMeiShiJie/WanMeiShiJie.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19151,7 +19151,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Wikipedia/Wikipedia.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19233,7 +19233,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/WIX/WIX.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19315,7 +19315,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Wordpress/Wordpress.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19397,7 +19397,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Xbox/Xbox.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19479,7 +19479,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/XiaoHongShu/XiaoHongShu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19561,7 +19561,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/YiZhiBo/YiZhiBo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19643,7 +19643,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/YouMengChuangXiang/YouMengChuangXiang.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19725,7 +19725,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/YYeTs/YYeTs.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19807,7 +19807,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Zalo/Zalo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19889,7 +19889,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Zee/Zee.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -19971,7 +19971,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Zendesk/Zendesk.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20053,7 +20053,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Zoho/Zoho.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20135,7 +20135,7 @@
         "effective_url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/ecd741b702ad91225cd83303f6854cc1a43dc696/Clash/Providers/Ruleset/Zoom.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20253,7 +20253,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Apple/Apple.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20371,7 +20371,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationBiliBili.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20489,7 +20489,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationDouBan.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20607,7 +20607,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationTieBa.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20725,7 +20725,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/WaybackMachine/WaybackMachine.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20843,7 +20843,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/WeiYun/WeiYun.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -20961,7 +20961,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AdobeActivation/AdobeActivation.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21079,7 +21079,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Blizzard/Blizzard.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21197,7 +21197,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/BlockHttpDNS/BlockHttpDNS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21315,7 +21315,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Cloudflare/Cloudflare.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21433,7 +21433,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ClubhouseIP/ClubhouseIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21551,7 +21551,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DMM/DMM.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21669,7 +21669,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/EHGallery/EHGallery.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21787,7 +21787,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/GoogleFCM/GoogleFCM.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -21905,7 +21905,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Hijacking/Hijacking.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22023,7 +22023,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/KakaoTalk/KakaoTalk.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22141,7 +22141,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/KugouKuwo/KugouKuwo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22259,7 +22259,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LG/LG.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22377,7 +22377,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Line/Line.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22495,7 +22495,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/NetEaseMusic/NetEaseMusic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22613,7 +22613,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Nintendo/Nintendo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22731,7 +22731,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Qobuz/Qobuz.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -22766,16 +22766,16 @@
       "source_behavior": "classical",
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/local-direct.list",
-      "source_entry_count": 62,
+      "source_entry_count": 67,
       "type_counts": {
         "ipcidr": 12,
-        "domain": 50
+        "domain": 55
       },
       "generated": [
         {
           "behavior": "domain",
           "file": "scki-local-direct-domain.mrs",
-          "entries": 50,
+          "entries": 55,
           "output_receipt": {
             "schema_version": 1,
             "requested_url": null,
@@ -22786,8 +22786,8 @@
             "verification": "content-sha256",
             "content_normalization": "raw-bytes",
             "content": {
-              "sha256": "1925dd305bd8b55196a8d6726d83f4d453fe3a25e92fb23c623f3fa72a4f9217",
-              "bytes": 621
+              "sha256": "41fb1148377412ab474aca1d247e5001e1f0b3a398975b3dc72afcb3baf7e345",
+              "bytes": 675
             },
             "source": {
               "id": "repository-local",
@@ -22853,8 +22853,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "e4baffb689ef2cf1d5d46578a45e4551d0d341e97724438686421c6874d0e55e",
-          "bytes": 2391
+          "sha256": "8f1f20458a63abbafcca686639d953f6eeae1677c7a07a229da2c16b9ac44d80",
+          "bytes": 2877
         },
         "source": {
           "id": "scki",
@@ -22962,7 +22962,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Supercell/Supercell.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23080,7 +23080,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/BilibiliHMT.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23198,7 +23198,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TeamViewer/TeamViewer.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23316,7 +23316,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TencentVideo/TencentVideo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23434,7 +23434,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Yandex/Yandex.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23552,7 +23552,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Youku/Youku.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23671,7 +23671,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Aqara/AqaraCN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23824,7 +23824,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Aqara/AqaraGlobal.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -23941,7 +23941,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Bank/BankUS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24058,7 +24058,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationWeiBo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24211,7 +24211,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationXianYu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24364,7 +24364,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationZhiHu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24517,7 +24517,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/HijackingPlus/HijackingPlus.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24634,7 +24634,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/HomeIP/HomeIPUS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24751,7 +24751,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/Pornhub/Pornhub.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24868,7 +24868,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/PreRepairEasyPrivacy/PreRepairEasyPrivacy.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -24985,7 +24985,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Adobe/Adobe.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25022,7 +25022,7 @@
       "source_url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Advertising/Advertising.yaml",
       "source_entry_count": 767,
       "type_counts": {
-        "domain": 277,
+        "domain": 276,
         "ipcidr": 489
       },
       "generated": [
@@ -25065,7 +25065,7 @@
       "residual": {
         "behavior": "classical",
         "file": "advertising-classical.yaml",
-        "entries": 277,
+        "entries": 276,
         "output_receipt": {
           "schema_version": 1,
           "requested_url": null,
@@ -25076,8 +25076,8 @@
           "verification": "content-sha256",
           "content_normalization": "LF",
           "content": {
-            "sha256": "634049ea20fdbca341faf615d4c38101837b62e2770fbdd43f1ea1a71f826671",
-            "bytes": 9713
+            "sha256": "cc8b690a469c60d845535b9c0c99f37d780f2bbaba0e31be4c377ce8b870aa73",
+            "bytes": 9680
           },
           "source": {
             "id": "repository-local",
@@ -25103,7 +25103,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Advertising/Advertising.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25257,7 +25257,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Amazon/Amazon.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25375,7 +25375,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleFirmware/AppleFirmware.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25493,7 +25493,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleMusic/AppleMusic.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25611,7 +25611,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleProxy/AppleProxy.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25729,7 +25729,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AppleTV/AppleTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -25882,7 +25882,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/AsianMedia/AsianMedia.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26036,7 +26036,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ByteDance/ByteDance.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26154,7 +26154,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/CBS/CBS.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26308,7 +26308,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Copilot/Copilot.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26425,7 +26425,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DAZN/DAZN.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26542,7 +26542,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/DiscoveryPlus/DiscoveryPlus.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26660,7 +26660,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Disney/Disney.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26778,7 +26778,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Download/Download.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -26896,7 +26896,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Emby/Emby.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27050,7 +27050,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Facebook/Facebook.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27167,7 +27167,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Gemini/Gemini.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27284,7 +27284,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HamiVideo/HamiVideo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27402,7 +27402,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/HBO/HBO.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27520,7 +27520,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Hulu/Hulu.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27637,7 +27637,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Instagram/Instagram.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27791,7 +27791,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/iQIYI/iQIYI.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -27945,7 +27945,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/iQIYIIntl/iQIYIIntl.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28063,7 +28063,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/iTalkBB/iTalkBB.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28180,7 +28180,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Japonx/Japonx.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28334,7 +28334,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/JOOX/JOOX.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28452,7 +28452,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/LineTV/LineTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28606,7 +28606,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/MEGA/MEGA.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28723,7 +28723,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/myTVSUPER/myTVSUPER.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28877,7 +28877,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Naver/Naver.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -28994,7 +28994,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/NivodTV/NivodTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -29111,7 +29111,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Olevod/Olevod.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -29228,7 +29228,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PayPal/PayPal.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -29345,7 +29345,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PrimeVideo/PrimeVideo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -29463,7 +29463,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Privacy/Privacy.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -29616,7 +29616,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/PrivateTracker/PrivateTracker.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -30296,7 +30296,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/SkyGO/SkyGO.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -30449,7 +30449,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Steam/Steam.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -30603,7 +30603,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/AiDomain.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -30870,7 +30870,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/Developer.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -30987,7 +30987,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/Edutools.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31104,7 +31104,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Ruleset/Khan.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31257,7 +31257,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/ProxyGFWlist.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31487,7 +31487,7 @@
         "effective_url": "https://raw.githubusercontent.com/szkane/ClashRuleSet/4113a2026627185112838ad20475057b313b0e4c/Clash/Web3.list",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31604,7 +31604,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/TestFlight/TestFlight.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31758,7 +31758,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Twitch/Twitch.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31876,7 +31876,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Unity/Unity.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -31994,7 +31994,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ViuTV/ViuTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -32149,7 +32149,7 @@
         "effective_url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/c7c47990a86e4ef127686017b7221d04a47b9a1b/rules/clash/coding.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -32266,7 +32266,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Weibo/Weibo.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -32420,7 +32420,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/WeTV/WeTV.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -32573,7 +32573,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Whatsapp/Whatsapp.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -33917,7 +33917,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/BlockHttpDNSPlus/BlockHttpDNSPlus.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -33962,7 +33962,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/FakeLocation/FakeLocationKuaiShou.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34007,7 +34007,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Africa_Central_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34052,7 +34052,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Africa_East_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34097,7 +34097,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Africa_North_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34142,7 +34142,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Africa_South_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34187,7 +34187,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Africa_West_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34232,7 +34232,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_America_North_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34277,7 +34277,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_America_South_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34322,7 +34322,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Antarctica_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34367,7 +34367,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_Central_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34412,7 +34412,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_China_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34457,7 +34457,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_East_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34502,7 +34502,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_EastSouth_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34547,7 +34547,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_South_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34592,7 +34592,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Asia_West_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34637,7 +34637,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Europe_East_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34682,7 +34682,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Europe_West_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34727,7 +34727,7 @@
         "effective_url": "https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/0dff7831cdebc155ef57998fcd88ed20d977f788/GeoRouting_For_IP/GeoRouting_Oceania_GeoIP.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {
@@ -34772,7 +34772,7 @@
         "effective_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/RemoteDesktop/RemoteDesktop.yaml",
         "local_path": null,
         "input_kind": "original-source",
-        "acquisition": "downloaded",
+        "acquisition": "offline-cache",
         "verification": "content-sha256",
         "content_normalization": "raw-bytes",
         "content": {

@@ -68,6 +68,8 @@ SingBox 模板使用静态 outbounds 接入方式。Karing 分流文件将代理
 
 ChatGPT、Claude 桌面端按目的地址分流。官方服务域名继续进入 AI 组，内置浏览器打开的第三方网页按自身地址选择策略。同名命令行进程也按目的地址匹配。
 
+Google AI 产品（Gemini、AI Studio、NotebookLM、Antigravity、Jules）会先被 Google 规则命中，因此与 Google 搜索共用 `🔍 Google 服务` 出口，而不是拆入 `🤖 AI 服务`。这样可让 Google 账号与 AI 流量保持同一出口，避免地区不一致；使用这些产品时，请把 `🔍 Google 服务` 固定到支持地区，而不要依赖自动地区组。
+
 #### 流媒体与地区内容
 
 | 业务组 | 主要输入示例与来源 |

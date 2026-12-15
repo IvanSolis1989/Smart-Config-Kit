@@ -69,3 +69,12 @@ DOMAIN,opencloud.wostore.cn
 DOMAIN-SUFFIX,wosms.cn
 DOMAIN-SUFFIX,10099.com.cn
 DOMAIN-SUFFIX,wo.com.cn
+# v6.0.34 VOLCES-ALLOW: Volcano Engine Ark API and Kimi chat backend are domestic
+# services; HyperADRules issue #24 documents whole-domain ||volces.com^ blocking risk.
+DOMAIN,ark.cn-beijing.volces.com
+DOMAIN,prod-chat-kimi.tos-cn-beijing.volces.com
+# v6.0.34 CORPUS-ALLOW: HTTPDNS endpoints blocked by the broad httpdns/dnsapi ad
+# keywords, and Xiaomi Market (already a fake-ip-filter real-IP host) captured by ads.
+DOMAIN,dnsapi12.com
+DOMAIN,okx-httpdns.com
+DOMAIN,market.xiaomi.com

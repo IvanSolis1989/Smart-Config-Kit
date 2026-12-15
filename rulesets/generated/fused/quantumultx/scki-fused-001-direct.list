@@ -46,6 +46,11 @@ host, opencloud.wostore.cn
 host-suffix, wosms.cn
 host-suffix, 10099.com.cn
 host-suffix, wo.com.cn
+host, ark.cn-beijing.volces.com
+host, prod-chat-kimi.tos-cn-beijing.volces.com
+host, dnsapi12.com
+host, okx-httpdns.com
+host, market.xiaomi.com
 host, login.nvidia.cn
 host, dns.weixin.qq.com
 host, dns.weixin.qq.com.cn

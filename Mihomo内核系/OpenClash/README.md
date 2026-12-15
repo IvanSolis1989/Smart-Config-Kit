@@ -23,7 +23,7 @@ Deploy a Shell override for an existing node subscription on OpenWrt to generate
 
 ## Before you start: identify the core and back up
 
-Check the OpenClash plug-in version and its selected core separately in LuCI. The GitHub stable release is v0.48.002 (checked 2026-12-15). The dev workflow built 0.48.016, with an optional package build that includes the Meta core. A normal install can fetch a separate core. Select the script below using the router's active core. [Stable release](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev build](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
+Check the OpenClash plug-in version and its selected core separately in LuCI. The GitHub stable release is v0.48.002 (checked 2026-12-15). The dev workflow built 0.48.022 (2026-12-13), with an optional package build that includes the Meta core; the 2026-12-14 dev commit updates Gemini region detection in the streaming-unlock script, not routing/DNS fields. A normal install can fetch a separate core. Select the script below using the router's active core. [Stable release](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [Dev actions](https://github.com/vernesong/OpenClash/actions)
 
 Install the plugin from [official OpenClash](https://github.com/vernesong/OpenClash). Prepare a Mihomo node subscription accessible from the router. Back up existing plugin settings and custom scripts; merge any existing custom logic before deployment.
 

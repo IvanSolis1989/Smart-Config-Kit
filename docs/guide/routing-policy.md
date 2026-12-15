@@ -71,6 +71,8 @@ Compilation preserves shared-source semantics, deduplicates within segments, and
 
 ChatGPT and Claude desktop traffic follows destination rules. Their official service domains still select the AI group, and third-party pages opened in their embedded browsers can select their own policies. A CLI using the same process name also follows destination matching.
 
+Google AI products (Gemini, AI Studio, NotebookLM, Antigravity, Jules) resolve through the earlier Google rules and therefore share `🔍 Google 服务` with Google Search rather than splitting into `🤖 AI 服务`. This keeps one egress for Google account and AI traffic and avoids region mismatch; when using those products, pin `🔍 Google 服务` to a region where they are available instead of relying on an automatic regional group.
+
 <a id="流媒体与地区内容"></a>
 #### Streaming and regional content
 

@@ -4,7 +4,7 @@
 **English** | [简体中文](REFERENCE-meow-rs.zh-CN.md)
 
 
-> Reviewed 2026-12-15: upstream meow-rs is v0.31.2. v0.31.0 added dns.respect-rules and made strict routing validation the default; v0.31.1 relaxed unreachable domain payloads; v0.31.2 added nameserver-policy-exclusive. The generated Meow and AEROVE artifacts keep the existing compatibility baseline; no new field was enabled.
+> Reviewed 2026-12-15: upstream meow-rs is v0.31.3 (2026-12-15). v0.31.0 added dns.respect-rules and made strict routing validation the default; v0.31.1 relaxed unreachable domain payloads; v0.31.2 added nameserver-policy-exclusive; v0.31.3 fixes config save preservation of out-of-band config.yaml edits and lwIP TUN listener restart cleanup, with no rule/DNS field change. The generated Meow and AEROVE artifacts keep the existing compatibility baseline; no new field was enabled.
 > Reviewed on 2026-11-28: verified Android v1.0.11, the iOS/tvOS v2.0.0 tunnel configuration path, and the upstream v0.30.0 release. The generated YAML still targets the existing compatibility baseline.
 
 > Reviewed on 2026-10-28: this change moved only GoogleFCM from downloads/updates to Google services. The [official meow-rs README](https://github.com/meow-rs/meow-rs) was rechecked. Existing Clash-style routing projection was retained without expanding app/core compatibility or device-acceptance claims. DNS, fake-IP, sniffing, other push services, and node groups were unchanged; no fields, minimum versions, or device-pass claims were added.

@@ -141,6 +141,8 @@ OpenClash Smart/Normal 的 shell 脚本可在运行环境用 `SCKI_HEALTH_CHECK_
 
 `block-foreign` 以源规则图的原有四项服务例外加非国内 UDP/443 拒绝为基准；`follow-rules` 去掉这条专用拒绝，让 UDP/443 进入后续正常业务规则。它并不保证目标网站一定使用 HTTP/3，也不改变节点本身的 UDP 能力。
 
+在编译后的规则中，这条拒绝位于早期守卫段（本地直连、误杀守卫、广告/安全及产品专用守卫）之后。被这些前置规则命中的连接——包括 `a-api.anthropic.com`、`a-cdn.anthropic.com` 等少量早期 AI/CDN 主机——不会再进入该拒绝。若节点未声明支持 UDP，请检查连接日志中此类 UDP/443 流量是否意外回落到 `DIRECT`，并为节点启用 UDP 或按需选择策略。
+
 受客户端语法所限，各端的 `block-foreign` 并非都能精确表达源规则图的地址与端口组合。
 
 各平台的 `block-foreign` 实际边界，以及切到 `follow-rules` 后的处理如下。

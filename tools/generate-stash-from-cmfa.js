@@ -10,7 +10,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const SOURCE_FILE = 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml';
 const OUTPUT_FILE = '独立内核系/Stash/Stash.yaml';
 const FUSED_MANIFEST_FILE = 'rulesets/generated/fused/manifest.json';
-const VERSION_SUFFIX = 'stash.29';
+const VERSION_SUFFIX = 'stash.30';
 const BUILD_DATE = '2026-12-15';
 
 const DNS_BOOTSTRAP_PLAINTEXT = ['223.5.5.5', '119.29.29.29', '1.1.1.1', '8.8.8.8'];
@@ -102,8 +102,17 @@ function extractNestedBlock(lines, parentKey, childKey) {
 
 function extractSubscribeField(lines, field, fallback) {
   const { start, end } = findTopLevelBlock(lines, 'proxy-providers');
-  const pattern = new RegExp(`^    ${field}:\\s*(.+?)\\s*$`);
+  let providerStart = -1;
   for (let i = start + 1; i < end; i += 1) {
+    if (/^  Subscribe:\s*$/.test(lines[i])) {
+      providerStart = i;
+      break;
+    }
+  }
+  if (providerStart === -1) throw new Error('Missing proxy-providers.Subscribe block');
+  const pattern = new RegExp(`^    ${field}:\\s*(.+?)\\s*$`);
+  for (let i = providerStart + 1; i < end; i += 1) {
+    if (/^  \S/.test(lines[i])) break;
     const match = lines[i].match(pattern);
     if (match) return match[1];
   }
@@ -247,4 +256,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { transformBody, extractVersions, extractCounts };
+module.exports = { transformBody, extractVersions, extractCounts, extractSubscribeField };

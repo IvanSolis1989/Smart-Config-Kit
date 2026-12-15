@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "v6.0.33-meow.21",
+  "version": "v6.0.34-meow.22",
   "build": "2026-12-15",
   "client": "Meow",
   "kernel": "meow-rs",
@@ -8,25 +8,25 @@
   "source_authority": "rulesets/source/routing-graph.js",
   "queue": "docs/support-queue.md#meow",
   "input_sha256_lf": {
-    "Mihomo内核系/FlClash/FlClash(mihomo).js": "25c588eadce3ac32854ff9f771b9c38ea6b018b19b40d27461a3c068e2afbf77",
-    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "c881c59d2e58f438aaa362c4700b7d2f20598acf8bfc39713573593f3f2f0781",
-    "rulesets/source/routing-graph.js": "22171683144424de11d2245ef7d46147cac66c1460a8741f5cacb2e4836bf965",
-    "rulesets/generated/fused/manifest.json": "002826442cba968616d0897a3ee4a5ec6fa547b2265a73e1fe99a8564fd52ddf",
-    "tools/generate-meow.js": "b391e743c5ad907c449facfe4dc8be97d66535f60092f2776064046c6bb36a78",
+    "Mihomo内核系/FlClash/FlClash(mihomo).js": "334ad3fa9d31ff793ef05d81fbedca7e90640edc0d112c2f1a2ff4d35f8524c7",
+    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "5f9071c2ff151937ac733869027bff46c0f82b8b3049ed3fe1ce277687629553",
+    "rulesets/source/routing-graph.js": "4f614e9b97f884638084a4d1c5feac14b47f8ce9d05045a789b896e88a8eab2d",
+    "rulesets/generated/fused/manifest.json": "750a8ff9d5e503c1422d5af1dac877ea1e91744941b26980b7b8b673c73c5153",
+    "tools/generate-meow.js": "ac2bbab9a0edd490ef9faaade11bcfdccc3ba5ca789e4829efa00f07436278e1",
     "tools/lib/meow-native-profile.js": "41a027ba125409aaf9dfe14eb8423adba5d01f7d64f3fb1f125b7dba41f937ed",
     "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",
     "tools/lib/aerove-rule-projection.js": "3ced72d0842c47cce7fcf19acab930e45bfc5018c619f92df768e8ab7c6b2c4b",
     "tools/generate-aerove-rule-assets.js": "1aa8e7baeca8ba4924d4fccf89db6dc3b46721d5f9cb813fa7851663e08d3c14",
-    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "0d35a6c22d3df78a70c30f8b5df04808aed2c86df264a8338331a7bdabe156a8"
+    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "a242ce75085eefa27b2756b2814a926e9435a15f563d7fad4758bb3cc3ed45dd"
   },
   "output": {
     "path": "Meow内核系/Aerove Lite/AeroveLite(meow).js",
-    "sha256_lf": "5dc5f6931e897c2d6c4fd8f3b5221d2aa8ecb9b68a8dbe48c4100932f87bac0e"
+    "sha256_lf": "94ae98609ae96565dc2652490c253438679f95efa991c30cdf65dfa99a7c5a9d"
   },
   "native_output": {
     "path": "Meow内核系/Meow/Meow(meow).yaml",
-    "version": "v6.0.33-meow.17",
-    "sha256_lf": "a35d8a809953e5d7215c8884d15ad2698a29924d3812e3fd40947cdf89d7a935",
+    "version": "v6.0.34-meow.18",
+    "sha256_lf": "0a41f85e412677e4a830aa09c552489811b88cc78db8c7d0dd1cef3bf6ba6644",
     "requires_js_host": false
   },
   "aerove_rule_assets": {
@@ -49,18 +49,18 @@
       },
       {
         "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-010-ad-domain-aerove-part-004.mrs",
-        "sha256": "47821ca0e14fd9f23893ac77417cc110d4492631115bffa88b180085b7fda6d8",
-        "bytes": 971857
+        "sha256": "f0f664bfdfb557f90514cc14811283558a4ef5dbe8adc794826226b9b501cf41",
+        "bytes": 972009
       },
       {
         "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-001.mrs",
-        "sha256": "af38a8d6274a9478897a4db0da918e8bd957b577a577d81d4ca31a8efff4c394",
-        "bytes": 486885
+        "sha256": "4e302d43db02fd5a9fdc4b122d07cd45fff9d7a7b94f94a2123839e5cb599bdc",
+        "bytes": 487001
       },
       {
         "path": "Meow内核系/Aerove Lite/rule-assets/scki-fused-075-cn-site-domain-aerove-part-002.mrs",
-        "sha256": "f56e93024510fb4b1e6895821e4f658ed4fc885d121676d83b80fa3568702c7a",
-        "bytes": 93589
+        "sha256": "3d6098cef2ec8ef769b57f582e2fe0785d057613afb51e888bac5c5d78115dda",
+        "bytes": 93550
       }
     ]
   },
@@ -68,7 +68,7 @@
     "rule_count": 171,
     "provider_count": 152,
     "split_provider_count": 2,
-    "rule_resource_bytes": 4593424,
+    "rule_resource_bytes": 4593745,
     "app_owned_and_derived_resources": "not included; final App prepared bundle validation required"
   },
   "client_entries": {

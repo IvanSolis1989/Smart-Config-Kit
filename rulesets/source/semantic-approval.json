@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "beforeIdentity": "7788b9dcbd3e355dda960816a501631c79b7b4b19270163c93e5788a46764ac6",
-  "afterIdentity": "2012c58ca8bbf5ebe14dea82e4ccae49ad6d34e4b0b55459c15b5eaca3949c40",
-  "reviewedChangeDigest": "ca756cab0d7998eceffb1df8e976063428bc90cd60cc213f08722f821620d95a",
-  "reviewedEvidenceDigest": "0554c64c5dd1735d6c8cee1d0c4e27adf1067eed97b73bd6e2ed37d4daad67ed",
-  "acknowledgedUndecidableDigest": "422568ca0f1cd80c7e722f24bfd4e3627cc6ed1006b09f7f251aeac2e84a3372",
-  "acknowledgeTruncation": true,
-  "baselineRef": "14f9afcc74ea3b4376f752a18eec4935c79b8f1c",
-  "reason": "Reviewed for the maintainer-authorized v6.0.33 publication. Community review of SukkaW/Surge, powerfullz/override-rules, ma-wenqian/ai-proxy-rules, ShellCrash/Lanlan fake-ip lists and other uncovered repositories changed 8 providers: local-direct adds carrier login/portal domains (id6.me, cmpassport.com, open.e.189.cn, mdn.open.wo.cn, opencloud.wostore.cn, wosms.cn, 10099.com.cn, wo.com.cn) before ads; adfp-ai pins geller-pa.googleapis.com (ADFP registry v6033-geller-pa) from ads to AI; ai-supplement adds g.ai, openart.ai, groq.com, jasper.ai and livekit.cloud to AI; developer and geosite:category-dev drop Apple CloudKit/MapKit and Apple push duplicate suffixes so Apple policy owns apple-cloudkit.com, apple-mapkit.com, apple.com.akadns.net, courier-push-apple.com.akadns.net and push-apple.com.akadns.net. Fake-ip-filter adds time-ios.apple.com, +.srv.nintendo.net, xbox.*.microsoft.com, teredo.*.* and teredo.*.*.* in the owned projections. The bounded domain-projection report records 8 changed providers, 29 entry changes, 24 route changes and 46 undecidable witnesses; unknown witnesses are acknowledged, not converted into match conclusions. Probes confirm carrier portals are DIRECT, geller-pa.googleapis.com and the five AI services route to AI, Apple CloudKit/MapKit/push hosts route to Apple while developer.apple.com/swift.org stay Tools, and the 55-group/fused-segment contract is unchanged."
+  "beforeIdentity": "2012c58ca8bbf5ebe14dea82e4ccae49ad6d34e4b0b55459c15b5eaca3949c40",
+  "afterIdentity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910",
+  "reviewedChangeDigest": "881f031b74ee59dbfa9ad3b77762d6b0b04926c5fb380ac92e9e9db63448c51a",
+  "reviewedEvidenceDigest": "00b3a6f3561e26b83582ed91429c96eef62cae3215e37d51a2bdafd557bb5c4b",
+  "acknowledgedUndecidableDigest": "26ec14655fcf6eebd61d7f249df431a918c23e07ab7b6d2790e9df268d217f6e",
+  "acknowledgeTruncation": false,
+  "baselineRef": "789072839892c340141cafed48440ed2ae32ff51",
+  "reason": "Reviewed for the maintainer-authorized v6.0.34 publication. Parallel subagent corpus audit, uncovered GitHub sweep and independent compiler review changed 7 providers with 14 entry changes: scki-local-direct adds Volcengine Ark/Kimi hosts from HyperADRules issue #24 (ark.cn-beijing.volces.com, prod-chat-kimi.tos-cn-beijing.volces.com), HTTPDNS endpoints (dnsapi12.com, okx-httpdns.com) and market.xiaomi.com before ads; scki-cnsite-guard adds Baidu Qianfan qianfan.baidubce.com and EZVIZ/Hikvision cloud suffixes ezviz7.com, hicloudcam.com and ezvizlife.com; advertising drops the bare DOMAIN-KEYWORD,wixsite.com so Wix is owned by the Tools suffix; scki-intl-site-guard pins gandi.net as international. The bounded domain-projection report records 7 changed providers, 14 entry changes, 15 route changes and 22 undecidable witnesses; unknown witnesses are acknowledged, not converted into match conclusions. Probes confirm all added direct hosts route DIRECT, Qianfan/EZVIZ route to CN site, Gandi routes to international site, Wix routes to Tools while specific Wix ad subdomains remain blocked, and the 55-group/81-segment/148-provider/167-rule contract and rule order are unchanged. Compiler hardening (keyword witness generation, splitTopLevel parsing, Subscribe scoping, typed suffix normalization) has no artifact route change."
 }

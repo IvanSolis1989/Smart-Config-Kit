@@ -18,6 +18,11 @@ domain_set:
   - "open.e.189.cn"
   - "mdn.open.wo.cn"
   - "opencloud.wostore.cn"
+  - "ark.cn-beijing.volces.com"
+  - "prod-chat-kimi.tos-cn-beijing.volces.com"
+  - "dnsapi12.com"
+  - "okx-httpdns.com"
+  - "market.xiaomi.com"
 domain_suffix_set:
   - "lan"
   - "local"

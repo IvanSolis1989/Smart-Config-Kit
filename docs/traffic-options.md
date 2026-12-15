@@ -153,6 +153,8 @@ Regional groups use probe endpoints to measure node reachability and latency. To
 
 `block-foreign` retains the source graph’s four existing service exceptions followed by rejection of non-China UDP/443. `follow-rules` removes that dedicated rejection so UDP/443 proceeds through normal service rules. It does not guarantee HTTP/3 use by a website or alter a node’s UDP capability.
 
+In compiled rules the rejection sits after the early guard segments (local direct, false-positive guards, ad/security, and product-specific guards). Connections matched by those earlier rules—including a few early AI/CDN hosts such as `a-api.anthropic.com` and `a-cdn.anthropic.com`—do not reach the rejection. If a proxy node does not advertise UDP support, inspect the connection log for an unexpected `DIRECT` fallback on such UDP/443 flows and enable UDP on the node or choose a policy intentionally.
+
 Client syntax limits mean not every `block-foreign` implementation can express the source graph’s exact address-and-port combination.
 
 The following sections describe each platform’s actual scope and the effect of `follow-rules`.

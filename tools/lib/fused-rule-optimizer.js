@@ -407,7 +407,7 @@ function optimizeEntries(entries) {
       domainCovered.add(index);
     }
   });
-  const keywordCovered = keywordSubsumedIndexes(canonical);
+  const keywordCovered = keywords.length ? keywordSubsumedIndexes(canonical) : new Set();
   const cidrCovered = cidrSubsumedIndexes(canonical);
   const surviving = canonical.filter((_, index) => !domainCovered.has(index)
     && !keywordCovered.has(index)

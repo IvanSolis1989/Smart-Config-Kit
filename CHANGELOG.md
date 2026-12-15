@@ -16,6 +16,11 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.md) · [Documentation center](docs/README.md)
 
 
+## v6.0.34 (2026-12-15)
+- ★ CORPUS-AUDIT：`advertising` 移除整域 `wixsite.com` 关键词（保留具体广告子域，Wix 归工具）；`cnsite-guard` 增补百度千帆 `qianfan.baidubce.com` 与萤石云 `ezviz7.com`/`hicloudcam.com`/`ezvizlife.com`；`local-direct` 增补火山引擎 Ark/Kimi 后端（HyperADRules #24）、`dnsapi12.com`/`okx-httpdns.com` 与 `market.xiaomi.com`；`intl-site-guard` 修正 `gandi.net`。
+- ★ COMPILER-REVIEW：修复尾点/连字符关键词见证生成、sing-box 规则逗号解析、Stash Subscribe 字段作用域、带类型后缀尾点归一化；新增非空 ipcidr MRS 断言。
+- ★ DOCS/CLIENTS：同步官方核对到的 meow-rs v0.31.3、Loon 3.5.4、Quantumult X 1.9.1、OpenClash dev 0.48.022、Stash 5.1.0/5.2.0 beta、sing-box MT 1.14.12 记录；补充未覆盖仓库与社区调研。
+- 详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.33 (2026-12-15)
 - ★ AI/APPLE-GUARD：调研 SukkaW/Surge AI 与 Apple 列表及 ma-wenqian/ai-proxy-rules；AI supplement 补入 `g.ai`、`openart.ai`、`groq.com`、`jasper.ai`、`livekit.cloud`；`adfp-ai` 锁定被广告拦截的 `geller-pa.googleapis.com`（注册 `v6033-geller-pa`）；`developer` 提供者剔除 Apple CloudKit/MapKit/push 重复项，恢复 Apple 策略。
 - ★ CARRIER-PORTAL-DIRECT：运营商登录/门户域 `id6.me`、`cmpassport.com`、`open.e.189.cn`、`mdn.open.wo.cn`、`opencloud.wostore.cn`、`wosms.cn`、`10099.com.cn`、`wo.com.cn` 在广告/兜底前直连（此前仅加入 fake-ip-filter）。

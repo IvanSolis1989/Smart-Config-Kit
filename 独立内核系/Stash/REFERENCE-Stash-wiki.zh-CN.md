@@ -5,7 +5,7 @@
 
 
 > 复核于 2026-12-15：Stash 5.1.0 已转为稳定版并提供原生 smart 组，5.2.0 为 beta。生成的 url-test 配置不受规则或 DNS 语法变化影响；REJECT-NO-DROP、REJECT-TINYGIF 与 no-track 仍按 5.1+ 备注保留，未启用。
-> 更新于 2026-11-28（上次复核 2026-10-28）。核对 Apple 商店、Mac 更新源，以及现行 DNS、策略组、规则和 HTTP API 文档。
+> 更新于 2026-12-15（上次复核 2026-11-28）。核对 Apple 商店与 Mac 更新源：5.1.0 为正式版、5.2.0 为 beta；DNS、策略组、规则和 HTTP API 文档继续沿用现有兼容基线。
 
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [Stash 规则类型](https://stash.wiki/rules/rule-types)，沿用规则目标策略和现有 domain/ipcidr 规则集格式。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。
 
@@ -15,7 +15,7 @@
 
 ## 当前复核结论
 
-- Apple 商店列出 iOS/iPadOS/tvOS 正式版 5.0.0（2026-11-15 JST）。Mac 官方更新源列出正式版 5.0.0 build 607（2026-11-15 JST）和 beta 5.1.0 build 609（2026-11-18 JST）。[Apple App Store](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?platform=appleTV) · [Mac 更新源](https://releases.stash.ws/appcast.xml)
+- Apple 商店列出 iOS/iPadOS/tvOS 正式版 5.1.0（2026-12-11 JST，iOS 16+）。Mac 官方更新源列出正式版 5.1.0 build 621（2026-12-11）和 beta 5.2.0 build 622（2026-12-10/11）；5.1.0 新增原生 smart 策略组、`proxy-server-nameserver-policy`、`REJECT-NO-DROP`/`REJECT-TINYGIF`、QUIC ECN 开关与 TLS ECH。生成的 url-test 配置继续沿用现有语法。[Apple App Store](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?platform=appleTV) · [Mac 更新源](https://releases.stash.ws/appcast.xml)
 - [Rule Set](https://stash.wiki/en/rules/rule-set)确认 domain/ipcidr MRS；现有 fused MRS 保持。inline provider 是 iOS/tvOS3.6+/Mac4.3+ 可选能力，不替代大型远程集合。
 - 正式版支持 IP 端点的加密 `default-nameserver`（也可使用特殊值 `system`）、独立 `proxy-server-nameserver` 和 DNS `rule-set:` 选择器。`fallback-filter` 只在配置 `fallback` 时生效。启用 `follow-rule` 时，代理节点域名需要独立解析路径以避免 DNS 递归。仓库产物选用明文 bootstrap IP，并用 `nameserver-policy` 表达业务 DNS。[DNS 文档](https://stash.wiki/en/features/dns-server)
 - [策略组](https://stash.wiki/en/proxy-protocols/proxy-groups)已明确 `tolerance` 单位毫秒；CMFA值10ms可表达，但官方最初引入版本未取得，本次不修改受保护生成器。旧“未确认tolerance”的原因仅能解释历史裁剪。

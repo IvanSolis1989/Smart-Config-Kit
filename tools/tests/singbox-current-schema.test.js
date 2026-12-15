@@ -11,6 +11,18 @@ const fullPath = path.join(root, 'Sing-box内核系/SingBox/SingBox(sing-box)-fu
 const compatPath = path.join(root, 'Sing-box内核系/SingBox/SingBox(sing-box)-1.13.json');
 const full = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
 const compat = JSON.parse(fs.readFileSync(compatPath, 'utf8'));
+const { splitTopLevel, toSingRule, toSingAndRule } = require('../../Sing-box内核系/SingBox/SingBox(sing-box)-generator.js');
+test('sing-box rule parsing preserves top-level fields and nested logical payloads', () => {
+  assert.deepEqual(splitTopLevel('AND,((PROCESS-NAME,Code Helper (Plugin)),(DOMAIN,api.example)),🤖 AI 服务'),
+    ['AND', '((PROCESS-NAME,Code Helper (Plugin)),(DOMAIN,api.example))', '🤖 AI 服务']);
+  const available = new Set(['seg-test']);
+  assert.deepEqual(toSingRule('RULE-SET,seg-test,🤖 AI 服务', available),
+    { rule_set: ['seg-test'], action: 'route', outbound: '🤖 AI 服务' });
+  assert.deepEqual(toSingRule('DOMAIN,api.example,🔧 工具与服务', available),
+    { domain: ['api.example'], action: 'route', outbound: '🔧 工具与服务' });
+  assert.deepEqual(toSingAndRule('AND,((PROCESS-NAME,Code Helper (Plugin)),(DOMAIN,api.example)),🤖 AI 服务'),
+    { process_name: ['Code Helper (Plugin)'], domain: ['api.example'], action: 'route', outbound: '🤖 AI 服务' });
+});
 
 test('1.14 and 1.13 profiles preserve identical routing, URLs and outbound topology', () => {
   assert.deepEqual(compat.outbounds, full.outbounds);

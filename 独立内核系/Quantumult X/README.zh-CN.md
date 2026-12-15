@@ -15,15 +15,15 @@ QX 原生分流教程：导入配置，填写节点订阅，再检查 policy 与
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 56 个策略组。[策略组参考](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)
 
-> 配置：`QuantumultX.conf` · **v6.0.33-QX.28**（Build 2026-12-15）
-> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.33 分流基线。
+> 配置：`QuantumultX.conf` · **v6.0.34-QX.29**（Build 2026-12-15）
+> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.34 分流基线。
 
 <a id="before-start"></a>
 
 
 ## 开始前
 
-准备 Quantumult X、机场订阅 URL 和下方配置直链。截至 2026-12-15，美国 App Store 的正式版仍为 1.8.1（1.8.0 起要求 iOS 15+）。其他平台要求见[官方商店](https://apps.apple.com/us/app/quantumult-x/id1443988620)。
+准备 Quantumult X、机场订阅 URL 和下方配置直链。截至 2026-12-15，Quantumult X 正式版为 1.9.1（2026-12-11，1.8.0 起要求 iOS 15+）。其他平台要求见[官方商店](https://apps.apple.com/us/app/quantumult-x/id1443988620)。
 
 - 从 [App Store](https://apps.apple.com/app/quantumult-x/id1443988620)安装，首次连接需允许添加 VPN 配置。
 - `[server_remote]` / `[server_local]` 分别填写订阅 / 手动节点，本模板没有可用节点。

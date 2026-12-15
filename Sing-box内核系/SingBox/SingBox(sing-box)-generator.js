@@ -8,9 +8,9 @@ const TRAFFIC_OPTIONS = getTrafficOptions();
 // SingBox Smart Full; minimum core: sing-box 1.14.3.
 // 20 regional + 33 business groups + one node selector; source graph stays authoritative.
 // Change history: Sing-box内核系/SingBox/CHANGELOG.md. Metadata belongs here, outside the core JSON schema.
-const VERSION = 'v6.0.33-sing.24';
+const VERSION = 'v6.0.34-sing.25';
 const BUILD = '2026-12-15';
-const BASELINE = 'Clash Party v6.0.33';
+const BASELINE = 'Clash Party v6.0.34';
 const RULE_SET_HTTP_CLIENT = 'rules-download';
 
 const SMART = {
@@ -421,7 +421,7 @@ function toSingAndRule(ruleText) {
 
 function toSingRule(ruleText, availableRuleSets) {
   if (typeof ruleText !== 'string') return null;
-  const parts = ruleText.split(',');
+  const parts = splitTopLevel(ruleText);
   const type = parts[0];
 
   if (type === 'RULE-SET') {
@@ -476,6 +476,11 @@ function toSingRule(ruleText, availableRuleSets) {
     return null;
   }
   return null;
+}
+
+if (require.main !== module) {
+  module.exports = { splitTopLevel, toSingRule, toSingAndRule };
+  return;
 }
 
 const extraGeoSiteTags = Array.from(new Set(
@@ -614,7 +619,7 @@ for (const rule of rules) {
     convertedSourceRules++;
     continue;
   }
-  const parts = String(rule).split(',');
+  const parts = splitTopLevel(rule);
   if (parts[0] === 'RULE-SET' && fusedProviderToSegment.has(parts[1])) {
     convertedSourceRules++;
     const segmentTag = fusedProviderToSegment.get(parts[1]);

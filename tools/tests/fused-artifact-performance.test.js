@@ -483,3 +483,17 @@ test('later Egern rule-set assets do not repeat an exact rule already matched ea
   }
   assert.deepEqual(duplicates.slice(0, 20), [], `${duplicates.length} exact cross-asset Egern duplicates`);
 });
+test('generated ipcidr MRS providers are never empty', () => {
+  const fused = JSON.parse(read('rulesets/generated/fused/manifest.json'));
+  for (const segment of fused.segments) {
+    if (segment.files && segment.files.ipcidr) assert.ok(segment.counts.ipcidr > 0, `${segment.id}: empty ipcidr segment`);
+    if (segment.files && segment.files.ipcidr_no_resolve) assert.ok(segment.counts.ipcidr_no_resolve > 0, `${segment.id}: empty no-resolve ipcidr segment`);
+  }
+  const mrs = JSON.parse(read('rulesets/generated/mihomo-mrs/manifest.json'));
+  const rows = [...(mrs.converted || []), ...(mrs.split || []), ...(mrs.partial || []), ...(mrs.existing_mrs || [])];
+  for (const row of rows) {
+    for (const generated of row.generated || []) {
+      if (/ipcidr/i.test(generated.behavior || '')) assert.ok(generated.entries > 0, `${row.id}: ${generated.file} has zero entries`);
+    }
+  }
+});

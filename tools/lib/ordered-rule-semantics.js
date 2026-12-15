@@ -273,6 +273,9 @@ function providerMatch(provider, probe, options) {
     candidates.push(...provider.other);
     candidates.sort((a, b) => a - b);
     let unknown;
+    // All entries in one provider share its policy, so an unknown entry does
+    // not block a later decidable match inside the same provider. Top-level
+    // firstMatch still reports unknown blockers before the first decidable hit.
     for (const index of candidates) {
       const state = matchEntry(provider.entries[index], probe, options);
       if (state.status === 'match') return { ...state, entryIndex: index };
@@ -352,10 +355,32 @@ function formatAddress(address, family) {
   return Array.from({ length: 8 }, (_, index) => ((address >> BigInt((7 - index) * 16)) & 65535n).toString(16)).join(':');
 }
 
+function keywordWitnesses(value) {
+  const raw = String(value || '').toLowerCase();
+  if (!raw) return [];
+  const positiveCandidates = [];
+  if (raw.startsWith('.')) positiveCandidates.push(`witness${raw}${raw.endsWith('.') ? 'invalid' : ''}`);
+  else if (raw.endsWith('.')) positiveCandidates.push(`witness.${raw}invalid`);
+  else positiveCandidates.push(`witness.${raw}.invalid`, `witness.x${raw}.invalid`);
+  if (raw.endsWith('-')) positiveCandidates.push(`witness.${raw}x.invalid`);
+  if (raw.startsWith('-')) positiveCandidates.push(`witness.x${raw}.invalid`);
+  let positive = null;
+  for (const candidate of positiveCandidates) {
+    const host = normalizeHost(candidate);
+    if (host && host.includes(raw)) { positive = host; break; }
+  }
+  const witnesses = [];
+  if (positive) witnesses.push({ host: positive });
+  for (const candidate of ['boundary.invalid', 'no-match.invalid', 'sample.test']) {
+    const host = normalizeHost(candidate);
+    if (host && !host.includes(raw)) { witnesses.push({ host }); break; }
+  }
+  return witnesses;
+}
 function entryWitnesses(entry) {
   const [type, value] = splitTopLevel(entry);
   if (type === 'DOMAIN' || type === 'DOMAIN-SUFFIX') return [{ host: value }, { host: `witness.${value}` }, { host: `boundary-${value}` }, { host: `${value}.outside.invalid` }];
-  if (type === 'DOMAIN-KEYWORD') return [{ host: value.includes('.') ? value : `${value}.invalid` }, { host: `boundary-${value}.invalid` }];
+  if (type === 'DOMAIN-KEYWORD') return keywordWitnesses(value);
   if (type === 'DOMAIN-WILDCARD' || type === 'DOMAIN-PAYLOAD') return [{ host: `${value.startsWith('.') ? 'witness' : ''}${value.replace(/\*/g, 'witness').replace(/\?/g, 'x')}` }];
   if (IP_TYPES.has(type)) {
     try {

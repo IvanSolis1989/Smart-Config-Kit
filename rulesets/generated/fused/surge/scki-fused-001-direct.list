@@ -46,6 +46,11 @@ DOMAIN,opencloud.wostore.cn
 DOMAIN-SUFFIX,wosms.cn
 DOMAIN-SUFFIX,10099.com.cn
 DOMAIN-SUFFIX,wo.com.cn
+DOMAIN,ark.cn-beijing.volces.com
+DOMAIN,prod-chat-kimi.tos-cn-beijing.volces.com
+DOMAIN,dnsapi12.com
+DOMAIN,okx-httpdns.com
+DOMAIN,market.xiaomi.com
 DOMAIN,login.nvidia.cn
 DOMAIN,dns.weixin.qq.com
 DOMAIN,dns.weixin.qq.com.cn

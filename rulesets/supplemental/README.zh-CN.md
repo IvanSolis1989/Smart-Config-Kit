@@ -76,3 +76,5 @@ v6.0.28 审计发现上游存在过宽条目，并有少量服务被错分。`cl
 ## v6.0.30 守卫与关键词清理
  锚定 、、、、、，这些域名此前被上游裸关键词  /  /  /  /  /  误捕。
  另锚定  与 5 个  桶，避免 GitHub 发布下载被更早的  国外网站后缀截走。融合优化器同时只删除可证明被包含的字面量关键词，并合并完全等价的兄弟 CIDR。
+## v6.0.34 语料审计、HyperADRules 放行与编译器加固
+v6.0.34 规则语料审计处理了剩余高影响冲突。`advertising` 移除裸 `wixsite.com` 关键词（具体广告子域仍保留，Wix 服务归工具组）；`clash/cnsite-guard.list` 增加百度千帆 `qianfan.baidubce.com` 以及萤石/海康云域名 `ezviz7.com`、`hicloudcam.com`、`ezvizlife.com`；`clash/local-direct.list` 增加 HyperADRules issue #24 提到的火山引擎 Ark/Kimi 后端（`ark.cn-beijing.volces.com`、`prod-chat-kimi.tos-cn-beijing.volces.com`）、HTTPDNS 端点（`dnsapi12.com`、`okx-httpdns.com`）与 `market.xiaomi.com`（已在 fake-ip-filter 中要求真实 DNS）；`clash/intl-site-guard.list` 将法国注册商 `gandi.net` 固定为国外网站。编译器加固修复尾点关键词见证、带类型后缀尾点归一化、sing-box 含括号/逗号规则解析、Stash Subscribe 字段作用域，并新增非空 ipcidr MRS 断言。

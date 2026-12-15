@@ -113,3 +113,33 @@ v6.0.29 已重新生成全部产物并刷新 REFERENCE 与 README；17 组客户
 | Apple 运行时域被 Tools 提前占用 | `apple-cloudkit.com`、`apple-mapkit.com`、`push-apple.com.akadns.net` 等被 `developer` 提供者送到 `🔧 工具与服务`，后续 Apple 提供者无法命中 | `routing-graph.js` 为 `developer` 增加 `dropDomainSuffixes`，移除 Apple 运行时的重复条目，由 Apple 提供者命中 🍎 苹果服务 |
 | NTP/Xbox/Nintendo/Teredo 真实 DNS 缺口 | SukkaW/Surge `always-realip`、powerfullz/ShellCrash、Lanlan fake-ip 列表 | 7 个 owned 投影 fake-ip-filter 增补 `time-ios.apple.com`、`+.srv.nintendo.net`、`xbox.*.microsoft.com`、`teredo.*.*`、`teredo.*.*.*`；派生 Stash/Egern/Meow/Aerove 重新生成 |
 - 本轮重建统计与全部产物刷新见下；v6.0.33 仍保持 `fused_providers=148 fused_rules=167`、81 段、106 MRS + 78 SRS，未改变 55 组契约。
+## v6.0.34 并行子 Agent 复核、未覆盖仓库增量与编译器加固（2026-12-15）
+### 并行子 Agent 的官方版本与文档核对
+- 2026-12-14 至 2026-12-15 无新增稳定版规则/DNS 字段变更；唯一新 release 为 `meow-rs v0.31.3`（2026-12-15，仅配置保存三方合并与 lwIP TUN listener 清理修复）。但发现并同步了此前 REFERENCE/README 的过期版本记录：meow-rs v0.31.3、Loon 3.5.4（2026-12-10 转正，新增 DNS/Host Map 多地址与按域名/别名/SSID 多 DNS 服务器能力）、Quantumult X 1.9.1（2026-12-11，移除 `[general]` `reflected_routes`；本仓库未使用）、OpenClash dev 0.48.022（12-13；12-14 Gemini 修复仅在流媒体解锁脚本）、Stash 5.1.0 稳定 build 621 / 5.2.0 beta build 622、sing-box MT App Store 1.14.12（12-10）。全部为文档同步，产物基线不变；`reflected_routes` 已记为 1.9.x 禁止复加字段。
+### 新补查仓库（GitHub 等）
+- **Lynricsy/HyperADRules**：发现 2 个火山引擎业务域 `ark.cn-beijing.volces.com`、`prod-chat-kimi.tos-cn-beijing.volces.com` 未显式覆盖且上游 `||volces.com^` 整域拦截风险（issue #24 / 2026-07-28 提交）；已前置到 `local-direct`。其“空 ipcidr MRS 需真实 provider 初始化校验（空集写 `100::/128` 占位）”提醒促使本仓库新增非空 ipcidr MRS 静态断言（当前 106 个 MRS 无空 icidr 集）；其“跳过带路径/端口/无法表达的 modifier，不降级成整域拦截”的转换原则用作后续引入新 feed 的准则。
+- 其余新查仓库：`xiaolai/anthropic-claude-surge-rules-set`、`jinxinkai/clash-ai-rules` 的 AI 域名已全部在当前 fused/AI 清单或服务台账命中；`bgpeer/rules`、`Dushnilin/tachyon-lists`、`Master-Yoba/shadowrocket-rules`、REIJI007 Sing-box 版均为已覆盖来源/格式变体；`razaxq/dns-blocklists-sing-box`（orphan rule-set 分支 URL）、`Potterli20/hosts`（不维护上游）、`runetfreedom/russia-v2ray-rules-dat` 等地区专属规则、`RzMY/IOS-AntiRevoke-DNS-Rules`（系统级 DNS profile）、`tangnahuaite/sing-box_Route-rules`（1.11 `network_*` 条件）、自动生成/个人配置仓库等不兼容 55 组契约、位置式段 ID/URL 契约或缺少真机证据，明确不纳入。Codeberg 因 API 429 未完成覆盖，记为研究缺口。
+### 独立代码审查发现与修复
+- **语义见证生成器尾点关键词失效（中）**：`entryWitnesses('DOMAIN-KEYWORD,analytics.')` 生成 `analytics.` 与 `boundary-analytics..invalid` 均不能命中；修复 `keywordWitnesses` 生成合法且实际包含关键词的正向 host 与不含关键词的负向 host，覆盖尾点与 `-` 结尾关键词，新增回归断言并验证当前全库全部 `DOMAIN-KEYWORD` 都有可判定正/负见证。
+- **sing-box 生成器规则逗号解析**：`toSingRule` 与主循环从朴素 `split(',')` 改为与 `toSingAndRule` 一致的 `splitTopLevel`，避免未来含逗号载荷静默错位。
+- **Stash 生成器 Subscribe 字段作用域**：`extractSubscribeField` 现在先定位 `proxy-providers.Subscribe` 再读取四个空格缩进字段，避免第二个 provider 或字段顺序变化时取错 URL/interval/path。
+- **带类型后缀尾点归一化**：`normalizeMihomoMrsProviderEntries` 对 `DOMAIN,`/`DOMAIN-SUFFIX,` 值同样剥离尾点后再应用 `dropDomainSuffixes`，并补 `DOMAIN-SUFFIX,ms.` 回归。
+- 非功能优化：`optimizeEntries` 在无关键词时跳过 `keywordSubsumedIndexes`；`providerMatch` 注明同 provider 共享策略下 unknown 不阻断后续同策略 match 的语义。
+### 独立规则语料审计（Tranco top-1m + 冲突/遮蔽）
+| 候选 | 当前行为 | 处理 |
+| --- | --- | --- |
+| `wixsite.com` / `foo.wixsite.com`（#277） | `advertising` 裸 `DOMAIN-KEYWORD,wixsite.com` 整域广告拦截，遮蔽工具段 `wixsite.com` | `advertising` 移除该裸关键词；保留其具体广告子域，Wix 服务归工具 |
+| `qianfan.baidubce.com`（百度千帆） | 被广告精确规则误拦 | 加入 `cnsite-guard`，归 `🏠 国内网站` |
+| `ezviz7.com`、`hicloudcam.com`、`ezvizlife.com`（Tranco #3/#13/#553） | 无匹配，落兜底；同族 `ezviz.com`/`hikvision.com`/`ys7.com` 已归国内网站 | 加入 `cnsite-guard`，归 `🏠 国内网站` |
+| `dnsapi12.com`、`okx-httpdns.com` | 被 `dnsapi`/`httpdns` 裸关键词广告拦截，其中 `dnsapi12.com` 与后续国内网站精确规则冲突 | 加入 `local-direct` 前置 DIRECT |
+| `market.xiaomi.com` | 已在 fake-ip-filter 获取真实 DNS，但被广告段拦截，语义矛盾 | 加入 `local-direct` 前置 DIRECT |
+| `gandi.net`（法国域名注册商，#67） | 被 CN-site feed 误归国内网站 | 加入 `intl-site-guard`，归 `🌐 国外网站` |
+| `sentry.io` 等 | 源图工具段有 `DOMAIN-SUFFIX,sentry.io,TOOLS`，但被 anti-ad/多 AI feed 遮蔽；`ipify.org` 等功能型 SaaS 被冻结广告源精确拦截 | 保留冻结 anti-AD 遥测策略并在本报告记录冲突；不绕过 adfp 机制或新增早期工具段（会破坏位置式段 ID），后续按需单独审批 |
+| `DOMAIN-KEYWORD,google`、`l3` 等分类差异 | 少数第三方站（如 `9to5google.com`）归 Google 而非国外网站，但均走代理 | 暂不收敛关键词（避免漏掉 Google 国家域名）；记录为低影响分类差异 |
+| `akamai.com`、`nba.com`、`garmin.com`、`amd.com` 等归国内网站 | 来自上游 CN-site feed；可能有中国本地站点/CDN，功能影响不确定 | 不作未经验证的翻转，保留待核验 |
+- 本轮新增规则全部在早期 guard 或 provider override 中落地；未改变 55 组、81 段、148 融合 provider、167 rules 契约。
+### 社区平台复查（V2EX、mihomo、Clash Verge、AWAvenue、博客）
+- Google AI 位置：Gemini、AI Studio、NotebookLM、Antigravity、Jules 等域名会先命中 Google 段，后续 AI 清单中的对应条目因此被遮蔽；Google 账号与 AI 流量统一走 `🔍 Google 服务` 以避免地区漂移。不拆回 AI 组；分流指南已补充说明，使用这些产品时应将该组固定到支持地区。
+- QUIC 兜底顺序：`block-foreign` 拒绝位于早期守卫段之后（因此 `a-api.anthropic.com`、`a-cdn.anthropic.com` 等早期 AI/CDN 主机不会命中该拒绝）。前移会让所有早期业务段强制退回 TCP，在缺少真机证据前不调整顺序；流量选项指南已记录该边界及节点 `udp: true` / `DIRECT` 回落检查。
+- 内容 CDN 误杀：`p3-tt.byteimg.com` 已被前置的 `byteimg.com` 直连后缀中和；其余四个精确广告条目（`s2.hdslb.com`、`skynet.bilivideo.com`、`sf1-scmcdn-tos.pstatp.com`、`dm.video.weibocdn.com`）缺少可复现的内容使用证据，暂不修改。
+- DNS/TUN 记录：现有 `ipv6: false`、`fake-ip-filter-mode: blacklist` 及未使用 `SRC-IP-CIDR` 已避开相关报告；DNS 排障文档补充“重载配置后旧 fake-IP 映射可能残留，先重启 TUN/内核”。这些社区讨论未导致客户端字段或规则改动。

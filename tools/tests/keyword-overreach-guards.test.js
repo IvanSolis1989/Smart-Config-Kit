@@ -47,6 +47,7 @@ test('replaceDomainKeywords expands broad fintech keywords into explicit officia
     'DOMAIN-KEYWORD,gmail', 'DOMAIN-KEYWORD,datadoghq', 'DOMAIN-KEYWORD,antigravity', 'DOMAIN-KEYWORD,claude',
   ]), ['DOMAIN-SUFFIX,claudeassets.com', 'DOMAIN-SUFFIX,claudecdn.com']);
   assert.deepEqual(normalizeMihomoMrsProviderEntries('cn', ['+.ms', '+.full', '+.cn']), ['+.cn']);
+  assert.deepEqual(normalizeMihomoMrsProviderEntries('cn', ['DOMAIN-SUFFIX,ms.', 'DOMAIN-SUFFIX,cn.']), ['DOMAIN-SUFFIX,cn.']);
   assert.deepEqual(normalizeMihomoMrsProviderEntries('advertising', ['DOMAIN-KEYWORD,pancakeswap', 'DOMAIN-SUFFIX,example.test']), [
     'DOMAIN-SUFFIX,example.test',
   ]);
@@ -89,6 +90,17 @@ test('v6.0.33 AI/Apple endpoints and carrier portals keep their reviewed routes'
     ['open.e.189.cn', 'DIRECT'], ['mdn.open.wo.cn', 'DIRECT'],
     ['opencloud.wostore.cn', 'DIRECT'], ['auth.wosms.cn', 'DIRECT'],
     ['10099.com.cn', 'DIRECT'], ['wo.com.cn', 'DIRECT'],
+    ['ark.cn-beijing.volces.com', 'DIRECT'], ['prod-chat-kimi.tos-cn-beijing.volces.com', 'DIRECT'],
+  ];
+  for (const [host, expectedPolicy] of expected) assert.equal(policy(host), expectedPolicy, host);
+});
+test('v6.0.34 corpus audit keeps Wix, Qianfan, EZVIZ, HTTPDNS and Gandi on reviewed routes', () => {
+  const expected = [
+    ['wixsite.com', '🔧 工具与服务'], ['foo.wixsite.com', '🔧 工具与服务'],
+    ['qianfan.baidubce.com', '🏠 国内网站'],
+    ['ezviz7.com', '🏠 国内网站'], ['hicloudcam.com', '🏠 国内网站'], ['ezvizlife.com', '🏠 国内网站'],
+    ['dnsapi12.com', 'DIRECT'], ['okx-httpdns.com', 'DIRECT'], ['market.xiaomi.com', 'DIRECT'],
+    ['gandi.net', '🌐 国外网站'],
   ];
   for (const [host, expectedPolicy] of expected) assert.equal(policy(host), expectedPolicy, host);
 });

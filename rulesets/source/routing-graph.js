@@ -5,7 +5,7 @@
 // upstream provider/rule relationship used by MRS and fused-rule compilers.
 
 const SOURCE_GRAPH_ID = 'rulesets/source/routing-graph.js';
-const SOURCE_GRAPH_VERSION = 'v6.0.33';
+const SOURCE_GRAPH_VERSION = 'v6.0.34';
 // Client-facing repository assets use raw GitHub: jsDelivr's repository
 // package-size limit can reject even a small, existing individual rule file.
 const SOURCE_REPOSITORY_ASSET_BASE = 'https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main';
@@ -343,7 +343,10 @@ const MIHOMO_MRS_PROVIDER_ENTRY_OVERRIDES = {
   'advertising': {
     // Official PancakeSwap hosts are already mapped to Crypto by the
     // cryptocurrency provider; the bare keyword blocked the exchange as an ad.
-    dropDomainKeywords: ['pancakeswap'],
+    // The wixsite.com keyword blocked every free Wix subdomain even though the
+    // feed already lists specific ad subdomains and the Wix provider owns the
+    // service suffix in Tools.
+    dropDomainKeywords: ['pancakeswap', 'wixsite.com'],
   },
   'developer': {
     // Apple CloudKit/MapKit/push hosts are duplicated in the later Apple
@@ -530,6 +533,10 @@ function normalizeMihomoMrsProviderEntries(id, entries) {
       // `*.bing.com`, `.bing.com`) with the same suffix semantics as the fused
       // canonicalizer. Apply droppedSuffixes to those forms as well.
       entryValue = rawEntry.toLowerCase().replace(/\.+$/, '').replace(/^(?:\+\.|\*\.|\.)/, '')
+    } else if (entryType === 'DOMAIN' || entryType === 'DOMAIN-SUFFIX') {
+      // Typed DOMAIN/DOMAIN-SUFFIX entries may also carry one FQDN tail dot;
+      // normalize before dropDomainSuffixes comparisons.
+      entryValue = entryValue.replace(/\.+$/, '')
     }
     if ((entryType === 'DOMAIN' || entryType === 'DOMAIN-SUFFIX' || !rawEntry.includes(',')) && entryValue
       && droppedSuffixes.size && [...droppedSuffixes].some((suffix) => entryValue === suffix || entryValue.endsWith(`.${suffix}`))) continue

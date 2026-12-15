@@ -32,3 +32,5 @@ DOMAIN-SUFFIX,stripes.com
 DOMAIN-SUFFIX,stripe-club.com
 DOMAIN-SUFFIX,3stripes.net
 DOMAIN-SUFFIX,groklaw.net
+# v6.0.34 CORPUS-AUDIT: French registrar Gandi was misclassified into the CN-site feed.
+DOMAIN-SUFFIX,gandi.net

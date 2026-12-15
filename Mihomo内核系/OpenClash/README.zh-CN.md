@@ -25,7 +25,7 @@
 
 ## 开始前：确认内核并备份
 
-在 LuCI 分别查看 OpenClash 插件版本和当前内核。截至 2026-12-15，GitHub 正式版仍为 v0.48.002，dev 工作流已构建 0.48.016。dev 支持在构建时选择把 Meta 内核装进插件包，普通安装仍可单独获取内核。按路由器当前选用的内核选择下方脚本。 [正式版](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [0.48.016 dev 构建](https://github.com/vernesong/OpenClash/actions/runs/43793877973)
+在 LuCI 分别查看 OpenClash 插件版本和当前内核。截至 2026-12-15，GitHub 正式版仍为 v0.48.002，dev 工作流已构建 0.48.022（2026-12-13）；2026-12-14 dev 提交更新流媒体解锁脚本中的 Gemini 区域检测，不涉及路由/DNS 字段。dev 支持在构建时选择把 Meta 内核装进插件包，普通安装仍可单独获取内核。按路由器当前选用的内核选择下方脚本。 [正式版](https://github.com/vernesong/OpenClash/releases/tag/v0.48.002) · [Dev actions](https://github.com/vernesong/OpenClash/actions)
 
 先按 [OpenClash 官方入口](https://github.com/vernesong/OpenClash)安装插件，准备路由器可访问的 Mihomo 节点订阅。备份现有插件设置和自定义脚本；已有逻辑先合并再部署。
 

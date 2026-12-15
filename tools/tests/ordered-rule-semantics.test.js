@@ -113,6 +113,11 @@ test('no-resolve, source IP and IPv6 preserve actual connection-field requiremen
   const sourceProvider = model([{ id: 'src', entries: ['IP-CIDR,192.0.2.0/24,src'], kind: 'residual', policy: 'src' }]);
   assert.equal(firstMatch(sourceProvider, { ip: '192.0.2.4' }).status, 'unknown');
   assert.equal(entryWitnesses('IP-CIDR6,2001:db8::/126').length, 4);
+  for (const keyword of ['DOMAIN-KEYWORD,analytics.', 'DOMAIN-KEYWORD,google', 'DOMAIN-KEYWORD,.engage.3m.', 'DOMAIN-KEYWORD,-logging.nextmedia.com']) {
+    const witnesses = entryWitnesses(keyword);
+    assert.ok(witnesses.some((witness) => matchEntry(keyword, witness).status === 'match'), keyword);
+    assert.ok(witnesses.some((witness) => matchEntry(keyword, witness).status === 'no-match'), keyword);
+  }
 });
 
 test('cross-policy suffix overlap reports the earlier winner and changed shadowed route', () => {

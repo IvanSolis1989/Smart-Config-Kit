@@ -6,7 +6,7 @@
 
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 
-> Reviewed 2026-12-15: Quantumult X 1.8.1 (2026-10-07) is current; 1.8.0 requires iOS 15+. The official sample still documents `[filter_remote]` tag/force-policy/enabled/inserted-resource/require-devices and `ip-asn` local rules; `force-remote` and `no-resolve` in `filter_remote` remain unverified and are not used. `server-tag-regex` applies only to static/available/round-robin policies. Existing lowercase fused lists and the `filter, filter` running-mode trigger are retained.
+> Reviewed 2026-12-15: Quantumult X 1.9.1 (2026-12-11) is current and requires iOS 15+ (minimum raised in 1.8.0). Version 1.9.1 removes `reflected_routes` from `[general]`; the generated profile does not use it and must not re-add it. The official sample still documents `[filter_remote]` tag/force-policy/enabled/inserted-resource/require-devices and `ip-asn` local rules; `force-remote` and `no-resolve` in `filter_remote` remain unverified and are not used. `server-tag-regex` applies only to static/available/round-robin policies. Existing lowercase fused lists and the `filter, filter` running-mode trigger are retained.
 > Reviewed 2026-10-28: GoogleFCM was moved only from downloads/updates to Google services. The [official sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf) was reviewed; existing filter_remote tag/force-policy and local-rule policies were retained. DNS, fake-IP, sniffing, other push traffic, and node groups did not change. No fields, minimum versions, or real-device success claims were added.
 
 > Updated 2026-10-19 (previous topic summary 2026-05-31): the official sample was pinned to a Git commit and its actual text saved. Versions, decisions, and validation gaps are in the [Apple-client review](../../docs/upstream/2026-10-19/apple/report.md) and [cache receipts](../../docs/upstream/2026-10-19/apple/manifest.json).
@@ -17,12 +17,12 @@
 <a id="current-review-findings"></a>
 ## Compatibility review on 2026-11-28
 
-- The US App Store lists stable 1.8.1 (2026-10-07), with iOS 15+ required from 1.8.0. Version 1.7.0 was the last release for iOS 14. No public prerelease build was confirmed. [App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620)
+- The US App Store lists stable 1.9.1 (2026-12-11), with iOS 15+ required from 1.8.0. Version 1.7.0 was the last release for iOS 14. Version 1.9.1 removes `[general]` `reflected_routes`; the generated profile does not contain this key. Verify native behavior and selection persistence on 1.9.1. [App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620)
 - The fixed sample documents `static`, `url-latency-benchmark`, remote `force-policy` and comma-separated concurrent DoH URLs on one line. The [#206](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/206) profile uses `static` for global selection with an automatic subgroup and regional and residential choices. Confirm native load, actual exits and selection persistence after subscription refresh and app restart. The sample does not demonstrate that full arrangement, and native confirmation on 1.8.1 remains pending. [Fixed official sample](https://github.com/crossutility/Quantumult-X/blob/af6fb594233ec4a3ec6d4ccb3601e9c36b75ea2d/sample.conf)
 
 ## 2026-10-19 review findings
 
-- Stable 1.8.1, dated 2026-10-07 UTC; 1.8.0+ requires iOS 15. No confirmed official prerelease version/date was obtained; pending.
+- Stable 1.9.1, dated 2026-12-11 UTC; 1.8.0+ requires iOS 15. Version 1.9.x removes `reflected_routes` from `[general]`; no usage exists in this repository. Device acceptance remains pending.
 - The [official sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf) places concurrent DoH URLs on one comma-separated line. This repository’s four URLs were consolidated onto one line in their original order. No claim was made that old duplicate-key last-wins behavior had been reproduced on a device.
 - [Official version history](https://apps.apple.com/us/app/quantumult-x/id1443988620) confirms VLESS from 1.5.0, REALITY from 1.5.5 (2026-01-14), and AnyTLS from 1.6.0 (2026-05-21). REALITY is not XTLS-Vision; support for the latter remains pending.
 - Remote filters, policy, and server-tag-regex retain native example syntax. Older comments about which groups accept regex conflict with a concrete url-latency-benchmark example; real-app acceptance remains necessary.

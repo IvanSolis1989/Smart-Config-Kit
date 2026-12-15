@@ -10,3 +10,9 @@ DOMAIN-SUFFIX,variflight.com
 DOMAIN-SUFFIX,qanything.ai
 # v6.0.32 AISOULER-DOMESTIC: domestic IoT endpoint used in AIsouler/MyClash prefixRules.
 DOMAIN-SUFFIX,ctaiot.com
+# v6.0.34 CORPUS-AUDIT: Baidu Qianfan domestic AI and EZVIZ/Hikvision cloud
+# endpoints (Tranco top ranked) were ad-blocked or unmatched; route to CN site.
+DOMAIN,qianfan.baidubce.com
+DOMAIN-SUFFIX,ezviz7.com
+DOMAIN-SUFFIX,hicloudcam.com
+DOMAIN-SUFFIX,ezvizlife.com

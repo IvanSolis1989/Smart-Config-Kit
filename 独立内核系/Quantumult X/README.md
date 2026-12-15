@@ -15,14 +15,14 @@ Import native QX routing configuration, enter your node subscription, then check
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 56 groups. [Policy group reference](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)
 
-> File: `QuantumultX.conf` · **v6.0.33-QX.28** (Build 2026-12-15)
-> 22 regional groups (11 all-node + 11 residential) and 33 service groups, following the Clash Party v6.0.33 routing baseline.
+> File: `QuantumultX.conf` · **v6.0.34-QX.29** (Build 2026-12-15)
+> 22 regional groups (11 all-node + 11 residential) and 33 service groups, following the Clash Party v6.0.34 routing baseline.
 
 <a id="before-start"></a>
 
 ## Before you start
 
-Prepare Quantumult X, your provider subscription URL and the configuration URL below. As of 2026-12-15, the US App Store lists Quantumult X 1.8.1 for iOS 15 or later (1.8.0 requires iOS 15+). See the [official store](https://apps.apple.com/us/app/quantumult-x/id1443988620) for other platforms.
+Prepare Quantumult X, your provider subscription URL and the configuration URL below. As of 2026-12-15, Quantumult X 1.9.1 (2026-12-11) is current and requires iOS 15 or later; 1.8.0 introduced the iOS 15+ minimum. See the [official store](https://apps.apple.com/us/app/quantumult-x/id1443988620) for other platforms.
 
 - Install from the [App Store](https://apps.apple.com/app/quantumult-x/id1443988620). The first connection requires permission to add a VPN configuration.
 - Enter subscriptions / manual nodes under `[server_remote]` / `[server_local]`. The template contains no working nodes.

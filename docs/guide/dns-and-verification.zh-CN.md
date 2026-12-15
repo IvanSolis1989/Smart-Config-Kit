@@ -114,6 +114,7 @@ Clash / OpenClash / CMFA / FlClash / Stash 里 `rule-providers` 不应有大面�
 - 规则下载异常：[规则资产交付说明](../rule-asset-delivery.md)。
 - DNS 或国内 APP 异常：[私有节点 DNS](../private-node-dns.md)、[FlClash 教程](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)。
 - 测速、QUIC 或远程连接：[流量选项](../traffic-options.md)、[ZeroTier UDP 代理](../zerotier-planet-proxy.md)（默认关闭）。
+- 重载配置或切换配置后，部分 Mihomo 内核可能复用旧 fake-IP 映射并在日志中显示错误域名；排查规则命中前先重启 TUN 或内核。
 - 仍不能解决：[提交 Issue](https://github.com/ivansolis1989/Smart-Config-Kit/issues)，附上复现步骤与脱敏证据；[自动回复说明](../ai-issue-responder.md)。
 
 ---

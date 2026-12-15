@@ -3,7 +3,7 @@
 [English](REFERENCE-quantumultx.md) | **简体中文**
 
 
-> 复核于 2026-12-15：Quantumult X 当前为 1.8.1（2026-10-07），1.8.0 起要求 iOS 15+。官方样例仍记录 `[filter_remote]` 的 tag/force-policy/enabled/inserted-resource/require-devices 与本地 `ip-asn` 规则；`filter_remote` 的 `force-remote` 与 `no-resolve` 仍未验证且未使用。静默模式的 `server-tag-regex` 仅对 static/available/round-robin 策略生效。继续保留现有小写融合列表与 `filter, filter` 运行模式触发。
+> 复核于 2026-12-15：Quantumult X 当前正式版为 1.9.1（2026-12-11，1.8.0 起要求 iOS 15+）。1.9.1 从 `[general]` 移除 `reflected_routes`；生成配置未使用该字段，禁止重新加入。官方样例仍记录 `[filter_remote]` 的 tag/force-policy/enabled/inserted-resource/require-devices 与本地 `ip-asn` 规则；`filter_remote` 的 `force-remote` 与 `no-resolve` 仍未验证且未使用。静默模式的 `server-tag-regex` 仅对 static/available/round-robin 策略生效。继续保留现有小写融合列表与 `filter, filter` 运行模式触发。
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [官方 sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)，沿用现有 filter_remote 的 tag/force-policy 与本地规则策略。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。
 
 > 更新于 2026-10-19（上次专题摘要 2026-05-31）：官方示例已按Git commit固定并保存实际正文；版本、取舍与验证缺口见[苹果客户端复核](../../docs/upstream/2026-10-19/apple/report.md)及[缓存收据](../../docs/upstream/2026-10-19/apple/manifest.json)。
@@ -13,12 +13,12 @@
 <a id="当前复核结论"></a>
 ## 2026-11-28 兼容性复核
 
-- 美国 App Store 正式版为 1.8.1（2026-10-07），从 1.8.0 起要求 iOS 15+，1.7.0 是最后支持 iOS 14 的版本。本轮未确认公开测试版。[App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620)
+- 美国 App Store 正式版为 1.9.1（2026-12-11），从 1.8.0 起要求 iOS 15+，1.7.0 是最后支持 iOS 14 的版本。1.9.1 移除 `[general]` 的 `reflected_routes`；本仓库配置不含该字段，仍需在 1.9.1 上核对原生行为与选择保持。[App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620)
 - 固定官方样例涵盖 `static`、`url-latency-benchmark`、远程 `force-policy` 和单行逗号分隔的并发 DoH。[#206](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/206) 的配置使用 `static` 全球手选组，包含自动子组以及地区和家宽选项。验收需核对原生导入、实际出口、刷新订阅和重启后的选择保持。固定样例未演示这一完整嵌套，1.8.1 真机核对仍待完成。[固定官方样例](https://github.com/crossutility/Quantumult-X/blob/af6fb594233ec4a3ec6d4ccb3601e9c36b75ea2d/sample.conf)
 
 ## 2026-10-19 复核结论
 
-- 稳定版1.8.1，2026-10-07 UTC；1.8.0起要求iOS15。未取得可确认的官方预发布版本/日期，pending。
+- 稳定版 1.9.1，2026-12-11 UTC；1.8.0 起要求 iOS 15。1.9.x 移除 `[general]` 的 `reflected_routes`，本仓库未使用；真机验收仍待完成。
 - [官方sample.conf](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)规定多个并发DoH写在同一行、URL逗号分隔。本仓库四URL已合并一行且保留顺序；未声称旧重复键last-wins已实机复现。
 - [官方版本历史](https://apps.apple.com/us/app/quantumult-x/id1443988620)明确VLESS自1.5.0、REALITY自1.5.5（2026-01-14）、AnyTLS自1.6.0（2026-05-21）；REALITY不等同于XTLS-Vision，后者支持仍pending。
 - remote filters、policy及server-tag-regex保持原生示例写法；示例中关于regex适用组的旧注释与具体url-latency-benchmark示例有冲突，真实App验收仍有必要。

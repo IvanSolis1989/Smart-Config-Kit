@@ -3,7 +3,7 @@
 [English](REFERENCE-loon-manual.md) | **简体中文**
 
 
-> 复核于 2026-12-15：Loon 当前为 3.5.3（2026-10-30）。官方规则文档仍列出带 `no-resolve` 的 `IP-ASN`，并要求远程规则写在 `[Remote Rule]`；本地参考仍未验证 `RULE-SET` 的精确参数集与 `PROCESS-NAME` 支持。生成的 Loon 配置沿用现有远程规则与本地策略语法，不新增字段或最低版本声明。
+> 复核于 2026-12-15：Loon 当前正式版为 3.5.4（2026-12-10，原 3.5.4 beta build 1019 已转正）；DNS 与 Host Map 新增域名/目标 IP 多地址映射及按域名/别名/SSID 配置多个 DNS 服务器的增量能力，Tailscale/OpenSnell v4/v5/Mieru/XHTTP/gRPC 等新增传输不改变本配置。官方规则文档仍列出带 `no-resolve` 的 `IP-ASN`，并要求远程规则写在 `[Remote Rule]`；本地参考仍未验证 `RULE-SET` 的精确参数集与 `PROCESS-NAME` 支持。生成的 Loon 配置沿用现有远程规则与本地策略语法，不新增字段或最低版本声明。
 > 核对于 2026-10-28：本次仅将 GoogleFCM 由下载更新归入 Google 服务；复核 [Loon 订阅规则](https://nsloon.app/docs/Rule/sub_rule/)，沿用远程规则后的既有策略引用。不改变 DNS、fake-IP、嗅探、其他推送或节点组；未新增字段、最低版本或真机通过声明。
 
 > 更新于 2026-10-19（上次专题摘要 2026-05-31）：当前官方站由 App Store 开发者链接确认，正文及release metadata已缓存；详见[苹果客户端复核](../../docs/upstream/2026-10-19/apple/report.md)和[缓存收据](../../docs/upstream/2026-10-19/apple/manifest.json)。
@@ -11,7 +11,7 @@
 <a id="当前复核结论"></a>
 ## 2026-11-28 兼容性复核
 
-- 美国商店正式版为 3.5.3（2026-10-30，iOS 15+）。发行渠道列出 iOS 测试版 3.5.4 build 1019（2026-11-24 JST）及 Loon for Mac alpha 0.5.0 build 1011（2026-10-28）。测试版新增节点协议与 Tailscale 自动规则按官方门槛单独验证。[App Store](https://apps.apple.com/us/app/loon/id1373567447) · [iOS 测试版](https://t.me/LoonNews/2073) · [Mac alpha](https://nsloon.app/Loon4Mac/changelog.html)
+- 美国商店正式版为 3.5.4（2026-12-10，iOS 15+）；此前记录的 3.5.4 beta build 1019 已转入正式版。发行渠道另列出 Loon for Mac alpha 0.5.0 build 1011（2026-10-28）。DNS/Host Map 多地址与按域名/别名/SSID 多 DNS 服务器能力、节点协议及 Tailscale 自动规则均为增量特性，按官方版本门槛单独验证。[App Store](https://apps.apple.com/us/app/loon/id1373567447) · [Loon 消息](https://t.me/LoonNews/2073) · [Mac alpha](https://nsloon.app/Loon4Mac/changelog.html)
 - Loon 3.5.2 build 996+ 的 `server-dns` 可用于本地及订阅节点，仅负责节点域名解析。优先级依次为订阅 Host Map、主配置 Host Map、主配置里的订阅条目、节点行、订阅的通用 DNS、SSID/全局 DNS。已选层级查询失败后不下探，CNAME 沿用同组 DNS。在本地副本分别验证解析失败、CNAME 和普通业务域名。[订阅节点 DNS 优先级](https://nsloon.app/docs/Node/subscription/)
 - Build 1008+ 支持不区分大小写的 `DOMAIN-WILDCARD`。`*.example.com` 的星号可跨点，但表达式中的字面点让裸域落在匹配范围之外。添加远程规则前，用合成本地规则核对裸域、单层和多层子域，以及相邻反例。Loon 当前使用的共享规则资产没有显式 `DOMAIN-WILDCARD` 条目。[域名规则](https://nsloon.app/docs/Rule/domain_rule/)
 - 当前手册明确允许嵌套策略组。域名先匹配，未命中再解析并检查 IP。规则来源优先级为本地、插件、订阅。下文旧摘要的嵌套限制只作历史记录。公开 General 文档说明了 `bypass-tun`，但没有公布 Fake IP 池，局域网旁路和 DNS 接管需按 Loon 实机核对。[策略组](https://nsloon.app/docs/Policy/policygroup/) · [匹配顺序](https://nsloon.app/docs/Rule/) · [TUN 选项](https://nsloon.app/docs/General/#bypass-tun)

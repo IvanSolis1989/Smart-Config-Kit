@@ -15,15 +15,15 @@
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 56 个策略组。[策略组参考](https://nsloon.app/docs/Policy/policygroup/)
 
-> 配置：`Loon.conf` · **v6.0.33-Loon.25**（Build 2026-12-15）
-> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.33 分流基线。
+> 配置：`Loon.conf` · **v6.0.34-Loon.26**（Build 2026-12-15）
+> 22 区域组（11 全部 + 11 家宽）+ 33 业务组；跟随 Clash Party v6.0.34 分流基线。
 
 <a id="before-start"></a>
 
 
 ## 开始前
 
-准备 Loon、机场订阅 URL 和下方配置直链。截至 2026-12-15，美国 App Store 的 Loon 正式版仍为 3.5.3，要求 iOS 15 或更新版本。独立原生 Loon for Mac 另走 alpha 渠道。[App Store](https://apps.apple.com/us/app/loon/id1373567447) · [Mac 发行说明](https://nsloon.app/Loon4Mac/changelog.html)
+准备 Loon、机场订阅 URL 和下方配置直链。截至 2026-12-15，Loon 正式版为 3.5.4（2026-12-10），要求 iOS 15 或更新版本。独立原生 Loon for Mac 另走 alpha 渠道。[App Store](https://apps.apple.com/us/app/loon/id1373567447) · [Mac 发行说明](https://nsloon.app/Loon4Mac/changelog.html)
 
 - 从 [App Store](https://apps.apple.com/app/loon/id1373567447)安装，首次连接时允许添加 VPN 配置。
 - `.conf` 提供分流规则，不含机场节点；`[Remote Rule]` 需联网下载。
