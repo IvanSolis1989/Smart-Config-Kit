@@ -50,10 +50,11 @@ test('startup marks a model run interrupted instead of silently replaying it', a
   const config = fixture(t);
   fs.mkdirSync(config.stateDir, { recursive: true });
   fs.writeFileSync(path.join(config.stateDir, 'state.json'), JSON.stringify({ schemaVersion: 1,
-    cursor: config.enabledAfter, tasks: { key: { status: 'running', threadId: 'saved-thread' } } }));
+    cursor: config.enabledAfter, tasks: { key: { status: 'running', phase: 'session', threadId: 'saved-thread' } } }));
   const worker = new Worker(config);
   await worker.initialize();
   assert.equal(worker.state.tasks.key.status, 'interrupted');
+  assert.equal(worker.state.tasks.key.failureStage, 'session');
   assert.equal(worker.state.tasks.key.threadId, 'saved-thread');
 });
 test('smoke records actual session result and never calls GitHub comment or publish', async t => {
@@ -268,6 +269,71 @@ test('ready publication binds the committed patch to CI then pushes that exact S
   assert.deepEqual(calls, [`${record.commitSha}:refs/heads/${branch}`, 'CI', `${record.commitSha}:refs/heads/main`]);
   assert.ok(!git(['status', '--porcelain']));
 });
+test('validation and post-publication failures preserve their different recovery states', async t => {
+  for (const failure of ['validation', 'reply', 'completion log']) {
+    await t.test(failure, async st => {
+      const worker = new Worker(fixture(st));
+      await worker.initialize();
+      const record = { task: queuedTask(), status: 'queued' };
+      worker.state.tasks[record.task.taskKey] = record;
+      const baseSha = 'a'.repeat(40), commitSha = 'b'.repeat(40), branch = 'codex/issue-1-test';
+      const issue = { state: 'open', number: 1, title: '请检查配置', body: '请检查配置。' };
+      worker.snapshot = async () => issue;
+      worker.prepare = async target => Object.assign(target, { baseSha, branch, cwd: worker.config.repositoryPath });
+      worker.runCodexTask = async () => ({ status: 'completed',
+        text: JSON.stringify({ outcome: 'ready', summary: 'verified', reply: '已修复。' }) });
+      worker.changes = async () => ['source.js'];
+      worker.fingerprint = async () => 'unchanged';
+      worker.json = async () => issue;
+      worker.validate = async target => {
+        if (failure === 'validation') throw new Error('Validation failed');
+        target.validation = ['node tools/check.js']; target.validationRunUrl = 'https://github.com/owner/repo/actions/runs/99';
+      };
+      let committed = false, mainPush = false, notifications = 0;
+      worker.git = async args => {
+        if (args[0] === 'rev-parse') return committed ? commitSha : baseSha;
+        if (args[0] === 'branch') return branch;
+        if (args[0] === 'remote') return 'https://github.com/owner/repo.git';
+        if (args[0] === 'ls-remote') return baseSha;
+        if (args[0] === 'push' && args.at(-1).endsWith(':refs/heads/main')) mainPush = true;
+        if (args.includes('commit')) committed = true;
+        return '';
+      };
+      worker.reply = async target => {
+        notifications++;
+        if (failure === 'reply') throw new Error('Reply failed');
+        target.status = target.completionStatus || 'completed';
+        worker.save();
+      };
+      if (failure === 'completion log') {
+        const log = worker.log.bind(worker);
+        worker.log = message => {
+          if (message.startsWith('Completed ')) throw new Error('Completion log failed');
+          log(message);
+        };
+      }
+
+      await worker.process(record);
+      const saved = JSON.parse(fs.readFileSync(worker.stateFile, 'utf8')).tasks[record.task.taskKey];
+      assert.equal(saved.commitSha, commitSha);
+      assert.equal(notifications, 1);
+      if (failure === 'validation') {
+        assert.equal(mainPush, false);
+        assert.equal(saved.status, 'failed');
+        assert.equal(saved.failureStage, 'validating');
+        assert.equal(saved.error, 'Validation failed');
+        assert.match(saved.reply, /^<!-- scki-local-codex-state:failed -->/);
+      } else {
+        assert.equal(mainPush, true);
+        assert.equal(saved.status, failure === 'reply' ? 'published' : 'completed');
+        assert.equal(saved.failureStage, undefined);
+        assert.equal(saved.completionStatus, undefined);
+        assert.doesNotMatch(saved.reply, /scki-local-codex-state:failed/);
+      }
+    });
+  }
+});
+
 test('dispatch failure can be explicitly retried after checking that no accepted run exists', async t => {
   const worker = new Worker(fixture(t)); await worker.initialize(); let dispatched = 0;
   const record = { commitSha: 'b'.repeat(40), validationRequestedAt: new Date().toISOString(), validationDispatchError: 'offline' };
@@ -433,6 +499,8 @@ test('checkout transport exhaustion preserves the original diagnostic and checko
   assert.equal(record.error, checkoutTransportFailure);
   const saved = JSON.parse(fs.readFileSync(worker.stateFile, 'utf8')).tasks[record.task.taskKey];
   assert.equal(saved.error, checkoutTransportFailure);
+  assert.equal(saved.failureStage, 'checkout');
+  assert.match(fs.readFileSync(path.join(worker.config.stateDir, 'worker.log'), 'utf8'), /failed during checkout:/);
   assert.equal(saved.cwd, record.cwd);
   assert.equal(saved.threadId, undefined);
   assert.equal(calls.filter(call => call.args[0] === 'reset').length, 3);
@@ -440,6 +508,22 @@ test('checkout transport exhaustion preserves the original diagnostic and checko
   assert.equal(delays.length, 2);
   assert.ok(fs.existsSync(record.cwd));
   assert.ok(!calls.some(call => call.args[0] === 'status'));
+});
+
+test('session failure after opening a thread keeps the session link and the current stage', async t => {
+  const { worker, record } = await checkoutFixture(t, null, 0);
+  worker.snapshot = async () => ({ number: 1, state: 'open', title: '请检查配置', body: '请检查配置。' });
+  worker.runCodexTask = async opts => {
+    await opts.onThread('failed-thread');
+    throw new Error('Session transport closed');
+  };
+  worker.reply = async () => {};
+  await worker.process(record);
+  const saved = JSON.parse(fs.readFileSync(worker.stateFile, 'utf8')).tasks[record.task.taskKey];
+  assert.equal(saved.status, 'failed');
+  assert.equal(saved.failureStage, 'session');
+  assert.equal(saved.sessionUrl, 'codex://threads/failed-thread');
+  assert.equal(saved.error, 'Session transport closed');
 });
 
 test('preexisting task directory is rejected before registration or hard reset', async t => {
@@ -466,20 +550,37 @@ test('preexisting task directory is rejected before registration or hard reset',
   assert.equal(fs.readFileSync(sentinel, 'utf8'), 'preserve');
 });
 
-test('explicit retry archives the failed attempt and clears its completion status', async t => {
+test('explicit retry archives the failed attempt before a new snapshot can fail', async t => {
   const worker = new Worker(fixture(t));
   await worker.initialize();
+  const attemptContext = {
+    threadId: 'old-thread', turnId: 'old-turn', sessionUrl: 'codex://threads/old-thread',
+    cwd: 'old-checkout', branch: 'codex/old', baseSha: 'a'.repeat(40), failureStage: 'session',
+  };
   const record = { task: queuedTask(), status: 'failed', completionStatus: 'failed', attempt: 1,
-    threadId: 'old-thread', cwd: 'old-checkout', error: checkoutTransportFailure };
+    ...attemptContext, error: 'old session failed', seedTree: 'b'.repeat(40), replyLanguage: 'zh' };
   worker.state.tasks[record.task.taskKey] = record;
   worker.retry(record.task.taskKey);
   assert.equal(record.status, 'queued');
-  assert.equal(record.completionStatus, undefined);
-  assert.equal(record.threadId, undefined);
-  assert.equal(record.error, undefined);
+  for (const field of [...Object.keys(attemptContext), 'completionStatus', 'error', 'seedTree', 'replyLanguage']) {
+    assert.equal(record[field], undefined, field);
+  }
   assert.equal(record.history.length, 1);
+  assert.equal(record.history[0].attempt, 1);
   assert.equal(record.history[0].status, 'failed');
-  assert.equal(record.history[0].threadId, 'old-thread');
-  assert.equal(record.history[0].cwd, 'old-checkout');
-  assert.equal(record.history[0].error, checkoutTransportFailure);
+  for (const [field, value] of Object.entries(attemptContext)) assert.equal(record.history[0][field], value);
+  assert.equal(record.history[0].error, 'old session failed');
+
+  let replies = 0;
+  worker.snapshot = async () => { throw new Error('Issue snapshot unavailable'); };
+  worker.reply = async () => { replies++; };
+  await worker.process(record);
+  const saved = JSON.parse(fs.readFileSync(worker.stateFile, 'utf8')).tasks[record.task.taskKey];
+  assert.equal(saved.attempt, 2);
+  assert.equal(saved.status, 'failed');
+  assert.equal(saved.failureStage, 'snapshot');
+  assert.equal(saved.error, 'Issue snapshot unavailable');
+  assert.equal(saved.history[0].failureStage, 'session');
+  for (const field of ['cwd', 'branch', 'baseSha', 'threadId', 'turnId', 'sessionUrl']) assert.equal(saved[field], undefined, field);
+  assert.equal(replies, 0);
 });
