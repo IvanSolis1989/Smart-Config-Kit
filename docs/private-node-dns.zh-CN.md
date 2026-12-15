@@ -78,7 +78,11 @@ profile 的唯一源是 `tools/runtime/subscription-adapter-profiles.json`，发
 
 仓库维护者如需改变发布默认值，应修改该 JSON 的 `default`，然后运行 `node tools/sync-node-dns-hints-adapters.js`；同步器会同时更新三份 JS 和两份 OpenClash 适配器。
 
-部署时可以在受信任的本地副本选择 `off / policy / adaptive / hosts-only`，但不要把 profile 写进机场 YAML，也不要用它删除策略组或改写全局 DNS。
+部署时可以在受信任的本地副本选择 `off / policy / adaptive / enhanced / hosts-only`，但不要把 profile 写进机场 YAML，也不要用它删除策略组或改写全局 DNS。
+
+### `enhanced`（显式本地选择）
+
+在 `adaptive` 基础上增加两项仍受上限约束的投影：即使活动节点没有匹配 policy，也允许投影其精确 FQDN 对应的合法 hosts；并将订阅 `dns.nameserver` 中经过校验的非公共、非回环 resolver 加入没有匹配 policy 的活动节点回退列表。公共共享 resolver、`localhost`、通配、别名与无关记录仍排除。原有 512 proxy、128 节点、64 输出上限、快照闭包校验及仓库 hosts 优先规则不变；越权或篡改快照零写入。发布默认仍为 `adaptive`。
 
 ### `hosts-only`（显式本地选择）
 
@@ -92,7 +96,7 @@ profile 的唯一源是 `tools/runtime/subscription-adapter-profiles.json`，发
 
 ### `dns.proxy-server-nameserver`
 
-- **Adapter 行为**：仅 `adaptive` 档读取；校验后只作为“没有更具体 policy 的活动节点”的精确 policy 值。固定 `proxy-server-nameserver` 全局列表不变。不会读取普通 `nameserver` 或 `fallback`。
+- **Adapter 行为**：仅 `adaptive` 与 `enhanced` 档读取；校验后只作为“没有更具体 policy 的活动节点”的精确 policy 值。固定 `proxy-server-nameserver` 全局列表不变。普通 `nameserver` 仅由 `enhanced` 读取校验后的非公共回退 resolver；`fallback` 始终不读取。
 
 ### `dns.proxy-server-nameserver-policy`
 

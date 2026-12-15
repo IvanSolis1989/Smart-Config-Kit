@@ -1324,13 +1324,13 @@ function validateJsProducts(record) {
   record.check('js.smart.routing-baseline', Boolean(baselineVersion), { value: baselineVersion, message: `cannot extract routing baseline from ${runtimeVersion}` });
   record.check('js.normal.version-prefix', Boolean(baselineVersion && normalVersion && normalVersion.startsWith(`${baselineVersion}-normal`)), { value: normalVersion });
   record.check('js.flclash.version-prefix', Boolean(baselineVersion && flclashVersion && flclashVersion.startsWith(`${baselineVersion}-flclash`)), { value: flclashVersion });
-  record.check('js.smart.region-baseline-interval', smart.includes('interval: 300, tolerance: 30') && smart.includes('SckiTrafficOptions.applyHealthCheckProfile(config, SCKI_HEALTH_CHECK_PROFILE'), {
+  record.check('js.smart.region-baseline-interval', smart.includes('interval: 300, tolerance: 30') && smart.includes('SckiTrafficOptions.applyHealthCheckProfile(config, runtimeOptions.healthCheckProfile'), {
     message: 'Smart groups must retain the 300s baseline constructor and apply the selected profile',
   });
-  record.check('js.normal.region-baseline-interval', normal.includes('interval: 300, tolerance: 10') && normal.includes('SckiTrafficOptions.applyHealthCheckProfile(config, SCKI_HEALTH_CHECK_PROFILE'), {
+  record.check('js.normal.region-baseline-interval', normal.includes('interval: 300, tolerance: 10') && normal.includes('SckiTrafficOptions.applyHealthCheckProfile(config, runtimeOptions.healthCheckProfile'), {
     message: 'Normal groups must retain the 300s baseline constructor and apply the selected profile',
   });
-  record.check('js.flclash.region-baseline-interval', flclash.includes('interval: 300, tolerance: 10') && flclash.includes('SckiTrafficOptions.applyHealthCheckProfile(config, SCKI_HEALTH_CHECK_PROFILE'), {
+  record.check('js.flclash.region-baseline-interval', flclash.includes('interval: 300, tolerance: 10') && flclash.includes('SckiTrafficOptions.applyHealthCheckProfile(config, runtimeOptions.healthCheckProfile'), {
     message: 'FlClash groups must retain the 300s baseline constructor and apply the selected profile',
   });
   for (const [id, source] of [['smart', smart], ['normal', normal], ['flclash', flclash]]) {
@@ -1338,11 +1338,11 @@ function validateJsProducts(record) {
       message: `JS option must match ${TRAFFIC_OPTIONS.healthCheckProfile}`,
     });
     record.check(`js.${id}.quic-policy`, source.includes(`const SCKI_QUIC_POLICY = '${TRAFFIC_OPTIONS.quicPolicy}'`)
-      && source.includes('SckiTrafficOptions.applyQuicPolicy(config.rules, SCKI_QUIC_POLICY)'), {
+      && source.includes('SckiTrafficOptions.applyQuicPolicy(config.rules, runtimeOptions.quicPolicy)'), {
       message: `JS option must match ${TRAFFIC_OPTIONS.quicPolicy} and be applied to runtime rules`,
     });
     record.check(`js.${id}.zerotier-local-default`, source.includes('const SCKI_ZEROTIER_PLANET_PROXY = false')
-      && source.includes(id === 'flclash' ? 'SckiTrafficOptions.applyZeroTierPlanetProxy(config.rules, SCKI_ZEROTIER_PLANET_PROXY,' : 'SckiClashPartyZeroTier.apply(config, SCKI_ZEROTIER_PLANET_PROXY)')
+      && source.includes(id === 'flclash' ? 'SckiTrafficOptions.applyZeroTierPlanetProxy(config.rules, runtimeOptions.zeroTierPlanetProxy,' : 'SckiClashPartyZeroTier.apply(config, runtimeOptions.zeroTierPlanetProxy)')
       && source.includes('SckiTrafficOptions.requireZeroTierPlanetProxyTarget(true,'), {
       message: 'ZeroTier is default-off and validates its target before writes; Clash Party uses the device selector',
     });

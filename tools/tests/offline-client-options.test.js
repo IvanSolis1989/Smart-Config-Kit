@@ -7,10 +7,12 @@ const read = p => fs.readFileSync(p, 'utf8');
 test('desktop typed slots preserve defaults and reject unknown/injected values', () => {
  const source=read('Mihomo内核系/FlClash/FlClash(mihomo).js');
  const spec=buildClientOptionSpec('flclash',source);
- assert.equal(Object.keys(spec.schema).length,7);
+ assert.equal(Object.keys(spec.schema).length,9);
  assert.equal(applyClientOptions(spec,source,{}),source);
  assert.match(applyClientOptions(spec,source,{maxNodeMultiplier:2}),/SCKI_MAX_NODE_MULTIPLIER = 2/);
  assert.match(applyClientOptions(spec,source,{browserUdpPolicy:'reject'}),/SCKI_BROWSER_UDP_POLICY = 'reject'/);
+ assert.match(applyClientOptions(spec,source,{nodeIpVersionPolicy:'ipv6-prefer'}),/SCKI_NODE_IP_VERSION_POLICY = 'ipv6-prefer'/);
+ assert.match(applyClientOptions(spec,source,{chainProxy:true}),/SCKI_CHAIN_PROXY = true/);
  assert.throws(()=>applyClientOptions(spec,source,{quicPolicy:"';evil()"}));
  assert.throws(()=>applyClientOptions(spec,source,{unknown:true}));
  assert.doesNotMatch(browserRuntimeSource(),/eval\(|new Function/);
@@ -22,6 +24,8 @@ test('AEROVE locks DNS while OpenClash preserves environment priority',()=>{
  assert.throws(()=>applyClientOptions(spec,source,{subscriptionAdapterProfile:'adaptive'}));
  assert.throws(()=>applyClientOptions(spec,source,{browserUdpPolicy:'reject'}),/Unknown local option/);
  assert.throws(()=>applyClientOptions(spec,source,{aiHongKongPolicy:'exclude'}),/Unknown local option/);
+ assert.throws(()=>applyClientOptions(spec,source,{nodeIpVersionPolicy:'ipv6-prefer'}),/Unknown local option/);
+ assert.throws(()=>applyClientOptions(spec,source,{chainProxy:true}),/Unknown local option/);
  const oc=read('Mihomo内核系/OpenClash/OpenClash(mihomo).sh');
  const out=applyClientOptions(buildClientOptionSpec('openclash-normal',oc),oc,{maxNodeMultiplier:2,healthCheckProfile:'power-save'});
  assert.throws(()=>applyClientOptions(buildClientOptionSpec('openclash-normal',oc),oc,{browserUdpPolicy:'reject'}),/Unknown local option/);

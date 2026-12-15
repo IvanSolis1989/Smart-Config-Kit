@@ -128,6 +128,45 @@ module SckiSubscriptionAdapter
     normalize_domain(match[1])
   end
 
+  SHARED_PUBLIC_DNS_IPS = %w[
+    223.5.5.5 223.6.6.6 119.29.29.29 119.28.28.28 182.254.116.116 182.254.118.118
+    1.12.12.12 120.53.53.53 114.114.114.114 114.114.115.115 180.76.76.76
+    8.8.8.8 8.8.4.4 1.1.1.1 1.0.0.1 9.9.9.9 149.112.112.112 208.67.222.222
+    208.67.220.220 94.140.14.14 94.140.15.15 101.101.101.101
+    2001:4860:4860::8888 2001:4860:4860::8844 2606:4700:4700::1111 2606:4700:4700::1001
+    2620:fe::fe 2620:fe::9 2a10:50c0::ad1:ff 2a10:50c0::ad2:ff
+  ].to_h { |value| [value, true] }.freeze
+  SHARED_PUBLIC_DNS_HOSTS = %w[
+    alidns doh.pub dot.pub dns.pub dnspod dns.google dns.google.com cloudflare-dns
+    one.one.one.one dns.quad9 quad9 opendns adguard dns.tuna
+  ].freeze
+
+  def resolver_lookup_host(value)
+    resolver = value.to_s
+    return resolver.downcase if ipv4?(resolver)
+    return unbracket_ipv6(resolver).downcase if ipv6?(resolver)
+
+    raw_domain = normalize_domain(resolver)
+    return raw_domain unless raw_domain.empty?
+
+    match = resolver.match(/\A(?:udp|tcp|tls|https|quic):\/\/(\[[0-9a-fA-F:.]+\]|[A-Za-z0-9.-]+)/i)
+    return "" unless match
+
+    host = match[1]
+    return host if ipv4?(host)
+    return unbracket_ipv6(host).downcase if ipv6?(host)
+
+    normalize_domain(host)
+  end
+
+  def shared_public_resolver?(resolver)
+    host = resolver_lookup_host(resolver)
+    return true if host.empty? || SHARED_PUBLIC_DNS_IPS.key?(host)
+    return true if host.match?(/\A127\./) || %w[::1 0.0.0.0 :: localhost].include?(host)
+
+    SHARED_PUBLIC_DNS_HOSTS.any? { |name| host == name || host.include?("#{name}.") || host.include?(".#{name}") }
+  end
+
   def normalize_resolver_list(value, snapshot)
     raw_values = value.is_a?(Array) ? value : (value.is_a?(String) ? [value] : [])
     unless value.is_a?(Array) || value.is_a?(String)
@@ -505,7 +544,14 @@ module SckiSubscriptionAdapter
     return snapshot if snapshot.fetch("domains").empty?
 
     source_dns = plain_hash?(source_config["dns"]) ? source_config["dns"] : {}
-    source_proxy_resolvers = profile.fetch("node_dns_projection") == "adaptive" && source_dns.key?("proxy-server-nameserver") ? normalize_resolver_list(source_dns["proxy-server-nameserver"], snapshot) : []
+    enhanced = profile.fetch("node_dns_projection") == "enhanced"
+    source_proxy_resolvers = (profile.fetch("node_dns_projection") == "adaptive" || enhanced) && source_dns.key?("proxy-server-nameserver") ? normalize_resolver_list(source_dns["proxy-server-nameserver"], snapshot) : []
+    fallback_resolvers = source_proxy_resolvers.dup
+    if enhanced && source_dns.key?("nameserver")
+      normalize_resolver_list(source_dns["nameserver"], snapshot).each do |resolver|
+        push_unique(fallback_resolvers, resolver) { |item| item } unless shared_public_resolver?(resolver)
+      end
+    end
     source_node_policy = build_source_view(source_dns["proxy-server-nameserver-policy"], snapshot.fetch("domains"), snapshot)
     source_global_policy = build_source_view(source_dns["nameserver-policy"], snapshot.fetch("domains"), snapshot)
 
@@ -516,8 +562,8 @@ module SckiSubscriptionAdapter
       end
       selection = select_for_domain(source_node_policy, domain, snapshot) { |value, state| normalize_resolver_list(value, state) }
       selection = select_for_domain(source_global_policy, domain, snapshot) { |value, state| normalize_resolver_list(value, state) } unless selection.fetch("matched")
-      if !selection.fetch("matched") && profile.fetch("node_dns_projection") == "adaptive" && source_proxy_resolvers.any?
-        selection = { "matched" => true, "value" => source_proxy_resolvers.dup }
+      if !selection.fetch("matched") && (profile.fetch("node_dns_projection") == "adaptive" || enhanced) && fallback_resolvers.any?
+        selection = { "matched" => true, "value" => fallback_resolvers.dup }
       end
       next unless has_values?(selection.fetch("value"))
 
@@ -530,6 +576,7 @@ module SckiSubscriptionAdapter
       push_unique(host_targets, host) { |item| item } unless host.empty?
     end
     snapshot.fetch("policy").keys.each { |domain| push_unique(host_targets, domain) { |item| item } }
+    snapshot.fetch("domains").each { |domain| push_unique(host_targets, domain) { |item| item } } if enhanced
     source_hosts = build_source_view(source_config["hosts"], host_targets, snapshot)
     host_targets.each do |domain|
       if snapshot.fetch("hosts").length >= NODE_DNS_HINT_LIMITS[:hosts]
@@ -607,6 +654,7 @@ module SckiSubscriptionAdapter
 
     policy_keys = []
     allowed_host_domains = {}
+    active_domains.each_key { |domain| allowed_host_domains[domain] = true } if profile.fetch("node_dns_projection") == "enhanced"
     snapshot.fetch("policy").each_pair do |domain, values|
       return { "ok" => false, "reason" => "invalid-snapshot" } if policy_keys.length >= NODE_DNS_HINT_LIMITS[:policies] || !active_domains[domain] || normalize_domain(domain) != domain || !canonical_resolver_values?(values)
 
@@ -653,7 +701,8 @@ module SckiSubscriptionAdapter
   end
 
   private_class_method :plain_hash?, :record_reject, :push_unique, :ipv4?, :ipv6?, :unbracket_ipv6,
-                       :normalize_domain, :normalize_resolver, :resolver_host, :normalize_resolver_list,
+                       :normalize_domain, :normalize_resolver, :resolver_host, :resolver_lookup_host,
+                       :shared_public_resolver?, :normalize_resolver_list,
                        :normalize_host_values, :normalize_pattern, :pattern_matches?, :pattern_score,
                        :same_values?, :has_values?, :copy_value, :exact_pattern?, :build_source_view,
                        :select_for_domain, :create_snapshot, :add_policy, :repository_pss_baseline?, :build_report,

@@ -25,7 +25,7 @@ function buildClientOptionSpec(clientId, source) {
   bindClientOptionSource(spec,source);
   const js = ['smart','normal','flclash','aerove-lite'].includes(clientId);
   const shell = clientId.startsWith('openclash-');
-  let keys = js ? Object.keys(definitions).filter(key => clientId !== 'aerove-lite' || !['subscriptionAdapterProfile','browserUdpPolicy','aiHongKongPolicy'].includes(key))
+  let keys = js ? Object.keys(definitions).filter(key => clientId !== 'aerove-lite' || !['subscriptionAdapterProfile','browserUdpPolicy','aiHongKongPolicy','nodeIpVersionPolicy','chainProxy'].includes(key))
     : shell ? ['healthCheckProfile','quicPolicy','subscriptionAdapterProfile','maxNodeMultiplier']
     : ['cmfa','stash','meow','shadowrocket','surge','loon','singbox-1.14','singbox-1.13'].includes(clientId) ? ['healthCheckProfile','quicPolicy']
     : clientId === 'quantumultx' ? ['healthCheckProfile'] : ['karing','v2rayn'].includes(clientId) ? ['quicPolicy'] : [];
@@ -57,7 +57,7 @@ function buildClientOptionSpec(clientId, source) {
       const catalog=/module SckiSubscriptionAdapterProfiles\r?\n[\s\S]*?MODES\s*=\s*\{([\s\S]*?)^\s*\}\.freeze/m.exec(source);
       for (const profile of spec.schema.subscriptionAdapterProfile.values.filter(value=>value!=='off')) {
         const entry=new RegExp(`"${profile}" => \\{ "id" => "${profile}"\\.freeze, "node_dns_projection" => "${profile}"\\.freeze \\}\\.freeze`);
-        if (!catalog || !entry.test(catalog[1]) || !/^  off\|policy\|adaptive\|hosts-only\)/m.test(source)) throw new Error(`Source lacks the selected Node-DNS capability: ${profile}`);
+        if (!catalog || !entry.test(catalog[1]) || !/^  off\|policy\|adaptive\|enhanced\|hosts-only\)/m.test(source)) throw new Error(`Source lacks the selected Node-DNS capability: ${profile}`);
       }
     }
     if (clientId === 'aerove-lite' && parsed.options.subscriptionAdapterProfile !== 'off') throw new Error('AEROVE DNS must remain off');

@@ -37,6 +37,27 @@ test('off/policy/adaptive capture, apply and report preserve the original byte s
   }
 });
 
+test('enhanced extends adaptive with active-node hosts and private nameserver fallback under the same bounds', () => {
+  const api = runtime();
+  const source = { hosts: { 'node.example.test': ['192.0.2.10'], 'unrelated.example.test': ['192.0.2.99'] }, dns: { nameserver: ['10.0.0.53', '8.8.8.8'], 'proxy-server-nameserver': [] } };
+  const adaptive = api.captureNodeDns(source, ['node.example.test'], 'adaptive');
+  assert.deepEqual(plain(adaptive.policy), {});
+  assert.deepEqual(plain(adaptive.hosts), {});
+  const enhanced = api.captureNodeDns(source, ['node.example.test'], 'enhanced');
+  assert.equal(enhanced.profile, 'enhanced');
+  assert.deepEqual(plain(enhanced.policy), { 'node.example.test': ['10.0.0.53'] });
+  assert.deepEqual(plain(enhanced.hosts), { 'node.example.test': ['192.0.2.10'] });
+  assert.deepEqual(plain(enhanced.resolvers), ['10.0.0.53']);
+  assert.equal(Object.hasOwn(enhanced.hosts, 'unrelated.example.test'), false);
+  const repo = repository(); delete repo.hosts['NODE.EXAMPLE.TEST.'];
+  assert.equal(api.applyNodeDns(repo, enhanced, 'enhanced').applied, true);
+  assert.deepEqual(plain(repo.hosts['node.example.test']), ['192.0.2.10']);
+  assert.deepEqual(plain(repo.dns['proxy-server-nameserver-policy']), { 'node.example.test': ['10.0.0.53'] });
+  const forged = plain(enhanced); forged.hosts['escape.example.test'] = ['192.0.2.2'];
+  const forgedRepo = repository(); const forgedBefore = JSON.stringify(forgedRepo);
+  assert.equal(api.applyNodeDns(forgedRepo, forged, 'enhanced').applied, false);
+  assert.equal(JSON.stringify(forgedRepo), forgedBefore);
+});
 test('hosts-only is explicit, exact, complete multi-IP and leaves DNS/server/TLS untouched', () => {
   const api = runtime();
   assert.equal(api.resolveProfile('hosts-only').id, 'hosts-only');
@@ -88,7 +109,8 @@ test('hosts-only snapshot provenance, closure, profile and budgets fail closed b
 test('Ruby and JavaScript share hosts-only capture and fail-closed apply semantics', () => {
   const executable = [process.env.RUBY, 'ruby', 'C:/Ruby34-x64/bin/ruby.exe', 'C:/Ruby33-x64/bin/ruby.exe'].filter(Boolean).find(x => cp.spawnSync(x, ['-v'], { windowsHide: true }).status === 0);
   assert.ok(executable, 'Ruby required');
-  const cases = ['hosts-only', 'off', 'policy', 'adaptive'].map(profile => ({ source: fixture(), servers: ['node.example.test', 'alias.example.test'], profile, repo: repository() }));
+  const cases = ['hosts-only', 'off', 'policy', 'adaptive', 'enhanced'].map(profile => ({ source: fixture(), servers: ['node.example.test', 'alias.example.test'], profile, repo: repository() }));
+  cases.push({ source: { hosts: { 'node.example.test': ['192.0.2.10'] }, dns: { nameserver: ['10.0.0.53', '8.8.8.8'], 'proxy-server-nameserver': [] } }, servers: ['node.example.test'], profile: 'enhanced', repo: repository() });
   for (const value of invalidValues) cases.push({ source: { hosts: { 'node.example.test': value } }, servers: ['node.example.test'], profile: 'hosts-only', repo: repository() });
   const hosts = {}; const servers = [];
   for (let i = 0; i < 65; i++) { hosts[`n${i}.test`] = '1.1.1.1'; servers.push(`n${i}.test`); }

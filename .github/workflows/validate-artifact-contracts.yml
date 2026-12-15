@@ -24,6 +24,11 @@ on:
       - 'tools/tests/business-profile*.test.js'
       - 'tools/tests/configuration*.test.js'
       - 'tools/tests/node-dns-hosts-only*.test.js'
+      - 'tools/lib/group-icons.js'
+      - 'tools/generate-group-icons.js'
+      - 'tools/sync-group-icons.js'
+      - 'tools/tests/mihomo-compat-features.test.js'
+      - 'docs/assets/group-icons/**'
       - 'docs/configuration*'
       - 'Mihomo内核系/Clash Party/**/*.js'
       - 'Mihomo内核系/FlClash/**/*.js'
@@ -166,6 +171,11 @@ on:
       - 'tools/tests/business-profile*.test.js'
       - 'tools/tests/configuration*.test.js'
       - 'tools/tests/node-dns-hosts-only*.test.js'
+      - 'tools/lib/group-icons.js'
+      - 'tools/generate-group-icons.js'
+      - 'tools/sync-group-icons.js'
+      - 'tools/tests/mihomo-compat-features.test.js'
+      - 'docs/assets/group-icons/**'
       - 'docs/configuration*'
       - 'Mihomo内核系/Clash Party/**/*.js'
       - 'Mihomo内核系/FlClash/**/*.js'
@@ -339,6 +349,11 @@ jobs:
 
       - name: Validate OpenClash Node-DNS hint contract
         run: node tools/test-openclash-node-dns-hints.js
+      - name: Validate group icons and Bettbox compatibility metadata
+        run: |
+          node tools/generate-group-icons.js --check
+          node tools/sync-group-icons.js --check
+          node --test tools/tests/mihomo-compat-features.test.js
 
       - name: Validate synchronized JS and Ruby node filters
         run: |

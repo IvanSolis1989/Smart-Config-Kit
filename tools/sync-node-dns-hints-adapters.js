@@ -70,7 +70,7 @@ function syncTrustedProfileDefault(relativePath, language, profileDefault, check
       throw new Error(`${relativePath}: shell subscription profile fallback is missing or unsupported`);
     }
     updated = updated.replace(invalidFallback, `  *) SCKI_SUBSCRIPTION_ADAPTER_PROFILE="${profileDefault}" ;;`);
-    const cases = /^  off\|policy\|adaptive(?:\|hosts-only)?\) ;;$/m;
+    const cases = /^  off\|policy\|adaptive(?:\|enhanced)?(?:\|hosts-only)?\) ;;$/m;
     if (!cases.test(updated)) throw new Error(`${relativePath}: supported local profile case is missing`);
     updated = updated.replace(cases, `  ${ids}) ;;`);
   }

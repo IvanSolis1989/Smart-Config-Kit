@@ -18,7 +18,7 @@
 <a id="before-you-start"></a>
 
 
-[可选业务方案与本地参数](../../docs/configuration.zh-CN.md)：默认采用完整配置。要从 AI 服务排除香港节点，将 **AI 服务香港节点**设为**排除**，再重新加载下载的覆写脚本。
+[可选业务方案与本地参数](../../docs/configuration.zh-CN.md)：默认采用完整配置。要从 AI 服务排除香港节点，将 **AI 服务香港节点**设为**排除**，再重新加载下载的覆写脚本。Smart 与 Normal 还提供 Bettbox `ruleOptionsEnable` 业务开关、仓库自有 SVG 策略组图标、自定义节点 / 链式代理（`SCKI_CUSTOM_PROXIES`）与 IPv4/IPv6 优先选项，默认值与边界见统一指南。
 
 
 在 **🌍 全球节点** 中选择 **♻️ 全球自动**，可自动选择全部可用节点；也可选择现有地区组或家宽组，由该组继续自动选路。候选顺序为全球自动、普通地区、全球家宽及各地区家宽；只显示订阅中实际创建的组。Smart 版保留 Smart / LightGBM，Normal 版使用 url-test。业务组仍可独立选择地区出口。

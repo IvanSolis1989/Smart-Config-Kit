@@ -19,7 +19,7 @@
 
 ## 开始前
 
-本仓库当前生成 v6.0.34-meow.22（Build 2026-12-15，基线 v6.0.34）；上游 meow-rs 最新为 v0.31.3。本仓库不提供节点或订阅。先在 Lite 导入节点订阅，确认配置包含已展开的 `proxies`。纯远程 `proxy-providers` 须先经 [Sub-Store](../../SubStore/README.zh-CN.md) 展平；脚本不能代替宿主下载订阅。
+本仓库当前生成 v6.0.35-meow.23（Build 2026-12-15，基线 v6.0.35）；上游 meow-rs 最新为 v0.31.3。本仓库不提供节点或订阅。先在 Lite 导入节点订阅，确认配置包含已展开的 `proxies`。纯远程 `proxy-providers` 须先经 [Sub-Store](../../SubStore/README.zh-CN.md) 展平；脚本不能代替宿主下载订阅。
 
 输入的 DNS、hosts、嗅探、IPv6、端口、模式、控制器和 TUN 应已兼容 Lite。JS 保留这些字段，仅维护节点清洗、地区/家宽与业务组、rule-providers 和 rules，不注入 Smart/LightGBM、Mihomo 全局参数或 TLS 指纹。
 

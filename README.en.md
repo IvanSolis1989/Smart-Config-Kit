@@ -20,7 +20,7 @@ Policy groups, DNS behavior, and import capabilities differ by client. Each guid
 
 Configurations with nested policy groups offer **🌍 全球节点** as one entry for global automatic, regional or residential routing. See the client scope in the [routing policy guide](docs/guide/routing-policy.md).
 
-[Optional service profiles and local settings](docs/configuration.md): the default full configuration is unchanged. The [configuration page](https://ivansolis1989.github.io/Smart-Config-Kit/) lets you select services and supported options across 20 maintained entries, then download the result. For Clash Party and FlClash, the AI Service group can exclude Hong Kong nodes.
+[Optional service profiles and local settings](docs/configuration.md): the default full configuration is unchanged. The [configuration page](https://ivansolis1989.github.io/Smart-Config-Kit/) lets you select services and supported options across 20 maintained entries, then download the result. For Clash Party and FlClash, the AI Service group can exclude Hong Kong nodes, and the scripts also offer Bettbox service switches, policy-group icons, custom nodes / chain proxy and IPv4/IPv6 preference options.
 
 ## <a name="start"></a>Get started
 

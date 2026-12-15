@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "generator": "tools/generate-egern-from-cmfa.js",
-  "asset_revision": "v6.0.34",
+  "asset_revision": "v6.0.35",
   "source": {
-    "cmfa_sha256": "5f9071c2ff151937ac733869027bff46c0f82b8b3049ed3fe1ce277687629553",
-    "routing_graph_sha256": "4f614e9b97f884638084a4d1c5feac14b47f8ce9d05045a789b896e88a8eab2d",
+    "cmfa_sha256": "73b883ae1a63212eadf303b0a9d1aa153c3732d9ba5377bb52601a3e12a3418a",
+    "routing_graph_sha256": "2350685c59d0f899ee63c5882b6a713a89082c35dc0f6a09ef9a71125e49b316",
     "cmfa_provider_count": 148,
     "cmfa_rule_count": 167
   },
   "rendered": {
-    "profile_sha256": "9dd7c5109b9bc269a282b62807a3e1ccaff17ce495cf2d4fcb0847282b1c0127",
+    "profile_sha256": "77fd4376342d82588a0ed66b76fa6513f8a078e430c37728eb866bfc0e8c51ea",
     "rule_count": 156,
     "rule_set_ref_count": 139,
     "native_rule_set_count": 144,

@@ -133,6 +133,44 @@ var SckiSubscriptionAdapter = (function() {
     return normaliseDomain(match[1])
   }
 
+  var SHARED_PUBLIC_DNS_IPS = {
+    '223.5.5.5': true, '223.6.6.6': true, '119.29.29.29': true, '119.28.28.28': true,
+    '182.254.116.116': true, '182.254.118.118': true, '1.12.12.12': true, '120.53.53.53': true,
+    '114.114.114.114': true, '114.114.115.115': true, '180.76.76.76': true,
+    '8.8.8.8': true, '8.8.4.4': true, '1.1.1.1': true, '1.0.0.1': true,
+    '9.9.9.9': true, '149.112.112.112': true, '208.67.222.222': true, '208.67.220.220': true,
+    '94.140.14.14': true, '94.140.15.15': true, '101.101.101.101': true,
+    '2001:4860:4860::8888': true, '2001:4860:4860::8844': true,
+    '2606:4700:4700::1111': true, '2606:4700:4700::1001': true,
+    '2620:fe::fe': true, '2620:fe::9': true, '2a10:50c0::ad1:ff': true, '2a10:50c0::ad2:ff': true
+  }
+  var SHARED_PUBLIC_DNS_HOSTS = [
+    'alidns', 'doh.pub', 'dot.pub', 'dns.pub', 'dnspod', 'dns.google', 'dns.google.com',
+    'cloudflare-dns', 'one.one.one.one', 'dns.quad9', 'quad9', 'opendns', 'adguard', 'dns.tuna'
+  ]
+  function resolverLookupHost(value) {
+    var resolver = String(value || '')
+    if (isIPv4(resolver)) return resolver.toLowerCase()
+    if (isIPv6(resolver)) return unbracketIPv6(resolver).toLowerCase()
+    var rawDomain = normaliseDomain(resolver)
+    if (rawDomain) return rawDomain
+    var match = resolver.match(/^(?:udp|tcp|tls|https|quic):\/\/(\[[0-9a-fA-F:.]+\]|[A-Za-z0-9.-]+)/i)
+    if (!match) return ''
+    var host = match[1]
+    if (isIPv4(host)) return host
+    if (isIPv6(host)) return unbracketIPv6(host).toLowerCase()
+    return normaliseDomain(host)
+  }
+  function isSharedPublicResolver(resolver) {
+    var host = resolverLookupHost(resolver)
+    if (!host || SHARED_PUBLIC_DNS_IPS[host]) return true
+    if (/^127\./.test(host) || host === '::1' || host === '0.0.0.0' || host === '::' || host === 'localhost') return true
+    for (var i = 0; i < SHARED_PUBLIC_DNS_HOSTS.length; i++) {
+      if (host === SHARED_PUBLIC_DNS_HOSTS[i] || host.indexOf(SHARED_PUBLIC_DNS_HOSTS[i] + '.') !== -1 || host.indexOf('.' + SHARED_PUBLIC_DNS_HOSTS[i]) !== -1) return true
+    }
+    return false
+  }
+
   function normaliseResolverList(value, snapshot) {
     var rawValues = Array.isArray(value) ? value : (typeof value === 'string' ? [value] : [])
     if (!Array.isArray(value) && typeof value !== 'string') {
@@ -497,9 +535,17 @@ var SckiSubscriptionAdapter = (function() {
     if (!snapshot.domains.length) return snapshot
 
     var sourceDns = isPlainObject(sourceConfig.dns) ? sourceConfig.dns : Object.create(null)
+    var enhanced = profile.nodeDnsProjection === 'enhanced'
     var sourceProxyResolvers = []
-    if (profile.nodeDnsProjection === 'adaptive' && hasOwn(sourceDns, 'proxy-server-nameserver')) {
+    if ((profile.nodeDnsProjection === 'adaptive' || enhanced) && hasOwn(sourceDns, 'proxy-server-nameserver')) {
       sourceProxyResolvers = normaliseResolverList(sourceDns['proxy-server-nameserver'], snapshot)
+    }
+    var fallbackResolvers = sourceProxyResolvers.slice()
+    if (enhanced && hasOwn(sourceDns, 'nameserver')) {
+      var sourceNameResolvers = normaliseResolverList(sourceDns['nameserver'], snapshot)
+      sourceNameResolvers.forEach(function(resolver) {
+        if (!isSharedPublicResolver(resolver)) pushUnique(fallbackResolvers, resolver, resolverKey)
+      })
     }
     var sourceNodePolicy = buildSourceView(sourceDns['proxy-server-nameserver-policy'], snapshot.domains, snapshot)
     var sourceGlobalPolicy = buildSourceView(sourceDns['nameserver-policy'], snapshot.domains, snapshot)
@@ -511,8 +557,8 @@ var SckiSubscriptionAdapter = (function() {
       }
       var selection = selectForDomain(sourceNodePolicy, domain, normaliseResolverList, snapshot)
       if (!selection.matched) selection = selectForDomain(sourceGlobalPolicy, domain, normaliseResolverList, snapshot)
-      if (!selection.matched && profile.nodeDnsProjection === 'adaptive' && sourceProxyResolvers.length) {
-        selection = { matched: true, value: sourceProxyResolvers.slice() }
+      if (!selection.matched && (profile.nodeDnsProjection === 'adaptive' || enhanced) && fallbackResolvers.length) {
+        selection = { matched: true, value: fallbackResolvers.slice() }
       }
       if (!hasValues(selection.value)) return
       addPolicy(snapshot, domain, selection.value)
@@ -524,6 +570,7 @@ var SckiSubscriptionAdapter = (function() {
       if (host) pushUnique(hostTargets, host)
     })
     Object.keys(snapshot.policy).forEach(function(domain) { pushUnique(hostTargets, domain) })
+    if (enhanced) snapshot.domains.forEach(function(domain) { pushUnique(hostTargets, domain) })
     var sourceHosts = buildSourceView(sourceConfig.hosts, hostTargets, snapshot)
     hostTargets.forEach(function(domain) {
       if (Object.keys(snapshot.hosts).length >= NODE_DNS_HINT_LIMITS.hosts) {
@@ -600,6 +647,9 @@ var SckiSubscriptionAdapter = (function() {
     }
     var policyKeys = []
     var allowedHostDomains = Object.create(null)
+    if (profile.nodeDnsProjection === 'enhanced') {
+      for (var allowedActive in activeDomains) if (hasOwn(activeDomains, allowedActive)) allowedHostDomains[allowedActive] = true
+    }
     for (var policyDomain in snapshot.policy) {
       if (!hasOwn(snapshot.policy, policyDomain)) continue
       if (policyKeys.length >= NODE_DNS_HINT_LIMITS.policies || !activeDomains[policyDomain] || normaliseDomain(policyDomain) !== policyDomain || !isCanonicalResolverValues(snapshot.policy[policyDomain])) {

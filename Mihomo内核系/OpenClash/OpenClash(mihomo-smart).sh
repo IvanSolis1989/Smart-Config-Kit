@@ -2,10 +2,10 @@
 . /usr/share/openclash/log.sh
 
 # ============================================================================
-# Clash Smart v6.0.34-oc-smart.34 — OpenClash 覆写脚本（与 Clash Party 主线同等规则量）
+# Clash Smart v6.0.35-oc-smart.35 — OpenClash 覆写脚本（与 Clash Party 主线同等规则量）
 # Build: 2026-12-15
 # ============================================================================
-# 定位：对齐 Clash Party v6.0.34 JS 主线的 OpenClash 全量版本。v5.4.2: P0-FIX#41 小米白名单。
+# 定位：对齐 Clash Party v6.0.35 JS 主线的 OpenClash 全量版本。v5.4.2: P0-FIX#41 小米白名单。
 #       与同目录 OpenClash(mihomo).sh（Normal）互补：
 #         - Normal 面向稳定版 mihomo / 经典 url-test
 #         - full  面向 4GB+ 路由器 / 需要与 Clash Party 桌面端一致的细粒度分流
@@ -16,14 +16,14 @@
 #   • 167 条 rules（源 986 rules；仅保留 19 条必要内联规则）
 #   • DNS fake-ip + 嗅探（HTTP/TLS/QUIC）+ nameserver-policy 救援
 #   • Ruby 阶段做：节点过滤 / 区域分类 / Smart 组生成 / TLS 指纹注入
-# 规则源：rulesets/source/routing-graph.js v6.0.34。任何规则/组/DNS 改动必须先改源规则图，
+# 规则源：rulesets/source/routing-graph.js v6.0.35。任何规则/组/DNS 改动必须先改源规则图，
 #       再按生成链同步到此文件。参见仓库根目录 AGENTS.md。
 # 变更历史：见 `Mihomo内核系/OpenClash/CHANGELOG.md`（Full 部分）。
 # ============================================================================
 
 
 
-VERSION_TAG="v6.0.34-oc-smart.34"
+VERSION_TAG="v6.0.35-oc-smart.35"
 CONFIG_FILE="$1"
 LOG_FILE="/tmp/openclash.log"
 SCKI_DEFAULT_HEALTH_CHECK_PROFILE="standard"
@@ -33,7 +33,7 @@ SCKI_QUIC_POLICY="${SCKI_QUIC_POLICY:-$SCKI_DEFAULT_QUIC_POLICY}"
 SCKI_SUBSCRIPTION_ADAPTER_PROFILE="${SCKI_SUBSCRIPTION_ADAPTER_PROFILE:-adaptive}"
 SCKI_MAX_NODE_MULTIPLIER="${SCKI_MAX_NODE_MULTIPLIER:-}"
 case "$SCKI_SUBSCRIPTION_ADAPTER_PROFILE" in
-  off|policy|adaptive|hosts-only) ;;
+  off|policy|adaptive|enhanced|hosts-only) ;;
   *) SCKI_SUBSCRIPTION_ADAPTER_PROFILE="adaptive" ;;
 esac
 case "$SCKI_HEALTH_CHECK_PROFILE" in standard|power-save) ;; *) LOG_OUT "Error" "[Clash-Smart] Invalid SCKI_HEALTH_CHECK_PROFILE"; exit 1 ;; esac
@@ -158,11 +158,11 @@ dns:
   - +.xiaomi.net
   - +.mijia.tech
   - +.gotui.com
-  # v6.0.34 FAKEIP-REALIP: Cloudflare Tunnel connectors and Tailscale control-plane need real DNS.
+  # v6.0.35 FAKEIP-REALIP: Cloudflare Tunnel connectors and Tailscale control-plane need real DNS.
   - +.argotunnel.com
   - +.tailscale.com
   - +.tailscale.io
-  # v6.0.34 FAKEIP-REALIP: NTP/Xbox/Nintendo/Teredo real-DNS entries.
+  # v6.0.35 FAKEIP-REALIP: NTP/Xbox/Nintendo/Teredo real-DNS entries.
   - time-ios.apple.com
   - +.srv.nintendo.net
   - xbox.*.microsoft.com
@@ -556,8 +556,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-001-direct-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-001-direct-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -565,8 +565,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-001-direct-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-001-direct-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-001-direct-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -574,8 +574,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-002-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-002-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-002-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -583,8 +583,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-003-payments-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-003-payments-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-003-payments-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -592,8 +592,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-004-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-004-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-004-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -601,8 +601,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-005-cnmedia-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-005-cnmedia-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-005-cnmedia-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-005-cnmedia-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -610,8 +610,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-006-cn-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-006-cn-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-006-cn-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -619,8 +619,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-007-stream-jpkr-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-007-stream-jpkr-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-007-stream-jpkr-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-007-stream-jpkr-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -628,8 +628,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-008-social-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-008-social-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -637,8 +637,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-008-social-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-008-social-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-008-social-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -646,8 +646,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-009-tiktok-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-009-tiktok-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -655,8 +655,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-009-tiktok-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-009-tiktok-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-009-tiktok-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -664,8 +664,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-010-ad-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-010-ad-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -673,8 +673,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-010-ad-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-010-ad-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -682,8 +682,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-010-ad-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-010-ad-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-010-ad-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -691,8 +691,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-011-tools-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-011-tools-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-011-tools-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -700,8 +700,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-012-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-012-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-012-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -709,8 +709,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-013-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-013-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-013-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-013-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -718,8 +718,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-014-game-cn-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-014-game-cn-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-014-game-cn-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-014-game-cn-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -727,8 +727,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-015-microsoft-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-015-microsoft-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -736,8 +736,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-015-microsoft-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-015-microsoft-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-015-microsoft-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -745,8 +745,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-016-ad-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-016-ad-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -754,8 +754,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-016-ad-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-016-ad-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -763,8 +763,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-016-ad-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-016-ad-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-016-ad-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -772,8 +772,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-017-cn-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-017-cn-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-017-cn-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-017-cn-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -781,8 +781,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-018-direct-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-018-direct-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -790,8 +790,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-018-direct-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-018-direct-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -799,8 +799,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-019-work-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-019-work-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-019-work-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -808,8 +808,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-020-crypto-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-020-crypto-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-020-crypto-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-020-crypto-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -817,8 +817,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-021-gfw-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-021-gfw-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-021-gfw-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-021-gfw-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -826,8 +826,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-022-youtube-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-022-youtube-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-022-youtube-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -835,8 +835,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-023-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-023-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-023-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-023-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -844,8 +844,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-024-google-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-024-google-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -853,8 +853,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-024-google-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-024-google-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-024-google-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -862,8 +862,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-025-work-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-025-work-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-025-work-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-025-work-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -871,8 +871,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-026-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-026-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -880,8 +880,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-026-ai-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-026-ai-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -889,8 +889,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-026-ai-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-026-ai-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-026-ai-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -898,8 +898,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-027-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-027-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-027-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-027-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -907,8 +907,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-028-im-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-028-im-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-028-im-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-028-im-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -916,8 +916,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-029-work-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-029-work-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-029-work-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-029-work-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -925,8 +925,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-030-download-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-030-download-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -934,8 +934,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-030-download-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-030-download-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-030-download-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -943,8 +943,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-031-google-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-031-google-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -952,8 +952,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-031-google-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-031-google-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -961,8 +961,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-031-google-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-031-google-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-031-google-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -970,8 +970,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-032-tools-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-032-tools-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-032-tools-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-032-tools-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -979,8 +979,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-033-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-033-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -988,8 +988,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-033-ai-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-033-ai-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -997,8 +997,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-033-ai-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-033-ai-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-033-ai-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1006,8 +1006,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-034-google-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-034-google-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1015,8 +1015,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-034-google-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-034-google-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-034-google-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1024,8 +1024,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-035-ai-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-035-ai-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1033,8 +1033,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-035-ai-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-035-ai-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1042,8 +1042,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-035-ai-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-035-ai-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-035-ai-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1051,8 +1051,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-036-crypto-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-036-crypto-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1060,8 +1060,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-036-crypto-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-036-crypto-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-036-crypto-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1069,8 +1069,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-037-payments-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-037-payments-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1078,8 +1078,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-037-payments-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-037-payments-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-037-payments-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1087,8 +1087,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-038-microsoft-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-038-microsoft-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-038-microsoft-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-038-microsoft-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1096,8 +1096,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-039-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-039-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-039-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-039-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1105,8 +1105,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-040-direct-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-040-direct-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-040-direct-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-040-direct-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1114,8 +1114,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-041-im-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-041-im-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1123,8 +1123,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-041-im-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-041-im-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1132,8 +1132,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-041-im-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-041-im-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1141,8 +1141,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-041-im-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-041-im-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-041-im-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1150,8 +1150,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-042-social-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-042-social-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1159,8 +1159,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-042-social-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-042-social-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1168,8 +1168,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-042-social-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-042-social-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1177,8 +1177,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-042-social-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-042-social-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-042-social-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1186,8 +1186,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-043-cn-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-043-cn-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-043-cn-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-043-cn-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1195,8 +1195,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-044-social-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-044-social-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-044-social-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-044-social-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1204,8 +1204,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-045-work-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-045-work-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1213,8 +1213,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-045-work-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-045-work-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1222,8 +1222,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-045-work-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-045-work-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-045-work-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1231,8 +1231,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-046-direct-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-046-direct-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-046-direct-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-046-direct-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1240,8 +1240,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-047-cnmedia-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-047-cnmedia-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-047-cnmedia-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-047-cnmedia-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1249,8 +1249,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-048-tiktok-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-048-tiktok-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-048-tiktok-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-048-tiktok-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1258,8 +1258,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-050-netflix-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-050-netflix-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1267,8 +1267,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-050-netflix-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-050-netflix-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-050-netflix-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1276,8 +1276,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-051-disney-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-051-disney-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1285,8 +1285,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-051-disney-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-051-disney-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-051-disney-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1294,8 +1294,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-052-hbo-max-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-052-hbo-max-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1303,8 +1303,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-052-hbo-max-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-052-hbo-max-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-052-hbo-max-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1312,8 +1312,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-053-hulu-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-053-hulu-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1321,8 +1321,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-053-hulu-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-053-hulu-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-053-hulu-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1330,8 +1330,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-054-prime-video-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-054-prime-video-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1339,8 +1339,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-054-prime-video-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-054-prime-video-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-054-prime-video-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1348,8 +1348,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-055-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-055-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1357,8 +1357,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-055-intl-site-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-055-intl-site-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1366,8 +1366,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-055-intl-site-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-055-intl-site-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-055-intl-site-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1375,8 +1375,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-056-music-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-056-music-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1384,8 +1384,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-056-music-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-056-music-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-056-music-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1393,8 +1393,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-057-stream-hk-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-057-stream-hk-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1402,8 +1402,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-057-stream-hk-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1411,8 +1411,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-057-stream-hk-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-057-stream-hk-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-057-stream-hk-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1420,8 +1420,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-058-stream-tw-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-058-stream-tw-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1429,8 +1429,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-058-stream-tw-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-058-stream-tw-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-058-stream-tw-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1438,8 +1438,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-059-stream-jpkr-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-059-stream-jpkr-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1447,8 +1447,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-059-stream-jpkr-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-059-stream-jpkr-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1456,8 +1456,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-059-stream-jpkr-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-059-stream-jpkr-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-059-stream-jpkr-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1465,8 +1465,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-060-stream-eu-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-060-stream-eu-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1474,8 +1474,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-060-stream-eu-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-060-stream-eu-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-060-stream-eu-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1483,8 +1483,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-061-stream-other-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-061-stream-other-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1492,8 +1492,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-061-stream-other-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-061-stream-other-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1501,8 +1501,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-061-stream-other-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-061-stream-other-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-061-stream-other-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1510,8 +1510,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-062-tools-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-062-tools-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-062-tools-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-062-tools-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1519,8 +1519,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-063-google-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-063-google-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-063-google-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-063-google-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1528,8 +1528,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-064-tools-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-064-tools-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1537,8 +1537,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-064-tools-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-064-tools-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1546,8 +1546,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-064-tools-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-064-tools-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-064-tools-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1555,8 +1555,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-065-microsoft-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-065-microsoft-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-065-microsoft-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1564,8 +1564,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-066-apple-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-066-apple-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1573,8 +1573,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-066-apple-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-066-apple-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1582,8 +1582,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-066-apple-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-066-apple-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-066-apple-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1591,8 +1591,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-067-download-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-067-download-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1600,8 +1600,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-067-download-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-067-download-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1609,8 +1609,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-067-download-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-067-download-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-067-download-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1618,8 +1618,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-068-tracker-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-068-tracker-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1627,8 +1627,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-068-tracker-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-068-tracker-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1636,8 +1636,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-068-tracker-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-068-tracker-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-068-tracker-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1645,8 +1645,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-069-gfw-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-069-gfw-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1654,8 +1654,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-069-gfw-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-069-gfw-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1663,8 +1663,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-069-gfw-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-069-gfw-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-069-gfw-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1672,8 +1672,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-070-game-cn-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-070-game-cn-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-070-game-cn-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-070-game-cn-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1681,8 +1681,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-071-game-intl-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-071-game-intl-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1690,8 +1690,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-071-game-intl-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-071-game-intl-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1699,8 +1699,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-071-game-intl-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-071-game-intl-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-071-game-intl-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1708,8 +1708,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-072-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-072-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1717,8 +1717,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-072-intl-site-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-072-intl-site-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1726,8 +1726,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-072-intl-site-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-072-intl-site-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-072-intl-site-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1735,8 +1735,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-073-payments-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-073-payments-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-073-payments-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-073-payments-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1744,8 +1744,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-074-cnmedia-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-074-cnmedia-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1753,8 +1753,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-074-cnmedia-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-074-cnmedia-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1762,8 +1762,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-074-cnmedia-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-074-cnmedia-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-074-cnmedia-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1771,8 +1771,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-075-cn-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-075-cn-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1780,8 +1780,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-075-cn-site-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-075-cn-site-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-075-cn-site-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1789,8 +1789,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-076-direct-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-076-direct-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-076-direct-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-076-direct-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1798,8 +1798,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-077-cn-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-077-cn-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1807,8 +1807,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-077-cn-site-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-077-cn-site-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-077-cn-site-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1816,8 +1816,8 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-078-intl-site-domain.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-domain.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-078-intl-site-domain.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1825,8 +1825,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-078-intl-site-ipcidr.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-078-intl-site-ipcidr.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1834,8 +1834,8 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr-no-resolve.mrs?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-078-intl-site-ipcidr-no-resolve.mrs"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-ipcidr-no-resolve.mrs?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-078-intl-site-ipcidr-no-resolve.mrs"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1843,8 +1843,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-078-intl-site-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-078-intl-site-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-078-intl-site-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1852,8 +1852,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-079-im-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-079-im-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-079-im-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-079-im-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1861,8 +1861,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-080-netflix-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-080-netflix-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-080-netflix-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-080-netflix-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1870,8 +1870,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-081-social-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-081-social-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-081-social-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-081-social-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -1879,8 +1879,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-082-google-residual.yaml?scki=v6.0.34"
-    path: "./ruleset/v6.0.34/scki-fused-082-google-residual.yaml"
+    url: "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/rulesets/generated/fused/mihomo/scki-fused-082-google-residual.yaml?scki=v6.0.35"
+    path: "./ruleset/v6.0.35/scki-fused-082-google-residual.yaml"
     interval: 86400
     size-limit: 12582912
     proxy: "🚫 受限网站"
@@ -2066,7 +2066,7 @@ cat > "$RUBY_SCRIPT" << 'RUBY_EOF'
 require 'yaml'
 require 'digest'
 
-VERSION = "v6.0.34-oc-smart.34"
+VERSION = "v6.0.35-oc-smart.35"
 
 STATUS_LOG = ARGV[2]
 def status(msg); File.open(STATUS_LOG, 'a') { |f| f.puts(msg) }; end
@@ -2090,6 +2090,7 @@ module SckiSubscriptionAdapterProfiles
     "off" => { "id" => "off".freeze, "node_dns_projection" => "off".freeze }.freeze,
     "policy" => { "id" => "policy".freeze, "node_dns_projection" => "policy".freeze }.freeze,
     "adaptive" => { "id" => "adaptive".freeze, "node_dns_projection" => "adaptive".freeze }.freeze,
+    "enhanced" => { "id" => "enhanced".freeze, "node_dns_projection" => "enhanced".freeze }.freeze,
     "hosts-only" => { "id" => "hosts-only".freeze, "node_dns_projection" => "hosts-only".freeze }.freeze
   }.freeze
 
@@ -2230,6 +2231,45 @@ module SckiSubscriptionAdapter
     return "" if ipv4?(match[1]) || ipv6?(match[1])
 
     normalize_domain(match[1])
+  end
+
+  SHARED_PUBLIC_DNS_IPS = %w[
+    223.5.5.5 223.6.6.6 119.29.29.29 119.28.28.28 182.254.116.116 182.254.118.118
+    1.12.12.12 120.53.53.53 114.114.114.114 114.114.115.115 180.76.76.76
+    8.8.8.8 8.8.4.4 1.1.1.1 1.0.0.1 9.9.9.9 149.112.112.112 208.67.222.222
+    208.67.220.220 94.140.14.14 94.140.15.15 101.101.101.101
+    2001:4860:4860::8888 2001:4860:4860::8844 2606:4700:4700::1111 2606:4700:4700::1001
+    2620:fe::fe 2620:fe::9 2a10:50c0::ad1:ff 2a10:50c0::ad2:ff
+  ].to_h { |value| [value, true] }.freeze
+  SHARED_PUBLIC_DNS_HOSTS = %w[
+    alidns doh.pub dot.pub dns.pub dnspod dns.google dns.google.com cloudflare-dns
+    one.one.one.one dns.quad9 quad9 opendns adguard dns.tuna
+  ].freeze
+
+  def resolver_lookup_host(value)
+    resolver = value.to_s
+    return resolver.downcase if ipv4?(resolver)
+    return unbracket_ipv6(resolver).downcase if ipv6?(resolver)
+
+    raw_domain = normalize_domain(resolver)
+    return raw_domain unless raw_domain.empty?
+
+    match = resolver.match(/\A(?:udp|tcp|tls|https|quic):\/\/(\[[0-9a-fA-F:.]+\]|[A-Za-z0-9.-]+)/i)
+    return "" unless match
+
+    host = match[1]
+    return host if ipv4?(host)
+    return unbracket_ipv6(host).downcase if ipv6?(host)
+
+    normalize_domain(host)
+  end
+
+  def shared_public_resolver?(resolver)
+    host = resolver_lookup_host(resolver)
+    return true if host.empty? || SHARED_PUBLIC_DNS_IPS.key?(host)
+    return true if host.match?(/\A127\./) || %w[::1 0.0.0.0 :: localhost].include?(host)
+
+    SHARED_PUBLIC_DNS_HOSTS.any? { |name| host == name || host.include?("#{name}.") || host.include?(".#{name}") }
   end
 
   def normalize_resolver_list(value, snapshot)
@@ -2609,7 +2649,14 @@ module SckiSubscriptionAdapter
     return snapshot if snapshot.fetch("domains").empty?
 
     source_dns = plain_hash?(source_config["dns"]) ? source_config["dns"] : {}
-    source_proxy_resolvers = profile.fetch("node_dns_projection") == "adaptive" && source_dns.key?("proxy-server-nameserver") ? normalize_resolver_list(source_dns["proxy-server-nameserver"], snapshot) : []
+    enhanced = profile.fetch("node_dns_projection") == "enhanced"
+    source_proxy_resolvers = (profile.fetch("node_dns_projection") == "adaptive" || enhanced) && source_dns.key?("proxy-server-nameserver") ? normalize_resolver_list(source_dns["proxy-server-nameserver"], snapshot) : []
+    fallback_resolvers = source_proxy_resolvers.dup
+    if enhanced && source_dns.key?("nameserver")
+      normalize_resolver_list(source_dns["nameserver"], snapshot).each do |resolver|
+        push_unique(fallback_resolvers, resolver) { |item| item } unless shared_public_resolver?(resolver)
+      end
+    end
     source_node_policy = build_source_view(source_dns["proxy-server-nameserver-policy"], snapshot.fetch("domains"), snapshot)
     source_global_policy = build_source_view(source_dns["nameserver-policy"], snapshot.fetch("domains"), snapshot)
 
@@ -2620,8 +2667,8 @@ module SckiSubscriptionAdapter
       end
       selection = select_for_domain(source_node_policy, domain, snapshot) { |value, state| normalize_resolver_list(value, state) }
       selection = select_for_domain(source_global_policy, domain, snapshot) { |value, state| normalize_resolver_list(value, state) } unless selection.fetch("matched")
-      if !selection.fetch("matched") && profile.fetch("node_dns_projection") == "adaptive" && source_proxy_resolvers.any?
-        selection = { "matched" => true, "value" => source_proxy_resolvers.dup }
+      if !selection.fetch("matched") && (profile.fetch("node_dns_projection") == "adaptive" || enhanced) && fallback_resolvers.any?
+        selection = { "matched" => true, "value" => fallback_resolvers.dup }
       end
       next unless has_values?(selection.fetch("value"))
 
@@ -2634,6 +2681,7 @@ module SckiSubscriptionAdapter
       push_unique(host_targets, host) { |item| item } unless host.empty?
     end
     snapshot.fetch("policy").keys.each { |domain| push_unique(host_targets, domain) { |item| item } }
+    snapshot.fetch("domains").each { |domain| push_unique(host_targets, domain) { |item| item } } if enhanced
     source_hosts = build_source_view(source_config["hosts"], host_targets, snapshot)
     host_targets.each do |domain|
       if snapshot.fetch("hosts").length >= NODE_DNS_HINT_LIMITS[:hosts]
@@ -2711,6 +2759,7 @@ module SckiSubscriptionAdapter
 
     policy_keys = []
     allowed_host_domains = {}
+    active_domains.each_key { |domain| allowed_host_domains[domain] = true } if profile.fetch("node_dns_projection") == "enhanced"
     snapshot.fetch("policy").each_pair do |domain, values|
       return { "ok" => false, "reason" => "invalid-snapshot" } if policy_keys.length >= NODE_DNS_HINT_LIMITS[:policies] || !active_domains[domain] || normalize_domain(domain) != domain || !canonical_resolver_values?(values)
 
@@ -2757,7 +2806,8 @@ module SckiSubscriptionAdapter
   end
 
   private_class_method :plain_hash?, :record_reject, :push_unique, :ipv4?, :ipv6?, :unbracket_ipv6,
-                       :normalize_domain, :normalize_resolver, :resolver_host, :normalize_resolver_list,
+                       :normalize_domain, :normalize_resolver, :resolver_host, :resolver_lookup_host,
+                       :shared_public_resolver?, :normalize_resolver_list,
                        :normalize_host_values, :normalize_pattern, :pattern_matches?, :pattern_score,
                        :same_values?, :has_values?, :copy_value, :exact_pattern?, :build_source_view,
                        :select_for_domain, :create_snapshot, :add_policy, :repository_pss_baseline?, :build_report,
@@ -3079,6 +3129,69 @@ status "[region] 🏡 全球家宽: #{home_all_members.uniq.size} nodes"
 # ---------------------------------------------------------------
 # Phase 1c: 构建 22 个 Smart 区域组（11 全部 + 11 家宽）
 # ---------------------------------------------------------------
+# >>> SCKI GROUP ICONS: BEGIN — generated from tools/lib/group-icons.js; do not edit in adapters.
+SCKI_GROUP_ICONS = {
+  "🌍 全球节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global.svg?scki=v6.0.35",
+  "🏡 全球家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global-home.svg?scki=v6.0.35",
+  "🇭🇰 香港节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk.svg?scki=v6.0.35",
+  "🏡 香港家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk-home.svg?scki=v6.0.35",
+  "🇹🇼 台湾节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw.svg?scki=v6.0.35",
+  "🏡 台湾家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw-home.svg?scki=v6.0.35",
+  "🇸🇬 狮城节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg.svg?scki=v6.0.35",
+  "🏡 狮城家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg-home.svg?scki=v6.0.35",
+  "🇯🇵 日韩节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr.svg?scki=v6.0.35",
+  "🏡 日韩家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr-home.svg?scki=v6.0.35",
+  "🌏 亚太节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac.svg?scki=v6.0.35",
+  "🏡 亚太家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac-home.svg?scki=v6.0.35",
+  "🇺🇸 美国节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us.svg?scki=v6.0.35",
+  "🏡 美国家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us-home.svg?scki=v6.0.35",
+  "🇪🇺 欧洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu.svg?scki=v6.0.35",
+  "🏡 欧洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu-home.svg?scki=v6.0.35",
+  "🌎 美洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas.svg?scki=v6.0.35",
+  "🏡 美洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas-home.svg?scki=v6.0.35",
+  "🌍 非洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa.svg?scki=v6.0.35",
+  "🏡 非洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa-home.svg?scki=v6.0.35",
+  "🌏 其他节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other.svg?scki=v6.0.35",
+  "🏡 其他家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other-home.svg?scki=v6.0.35",
+  "♻️ 全球自动" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/auto.svg?scki=v6.0.35",
+  "🤖 AI 服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ai.svg?scki=v6.0.35",
+  "💰 加密货币" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/crypto.svg?scki=v6.0.35",
+  "🏦 金融支付" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/payments.svg?scki=v6.0.35",
+  "💬 即时通讯" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/im.svg?scki=v6.0.35",
+  "📱 社交媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/social.svg?scki=v6.0.35",
+  "🧑‍💼 会议协作" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/work.svg?scki=v6.0.35",
+  "📺 国内流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cnmedia.svg?scki=v6.0.35",
+  "🎵 TikTok" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tiktok.svg?scki=v6.0.35",
+  "🎥 Netflix" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/netflix.svg?scki=v6.0.35",
+  "🎬 Disney+" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/disney.svg?scki=v6.0.35",
+  "📡 HBO/Max" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hbo.svg?scki=v6.0.35",
+  "📺 Hulu" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hulu.svg?scki=v6.0.35",
+  "🎬 Prime Video" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/primevideo.svg?scki=v6.0.35",
+  "📹 YouTube" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/youtube.svg?scki=v6.0.35",
+  "🎵 音乐流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/music.svg?scki=v6.0.35",
+  "🇭🇰 香港流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-hk.svg?scki=v6.0.35",
+  "🇹🇼 台湾流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-tw.svg?scki=v6.0.35",
+  "🇯🇵 日韩流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-jpkr.svg?scki=v6.0.35",
+  "🇪🇺 欧洲流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-eu.svg?scki=v6.0.35",
+  "🌐 其他国外流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-other.svg?scki=v6.0.35",
+  "🕹️ 国内游戏" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-cn.svg?scki=v6.0.35",
+  "🎮 国外游戏" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-intl.svg?scki=v6.0.35",
+  "🔍 Google 服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/google.svg?scki=v6.0.35",
+  "🔧 工具与服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tools.svg?scki=v6.0.35",
+  "Ⓜ️ 微软服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/microsoft.svg?scki=v6.0.35",
+  "🍎 苹果服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apple.svg?scki=v6.0.35",
+  "📥 下载更新" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/download.svg?scki=v6.0.35",
+  "🛰️ BT/PT Tracker" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tracker.svg?scki=v6.0.35",
+  "🏠 国内网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cn-site.svg?scki=v6.0.35",
+  "🚫 受限网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/gfw.svg?scki=v6.0.35",
+  "🌐 国外网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/intl-site.svg?scki=v6.0.35",
+  "🐟 漏网之鱼" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/final.svg?scki=v6.0.35",
+  "🛑 广告拦截" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ads.svg?scki=v6.0.35",
+  "🛰️ ZeroTier 根节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/zerotier.svg?scki=v6.0.35",
+  "🧩 自建节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/custom.svg?scki=v6.0.35",
+  "🔗 链式中转" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/chain.svg?scki=v6.0.35"
+}.freeze
+# <<< SCKI GROUP ICONS: END
 def make_smart_group(name, health_profile:, proxies_filter_mode:, explicit_proxies: nil)
   g = {
     "name"               => name,
@@ -3165,6 +3278,10 @@ end
 # 🌍 全球节点移至最前，业务组居中，其余区域组兜底（smart_groups 首个元素即 🌍 全球节点）
 global_groups, region_groups = smart_groups.partition { |group| ["🌍 全球节点", "♻️ 全球自动"].include?(group["name"]) }
 config["proxy-groups"] = global_groups + override_biz_groups + region_groups
+config["proxy-groups"].each do |group|
+  icon = SCKI_GROUP_ICONS[group["name"]]
+  group["icon"] = icon if icon && !group.key?("icon")
+end
 
 # 清空并重建 rule-providers 和 rules
 config["rule-providers"] = override["rule-providers"] if override["rule-providers"]

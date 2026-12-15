@@ -85,7 +85,12 @@ Production adapters pass only the snapshot from the corresponding `capture` call
 
 To change the published default, maintainers must change `default` in that JSON, then run `node tools/sync-node-dns-hints-adapters.js`. The synchronizer updates all three JS and both OpenClash adapters.
 
-At deployment, choose `off / policy / adaptive / hosts-only` in a trusted local copy. Do not put the profile into provider YAML or use it to remove policy groups or rewrite global DNS.
+At deployment, choose `off / policy / adaptive / enhanced / hosts-only` in a trusted local copy. Do not put the profile into provider YAML or use it to remove policy groups or rewrite global DNS.
+
+<a id="enhanced显式本地选择"></a>
+### `enhanced` (explicit local choice)
+
+Extends `adaptive` with two additional bounded projections: valid hosts for exact active-node FQDNs are eligible even when the node has no policy, and validated non-public, non-loopback resolvers from the subscription `dns.nameserver` join the fallback list for active nodes without a matching policy. Shared public resolvers, `localhost`, wildcards, aliases and unrelated records are still excluded. The existing 512-proxy, 128-node and 64-output limits, snapshot closure checks and repository-hosts precedence are unchanged; out-of-scope or tampered snapshots produce zero writes. The published default remains `adaptive`.
 
 <a id="hosts-only显式本地选择"></a>
 ### `hosts-only` (explicit local choice)
@@ -103,7 +108,7 @@ Projects only valid IP hosts for exact FQDNs of currently active nodes, retainin
 <a id="dnsproxy-server-nameserver"></a>
 ### `dns.proxy-server-nameserver`
 
-- **Adapter behavior**: read only in `adaptive`; after validation, used only as exact policy values for active nodes without a more specific policy. The fixed global `proxy-server-nameserver` list is unchanged. Ordinary `nameserver` and `fallback` are not read.
+- **Adapter behavior**: read only in `adaptive` and `enhanced`; after validation, used only as exact policy values for active nodes without a more specific policy. The fixed global `proxy-server-nameserver` list is unchanged. Ordinary `nameserver` is read only by `enhanced` for validated non-public fallback resolvers; `fallback` is never read.
 
 <a id="dnsproxy-server-nameserver-policy"></a>
 ### `dns.proxy-server-nameserver-policy`

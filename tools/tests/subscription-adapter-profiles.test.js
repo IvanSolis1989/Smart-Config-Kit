@@ -24,7 +24,7 @@ test('subscription adapter profile contract is closed and renders the same enum 
   const contract = readProfileContract(REPOSITORY_ROOT);
   assert.deepEqual(validateProfileContract(contract), []);
   assert.equal(contract.default, 'adaptive');
-  assert.deepEqual(PROFILE_IDS, ['off', 'policy', 'adaptive', 'hosts-only']);
+  assert.deepEqual(PROFILE_IDS, ['off', 'policy', 'adaptive', 'enhanced', 'hosts-only']);
   assert.deepEqual(Object.keys(contract.profiles).sort(), [...PROFILE_IDS].sort());
 
   const js = renderJavaScriptProfileRuntime(contract);

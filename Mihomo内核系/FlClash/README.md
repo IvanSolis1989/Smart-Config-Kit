@@ -15,7 +15,7 @@ Create and associate a dedicated JS override with a Mihomo node subscription to 
 
 <a id="before-you-start"></a>
 
-[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. To filter Hong Kong nodes from AI Service, choose **Exclude** under **Hong Kong nodes for AI services** and reload the exported override.
+[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. To filter Hong Kong nodes from AI Service, choose **Exclude** under **Hong Kong nodes for AI services** and reload the exported override. The script also exposes Bettbox `ruleOptionsEnable` service switches, repository SVG group icons, custom nodes / chain proxy (`SCKI_CUSTOM_PROXIES`) and IPv4/IPv6 preference options; see the shared guide for defaults and limits.
 
 
 In **🌍 全球节点**, choose **♻️ 全球自动** to select automatically across all eligible nodes, or choose an available regional or residential group for automatic routing within that group. Candidates are ordered as global automatic, ordinary regions, global residential and regional residential groups. Only groups created from the subscription are listed. Global and regional automatic groups use url-test. Service groups can still select their own regional exits.

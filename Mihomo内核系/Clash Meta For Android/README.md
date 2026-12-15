@@ -19,7 +19,7 @@ Import native Mihomo YAML on Android. ClashMi can reuse the same file. Enter you
 <a id="-零基础-5-分钟快速开始"></a>
 <a id="before-you-start"></a>
 
-[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. Optional projections use separate directories; see the shared guide for supported runtime parameters.
+[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. Optional projections use separate directories; see the shared guide for supported runtime parameters. This YAML also carries repository-owned SVG `icon` metadata on policy groups.
 
 ## Before you start: client and subscription
 

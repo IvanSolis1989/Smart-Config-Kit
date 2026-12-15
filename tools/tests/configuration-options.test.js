@@ -107,6 +107,27 @@ test('browser UDP settings save with readback and reject unsupported updates bef
   assert.equal(parseLocalTrafficOptions(fs.readFileSync(target,'utf8')).options.browserUdpPolicy,undefined);
 });
 
+test('node IP version and chain proxy are typed optional local choices', () => {
+  const older = source();
+  const supported = older + "const SCKI_NODE_IP_VERSION_POLICY = 'off'\nconst SCKI_CHAIN_PROXY = false\n";
+  const configured = supported.replace("SCKI_NODE_IP_VERSION_POLICY = 'off'", "SCKI_NODE_IP_VERSION_POLICY = 'ipv6-prefer'").replace('SCKI_CHAIN_PROXY = false', 'SCKI_CHAIN_PROXY = true');
+  assert.deepEqual(parseArgs(['--target', 'x.js', '--ip-version', 'ipv6-prefer', '--chain-proxy', 'on']).localOptions, { nodeIpVersionPolicy: 'ipv6-prefer', chainProxy: true });
+  assert.deepEqual(validateSettings({ schema_version: 1, localOptions: { nodeIpVersionPolicy: 'ipv4-prefer', chainProxy: false } }).localOptions, { nodeIpVersionPolicy: 'ipv4-prefer', chainProxy: false });
+  assert.equal(parseLocalTrafficOptions(configured).options.nodeIpVersionPolicy, 'ipv6-prefer');
+  assert.equal(parseLocalTrafficOptions(configured).options.chainProxy, true);
+  assert.equal(planLocalTrafficOptions(configured, supported).options.nodeIpVersionPolicy, 'ipv6-prefer');
+  assert.equal(planLocalTrafficOptions(configured, supported).options.chainProxy, true);
+  assert.equal(planLocalTrafficOptions(supported, supported, { nodeIpVersionPolicy: 'ipv4-prefer', chainProxy: true }).options.nodeIpVersionPolicy, 'ipv4-prefer');
+  assert.equal(planLocalTrafficOptions(supported, supported, { chainProxy: true }).options.chainProxy, true);
+  assert.equal(planLocalTrafficOptions(older, older, { nodeIpVersionPolicy: 'off', chainProxy: false }).updated, older);
+  assert.equal(planLocalTrafficOptions(older, older).options.nodeIpVersionPolicy, undefined);
+  assert.equal(planLocalTrafficOptions(older, older).options.chainProxy, undefined);
+  assert.throws(() => planLocalTrafficOptions(older, older, { nodeIpVersionPolicy: 'ipv4-prefer' }), /node IP version capability/i);
+  assert.throws(() => planLocalTrafficOptions(older, older, { chainProxy: true }), /chain proxy capability/i);
+  for (const value of ['ipv4', 'auto', true, null]) assert.throws(() => validateSettings({ schema_version: 1, localOptions: { nodeIpVersionPolicy: value } }), /Invalid trusted local option/);
+  for (const value of ['on', 'off', 1, null]) assert.throws(() => validateSettings({ schema_version: 1, localOptions: { chainProxy: value } }), /Invalid trusted local option/);
+  assert.deepEqual(parseArgs(['--target', 'x.js', '--dns-profile', 'enhanced']).localOptions, { subscriptionAdapterProfile: 'enhanced' });
+});
 test('settings reject unknown fields, mixed modes, and subscription-controlled values', () => {
   const valid = {schema_version:1,localOptions:{subscriptionAdapterProfile:'hosts-only',maxNodeMultiplier:2}};
   assert.deepEqual(validateSettings(valid), valid);

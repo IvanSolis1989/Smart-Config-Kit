@@ -8,7 +8,7 @@ const { planLocalTrafficOptions, writeLocalTrafficOptions } = require('./lib/loc
 
 const usage = [
   'Local script: node tools/configure.js --target local.js [--settings settings.json] [--source new.js] [--preserve-local] [--dry-run]',
-  'Options: --health-check standard|power-save --quic block-foreign|follow-rules --browser-udp off|reject --ai-hong-kong allow|exclude --dns-profile off|policy|adaptive|hosts-only --max-multiplier off|<positive number> --zerotier on|off',
+  'Options: --health-check standard|power-save --quic block-foreign|follow-rules --browser-udp off|reject --ai-hong-kong allow|exclude --dns-profile off|policy|adaptive|enhanced|hosts-only --max-multiplier off|<positive number> --zerotier on|off --ip-version off|ipv4-prefer|ipv6-prefer --chain-proxy on|off',
   'AI Hong Kong: Smart/Normal/FlClash only; excludes classified Hong Kong nodes from AI candidates, without verifying exit IP or service availability.',
   'Browser UDP: Windows Chrome/Edge/Firefox only; requires TUN and process detection. TCP unchanged; HTTP/3 and UDP calls may fail or fall back; not a complete WebRTC guarantee.',
   'Business profile: node tools/configure.js --profile full|lite|custom [--enable ai,youtube] --output-dir <new-directory> [--dry-run]',
@@ -39,7 +39,7 @@ function validateSettings(settings) {
 function parseArgs(args) {
   const options = { dryRun:false, localOptions:{} };
   const seen = new Set();
-  const fields = {'--target':'target','--source':'source','--settings':'settings','--output-dir':'outputDir','--profile':'profile','--enable':'enable','--health-check':'healthCheckProfile','--quic':'quicPolicy','--browser-udp':'browserUdpPolicy','--ai-hong-kong':'aiHongKongPolicy','--dns-profile':'subscriptionAdapterProfile','--max-multiplier':'maxNodeMultiplier','--zerotier':'zeroTierPlanetProxy'};
+  const fields = {'--target':'target','--source':'source','--settings':'settings','--output-dir':'outputDir','--profile':'profile','--enable':'enable','--health-check':'healthCheckProfile','--quic':'quicPolicy','--browser-udp':'browserUdpPolicy','--ai-hong-kong':'aiHongKongPolicy','--dns-profile':'subscriptionAdapterProfile','--max-multiplier':'maxNodeMultiplier','--zerotier':'zeroTierPlanetProxy','--ip-version':'nodeIpVersionPolicy','--chain-proxy':'chainProxy'};
   for(let i=0;i<args.length;i++) {
     const arg=args[i];
     if (seen.has(arg)) throw new Error(`Duplicate argument: ${arg}`);
@@ -55,8 +55,8 @@ function parseArgs(args) {
     else if(field==='maxNodeMultiplier') {
       if(!/^(?:off|null|(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?)$/.test(value)) throw new Error('Invalid multiplier');
       options.localOptions[field]=['off','null'].includes(value)?null:Number(value);
-    } else if(field==='zeroTierPlanetProxy') {
-      if(!['on','off'].includes(value))throw new Error('ZeroTier must be on or off');
+    } else if(field==='zeroTierPlanetProxy' || field==='chainProxy') {
+      if(!['on','off'].includes(value))throw new Error(`${field === 'zeroTierPlanetProxy' ? 'ZeroTier' : 'Chain proxy'} must be on or off`);
       options.localOptions[field]=value==='on';
     } else options.localOptions[field]=value;
   }

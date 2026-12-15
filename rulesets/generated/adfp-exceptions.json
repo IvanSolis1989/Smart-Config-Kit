@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_graph_version": "v6.0.34",
+  "source_graph_version": "v6.0.35",
   "registry_sha256": "9db75e12e56a2dd1ee38774f4064b602747b5b078ba665077acf4e33dc74448e",
   "total_records": 50,
   "coverage": {

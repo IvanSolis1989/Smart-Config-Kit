@@ -143,3 +143,10 @@ v6.0.29 已重新生成全部产物并刷新 REFERENCE 与 README；17 组客户
 - QUIC 兜底顺序：`block-foreign` 拒绝位于早期守卫段之后（因此 `a-api.anthropic.com`、`a-cdn.anthropic.com` 等早期 AI/CDN 主机不会命中该拒绝）。前移会让所有早期业务段强制退回 TCP，在缺少真机证据前不调整顺序；流量选项指南已记录该边界及节点 `udp: true` / `DIRECT` 回落检查。
 - 内容 CDN 误杀：`p3-tt.byteimg.com` 已被前置的 `byteimg.com` 直连后缀中和；其余四个精确广告条目（`s2.hdslb.com`、`skynet.bilivideo.com`、`sf1-scmcdn-tos.pstatp.com`、`dm.video.weibocdn.com`）缺少可复现的内容使用证据，暂不修改。
 - DNS/TUN 记录：现有 `ipv6: false`、`fake-ip-filter-mode: blacklist` 及未使用 `SRC-IP-CIDR` 已避开相关报告；DNS 排障文档补充“重载配置后旧 fake-IP 映射可能残留，先重启 TUN/内核”。这些社区讨论未导致客户端字段或规则改动。
+## v6.0.35 兼容性与易用性增强（2026-12-15）
+本轮不改变规则载荷、55 组默认契约、81 段、148 融合 provider 与 167 条规则。基于 AIsouler/MyClash 对比结论，仅补充需要显式开启的体验能力，规则权威源不变：
+- **策略组图标元数据**：`docs/assets/group-icons/` 下 59 个仓库自有确定性 SVG 图标通过 `icon` 写入 Mihomo JS、CMFA、Concord、OpenClash 策略组，包括按需生成的自定义/链式组；Stash 按其文档字段集保持不输出 `icon`。
+- **Bettbox 兼容开关**：三份桌面 JS 在前 2000 字符声明 `Compatible_With_Bettbox`，并暴露 `ruleOptionsEnable`、`serviceConfigs[].icon` 与 `policyGroupOptions`。默认保持开启；关闭 24 个可选业务组之一时沿用 business profile 语义移除该组及专属规则，并将目标重定向到受保护的国内/国外基础组。
+- **自定义节点与链式代理**：顶部 `SCKI_CUSTOM_PROXIES` 接受标准 Mihomo proxy 对象。重名自动加 `自建-` 前缀，数组内重名在写入前失败关闭；`🧩 自建节点` 加入 `🌍 全球节点`，可选 `SCKI_CHAIN_PROXY` 让自定义节点经 `🔗 链式中转` 从订阅节点选路（无订阅节点时优雅跳过）。
+- **IPv4/IPv6 优先**：`nodeIpVersionPolicy` / `--ip-version` 仅向订阅节点写入 `ip-version: ipv4-prefer` 或 `ipv6-prefer`，不影响自定义节点及内置出站；同时开启两个偏好按 `off` 处理。
+- **显式增强 Node-DNS**：`subscriptionAdapterProfile: enhanced` 在 `adaptive` 基础上允许活动节点 hosts 投影及源 `nameserver` 中非公共/非回环 resolver 回退，仍受 512/128/64 上限与闭包校验约束。默认仍为 `adaptive`，订阅不能自行选择 profile。

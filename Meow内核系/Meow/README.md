@@ -30,7 +30,7 @@ Download [Meow(meow).yaml](Meow%28meow%29.yaml). Official clients use native YAM
 
 This repository does not provide nodes or subscriptions. `proxy-providers.Subscribe.url` is an unusable placeholder; replace it with your own Clash-format node subscription. The original file cannot start as-is, and the repository template URL is not a runnable personal configuration.
 
-This repository generates v6.0.34-meow.22 (build 2026-12-15, baseline v6.0.34); upstream meow-rs latest is v0.31.3 (2026-12-15). The official Android GitHub release v1.0.11 embeds meow-rs v0.29.0. The iOS/tvOS App Store 2.0 release embeds v0.21.2 and adds Apple TV configuration transfer and scheduled refresh. Check the installation channel and build before applying version-specific instructions. See [REFERENCE](REFERENCE-meow-rs.md).
+This repository generates v6.0.35-meow.23 (build 2026-12-15, baseline v6.0.35); upstream meow-rs latest is v0.31.3 (2026-12-15). The official Android GitHub release v1.0.11 embeds meow-rs v0.29.0. The iOS/tvOS App Store 2.0 release embeds v0.21.2 and adds Apple TV configuration transfer and scheduled refresh. Check the installation channel and build before applying version-specific instructions. See [REFERENCE](REFERENCE-meow-rs.md).
 
 ## Import steps
 
@@ -47,7 +47,7 @@ The native template contains 33 service groups, 22 automatic regional/residentia
 
 The template listens only on 127.0.0.1 and enables neither TUN nor an external controller. DNS is projected to native fields, omitting Mihomo extensions not declared by the pinned core. Rule ordering, download proxy, no-resolve, MRS and logical rules share the same source.
 
-The earlier 55-group template was checked using the official v0.26.1 release binary, executed with `-t` after archive SHA-256 verification. It accepted 149 real local rule assets, 168 rules, 55 groups and actual Geo data without warnings or errors. The current v6.0.34 output contains 148 fused providers and 167 rules. Nodes were synthetic examples and no proxy traffic was started. This does not prove production HTTP download routing or real exits.
+The earlier 55-group template was checked using the official v0.26.1 release binary, executed with `-t` after archive SHA-256 verification. It accepted 149 real local rule assets, 168 rules, 55 groups and actual Geo data without warnings or errors. The current v6.0.35 output contains 148 fused providers and 167 rules. Nodes were synthetic examples and no proxy traffic was started. This does not prove production HTTP download routing or real exits.
 
 Full import, resource updates, host assembly and real connections in each application remain tracked in the [support queue](../../docs/support-queue.md#meow-official-apps). Core validation does not replace application acceptance.
 

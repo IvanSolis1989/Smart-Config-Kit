@@ -59,12 +59,14 @@ node tools/configure.js --settings 'D:\Configs\settings.json' --target 'D:\Confi
 | `--browser-udp` | `off` / `reject` | Off by default; rejects all UDP for Windows Chrome / Edge / Firefox, potentially affecting calls and HTTP/3 |
 | `--ai-hong-kong` | `allow` / `exclude` | Allows Hong Kong nodes by default. Select `exclude` to filter them from AI Service only. |
 | `--max-multiplier` | Positive number / `off` | Off by default; unknown or conflicting multiplier values do not trigger removal |
-| `--dns-profile` | `off` / `policy` / `adaptive` / `hosts-only` | `adaptive` by default; trusted local settings only |
+| `--dns-profile` | `off` / `policy` / `adaptive` / `enhanced` / `hosts-only` | `adaptive` by default; trusted local settings only |
+| `--ip-version` | `off` / `ipv4-prefer` / `ipv6-prefer` | Off by default; adds `ip-version` to subscription nodes only |
+| `--chain-proxy` | `on` / `off` | Off by default; needs custom nodes in `SCKI_CUSTOM_PROXIES` to take effect |
 | `--zerotier` | `on` / `off` | Off by default; an explicit device-local choice |
 
 Saving retains atomic replacement, concurrency checks, backups and readback. The target script is parsed for syntax and trusted constants, not executed.
 
-Pass `--source` explicitly to update source code. Existing browser UDP protection, ZeroTier, endpoint DNS profile and multiplier cap are preserved automatically. `--preserve-local` additionally preserves health-check and QUIC options; explicit arguments take precedence:
+Pass `--source` explicitly to update source code. Existing browser UDP protection, ZeroTier, endpoint DNS profile, IP version preference, chain proxy and multiplier cap are preserved automatically. `--preserve-local` additionally preserves health-check and QUIC options; explicit arguments take precedence:
 
 ```powershell
 node tools/configure.js --target 'D:\Configs\local.js' --source 'D:\Configs\new.js' --preserve-local --dry-run
@@ -75,6 +77,12 @@ If the new source lacks the selected endpoint DNS mode, updating fails before sa
 These options apply only to this repository's JS scripts that implement the corresponding capabilities. Follow client guides for static configurations and system networking. The earlier `configure-traffic-options.js` entry point still works.
 
 Browser UDP protection covers only the three specified Windows processes and requires TUN interception and working process identification. It defaults to `off` and cannot be enabled by a subscription. AEROVE Lite and other native entries do not expose it. See [WebRTC privacy and connection validation](guide/webrtc-privacy.md) for enablement, recovery and limitations.
+
+## Group icons, Bettbox switches and custom nodes
+
+The three desktop JS adapters (Clash Party Smart, Clash Party Normal and FlClash) carry the Bettbox compatibility declaration near the top of the script and expose `ruleOptionsEnable` plus per-service switches. Switching off one of the 24 optional service groups removes that group and its dedicated rules and maps remaining targets to the protected China or non-China base group. The 55-group default contract, rules, rule providers, advertising protection and `MATCH` fallback stay unchanged unless a toggle is set to `false`. The same scripts, CMFA, Concord and OpenClash also attach repository-owned SVG `icon` metadata to policy groups; Stash omits `icon` because its documented field set does not include it.
+
+To add your own outbounds in the desktop JS adapters, fill the top-level `SCKI_CUSTOM_PROXIES` array with standard Mihomo proxy objects (`name`, `type`, `server`, `port` and protocol fields). Name collisions with subscription nodes, reserved groups or `DIRECT`/`REJECT` are prefixed with `自建-`; duplicate names inside the array are rejected before any write. A `🧩 自建节点` group is generated and added to `🌍 全球节点`. Set `SCKI_CHAIN_PROXY = true` or select **Chain proxy** to route custom nodes through the generated `🔗 链式中转` group, which selects among subscription nodes; without subscription nodes the chain is skipped and each custom node keeps its own `dialer-proxy`. The IP version option writes `ip-version: ipv4-prefer` or `ipv6-prefer` to subscription nodes only, excluding custom nodes and built-in outbounds; selecting both IPv4 and IPv6 preferences resolves to `off`.
 
 ## Exclude Hong Kong nodes from AI Service
 

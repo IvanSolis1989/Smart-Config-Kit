@@ -35,7 +35,7 @@ test('both published OpenClash shell adapters accept hosts-only and their embedd
   t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));
   for(const filename of ['OpenClash(mihomo).sh','OpenClash(mihomo-smart).sh']){
     const source=fs.readFileSync(path.join(root,'Mihomo内核系/OpenClash',filename),'utf8');
-    assert.match(source,/^  off\|policy\|adaptive\|hosts-only\) ;;$/m);
+    assert.match(source,/^  off\|policy\|adaptive\|enhanced\|hosts-only\) ;;$/m);
     assert.match(source,/SCKI_SUBSCRIPTION_ADAPTER_PROFILE:-adaptive/);
     const begin=source.indexOf('# >>> SCKI NODE DNS HINTS: BEGIN');
     const end=source.indexOf('# <<< SCKI NODE DNS HINTS: END',begin);

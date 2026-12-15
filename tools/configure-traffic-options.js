@@ -56,10 +56,22 @@ function parseArgs(args) {
       if ('aiHongKongPolicy' in options) throw new Error('Duplicate AI Hong Kong option');
       options.aiHongKongPolicy = value;
     }
+    else if (arg === '--ip-version' && args[i + 1]) {
+      const value = args[++i];
+      if (!['off', 'ipv4-prefer', 'ipv6-prefer'].includes(value)) throw new Error('IP version must be off, ipv4-prefer or ipv6-prefer');
+      if ('nodeIpVersionPolicy' in options) throw new Error('Duplicate node IP version option');
+      options.nodeIpVersionPolicy = value;
+    }
+    else if (arg === '--chain-proxy' && args[i + 1]) {
+      const value = args[++i];
+      if (!['on', 'off'].includes(value)) throw new Error('Chain proxy must be on or off');
+      if ('chainProxy' in options) throw new Error('Duplicate chain proxy option');
+      options.chainProxy = value === 'on';
+    }
     else throw new Error(`Unknown or incomplete argument: ${arg}`);
   }
-  if (!options.target && ('zeroTierPlanetProxy' in options || 'browserUdpPolicy' in options || 'aiHongKongPolicy' in options || options.source || options.preserveLocal)) {
-    throw new Error('--zerotier-planet-proxy, --browser-udp, --ai-hong-kong, --source and --preserve-local require --target; ZeroTier, browser UDP and AI Hong Kong are local options');
+  if (!options.target && ('zeroTierPlanetProxy' in options || 'browserUdpPolicy' in options || 'aiHongKongPolicy' in options || 'nodeIpVersionPolicy' in options || 'chainProxy' in options || options.source || options.preserveLocal)) {
+    throw new Error('--zerotier-planet-proxy, --browser-udp, --ai-hong-kong, --ip-version, --chain-proxy, --source and --preserve-local require --target; these are local options');
   }
   if (!options.target && !('healthCheckProfile' in options) && !('quicPolicy' in options)) {
     throw new Error('Specify --health-check-profile and/or --quic-policy');

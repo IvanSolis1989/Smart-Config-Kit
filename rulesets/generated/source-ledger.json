@@ -129629,10 +129629,10 @@
   },
   "source_graph": {
     "path": "rulesets/source/routing-graph.js",
-    "sha256": "4f614e9b97f884638084a4d1c5feac14b47f8ce9d05045a789b896e88a8eab2d",
+    "sha256": "2350685c59d0f899ee63c5882b6a713a89082c35dc0f6a09ef9a71125e49b316",
     "bytes": 137610,
     "text_normalization": "LF",
-    "version": "v6.0.34",
+    "version": "v6.0.35",
     "semantic_fingerprint": "629a5101c4f57e03978c5141148d7d43e20156ecaf4aa51ead21dc7485b9137f"
   },
   "registry": {
@@ -129716,8 +129716,8 @@
     },
     {
       "path": "tools/generate-stash-from-cmfa.js",
-      "sha256": "c3c5a80681e0b9c2cf4f1234852cbb5c3fd0dbf196a753b449550ad84bfcb6ca",
-      "bytes": 9520,
+      "sha256": "28c9638d31b107919ecb42ab1c40950cfe4b65bf343d3bc2e54c0788fa5ad239",
+      "bytes": 9654,
       "text_normalization": "LF"
     },
     {
@@ -129728,25 +129728,25 @@
     },
     {
       "path": "tools/generate-egern-from-cmfa.js",
-      "sha256": "f41fa6e1bb4810ad435dbc5b8d478fd6aa223cff8f1389acfdfe961120f2b714",
+      "sha256": "85bbb8e43cf5efbc62aaf08b2a2c4a2c9d5cfdf8162f671ea2bbaa0b48b391e1",
       "bytes": 53532,
       "text_normalization": "LF"
     },
     {
       "path": "Sing-box内核系/SingBox/SingBox(sing-box)-generator.js",
-      "sha256": "d776f0b904f9d34160be0536898b8978781d2a31cec6b5fc25b6b596abe73670",
+      "sha256": "0e808dfe94702a757afb74fb1cadc587943b412ce7adbcae3a4863a3c7e087e7",
       "bytes": 31400,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-fused-fallback-artifacts.js",
-      "sha256": "dafcf21bcadc998324fff11fa9a584002563ffbe79bde9364055737316bf4202",
+      "sha256": "b0a147165954060091ec186a308bbf2f5d3e7144e5b0fc5517dde98ca9e01f1d",
       "bytes": 28080,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-karing.js",
-      "sha256": "55637d3a28b2b0d3368e33961c521a0e273c66b4360b9cec8bd1f4ac08430518",
+      "sha256": "06d727132ab61562d418d8705d70041204d0e2433af5a152c2fe32d5fa2ce7f2",
       "bytes": 24473,
       "text_normalization": "LF"
     },

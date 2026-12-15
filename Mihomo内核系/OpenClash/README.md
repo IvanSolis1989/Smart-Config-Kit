@@ -19,7 +19,7 @@ Deploy a Shell override for an existing node subscription on OpenWrt to generate
 <a id="1-三件套定位先搞清楚每个文件干嘛的"></a>
 <a id="before-you-start"></a>
 
-[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. Optional projections use separate directories; see the shared guide for supported runtime parameters.
+[Optional service profiles and local parameters](../../docs/configuration.md): the complete configuration remains the default. Optional projections use separate directories; see the shared guide for supported runtime parameters. Both shell adapters attach repository-owned SVG `icon` metadata to policy groups; endpoint DNS modes are selected through trusted startup environment variables.
 
 ## Before you start: identify the core and back up
 

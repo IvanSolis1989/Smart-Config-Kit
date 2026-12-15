@@ -22,9 +22,9 @@ const SCRIPT_PATH = `${SCRIPT_CLIENT_DIR}/AeroveLite(meow).js`;
 const NATIVE_PATH = `${CLIENT_DIR}/Meow(meow).yaml`;
 const CMFA_PATH = 'Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml';
 const MANIFEST_PATH = `${FAMILY_DIR}/adapter-manifest.json`;
-const VERSION = `${SOURCE_GRAPH_VERSION}-meow.22`;
+const VERSION = `${SOURCE_GRAPH_VERSION}-meow.23`;
 const BUILD = '2026-12-15';
-const NATIVE_VERSION = `${SOURCE_GRAPH_VERSION}-meow.18`;
+const NATIVE_VERSION = `${SOURCE_GRAPH_VERSION}-meow.19`;
 const NATIVE_BUILD = BUILD;
 const canonical = text => text.replace(/\r\n/g, '\n');
 const hash = text => crypto.createHash('sha256').update(canonical(text)).digest('hex');
@@ -77,12 +77,10 @@ function renderScript(input, splits) {
   // This adapter has no verified Windows process discovery. Do not expose a
   // privacy setting that its host cannot enforce.
   source = replaceOnce(source, "const SCKI_BROWSER_UDP_POLICY = 'off'\n", '');
-  source = replaceOnce(source, ', browserUdpPolicy: SCKI_BROWSER_UDP_POLICY', '');
-  source = replaceOnce(source, '    SckiTrafficOptions.applyBrowserUdpPolicy(config.rules, SCKI_BROWSER_UDP_POLICY)\n', '');
+  source = replaceOnce(source, '    SckiTrafficOptions.applyBrowserUdpPolicy(config.rules, runtimeOptions.browserUdpPolicy)\n', '');
   // The optional AI policy is exposed only by the desktop/Mihomo JS exports.
   source = replaceOnce(source, "const SCKI_AI_HONG_KONG_POLICY = 'allow'\n", '');
-  source = replaceOnce(source, ', aiHongKongPolicy: SCKI_AI_HONG_KONG_POLICY', '');
-  source = replaceOnce(source, '    SckiTrafficOptions.applyAiHongKongPolicy(config, SCKI_AI_HONG_KONG_POLICY, c.HK, BIZ.AI)\n', '');
+  source = replaceOnce(source, '    SckiTrafficOptions.applyAiHongKongPolicy(config, runtimeOptions.aiHongKongPolicy, c.HK, BIZ.AI)\n', '');
   // Delete the complete Node-DNS/global-settings module. Do not copy unsupported
   // Mihomo fields and then silently strip them from the user's configuration.
   source = removeBetween(source, '// >>> SCKI NODE DNS HINTS: BEGIN', 'function cleanupSubscription(config)');
@@ -90,7 +88,7 @@ function renderScript(input, splits) {
   source = replaceOnce(source, 'function main(config)', 'function sckiRoutingMain(config)');
   source = replaceOnce(source, "const SCKI_SUBSCRIPTION_ADAPTER_PROFILE = 'adaptive'", "const SCKI_SUBSCRIPTION_ADAPTER_PROFILE = 'off'");
   source = replaceOnce(source,
-    '// 受信任的本地订阅适配模式：off | policy | adaptive | hosts-only。\n// 不从机场订阅读取；默认 adaptive 不变；hosts-only 仅显式导入活动节点精确 IP hosts。',
+    '// 受信任的本地订阅适配模式：off | policy | adaptive | enhanced | hosts-only。\n// 默认 adaptive 不变；enhanced 显式扩展活动节点 hosts 与源 nameserver 私有 DNS 回退；hosts-only 仅显式导入活动节点精确 IP hosts。',
     '// 本候选的 DNS 与 hosts 由 App 托管；不启用订阅 Node-DNS 投影。\n// 保留源参数占位为 off，桌面 JS 的 DNS profile 不适用于此入口。');
   source = replaceOnce(source, "    if (!config || typeof config !== 'object') return config", '');
   source = replaceOnce(source,
@@ -100,8 +98,8 @@ function renderScript(input, splits) {
     "    if (nodePlan.sourceCount === 0 && nodePlan.flattenedProviders === 0) throw new Error('Meow adapter requires inline proxy nodes; import or flatten a subscription first')");
   source = replaceOnce(source,
     '    var activeNodeServers = collectActiveSubscriptionNodeServers(config.proxies)\n' +
-    '    var nodeDnsHints = SckiSubscriptionAdapter.captureNodeDns(config, activeNodeServers, SCKI_SUBSCRIPTION_ADAPTER_PROFILE)\n' +
-    '    var nodeDnsReport = overwriteGeneral(config, nodeDnsHints)\n    logSubscriptionAdapterReport(nodeDnsReport)\n', '');
+    '    var nodeDnsHints = SckiSubscriptionAdapter.captureNodeDns(config, activeNodeServers, runtimeOptions.subscriptionAdapterProfile)\n' +
+    '    var nodeDnsReport = overwriteGeneral(config, nodeDnsHints, runtimeOptions.subscriptionAdapterProfile)\n    logSubscriptionAdapterReport(nodeDnsReport)\n', '');
   source = replaceOnce(source, '    injectSmartFingerprint(config)\n', '');
   source = replaceOnce(source, '    log(`[${VERSION}] Error:`, e)\n    return config', '    throw e');
   if (splits === undefined) {

@@ -18,9 +18,9 @@ const PASSWALL_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall/shunt-rul
 const PASSWALL2_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall2/shunt-rules');
 
 const BUILD_DATE = '2026-12-15';
-const V2RAYN_VERSION = 'v6.0.34-v2n.24';
-const PASSWALL_VERSION = 'v6.0.34-pw.25';
-const PASSWALL2_VERSION = 'v6.0.34-pw2.25';
+const V2RAYN_VERSION = 'v6.0.35-v2n.25';
+const PASSWALL_VERSION = 'v6.0.35-pw.26';
+const PASSWALL2_VERSION = 'v6.0.35-pw2.26';
 
 const DIRECT_POLICIES = new Set([
   'DIRECT',

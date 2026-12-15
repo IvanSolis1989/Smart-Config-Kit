@@ -90,7 +90,7 @@ function resolveFlClashLocalOptions(schema, requested) {
     const value = Object.prototype.hasOwnProperty.call(selected, key) ? selected[key] : definition.default;
     const valid = definition.type === 'nullable-positive-number'
       ? value === null || typeof value === 'number' && Number.isFinite(value) && value > 0
-      : definition.values.includes(value);
+      : definition.type === 'boolean' ? typeof value === 'boolean' : definition.values.includes(value);
     if (!valid) throw new Error(`Invalid local option value: ${key}`);
     effective[key] = value;
   }

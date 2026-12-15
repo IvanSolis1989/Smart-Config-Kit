@@ -64,13 +64,14 @@ function parseLocalTrafficOptions(source, label = 'script') {
     const end = endAt < 0 ? source.length : endAt;
     const line = source.slice(start, end).replace(/\r$/, '');
     const numeric = definition.type === 'nullable-positive-number';
-    const valuePattern = numeric ? `(null|${NUMBER_LITERAL})` : key === 'zeroTierPlanetProxy' ? '(true|false)' : "(['\"])([^'\"\\r\\n]+)\\1";
+    const boolean = definition.type === 'boolean';
+    const valuePattern = numeric ? `(null|${NUMBER_LITERAL})` : boolean ? '(true|false)' : "(['\"])([^'\"\\r\\n]+)\\1";
     const match = line.match(new RegExp(`^[\\ufeff \\t]*const ${definition.name}\\s*=\\s*${valuePattern}[ \\t]*;?[ \\t]*(?://[^\\r\\n]*)?$`));
     // A nested declaration is never a trusted local option.
     const prefix = masked.slice(0, at);
     const depth = [...prefix].reduce((n, c) => n + (c === '{' ? 1 : c === '}' ? -1 : 0), 0);
     if (!match || depth !== 0) throw new Error(`${label}: invalid trusted const ${definition.name}`);
-    const value = numeric ? match[1] === 'null' ? null : Number(match[1]) : key === 'zeroTierPlanetProxy' ? match[1] === 'true' : match[2];
+    const value = numeric ? match[1] === 'null' ? null : Number(match[1]) : boolean ? match[1] === 'true' : match[2];
     if (!isValidValue(key, value)) throw new Error(`${label}: invalid ${definition.name} value`);
     options[key] = value;
     declarations[key] = { start, end: start + line.length, line };
@@ -93,6 +94,14 @@ function setLocalTrafficOptions(source, values, label = 'script') {
     }
     if (key === 'aiHongKongPolicy' && !declaration) {
       if (value === 'exclude') throw new Error('Source lacks the selected AI Hong Kong capability: exclude; update to a supporting script or explicitly select allow');
+      continue;
+    }
+    if (key === 'nodeIpVersionPolicy' && !declaration) {
+      if (value !== 'off') throw new Error(`Source lacks the selected node IP version capability: ${value}; update to a supporting script or explicitly select off`);
+      continue;
+    }
+    if (key === 'chainProxy' && !declaration) {
+      if (value !== false) throw new Error('Source lacks the selected chain proxy capability: true; update to a supporting script or explicitly select false');
       continue;
     }
     const literal = value === null || typeof value === 'boolean' || typeof value === 'number' ? String(value) : `'${value}'`;
@@ -131,6 +140,14 @@ function planLocalTrafficOptions(targetSource, source = targetSource, requested 
   if (!Object.hasOwn(incoming, 'aiHongKongPolicy')) {
     if (options.aiHongKongPolicy === 'exclude') throw new Error('Source lacks the selected AI Hong Kong capability: exclude; update to a supporting script or explicitly select allow');
     delete options.aiHongKongPolicy;
+  }
+  if (!Object.hasOwn(incoming, 'nodeIpVersionPolicy')) {
+    if (Object.hasOwn(options, 'nodeIpVersionPolicy') && options.nodeIpVersionPolicy !== 'off') throw new Error(`Source lacks the selected node IP version capability: ${options.nodeIpVersionPolicy}; update to a supporting script or explicitly select off`);
+    delete options.nodeIpVersionPolicy;
+  }
+  if (!Object.hasOwn(incoming, 'chainProxy')) {
+    if (Object.hasOwn(options, 'chainProxy') && options.chainProxy !== false) throw new Error('Source lacks the selected chain proxy capability: true; update to a supporting script or explicitly select false');
+    delete options.chainProxy;
   }
   const profile=options.subscriptionAdapterProfile;
   if(profile && profile!=='off') {

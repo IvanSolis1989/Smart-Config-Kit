@@ -19,7 +19,9 @@ const parameterLabels = {
   browserUdpPolicy: { off:'关闭（off）', reject:'拒绝（reject）' },
   aiHongKongPolicy: { allow:'允许（allow）', exclude:'排除（exclude）' },
   zeroTierPlanetProxy: { true:'开启（true）', false:'关闭（false）' },
-  subscriptionAdapterProfile: { off:'关闭适配（off）', policy:'显式策略（policy）', adaptive:'自适应（adaptive）', 'hosts-only':'精确映射（hosts-only）' },
+  chainProxy: { true:'开启（true）', false:'关闭（false）' },
+  subscriptionAdapterProfile: { off:'关闭适配（off）', policy:'显式策略（policy）', adaptive:'自适应（adaptive）', enhanced:'增强投影（enhanced）', 'hosts-only':'精确映射（hosts-only）' },
+  nodeIpVersionPolicy: { off:'关闭（off）', 'ipv4-prefer':'IPv4 优先（ipv4-prefer）', 'ipv6-prefer':'IPv6 优先（ipv6-prefer）' },
 };
 function parameterLabel(key, value) { const labels = parameterLabels[key], literal = String(value); return labels && Object.hasOwn(labels, literal) ? t(labels[literal]) : literal; }
 function refreshFieldText() {

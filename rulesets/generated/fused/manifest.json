@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T06:50:38.083Z",
+  "generated_at": "2026-12-15T09:33:31.760Z",
   "authority": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
-  "baseline_version": "v6.0.34",
-  "asset_revision": "v6.0.34",
+  "baseline_version": "v6.0.35",
+  "asset_revision": "v6.0.35",
   "source_provider_count": 525,
   "source_rule_count": 1028,
   "fused_provider_count": 148,
@@ -12942,14 +12942,14 @@
     "schema_version": 1,
     "source_ledger": {
       "path": "rulesets/generated/source-ledger.json",
-      "sha256": "501b1b8f0c74a5a492eb4d6bd64f773f1c6298f0a8376e2a3153b462fd67ae07",
+      "sha256": "27de94e9a2ea8181b822e649c30dee7c0de17acbb038e856c8b784593bae0612",
       "mode": "partial-sync",
       "raw_provider_count": 403,
       "normalized_provider_count": 525
     },
     "adfp_exceptions": {
       "path": "rulesets/generated/adfp-exceptions.json",
-      "sha256": "d8f26375fd226d1681326ac614156099688c1d97fe034d8d9ee7d7eff8734f11",
+      "sha256": "304f34fca854dbf6d8e60188ec12ad947ea8a708472e756aa921bbdaf9bb1262",
       "registry_sha256": "9db75e12e56a2dd1ee38774f4064b602747b5b078ba665077acf4e33dc74448e",
       "records": 50
     },
@@ -12972,8 +12972,8 @@
     },
     "semantic_diff": {
       "path": "rulesets/generated/semantic-diff.json",
-      "sha256": "ca253eaecf9a0afab3fa680bb20949d2420d03bef9970185858c2802ce6a200c",
-      "bytes": 230690,
+      "sha256": "fee4b075bcf14e574266f45b11a3108ea318810c00972a31f67d40e9e4c1bcd4",
+      "bytes": 2021,
       "text_normalization": "LF",
       "after_identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910"
     }
