@@ -34,17 +34,22 @@ test('Issue #187 download host has an exact download route without a broad Tence
     '🛑 广告拦截', 'the existing sibling ad rejection must remain intact');
 });
 
-test('Issue #187 desktop WeChat process DIRECT precedes the generic download policy', () => {
+test('Issue #187 desktop WeChat processes follow the generic download policy without forced DIRECT', () => {
   for (const processName of ['Weixin.exe', 'WeChat.exe', 'WeChatAppEx.exe']) {
     for (const destinationPort of [80, 443]) {
       // Synthetic connection metadata; this checks precedence, not DNS or a live download.
       const route = firstMatch(model, { host: HOST, processName, network: 'tcp', destinationPort,
         ip: '198.18.1.200', resolution: 'resolved' });
-      assert.equal(route.status, 'match', `${processName}:${destinationPort}`);
-      assert.equal(route.policy, 'DIRECT');
-      assert.equal(route.hit.entry, `PROCESS-NAME,${processName}`);
-      assert.deepEqual(route.unknownBlockers, []);
+      const hit = route.firstDecidableMatch;
+      assert.ok(hit, `${processName}:${destinationPort} must have a decidable route`);
+      assert.equal(hit.policy, DOWNLOAD);
+      assert.equal(hit.entry, `DOMAIN,${HOST}`);
+      assert.equal(hit.provider, `${segment.id}-domain`);
     }
+  }
+  const residual = read('rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml');
+  for (const processName of ['Weixin.exe', 'WeChat.exe', 'WeChatAppEx.exe']) {
+    assert.ok(!residual.includes(`PROCESS-NAME,${processName}`), `${processName} must not be forced DIRECT`);
   }
 });
 

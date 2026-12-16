@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "version": "v6.0.35-meow.23",
-  "build": "2026-12-15",
+  "version": "v6.0.36-meow.24",
+  "build": "2026-12-16",
   "client": "Meow",
   "kernel": "meow-rs",
   "status": "pre-adapted-awaiting-app",
   "source_authority": "rulesets/source/routing-graph.js",
   "queue": "docs/support-queue.md#meow",
   "input_sha256_lf": {
-    "Mihomo内核系/FlClash/FlClash(mihomo).js": "8899613cf006b9c61438cc29fa0192e33f8e7f3f5f4ab46cd7414231f4853075",
-    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "73b883ae1a63212eadf303b0a9d1aa153c3732d9ba5377bb52601a3e12a3418a",
-    "rulesets/source/routing-graph.js": "2350685c59d0f899ee63c5882b6a713a89082c35dc0f6a09ef9a71125e49b316",
-    "rulesets/generated/fused/manifest.json": "fd5c580ee5ac02470028d8cc064fa205832a99e994d34f0ffb5cbfbc228d02f8",
-    "tools/generate-meow.js": "3ad6ae099a747e9f009e3c44ff278e71fc007f023793fac2e6dd9bd073c8f42e",
+    "Mihomo内核系/FlClash/FlClash(mihomo).js": "fd3d0de2ce9d3aa334a26078fe7d84cb45406db8fbcece5ee8dcfa48c237cf21",
+    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "3ba8f01965dc5d37e151fdbbe3a9ce74ce80dd062472b2176cbf69b1241a94d4",
+    "rulesets/source/routing-graph.js": "6d1de1142dd8c644271aaf7790a8a24dae86261dfefb1924012a1c7491c33426",
+    "rulesets/generated/fused/manifest.json": "216be62879a5de831d9d25b049009a71451309d9312265549c1e214d95942f8c",
+    "tools/generate-meow.js": "4f59bae59ce17872a9ee44bfe4160fdfe8cbb2d37d21fe25060571ac253cf55e",
     "tools/lib/meow-native-profile.js": "41a027ba125409aaf9dfe14eb8423adba5d01f7d64f3fb1f125b7dba41f937ed",
     "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",
     "tools/lib/aerove-rule-projection.js": "3ced72d0842c47cce7fcf19acab930e45bfc5018c619f92df768e8ab7c6b2c4b",
     "tools/generate-aerove-rule-assets.js": "1aa8e7baeca8ba4924d4fccf89db6dc3b46721d5f9cb813fa7851663e08d3c14",
-    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "ff81a4f1e54e9f02a6e16f1b7f659aedb9122ee9aa8ed832daeab2117e103cac"
+    "Meow内核系/Aerove Lite/rule-assets/manifest.json": "aea8e2c1364c100587ff4684f920d059ea99773bc83d1eca80cabc06e943bfaf"
   },
   "output": {
     "path": "Meow内核系/Aerove Lite/AeroveLite(meow).js",
-    "sha256_lf": "037fcfeea066f54cd34d260e9e86e24445c8c61e90df251a80b9a5d9f432b12f"
+    "sha256_lf": "dcd3357a446516713dd5d0b5625badaa3dad531b4e84ed4cfd84ae2299fa63da"
   },
   "native_output": {
     "path": "Meow内核系/Meow/Meow(meow).yaml",
-    "version": "v6.0.35-meow.19",
-    "sha256_lf": "ca68f44def5eed5e2dd9ab68d2e259b0f03f28ec0f376a26bc59cd624eea2d5b",
+    "version": "v6.0.36-meow.20",
+    "sha256_lf": "4382201a56f6fa4580613f4a358494f93c059d15f4b0a0499b4fe533868c0ad2",
     "requires_js_host": false
   },
   "aerove_rule_assets": {
@@ -68,7 +68,7 @@
     "rule_count": 171,
     "provider_count": 152,
     "split_provider_count": 2,
-    "rule_resource_bytes": 4593745,
+    "rule_resource_bytes": 4593650,
     "app_owned_and_derived_resources": "not included; final App prepared bundle validation required"
   },
   "client_entries": {

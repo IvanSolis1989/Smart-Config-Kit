@@ -208,10 +208,10 @@ Check actual core TUN, system proxy and the Store's loopback access to the local
 
 ### Q9: Is dldir1.qq.com covered? Why can WeChat downloads still fail?
 
-The exact domain is included and targets `📥 下载更新`, not ad rejection. This is a manual-selection group whose candidates start with `🌍 全球节点` and include `DIRECT`; the actual exit depends on your saved group selection. On Windows, recognized `Weixin.exe`, `WeChat.exe` or `WeChatAppEx.exe` can match an earlier process rule and go `DIRECT`. Domain inclusion therefore does not mean every connection reaches the download group, or that the default is direct.
+The exact domain is included and targets `📥 下载更新`, not ad rejection. This is a manual-selection group whose candidates start with `🌍 全球节点` and include `DIRECT`; the actual exit depends on your saved group selection. Windows `Weixin.exe`, `WeChat.exe` and `WeChatAppEx.exe` no longer have a forced-DIRECT process rule; they follow normal rule matching such as this download rule or the domestic-site group. Earlier exact DIRECT domain exceptions still apply.
 
 1. Update the active JS override, refresh subscriptions/rule-sets and reload. Inspect actual domain, process, matching rule and final exit.
-2. If the connection hits `📥 下载更新` and the selected proxy fails, temporarily choose `DIRECT` and compare the same download. This also affects other downloads in that group; restore the previous selection as needed. If a process rule already selected `DIRECT`, changing the download group will not affect that connection.
+2. If the connection hits `📥 下载更新` and the selected proxy fails, temporarily choose `DIRECT` and compare the same download. This also affects other downloads in that group; restore the previous selection as needed.
 3. If it still fails, provide OS, client version, failure time and redacted connection logs. HTTP status and domain help distinguish stale rules, exit failures and server errors.
 
 See [Issue #187 download-domain review](../../docs/research/2026-10-16-wechat-issue-187.md#2026-10-23-补充dldir1qqcom) for evidence and static-test limits.

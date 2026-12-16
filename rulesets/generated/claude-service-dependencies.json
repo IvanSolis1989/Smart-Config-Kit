@@ -6953,10 +6953,10 @@
     "No real account sign-in, API call, upload, application update or message was exercised."
   ],
   "policy_gaps": [],
-  "report_identity": "80b2b476b8f8ae82100240d1b1a31f1304dcadf4244956164d953a07963c4a4a",
+  "report_identity": "83c885e629e990f737fd8fecadb66ff731c6dd97478bbfe5f11740b7fd4aa67a",
   "schema_version": 1,
   "scope": "Claude登录、API、Files API上传、Desktop/Code更新与CDN、可选遥测的静态依赖台账；不执行真实账户或客户端流量。",
-  "semantic_identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910",
+  "semantic_identity": "932ea04414ee67f4fed0d38b0e849d864c260071b1a5978eebffeea1e8007cde",
   "sources": [
     {
       "authority": "anthropic",

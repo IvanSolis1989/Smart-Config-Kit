@@ -33,7 +33,7 @@ CMFA、Stash、Egern、Apple 配置、sing-box、v2rayN Xray、Passwall / Passwa
 
 **Clash Party v2.0.3+：** “已自动关闭 DNS 覆写”指客户端内置 `controlDns`；本仓库 JS 仍会写入 DNS。保持内置 DNS 覆写关闭，详见[教程](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md)。
 
-**微信下载：** `dldir1.qq.com` 已有精确下载分流；下载组的实际出口和 Windows 进程 DIRECT 优先级见 [Clash Party 排障 Q9](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md#q9dldir1qqcom-是否已分流微信下载仍失败怎么排查)。
+**微信下载：** `dldir1.qq.com` 已有精确下载分流；下载组的实际出口与当前微信路由见 [Clash Party 排障 Q9](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md#q9dldir1qqcom-是否已分流微信下载仍失败怎么排查)。
 
 <details>
 <summary>维护参考：业务 DNS 策略如何生成</summary>

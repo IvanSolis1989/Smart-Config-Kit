@@ -3,13 +3,13 @@
   "mode": "domain-projection",
   "before": {
     "root": "C:\\Users\\User\\Documents\\GitHub\\Smart-Config-Kit",
-    "ref": "68387f51cfeeae11d67d3fcf32be8c76a2616caf",
+    "ref": "4a2617dd04e6f1ebc5a663440d9921d8998e3ae1",
     "identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910"
   },
   "after": {
     "root": "C:\\Users\\User\\Documents\\GitHub\\Smart-Config-Kit",
     "ref": null,
-    "identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910"
+    "identity": "932ea04414ee67f4fed0d38b0e849d864c260071b1a5978eebffeea1e8007cde"
   },
   "limits": [
     "Finite witnesses do not prove all-domain/all-IP equivalence.",
@@ -19,10 +19,10 @@
     "DOMAIN-PAYLOAD is audit notation for behavior:domain wildcards, distinct from classical DOMAIN-WILDCARD."
   ],
   "summary": {
-    "hasChanges": false,
-    "changedProviders": 0,
+    "hasChanges": true,
+    "changedProviders": 1,
     "ruleOrderChanged": false,
-    "entryChangeCount": 0,
+    "entryChangeCount": 3,
     "routeChangeCount": 0,
     "undecidableCount": 0
   },
@@ -34,9 +34,56 @@
     "maxEvidence": 1000,
     "entryEvidenceTruncated": false
   },
-  "changedProviders": [],
-  "entryChanges": [],
-  "conversionTypes": {},
+  "changedProviders": [
+    {
+      "provider": "scki-fused-018-direct-residual",
+      "before": "97de72ef0b906a82de7aba45ecec6c734a62460dc18f0bf076a5fc6726b609d8",
+      "after": "4ac3ac3b82af8f083fca1f85e2c1df729b079798878bd1e76bfddfdfe1e762ad",
+      "beforeKind": "residual",
+      "afterKind": "residual"
+    }
+  ],
+  "entryChanges": [
+    {
+      "change": "removed",
+      "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+      "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
+      "entry": "PROCESS-NAME,Weixin.exe",
+      "entryIndex": 12,
+      "index": 32,
+      "policy": "DIRECT",
+      "provider": "scki-fused-018-direct-residual",
+      "domainPayload": null
+    },
+    {
+      "change": "removed",
+      "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+      "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
+      "entry": "PROCESS-NAME,WeChatAppEx.exe",
+      "entryIndex": 13,
+      "index": 32,
+      "policy": "DIRECT",
+      "provider": "scki-fused-018-direct-residual",
+      "domainPayload": null
+    },
+    {
+      "change": "removed",
+      "source": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
+      "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
+      "entry": "PROCESS-NAME,WeChat.exe",
+      "entryIndex": 15,
+      "index": 32,
+      "policy": "DIRECT",
+      "provider": "scki-fused-018-direct-residual",
+      "domainPayload": null
+    }
+  ],
+  "conversionTypes": {
+    "PROCESS-NAME": {
+      "added": 0,
+      "removed": 3
+    }
+  },
   "ruleOrder": null,
   "routes": [],
   "routeChanges": [],
@@ -46,12 +93,12 @@
     "shadows": [],
     "crossPolicyOverlaps": []
   },
-  "reviewedChangeDigest": "a04de78144964153cdb46af0d1eca7bf0040a15c21c8b7e39d4afcb1550542d4",
+  "reviewedChangeDigest": "73bfb17f317435e5057071ee2820e54af94d4b0817d951e87175dc09599dc4fa",
   "reviewedEvidenceDigest": "977871bbdbefcc07a822c28203656ea5ef6106872b0ed11a02be0c80cac29539",
   "undecidableDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "check": {
     "ok": true,
-    "approved": false,
-    "reason": "ordered structure and provider payloads unchanged; finite probes are supplementary evidence"
+    "approved": true,
+    "reason": "explicit approval binds identities and recorded changes; acknowledged unknown/truncation limits remain and finite probes do not prove universal equivalence"
   }
 }

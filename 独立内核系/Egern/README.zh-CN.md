@@ -15,8 +15,8 @@
 
 在 `🌍 全球节点` 中选择 `♻️ 全球自动` 或指定普通地区组、家宽组。首项继续对符合原有筛选条件的订阅节点自动选择，沿用 Egern 原生 smart，地区组继续选择各自成员，各业务组仍可独立选择出口。新增一个全球手动入口后共 57 个策略组（含原有节点选择入口）。[策略组参考](https://egernapp.com/docs/configuration/policy_groups/)
 
-> 配置：`Egern.yaml` · **v6.0.35-egern.29**（Build 2026-12-15）
-> 22 原生 smart 区域组 + 33 业务组；跟随 Clash Party v6.0.35 分流基线。
+> 配置：`Egern.yaml` · **v6.0.36-egern.30**（Build 2026-12-16）
+> 22 原生 smart 区域组 + 33 业务组；跟随 Clash Party v6.0.36 分流基线。
 
 <a id="before-start"></a>
 

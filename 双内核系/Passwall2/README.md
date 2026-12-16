@@ -17,7 +17,7 @@ Apply same-source fused SRS to sing-box shunt nodes on OpenWrt. Back up UCI firs
 
 [Preparation](#before-start) · [Files](#files) · [Script import](#3-推荐导入方式) · [Manual import](#4-手工导入方式) · [Import verification](#verification) · [Troubleshooting](#faq) · [Advanced reference](#advanced)
 
-> Configuration version: `v6.0.35-pw2.26` · Build: 2026-12-15 · Routing baseline: Clash Party v6.0.35. History: [CHANGELOG](CHANGELOG.md).
+> Configuration version: `v6.0.36-pw2.27` · Build: 2026-12-16 · Routing baseline: Clash Party v6.0.36. History: [CHANGELOG](CHANGELOG.md).
 
 <a id="before-start"></a>
 <a id="-规则下载链接"></a>

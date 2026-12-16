@@ -3,7 +3,7 @@
 面向 **FlClash v0.9.6-pre.4** 的独立静态分流配置。该预发布版本改用 **Concord Rust 内核**，不再内置 Mihomo；下载 YAML、替换订阅地址后作为本地配置导入即可使用。
 [![下载目录](../../docs/assets/readme/zh-CN/nav-downloads.svg)](../../docs/guide/downloads.zh-CN.md) [![文档中心](../../docs/assets/readme/zh-CN/nav-docs.svg)](../../docs/README.zh-CN.md) [![导入验收](../../docs/assets/readme/zh-CN/nav-verify.svg)](../../docs/guide/dns-and-verification.zh-CN.md#verification)
 [开始前](#before-you-start) · [下载配置](#download) · [导入步骤](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
-> 配置版本：`FlClash(concord).yaml` · **v6.0.35-concord.5** · Build：2026-12-15。规则源：`rulesets/source/routing-graph.js` v6.0.35。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+> 配置版本：`FlClash(concord).yaml` · **v6.0.36-concord.6** · Build：2026-12-16。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
 <a id="before-you-start"></a>
 ## 开始前：确认版本、内核与订阅
 - **仅适用于 FlClash v0.9.6-pre.4 及后续 Concord 预发布版。** 当前正式版 FlClash v0.9.5 仍内置 Mihomo，请使用独立的 [Mihomo JS 覆写教程](../../Mihomo内核系/FlClash/README.zh-CN.md)，不要混用两个入口。
@@ -20,7 +20,7 @@ Raw 直链：
 ```text
 https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml
 ```
-配置文件除你的订阅与远程融合规则外已自包含。请保留 `?scki=v6.0.35` 资产版本号，并让配置与远程规则同步更新。
+配置文件除你的订阅与远程融合规则外已自包含。请保留 `?scki=v6.0.36` 资产版本号，并让配置与远程规则同步更新。
 <a id="import"></a>
 <a id="导入步骤"></a>
 ## 导入步骤

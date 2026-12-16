@@ -2,7 +2,7 @@
   {
     "id": "scki-000-meta",
     "enabled": false,
-    "remarks": "Smart-Config-Kit v6.0.35-v2n.25 | Build 2026-12-15 | Baseline Clash Party v6.0.35 | source rulesets/source/routing-graph.js | fused segments=81 | Xray native flatten from rulesets/generated/fused/sing-box/*.json",
+    "remarks": "Smart-Config-Kit v6.0.36-v2n.26 | Build 2026-12-16 | Baseline Clash Party v6.0.36 | source rulesets/source/routing-graph.js | fused segments=81 | Xray native flatten from rulesets/generated/fused/sing-box/*.json",
     "outboundTag": "direct",
     "domain": ["domain:smart-config-kit.invalid"],
     "ip": [],
@@ -300,7 +300,7 @@
     "protocol": [],
     "inboundTag": [],
     "network": "tcp,udp",
-    "process": ["WorkPro.exe","WorkProWebProcess.exe","GCUService.exe","GCUBridge.exe","CCUWinUI.exe","HipsDaemon.exe","gdphost.exe","gehsender.exe","GSCService.exe","gsupservice.exe","gchsvc.exe","Weixin.exe","WeChatAppEx.exe","QQ.exe","WeChat.exe","Oray.exe","OrayService.exe","SunloginClient.exe","SunloginClient_Desktop.exe","SunloginClient_Service.exe","AweSun.exe","AweSunService.exe","NodeBaby.exe","Node Baby.exe","nblink.exe","nblink","owjdxb.exe","tvnserver.exe","tvnserver","AnyDesk.exe","AnyDesk","ToDesk.exe","ToDesk_Service.exe","ToDesk","TeamViewer.exe","TeamViewer_Service.exe","TeamViewer","ZeroTier One.exe","zerotier-one.exe","zerotier-one_x64.exe","zerotier-one","Tailscale.exe","tailscale.exe","tailscaled.exe","Tailscale","tailscale","tailscaled","phddns.exe","phddns","ngrok.exe","ngrok","frpc.exe","frpc","frps.exe","frps","natapp.exe","natapp","cloudflared.exe","cloudflared","xmqtunnel.exe","xmqtunnel","Navicat.exe","navicat.exe","Navicat Premium.exe","Navicat","Navicat Premium","LeigodAcc.exe","LeigodAccel.exe","leigodaccel.exe","NeteaseUU.exe","NeteaseUUBrowser.exe","NNer.exe","NNerClient.exe","UU.exe","UUGameBooster.exe","UURepair.exe","UUService.exe","xhjsq.exe","XiaoHeiAccelerator.exe","xunyou.exe","XunYouAcc.exe","XunYouUpdate.exe"]
+    "process": ["WorkPro.exe","WorkProWebProcess.exe","GCUService.exe","GCUBridge.exe","CCUWinUI.exe","HipsDaemon.exe","gdphost.exe","gehsender.exe","GSCService.exe","gsupservice.exe","gchsvc.exe","QQ.exe","Oray.exe","OrayService.exe","SunloginClient.exe","SunloginClient_Desktop.exe","SunloginClient_Service.exe","AweSun.exe","AweSunService.exe","NodeBaby.exe","Node Baby.exe","nblink.exe","nblink","owjdxb.exe","tvnserver.exe","tvnserver","AnyDesk.exe","AnyDesk","ToDesk.exe","ToDesk_Service.exe","ToDesk","TeamViewer.exe","TeamViewer_Service.exe","TeamViewer","ZeroTier One.exe","zerotier-one.exe","zerotier-one_x64.exe","zerotier-one","Tailscale.exe","tailscale.exe","tailscaled.exe","Tailscale","tailscale","tailscaled","phddns.exe","phddns","ngrok.exe","ngrok","frpc.exe","frpc","frps.exe","frps","natapp.exe","natapp","cloudflared.exe","cloudflared","xmqtunnel.exe","xmqtunnel","Navicat.exe","navicat.exe","Navicat Premium.exe","Navicat","Navicat Premium","LeigodAcc.exe","LeigodAccel.exe","leigodaccel.exe","NeteaseUU.exe","NeteaseUUBrowser.exe","NNer.exe","NNerClient.exe","UU.exe","UUGameBooster.exe","UURepair.exe","UUService.exe","xhjsq.exe","XiaoHeiAccelerator.exe","xunyou.exe","XunYouAcc.exe","XunYouUpdate.exe"]
   },
   {
     "id": "scki-fused-019-work",

@@ -20,6 +20,9 @@
 
 - Record where an unpublished attempt failed in the local task state and worker log. Explicit retry archives the prior failure, checkout and session metadata before starting a fresh attempt.
 
+## v6.0.36 (2026-12-16)
+- ★ WECHAT-PROCESS：从补充 DIRECT 进程清单移除 `Weixin.exe` / `WeChatAppEx.exe` / `WeChat.exe` 强制直连规则；微信流量改按普通业务域名规则匹配，可由 `国内网站`、`国内流媒体`、`下载更新` 等分组或本地覆写控制出口。
+- 详见[分流复审](docs/research/2026-12-15-routing-reaudit.md)。
 ## v6.0.35 (2026-12-15)
 - ★ COMFORT：Clash Party Smart/Normal、FlClash JS 新增 59 个仓库自有策略组图标元数据；CMFA、Concord、OpenClash 同步图标，Stash 保持兼容裁剪。
 - ★ BETTBOX：三份桌面 JS 增加 Bettbox 兼容声明与 `ruleOptionsEnable` / `serviceConfigs` 开关目录，支持本地选项与 24 个可选业务组开关；业务组关闭沿用基础组重定向。

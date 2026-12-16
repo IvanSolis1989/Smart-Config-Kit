@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T09:33:31.760Z",
+  "generated_at": "2026-12-16T00:16:36.751Z",
   "authority": "rulesets/source/routing-graph.js after Mihomo MRS normalization",
-  "baseline_version": "v6.0.35",
-  "asset_revision": "v6.0.35",
+  "baseline_version": "v6.0.36",
+  "asset_revision": "v6.0.36",
   "source_provider_count": 525,
   "source_rule_count": 1028,
   "fused_provider_count": 148,
@@ -1523,8 +1523,8 @@
     }
   ],
   "optimization": {
-    "input": 792548,
-    "output": 600195,
+    "input": 792545,
+    "output": 600192,
     "exactDuplicates": 100621,
     "domainSubsumed": 77980,
     "keywordSubsumed": 4,
@@ -3957,11 +3957,11 @@
         "domain": 129,
         "ipcidr": 0,
         "ipcidr_no_resolve": 0,
-        "residual": 83
+        "residual": 80
       },
       "optimization": {
-        "input": 215,
-        "output": 212,
+        "input": 212,
+        "output": 209,
         "exactDuplicates": 0,
         "domainSubsumed": 0,
         "keywordSubsumed": 0,
@@ -4002,8 +4002,8 @@
             "normalized": 0
           },
           "residual": {
-            "input": 83,
-            "output": 83,
+            "input": 80,
+            "output": 80,
             "exactDuplicates": 0,
             "domainSubsumed": 0,
             "keywordSubsumed": 0,
@@ -4015,8 +4015,8 @@
         "globalExactDuplicates": 3
       },
       "target_counts": {
-        "mobile": 217,
-        "sing_box": 217
+        "mobile": 214,
+        "sing_box": 214
       },
       "target_ip_counts": {
         "mobile": 6,
@@ -4024,8 +4024,8 @@
       },
       "target_optimization": {
         "mobile": {
-          "input": 229,
-          "output": 217,
+          "input": 226,
+          "output": 214,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "keywordSubsumed": 0,
@@ -4035,8 +4035,8 @@
           "globalExactDuplicates": 10
         },
         "sing_box": {
-          "input": 229,
-          "output": 217,
+          "input": 226,
+          "output": 214,
           "exactDuplicates": 0,
           "domainSubsumed": 0,
           "keywordSubsumed": 0,
@@ -12934,7 +12934,7 @@
     "MATCH,🐟 漏网之鱼"
   ],
   "traffic_source_fingerprint": "629a5101c4f57e03978c5141148d7d43e20156ecaf4aa51ead21dc7485b9137f",
-  "payload_fingerprint": "ae900d391fffa359354894b8d41eea3b0590133d16c580392c4be26026d59120",
+  "payload_fingerprint": "9dd8fa4c38ddce30581b5f0fbaa987bb90f4a05497615b3ab26b849d47f7f7f7",
   "generated_passwall_files": 78,
   "generated_xray_rules": 98,
   "generated_xray_fused_segments": 78,
@@ -12942,27 +12942,27 @@
     "schema_version": 1,
     "source_ledger": {
       "path": "rulesets/generated/source-ledger.json",
-      "sha256": "27de94e9a2ea8181b822e649c30dee7c0de17acbb038e856c8b784593bae0612",
+      "sha256": "fcc672c64e93bb4472ea766f67a279505bc26cb13e6713b50f372acddcab8234",
       "mode": "partial-sync",
       "raw_provider_count": 403,
       "normalized_provider_count": 525
     },
     "adfp_exceptions": {
       "path": "rulesets/generated/adfp-exceptions.json",
-      "sha256": "304f34fca854dbf6d8e60188ec12ad947ea8a708472e756aa921bbdaf9bb1262",
+      "sha256": "7a3b9c6b3fe13bd0509b7fadd926857c2e9895f4afaa3ca9a05a94dc802723b9",
       "registry_sha256": "9db75e12e56a2dd1ee38774f4064b602747b5b078ba665077acf4e33dc74448e",
       "records": 50
     },
     "claude_service_dependencies": {
       "path": "rulesets/generated/claude-service-dependencies.json",
-      "sha256": "ab252ae8c894002be0d9073312e1f57221218854d4768c5c08526a4bac0cb3db",
+      "sha256": "56cb9f8dd3721e70501c59c67dbe3923644ad6a71e1769e1e0d823d8948adc5d",
       "inventory": {
         "path": "rulesets/source/claude-service-dependencies.json",
         "sha256": "1c83dac359a22e495170fda36ea5724e693d5bce05f496dbbb01c1daeff9de1a",
         "bytes": 29286,
         "text_normalization": "LF"
       },
-      "semantic_identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910",
+      "semantic_identity": "932ea04414ee67f4fed0d38b0e849d864c260071b1a5978eebffeea1e8007cde",
       "coverage": {
         "ok": true,
         "scope": "finite-domain-projection-only",
@@ -12972,10 +12972,10 @@
     },
     "semantic_diff": {
       "path": "rulesets/generated/semantic-diff.json",
-      "sha256": "fee4b075bcf14e574266f45b11a3108ea318810c00972a31f67d40e9e4c1bcd4",
-      "bytes": 2021,
+      "sha256": "904e383b9352a968938df60e572cc6f767edcbaaf88cc4d8d9b47b1c24a5483c",
+      "bytes": 3651,
       "text_normalization": "LF",
-      "after_identity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910"
+      "after_identity": "932ea04414ee67f4fed0d38b0e849d864c260071b1a5978eebffeea1e8007cde"
     }
   }
 }

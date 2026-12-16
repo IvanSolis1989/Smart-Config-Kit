@@ -15,7 +15,7 @@ Complete same-source sing-box configuration with 20 regional groups, 33 service 
 
 [Preparation](#before-start) · [Import](#import) · [Hiddify](#hiddify) · [v2rayN](#v2rayn) · [HomeProxy](#homeproxy) · [Troubleshooting](#faq) · [Advanced](#advanced)
 
-> Version: `v6.0.35-sing.26` · Build: 2026-12-15 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.35. See [CHANGELOG](CHANGELOG.md).
+> Version: `v6.0.36-sing.27` · Build: 2026-12-16 · Routing baseline: `rulesets/source/routing-graph.js` v6.0.36. See [CHANGELOG](CHANGELOG.md).
 
 Private names keep their direct DNS route. The primary advertising rule rejects matches before the ordinary DNS lookup, with the same early service exceptions used by routing.
 

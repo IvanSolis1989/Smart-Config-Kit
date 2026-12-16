@@ -35,7 +35,7 @@ CMFA, Stash, Egern, Apple-client configurations, sing-box, v2rayN Xray, and Pass
 
 **Clash Party v2.0.3+:** the “DNS override automatically disabled” message refers to the client’s built-in `controlDns`. This repository’s JS still writes DNS settings. Leave the built-in DNS override disabled; see the [guide](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md).
 
-**WeChat downloads:** `dldir1.qq.com` already has an exact download-routing rule. For the download group’s actual exit and Windows process-DIRECT precedence, see [Clash Party troubleshooting Q9](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md#q9dldir1qqcom-是否已分流微信下载仍失败怎么排查).
+**WeChat downloads:** `dldir1.qq.com` already has an exact download-routing rule. For the download group’s actual exit and current WeChat routing, see [Clash Party troubleshooting Q9](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Party/README.md#q9dldir1qqcom-是否已分流微信下载仍失败怎么排查).
 
 <details>
 <summary>Maintenance reference: how service-DNS policy is generated</summary>

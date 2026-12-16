@@ -150,3 +150,5 @@ v6.0.29 已重新生成全部产物并刷新 REFERENCE 与 README；17 组客户
 - **自定义节点与链式代理**：顶部 `SCKI_CUSTOM_PROXIES` 接受标准 Mihomo proxy 对象。重名自动加 `自建-` 前缀，数组内重名在写入前失败关闭；`🧩 自建节点` 加入 `🌍 全球节点`，可选 `SCKI_CHAIN_PROXY` 让自定义节点经 `🔗 链式中转` 从订阅节点选路（无订阅节点时优雅跳过）。
 - **IPv4/IPv6 优先**：`nodeIpVersionPolicy` / `--ip-version` 仅向订阅节点写入 `ip-version: ipv4-prefer` 或 `ipv6-prefer`，不影响自定义节点及内置出站；同时开启两个偏好按 `off` 处理。
 - **显式增强 Node-DNS**：`subscriptionAdapterProfile: enhanced` 在 `adaptive` 基础上允许活动节点 hosts 投影及源 `nameserver` 中非公共/非回环 resolver 回退，仍受 512/128/64 上限与闭包校验约束。默认仍为 `adaptive`，订阅不能自行选择 profile。
+## v6.0.36 微信进程路由调整（2026-12-16）
+Clash Party 实测显示，该用户网络直连微信视频号使用的腾讯端点失败（`channels.weixin.qq.com`、`res.wx.qq.com`、`finder.video.qq.com` 出现超时/拒绝），而所选香港代理路径正常。原规则源通过 `rulesets/supplemental/clash/local-process-direct.list` 将 `Weixin.exe`、`WeChatAppEx.exe`、`WeChat.exe` 在业务域名组之前强制 `DIRECT`，导致分组选择无法生效。现从该补充 DIRECT 清单移除这三条进程规则，使微信进程改按普通规则匹配：早期精确 DIRECT 例外（`scki-adfp-direct` 中的 HTTPDNS/连接端点）、广告守卫，再到 `🏠 国内网站`、`📺 国内流媒体`、`📥 下载更新`、`🌐 国外网站` 等业务域名策略。55 组契约、规则顺序、段 ID 与其余进程规则（QQ.exe、远程桌面工具、VPN 工具等）不变；全部生成端由同一规则源重新生成。需要微信直连的用户可在相关分组选择 `DIRECT` 或保留本地客户端覆写。

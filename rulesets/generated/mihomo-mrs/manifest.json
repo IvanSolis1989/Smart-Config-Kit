@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:17:07.858Z",
+  "generated_at": "2026-12-16T00:08:24.211Z",
   "source": "rulesets/source/routing-graph.js raw provider graph before Mihomo MRS normalization",
   "mihomo_bin": "mihomo-v1.19.32.exe",
   "output_dir": "rulesets/generated/mihomo-mrs",
@@ -34809,7 +34809,7 @@
       "source_format": "text",
       "source_url": "https://fastly.jsdelivr.net/gh/IvanSolis1989/Smart-Config-Kit@main/rulesets/supplemental/clash/local-process-direct.list",
       "type_counts": {
-        "PROCESS-NAME": 82
+        "PROCESS-NAME": 79
       },
       "source_receipt": {
         "schema_version": 1,
@@ -34821,8 +34821,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "062396de4fedb0c661bd0787f584f8ab7975b65245f5b2e9fc4da368ca2d7ec6",
-          "bytes": 2157
+          "sha256": "6a2817b590d18bb723dd5e2c1794be7ff8a7d5f984c03135448c2e33c1e5e5af",
+          "bytes": 2156
         },
         "source": {
           "id": "scki",

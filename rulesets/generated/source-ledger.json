@@ -45939,8 +45939,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "062396de4fedb0c661bd0787f584f8ab7975b65245f5b2e9fc4da368ca2d7ec6",
-          "bytes": 2157
+          "sha256": "6a2817b590d18bb723dd5e2c1794be7ff8a7d5f984c03135448c2e33c1e5e5af",
+          "bytes": 2156
         },
         "source": {
           "id": "scki",
@@ -45963,7 +45963,7 @@
       "conversion": {
         "status": "retained",
         "type_counts": {
-          "PROCESS-NAME": 82
+          "PROCESS-NAME": 79
         },
         "reason": "unsupported-rule-types",
         "outputs": []
@@ -112800,8 +112800,8 @@
         "verification": "content-sha256",
         "content_normalization": "LF",
         "content": {
-          "sha256": "062396de4fedb0c661bd0787f584f8ab7975b65245f5b2e9fc4da368ca2d7ec6",
-          "bytes": 2157
+          "sha256": "6a2817b590d18bb723dd5e2c1794be7ff8a7d5f984c03135448c2e33c1e5e5af",
+          "bytes": 2156
         },
         "source": {
           "id": "scki",
@@ -112824,7 +112824,7 @@
       "conversion": {
         "status": "retained",
         "type_counts": {
-          "PROCESS-NAME": 82
+          "PROCESS-NAME": 79
         },
         "reason": "unsupported-rule-types",
         "outputs": []
@@ -129629,10 +129629,10 @@
   },
   "source_graph": {
     "path": "rulesets/source/routing-graph.js",
-    "sha256": "2350685c59d0f899ee63c5882b6a713a89082c35dc0f6a09ef9a71125e49b316",
+    "sha256": "6d1de1142dd8c644271aaf7790a8a24dae86261dfefb1924012a1c7491c33426",
     "bytes": 137610,
     "text_normalization": "LF",
-    "version": "v6.0.35",
+    "version": "v6.0.36",
     "semantic_fingerprint": "629a5101c4f57e03978c5141148d7d43e20156ecaf4aa51ead21dc7485b9137f"
   },
   "registry": {
@@ -129716,7 +129716,7 @@
     },
     {
       "path": "tools/generate-stash-from-cmfa.js",
-      "sha256": "28c9638d31b107919ecb42ab1c40950cfe4b65bf343d3bc2e54c0788fa5ad239",
+      "sha256": "f80038395070fc940bc50c92a36aea04ea3b260186d8962c133b02649426dc29",
       "bytes": 9654,
       "text_normalization": "LF"
     },
@@ -129728,25 +129728,25 @@
     },
     {
       "path": "tools/generate-egern-from-cmfa.js",
-      "sha256": "85bbb8e43cf5efbc62aaf08b2a2c4a2c9d5cfdf8162f671ea2bbaa0b48b391e1",
+      "sha256": "a311efa784037a5f73f3f02776d9e7c1bcdabff9c81964f4039389908cf69e7d",
       "bytes": 53532,
       "text_normalization": "LF"
     },
     {
       "path": "Sing-box内核系/SingBox/SingBox(sing-box)-generator.js",
-      "sha256": "0e808dfe94702a757afb74fb1cadc587943b412ce7adbcae3a4863a3c7e087e7",
+      "sha256": "499789cb5f15b55b6894b756714046991a9d10ee9b8ec71463c1b37b39efec59",
       "bytes": 31400,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-fused-fallback-artifacts.js",
-      "sha256": "b0a147165954060091ec186a308bbf2f5d3e7144e5b0fc5517dde98ca9e01f1d",
+      "sha256": "b9c239e627a8ee58c8a064b0d48b29c583aee12b264f71f15fc6a8e0ca789f8e",
       "bytes": 28080,
       "text_normalization": "LF"
     },
     {
       "path": "tools/generate-karing.js",
-      "sha256": "06d727132ab61562d418d8705d70041204d0e2433af5a152c2fe32d5fa2ce7f2",
+      "sha256": "3472d164d5be58165466ceb4ec48f7151f6867a1a7328cd3ca26fa562b2d2571",
       "bytes": 24473,
       "text_normalization": "LF"
     },
@@ -129789,7 +129789,7 @@
   ],
   "mrs_manifest": {
     "path": "rulesets/generated/mihomo-mrs/manifest.json",
-    "sha256": "3a22cc4e3123ff3d374a963ec357ab45c5f7ef411f96684d619492a1479efb6c",
+    "sha256": "369448f6711fd21027c32d899b1c3e5574834e98b1c01057ab05193825de4429",
     "bytes": 1441437,
     "text_normalization": "LF"
   },
@@ -156502,8 +156502,8 @@
       "verification": "content-sha256",
       "content_normalization": "LF",
       "content": {
-        "sha256": "062396de4fedb0c661bd0787f584f8ab7975b65245f5b2e9fc4da368ca2d7ec6",
-        "bytes": 2157
+        "sha256": "6a2817b590d18bb723dd5e2c1794be7ff8a7d5f984c03135448c2e33c1e5e5af",
+        "bytes": 2156
       },
       "source": {
         "id": "repository-local",
@@ -157780,8 +157780,8 @@
     },
     {
       "path": "rulesets/generated/fused/mihomo/scki-fused-018-direct-residual.yaml",
-      "sha256": "3b53babd596d872395bc701a8c1e6f6675064f4e07ac666a0a28b0a268e75b93",
-      "bytes": 2689,
+      "sha256": "d87417815466835e725b4741c9df70978ed7ce212fb38f8d46783383e87920f6",
+      "bytes": 2594,
       "text_normalization": "LF"
     },
     {
@@ -159694,14 +159694,14 @@
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-018-direct.json",
-      "sha256": "8f505349b4dcfd8daa6b44a7973fcb663924e697af7ea98a5f24cebd91d4de0b",
-      "bytes": 6225,
+      "sha256": "4223c286f9da0ec79624f919e2035e74cf1f5829eb493caaf6c33d700b17e521",
+      "bytes": 6154,
       "text_normalization": "LF"
     },
     {
       "path": "rulesets/generated/fused/sing-box/scki-fused-018-direct.srs",
-      "sha256": "53da32c421664a08549d6f86449b0671fcf2b579ef41a6094c4791a84cfc8c4e",
-      "bytes": 1247,
+      "sha256": "2d080ce9fe88878dbb29696fe1ff4f49fc02ffba2756a7b530a39a8dc433f4f0",
+      "bytes": 1225,
       "text_normalization": null
     },
     {
@@ -160528,8 +160528,8 @@
     },
     {
       "path": "rulesets/generated/fused/surge/scki-fused-018-direct.list",
-      "sha256": "10b2133ccf580d990e966168209350626560513b58d75ad810b73bb3a95c127d",
-      "bytes": 6548,
+      "sha256": "308f5752379635a4c20a48f86f00daab77e88553edab9f892e02c324182519cb",
+      "bytes": 6471,
       "text_normalization": "LF"
     },
     {
@@ -160893,7 +160893,7 @@
       "text_normalization": "LF"
     }
   ],
-  "fused_payload_fingerprint": "ae900d391fffa359354894b8d41eea3b0590133d16c580392c4be26026d59120",
+  "fused_payload_fingerprint": "9dd8fa4c38ddce30581b5f0fbaa987bb90f4a05497615b3ab26b849d47f7f7f7",
   "incremental_build_receipt": {
     "path": "rulesets/generated/supplemental-patch.json",
     "sha256": "823757931661098c78a1cd2ec316ff43ac373bf615b964383c7d6d875125b72a",

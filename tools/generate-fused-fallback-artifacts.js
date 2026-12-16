@@ -17,10 +17,10 @@ const V2RAYN_FILE = path.join(REPO_ROOT, 'Xray内核系/v2rayN/v2rayN(xray).json
 const PASSWALL_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall/shunt-rules');
 const PASSWALL2_SHUNT_DIR = path.join(REPO_ROOT, '双内核系/Passwall2/shunt-rules');
 
-const BUILD_DATE = '2026-12-15';
-const V2RAYN_VERSION = 'v6.0.35-v2n.25';
-const PASSWALL_VERSION = 'v6.0.35-pw.26';
-const PASSWALL2_VERSION = 'v6.0.35-pw2.26';
+const BUILD_DATE = '2026-12-16';
+const V2RAYN_VERSION = 'v6.0.36-v2n.26';
+const PASSWALL_VERSION = 'v6.0.36-pw.27';
+const PASSWALL2_VERSION = 'v6.0.36-pw2.27';
 
 const DIRECT_POLICIES = new Set([
   'DIRECT',

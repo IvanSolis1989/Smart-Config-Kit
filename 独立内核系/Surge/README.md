@@ -15,8 +15,8 @@ Native routing configuration for Surge iOS and Surge Mac. Import configuration a
 
 Open `🌍 全球节点` to choose `♻️ 全球自动` or an ordinary or residential regional group. The first option retains the existing automatic selection of eligible subscription nodes. Regional groups continue to choose their own members, and each service group retains its independent upstream choices. The global entry adds one manual selector, bringing the total to 56 groups. [Policy group reference](https://manual.nssurge.com/policy-groups/overview.html)
 
-> File: `Surge.conf` · **v6.0.35-Surge.30** (Build 2026-12-15)
-> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following Clash Party v6.0.35 routing.
+> File: `Surge.conf` · **v6.0.36-Surge.31** (Build 2026-12-16)
+> 22 regional groups (11 all-node + 11 residential) + 33 service groups, following Clash Party v6.0.36 routing.
 
 <a id="before-start"></a>
 

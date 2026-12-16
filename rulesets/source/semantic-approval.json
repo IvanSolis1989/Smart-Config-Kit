@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "beforeIdentity": "2012c58ca8bbf5ebe14dea82e4ccae49ad6d34e4b0b55459c15b5eaca3949c40",
-  "afterIdentity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910",
-  "reviewedChangeDigest": "881f031b74ee59dbfa9ad3b77762d6b0b04926c5fb380ac92e9e9db63448c51a",
-  "reviewedEvidenceDigest": "00b3a6f3561e26b83582ed91429c96eef62cae3215e37d51a2bdafd557bb5c4b",
-  "acknowledgedUndecidableDigest": "26ec14655fcf6eebd61d7f249df431a918c23e07ab7b6d2790e9df268d217f6e",
+  "beforeIdentity": "ae7ccfe09a93362e6c0cd9ca56fdf7b15305d0b26e86aabdc59ab7502d007910",
+  "afterIdentity": "932ea04414ee67f4fed0d38b0e849d864c260071b1a5978eebffeea1e8007cde",
+  "reviewedChangeDigest": "73bfb17f317435e5057071ee2820e54af94d4b0817d951e87175dc09599dc4fa",
+  "reviewedEvidenceDigest": "977871bbdbefcc07a822c28203656ea5ef6106872b0ed11a02be0c80cac29539",
+  "acknowledgedUndecidableDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "acknowledgeTruncation": false,
-  "baselineRef": "789072839892c340141cafed48440ed2ae32ff51",
-  "reason": "Reviewed for the maintainer-authorized v6.0.34 publication. Parallel subagent corpus audit, uncovered GitHub sweep and independent compiler review changed 7 providers with 14 entry changes: scki-local-direct adds Volcengine Ark/Kimi hosts from HyperADRules issue #24 (ark.cn-beijing.volces.com, prod-chat-kimi.tos-cn-beijing.volces.com), HTTPDNS endpoints (dnsapi12.com, okx-httpdns.com) and market.xiaomi.com before ads; scki-cnsite-guard adds Baidu Qianfan qianfan.baidubce.com and EZVIZ/Hikvision cloud suffixes ezviz7.com, hicloudcam.com and ezvizlife.com; advertising drops the bare DOMAIN-KEYWORD,wixsite.com so Wix is owned by the Tools suffix; scki-intl-site-guard pins gandi.net as international. The bounded domain-projection report records 7 changed providers, 14 entry changes, 15 route changes and 22 undecidable witnesses; unknown witnesses are acknowledged, not converted into match conclusions. Probes confirm all added direct hosts route DIRECT, Qianfan/EZVIZ route to CN site, Gandi routes to international site, Wix routes to Tools while specific Wix ad subdomains remain blocked, and the 55-group/81-segment/148-provider/167-rule contract and rule order are unchanged. Compiler hardening (keyword witness generation, splitTopLevel parsing, Subscribe scoping, typed suffix normalization) has no artifact route change."
+  "baselineRef": "4a2617dd04e6f1ebc5a663440d9921d8998e3ae1",
+  "reason": "Reviewed for the v6.0.36 WeChat process routing adjustment. The supplemental local-process-direct source removes exactly three PROCESS-NAME entries: Weixin.exe, WeChatAppEx.exe and WeChat.exe. Domain-projection reports one changed provider (scki-fused-018-direct-residual), three removed entries, zero route changes and zero undecidable witnesses. WeChat desktop processes now follow ordinary rules (exact early DIRECT exceptions, ads, then domestic/stream/download groups) instead of forced DIRECT; all other process rules, the 55-group contract, segment ordering and the 148-provider/167-rule topology remain unchanged."
 }
