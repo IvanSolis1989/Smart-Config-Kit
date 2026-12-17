@@ -30,7 +30,7 @@
 ## 按系列查阅
 
 - **Mihomo 内核系列**：[Clash Party（Smart / Normal）](#clash-party) · [Clash Meta for Android（CMFA）](#cmfa) · [OpenClash（Normal / Smart）](#openclash) · [FlClash 覆写脚本](#flclash)
-- **Concord 内核系列**：[FlClash Concord（静态 YAML）](#flclash-concord)
+- **Concord 内核系列**：[FlClash Concord](#flclash-concord)
 - **Sing-box 内核系列**：[sing-box（1.14 / 1.13 静态配置）](#sing-box) · [Karing（原生自定义分流适配）](#karing)
 - **Xray 内核系列**：[v2rayN Xray 路由 fallback](#v2rayn-xray)
 - **双内核系列**：[Passwall](#passwall) · [Passwall2](#passwall2)
@@ -146,29 +146,29 @@
 
 <a id="flclash-concord"></a>
 
-### FlClash Concord（静态 YAML）
+### FlClash Concord
 
-产物：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+产物：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **订阅输入 · 手工文档**
-  编辑 Subscribe provider 的 URL 后由客户端拉取。
+- **订阅输入 · 内置自动**
+  首选 JS 覆写，关联后处理内联节点。使用静态 YAML 时填写 Subscribe provider 的 URL，由客户端拉取。
 
-  `subscription_input` → `provider_node_feed`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `subscription_input` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **动态分组 · 内置自动**
-  url-test 与业务选择组由 Concord 直接按 YAML 配置运行。
+  JS 刷新时分类节点并重建策略组。静态 YAML 由 Concord 按配置运行 url-test 与业务选择组。
 
-  `dynamic_grouping` → `engine_filter`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)、[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `dynamic_grouping` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **节点 DNS 提示 · 手工文档**
-  静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。
+- **节点 DNS 提示 · 内置自动**
+  JS 只投影活动节点 FQDN 的 DNS 提示。静态 YAML 的节点 DNS 和业务 DNS 由自身 DNS 段配置。
 
-  `node_dns_hint` → `manual_native_config`。证据：[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)、[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `node_dns_hint` → `restricted_projection`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **可选 Node-DNS sidecar · 无 / 不适用**
-  不交付读取机场源配置的自动 sidecar。
+- **可选 Node-DNS sidecar · 内置自动**
+  Node-DNS profile 随 JS 覆写提供，由本地信任设置决定。静态 YAML 使用配置中的 DNS 字段。
 
-  `optional_node_dns_sidecar` → `none`。证据：[README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `optional_node_dns_sidecar` → `integrated_runtime_profile`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 ## Sing-box 内核系列
 

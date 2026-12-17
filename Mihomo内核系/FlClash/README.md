@@ -22,7 +22,7 @@ In **🌍 全球节点**, choose **♻️ 全球自动** to select automatically
 
 ## Before you start: version and subscription
 
-[FlClash v0.9.6 stable](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) uses Concord and **supports JavaScript extensions** on regular subscription and file profiles. Custom profiles created in the app skip script execution. This directory’s `FlClash(mihomo).js` targets Mihomo and still needs on-device verification with Concord.
+[FlClash v0.9.6 stable](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) uses Concord and **supports JavaScript extensions** on regular subscription and file profiles. Custom profiles created in the app skip script execution. This directory’s `FlClash(mihomo).js` targets Mihomo. For v0.9.6, prefer the [Concord JS extension](../../Concord内核系/FlClash/README.md), whose on-device compatibility remains unverified.
 
 **Downloaded `FlClash(concord).yaml`?** Follow the [Concord profile guide](../../Concord内核系/FlClash/README.md#import). Set your subscription URL locally, import via **Profiles → Add → File**, and leave **Extend script** set to **None**. If you assigned the YAML as a script, clear that selection on the original profile first.
 

@@ -17,7 +17,7 @@ The default Full configuration is unchanged. Open the [configuration page](https
 2. Choose **Full**, **Lite** (AI, messaging, collaboration and YouTube), or **Custom**, and adjust supported options.
 3. Import the download using the matching client guide. Single files retain their extensions. Configurations with companion manifests, Passwall lists or AEROVE shards and budgets are ZIP archives: retain their directory structure. Optional-profile YAML uses JSON-compatible YAML; Full preserves published text with LF line endings.
 
-**FlClash v0.9.6** supports two workflows. Associate a downloaded `.js` file with an existing subscription as an [extension script](../Mihomo内核系/FlClash/README.md). For the [complete Concord YAML profile](../Concord内核系/FlClash/README.md), set your subscription URL locally, import via **Profiles → Add → File**, and leave the extension script set to **None**.
+**FlClash v0.9.6** supports the [Concord JS extension](../Concord内核系/FlClash/README.md) on regular subscriptions. Alternatively, edit the complete YAML subscription URL locally and import via **Profiles → Add → File**, with **Extend script** set to **None**. The configurator offers existing shared options and has no Concord-specific export.
 
 | Client | Available options |
 | --- | --- |

@@ -1,18 +1,30 @@
 [English](README.md) | **中文**
 # FlClash Concord 导入指南
-这是供 **FlClash v0.9.6 正式版（Concord）** 使用的独立静态分流配置。下载 YAML，在本地填入订阅链接，再从「配置 → 添加 → 文件」导入。
+**FlClash v0.9.6（Concord）** 推荐为普通订阅关联 JS 扩展，完整 YAML 为备选。
 
 [![下载目录](../../docs/assets/readme/zh-CN/nav-downloads.svg)](../../docs/guide/downloads.zh-CN.md#flclash) [![文档中心](../../docs/assets/readme/zh-CN/nav-docs.svg)](../../docs/README.zh-CN.md) [![导入验收](../../docs/assets/readme/zh-CN/nav-verify.svg)](../../docs/guide/dns-and-verification.zh-CN.md#verification)
-[开始前](#before-you-start) · [下载配置](#download) · [导入步骤](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
-> 配置版本：`FlClash(concord).yaml` · **v6.0.36-concord.6** · Build：2026-12-16。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+[JS 关联](#js-import) · [YAML 下载](#download) · [YAML 导入](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
+> JS 扩展：`FlClash(concord).js` · **v6.0.36-concord-js.1**。
+> 完整 YAML 版本：`FlClash(concord).yaml` · **v6.0.36-concord.6** · Build：2026-12-16。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
 <a id="before-you-start"></a>
+<a id="js-import"></a>
+## 推荐使用 JS 扩展
+[下载 FlClash(concord).js](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)
+
+1. 在 FlClash 添加普通订阅并更新节点。
+2. 保存 JS 文件，打开订阅菜单的「扩展」，在「脚本」下选择「前往配置脚本 → + → 通过文件导入」。保存后返回「扩展」，在「扩展脚本」选中它并应用配置。应用内的「自定义配置」会跳过脚本。
+3. 检查最终策略组、规则下载和连接日志。保留订阅链接，勿公开分享。
+
+脚本复用现有 FlClash 动态处理逻辑。支持内联 proxies 和可直接读取节点的 `type: inline` 提供者。外部 HTTP 或文件节点提供者须先展开节点，否则脚本会提示使用展开后的节点或完整 YAML。Concord 真机运行和未知节点、字段的兼容性仍需验证。以下为完整 YAML 备选导入说明。
+
 ## 开始前：确认版本、内核与订阅
-- **先看文件类型。** `FlClash(concord).yaml` 已包含策略组和规则，扩展脚本选「无」。如需给现有订阅关联 `.js`，请看 [JavaScript 扩展教程](../../Mihomo内核系/FlClash/README.zh-CN.md)。该教程也保留了 v0.9.5 的 Mihomo 覆写步骤。
+- **先看文件类型。** `FlClash(concord).yaml` 已包含策略组和规则，扩展脚本选「无」。给现有订阅关联 JS 请使用上方 Concord 扩展步骤。
 - **文件头仍标有 `v0.9.6-pre.4`？** 这是制作这份配置时使用的客户端版本。正式版 v0.9.6 也采用 Concord，按下面的文件导入步骤操作即可。
 - **这是新的 Rust 内核。** Concord 读取 mihomo 风格的 YAML，支持本配置使用的 MRS rule-providers 与逻辑/GEOSITE 规则，但有独立的兼容边界；详见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
 - **准备节点订阅。** 先备份现有配置并保存订阅链接；导入前在本地副本中把 `proxy-providers.Subscribe.url` 的占位地址 `https://my.example.com/your-subscription-url` 替换为你的机场订阅 URL。
 - **App 层设置由 FlClash 管理。** TUN/VPN、端口、系统代理、访问控制与 Android VPN 行为仍在 FlClash UI 中设置。本配置只提供分流规则、代理订阅、策略组、DNS 与嗅探；不包含 `tun:` 块。
-- **规则下载走 GitHub Raw。** 首次更新需要可访问规则 URL；与既有 Mihomo 入口一致，provider 下载指定经 `🚫 受限网站`。
+- **规则下载走 GitHub Raw。** 首次更新需要能访问规则 URL，provider 下载经 `🚫 受限网站`。
+
 本配置保持仓库固定的 22 个区域 `url-test` 组、33 个业务组（另含 `♻️ 全球自动`）、148 个融合 rule-providers 与 167 条规则。Concord 支持 `smart` 组类型，但本配置仍使用 `url-test` 区域组，以保持与其他静态客户端的选路模型一致。完整特性与差异见 [REFERENCE-concord.zh-CN.md](REFERENCE-concord.zh-CN.md)。
 <a id="download"></a>
 <a id="下载配置"></a>
@@ -42,7 +54,7 @@ https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5
 - 仓库已校验配置结构、字段计数、Ruby YAML 解析与产物合同；**尚未在当前环境执行 FlClash v0.9.6 实机导入与真实连接测试**。若实际行为有差异，请在 Issue 中附 App 版本、内核版本与告警文本。
 <a id="faq"></a>
 ## 常见问题
-**为什么与 `Mihomo内核系/FlClash` 分成两个目录？** 该目录的 JS 覆写面向 FlClash v0.9.5 及旧版 Mihomo 内核；v0.9.6 改用 Rust Concord 内核，本目录提供对应的独立静态 YAML 配置。请按「关于」页显示的版本与内核选择入口。
+**为什么与 `Mihomo内核系/FlClash` 分成两个目录？** 该目录的 JS 覆写面向 FlClash v0.9.5 的 Mihomo 内核；v0.9.6 使用 Rust Concord，本目录提供对应 JS 和 YAML。请按「关于」页显示的版本与内核选择入口。
 
 **v0.9.6 支持扩展脚本吗？** 支持。普通订阅和文件配置可以关联带 `main(config)` 的 JavaScript，应用内的「自定义配置」会跳过脚本。旧版 Mihomo 覆写脚本在 Concord 上的真机兼容性尚未验证。
 
@@ -64,10 +76,13 @@ node tools/sync-mihomo-mrs-rule-providers.js
 node tools/apply-mihomo-mrs-overrides.js
 node tools/build-fused-rule-sets.js
 node tools/sync-business-dns-policy.js
+node tools/generate-flclash-concord.js
+node tools/generate-flclash-concord.js --check
 node --test tools/tests/flclash-concord-profile.test.js
 node tools/validate-artifact-contracts.js --strict-ruby
 ```
-`build-fused-rule-sets.js` 会刷新 `rule-providers`、`rules` 两段以及区域组/健康检查间隔；`sync-business-dns-policy.js` 刷新 `nameserver-policy`。请修改源规则图或共享 DNS 策略，不要只手改生成后的配置。
-文件：[FlClash(concord).yaml](FlClash(concord).yaml) · [REFERENCE-concord.zh-CN.md](REFERENCE-concord.zh-CN.md) · [CHANGELOG.md](CHANGELOG.md)
+`build-fused-rule-sets.js` 同步融合规则和测速设置，`sync-business-dns-policy.js` 同步 DNS 策略。完成这些同步后，用 `generate-flclash-concord.js` 从 FlClash Mihomo 脚本重新生成 Concord JS。要调整 Concord 兼容字段，请修改生成器。
+
+[FlClash(concord).js](FlClash%28concord%29.js) · [FlClash(concord).yaml](FlClash%28concord%29.yaml) · [Concord 参考](REFERENCE-concord.zh-CN.md) · [变更日志](CHANGELOG.md)
 </details>
 [客户端支持](../../docs/guide/client-support.zh-CN.md) · [分流策略](../../docs/guide/routing-policy.zh-CN.md) · [下载目录](../../docs/guide/downloads.zh-CN.md) · [反馈问题](https://github.com/IvanSolis1989/Smart-Config-Kit/issues)

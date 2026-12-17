@@ -13,7 +13,7 @@ Find your client, select the matching format, and follow its import guide.
 
 [Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
 
-Download buttons open Raw files on `main`. Right-click to copy a URL. The **16 client entries and 20 distinct files** have import guides. The **two Meow-family candidates** are the official Meow YAML and AEROVE Lite JS. Compatible entries may share a file. Candidate app validation is recorded separately.
+Download buttons open Raw files on `main`. Right-click to copy a URL. The **16 client entries and 21 distinct files** have import guides. The **two Meow-family candidates** are the official Meow YAML and AEROVE Lite JS. Compatible entries may share a file. Candidate app validation is recorded separately.
 
 [Mihomo](#mihomo) · [FlClash](#flclash) · [sing-box](#sing-box) · [Xray](#xray) · [Dual-core](#dual-core) · [Independent clients](#independent) · [Meow adapters](#meow)
 
@@ -41,8 +41,8 @@ Choose either Smart or Normal SH and install it at the fixed custom-script path 
 
 **v0.9.6 stable (Concord)** supports both full profiles and JavaScript extensions.
 
-- **Import a complete profile.** Download [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), set `proxy-providers.Subscribe.url` locally, then use **Profiles → Add → File**. Leave the extension script set to **None**. [YAML import guide](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
-- **Extend an existing subscription.** Open the regular profile’s extension settings and select a `.js` script with a `main(config)` entry point. Selecting YAML as a script causes a JavaScript syntax error. [JS setup guide](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
+- **Recommended JS extension.** [Download JS](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) and associate it with a regular subscription. [JS setup guide](../../Concord内核系/FlClash/README.md#js-import)
+- **Alternative complete profile.** Download [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), set `proxy-providers.Subscribe.url` locally, then use **Profiles → Add → File**. Leave the extension script set to **None**. [YAML import guide](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md#import)
 
 **v0.9.5 (Mihomo)** can use the JS override or the alternative CMFA YAML below. The JS override still needs on-device verification with Concord.
 

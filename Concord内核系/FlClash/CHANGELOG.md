@@ -1,6 +1,10 @@
 # FlClash Concord — Changelog
 
-> Standalone YAML profile for FlClash with the Concord core. The Mihomo JS override lives in `Mihomo内核系/FlClash/`.
+> JavaScript extension and complete YAML profile for FlClash with the Concord core.
+
+## v6.0.36-concord-js.1 (2026-12-17)
+
+- Add the Concord JavaScript extension as the recommended entry for regular subscriptions. Keep complete YAML available for file import. On-device execution remains unverified.
 
 ## FlClash v0.9.6 documentation (2026-12-17)
 

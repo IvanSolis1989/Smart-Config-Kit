@@ -649,16 +649,21 @@
     },
     {
       "id": "flclash-concord",
-      "name": "FlClash Concord（静态 YAML）",
+      "name": "FlClash Concord",
       "artifacts": [
+        "Concord内核系/FlClash/FlClash(concord).js",
         "Concord内核系/FlClash/FlClash(concord).yaml"
       ],
       "capabilities": {
         "subscription_input": {
-          "state": "documented_manual",
-          "mode": "provider_node_feed",
-          "summary": "编辑 Subscribe provider 的 URL 后由客户端拉取。",
+          "state": "built_in",
+          "mode": "runtime_hook",
+          "summary": "首选 JS 覆写，关联后处理内联节点。使用静态 YAML 时填写 Subscribe provider 的 URL，由客户端拉取。",
           "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).js",
+              "contains": "function main(config)"
+            },
             {
               "file": "Concord内核系/FlClash/FlClash(concord).yaml",
               "contains": "  Subscribe:"
@@ -667,42 +672,46 @@
         },
         "dynamic_grouping": {
           "state": "built_in",
-          "mode": "engine_filter",
-          "summary": "url-test 与业务选择组由 Concord 直接按 YAML 配置运行。",
+          "mode": "runtime_hook",
+          "summary": "JS 刷新时分类节点并重建策略组。静态 YAML 由 Concord 按配置运行 url-test 与业务选择组。",
           "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).js",
+              "contains": "function classifyAllNodes(proxies)"
+            },
             {
               "file": "Concord内核系/FlClash/FlClash(concord).yaml",
               "contains": "type: url-test"
-            },
-            {
-              "file": "Concord内核系/FlClash/README.zh-CN.md",
-              "contains": "22 个区域 `url-test` 组"
             }
           ]
         },
         "node_dns_hint": {
-          "state": "documented_manual",
-          "mode": "manual_native_config",
-          "summary": "静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。",
+          "state": "built_in",
+          "mode": "restricted_projection",
+          "summary": "JS 只投影活动节点 FQDN 的 DNS 提示。静态 YAML 的节点 DNS 和业务 DNS 由自身 DNS 段配置。",
           "evidence": [
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).js",
+              "contains": "SckiSubscriptionAdapter.captureNodeDns"
+            },
             {
               "file": "Concord内核系/FlClash/FlClash(concord).yaml",
               "contains": "proxy-server-nameserver:"
-            },
-            {
-              "file": "Concord内核系/FlClash/README.zh-CN.md",
-              "contains": "DNS 段生效"
             }
           ]
         },
         "optional_node_dns_sidecar": {
-          "state": "not_available",
-          "mode": "none",
-          "summary": "不交付读取机场源配置的自动 sidecar。",
+          "state": "built_in",
+          "mode": "integrated_runtime_profile",
+          "summary": "Node-DNS profile 随 JS 覆写提供，由本地信任设置决定。静态 YAML 使用配置中的 DNS 字段。",
           "evidence": [
             {
-              "file": "Concord内核系/FlClash/README.zh-CN.md",
-              "contains": "独立静态分流配置"
+              "file": "Concord内核系/FlClash/FlClash(concord).js",
+              "contains": "const SCKI_SUBSCRIPTION_ADAPTER_PROFILE"
+            },
+            {
+              "file": "Concord内核系/FlClash/FlClash(concord).yaml",
+              "contains": "proxy-server-nameserver:"
             }
           ]
         }

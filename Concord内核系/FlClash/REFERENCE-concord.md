@@ -6,6 +6,13 @@
 - **Extend script** accepts a saved JavaScript extension or **None**. Regular profiles can run scripts. Custom profiles skip them. [Script selector](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [Profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
 - Offline QuickJS reproduced the error in [#213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) at the first `#` of this YAML. On-device compatibility of the older Mihomo script with Concord remains unverified.
 
+## Concord JavaScript extension
+
+- The repository generates `FlClash(concord).js` from its FlClash Mihomo script to share dynamic grouping, fused rules, and node-specific DNS handling. It accepts a list of inline `proxies` or a node provider with only `type: inline` and `payload`.
+- The script preserves explicit TLS fingerprints and fills in `chrome` for REALITY nodes with a missing fingerprint. It replaces the subscription’s rules and removes its sub-rules. A `rematch` node that depends on the subscription’s sub-rules causes a validation error. [REALITY fingerprint check](https://github.com/concord-net/concord/blob/1a5fa60285bc2a864a5cd539c55a81f13b31eba0/crates/proxy/src/tlsmap.rs#L115-L130) · [Sub-rule parsing](https://github.com/concord-net/concord/blob/1a5fa60285bc2a864a5cd539c55a81f13b31eba0/crates/config/src/profile/rules.rs#L36-L57)
+- Synthetic subscriptions passed offline tests using the FlClash v0.9.6 QuickJS evaluator. Core loading, in-app import, and live connections still need validation. [FlClash evaluator](https://github.com/concord-net/FlClash/blob/v0.9.6/plugins/rust_api/rust/src/script/mod.rs#L28-L93)
+
+
 ## Prerelease reference
 
 > Reviewed 2026-12-15. Covers the Rust **Concord** core (`concord-net/concord`) and the **FlClash v0.9.6-pre.4** prerelease that embeds it. This is separate from FlClash v0.9.5 and older releases that embed Mihomo; see [the FlClash Mihomo reference](../../Mihomo内核系/FlClash/REFERENCE-flclash.md).
@@ -66,3 +73,6 @@ This folder's `FlClash(concord).yaml` derives from the same fused source graph a
 ## Repository checks and pending app acceptance
 - Checked by `node --test tools/tests/flclash-concord-profile.test.js` and `node tools/validate-artifact-contracts.js --strict-ruby` (group/provider/rule counts, CMFA section parity, QUIC rules, fake-IP filter, business DNS policy, Ruby YAML parse, provider formats, key omissions).
 - Not checked here: actual FlClash v0.9.6-pre.4 UI import, Android VPN/TUN behavior, live rule downloads through the selected proxy, and real-device connection tests. These remain explicit acceptance items.
+
+## JavaScript extension entry
+The v0.9.6 [script selector](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) and [profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66) support attaching scripts to regular profiles. Custom profiles skip scripts. The extension reuses existing FlClash dynamic processing. Concord on-device execution and unknown nodes or fields remain unverified.

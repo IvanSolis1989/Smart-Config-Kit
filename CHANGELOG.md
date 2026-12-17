@@ -16,6 +16,11 @@
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.en.md) · [Documentation center](docs/README.md)
 
 
+
+### FlClash Concord JS extension (2026-12-17)
+
+- Add the Concord JS entry for regular subscriptions and retain complete YAML as an alternative. See [Concord changelog](Concord内核系/FlClash/CHANGELOG.md). On-device execution remains unverified.
+
 ## Local Codex Issue bridge v1.0.8 (2026-12-15)
 
 - Record where an unpublished attempt failed in the local task state and worker log. Explicit retry archives the prior failure, checkout and session metadata before starting a fresh attempt.

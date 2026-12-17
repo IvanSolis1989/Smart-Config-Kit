@@ -23,7 +23,7 @@
 
 ## 开始前：确认版本与节点订阅
 
-[FlClash v0.9.6 正式版](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) 使用 Concord，**仍支持 JavaScript 扩展脚本**。普通订阅和文件配置可关联脚本，应用内的「自定义配置」跳过脚本。本目录的 `FlClash(mihomo).js` 面向 Mihomo，其 Concord 真机兼容性尚未验证。
+[FlClash v0.9.6 正式版](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) 使用 Concord，**仍支持 JavaScript 扩展脚本**。普通订阅和文件配置可关联脚本，应用内的「自定义配置」跳过脚本。本目录的 `FlClash(mihomo).js` 面向 Mihomo。v0.9.6 请优先使用 [Concord 专用 JS](../../Concord内核系/FlClash/README.zh-CN.md)，其真机兼容性尚待验证。
 
 **下载的是 `FlClash(concord).yaml`？** 按 [Concord 配置教程](../../Concord内核系/FlClash/README.zh-CN.md#import)在本地替换订阅链接，从「配置 → 添加 → 文件」导入，扩展脚本选「无」。误选为脚本时，先在原配置里解除关联。
 

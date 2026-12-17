@@ -67,6 +67,7 @@ jobs:
 
       - name: Regenerate derived artifacts
         run: |
+          node tools/generate-flclash-concord.js
           node tools/generate-stash-from-cmfa.js
           node tools/generate-egern-supplemental.js
           node tools/generate-egern-from-cmfa.js
@@ -78,6 +79,8 @@ jobs:
 
       - name: Validate complete fused release chain
         run: |
+          node tools/generate-flclash-concord.js --check
+          node --test tools/tests/flclash-concord-script.test.js
           node tools/generate-aerove-rule-assets.js --check
           node tools/generate-meow.js --check
           MIHOMO_BIN="$AEROVE_MIHOMO_BIN" node --test tools/tests/meow-generation.test.js tools/tests/meow-native-profile.test.js tools/tests/aerove-rule-assets.test.js tools/tests/aerove-rule-projection.test.js

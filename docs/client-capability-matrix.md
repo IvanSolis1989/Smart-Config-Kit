@@ -30,7 +30,7 @@ This matrix describes **integration points owned by this repository's artifacts*
 ## Browse by family
 
 - **Mihomo family**: [Clash Party (Smart / Normal)](#clash-party) · [Clash Meta for Android (CMFA)](#cmfa) · [OpenClash (Normal / Smart)](#openclash) · [FlClash override](#flclash)
-- **Concord family**: [FlClash Concord (static YAML)](#flclash-concord)
+- **Concord family**: [FlClash Concord](#flclash-concord)
 - **sing-box family**: [sing-box (1.14 / 1.13 static configuration)](#sing-box) · [Karing (native diversion adapter)](#karing)
 - **Xray family**: [v2rayN Xray routing fallback](#v2rayn-xray)
 - **Dual-core family**: [Passwall](#passwall) · [Passwall2](#passwall2)
@@ -146,29 +146,29 @@ Artifacts: [FlClash(mihomo).js](../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlC
 
 <a id="flclash-concord"></a>
 
-### FlClash Concord (static YAML)
+### FlClash Concord
 
-Artifacts: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+Artifacts: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **Subscription input · Documented manual setup**
-  Set the Subscribe provider URL; the client fetches it.
+- **Subscription input · Built-in**
+  Use the JS override first for inline nodes after attaching it to a subscription. For the static YAML, set the Subscribe provider URL so the client can fetch the nodes.
 
-  `subscription_input` → `provider_node_feed`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `subscription_input` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **Dynamic grouping · Built-in**
-  Concord runs url-test and business selection groups directly from the YAML profile.
+  The JS override classifies nodes and rebuilds policy groups on refresh. With the static YAML, Concord runs its configured url-test and business selection groups.
 
-  `dynamic_grouping` → `engine_filter`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `dynamic_grouping` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **Endpoint DNS hints · Documented manual setup**
-  The static YAML resolves node and service DNS through its own DNS section and does not read provider source configuration.
+- **Endpoint DNS hints · Built-in**
+  The JS override projects DNS hints for active endpoint FQDNs only. The static YAML configures endpoint and service DNS in its own DNS section.
 
-  `node_dns_hint` → `manual_native_config`. Evidence: [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `node_dns_hint` → `restricted_projection`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
-- **Optional Node-DNS sidecar · Unavailable / not applicable**
-  No automatic sidecar reads the provider's source configuration.
+- **Optional Node-DNS sidecar · Built-in**
+  The JS override provides a Node-DNS profile controlled by trusted local settings. The static YAML uses the DNS fields in its configuration.
 
-  `optional_node_dns_sidecar` → `none`. Evidence: [README.zh-CN.md](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+  `optional_node_dns_sidecar` → `integrated_runtime_profile`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 ## sing-box family
 

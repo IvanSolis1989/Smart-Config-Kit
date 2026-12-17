@@ -6,6 +6,13 @@
 - 「扩展脚本」可以选择已保存的 JavaScript 脚本或「无」。普通配置可以执行脚本，应用内的「自定义配置」会跳过脚本。[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
 - 用 QuickJS 离线解析本 YAML，在首个 `#` 处复现了 [#213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) 的报错。旧版 Mihomo 脚本在 Concord 上的真机兼容性尚未验证。
 
+## Concord JS 扩展适配
+
+- `FlClash(concord).js` 由本仓库的 FlClash Mihomo JS 生成，复用动态分组、融合规则和节点 DNS 策略。支持订阅中直接列出的 `proxies`，以及仅含 `type: inline` 和 `payload` 的节点提供者。
+- 保留节点显式指定的 TLS 指纹。仅为缺少指纹的 REALITY 节点填入 `chrome`，以满足固定版内核的检查。订阅自带的子规则随原路由一起替换。依赖订阅子规则的 `rematch` 节点会触发报错，提示先调整源订阅。[REALITY 指纹检查](https://github.com/concord-net/concord/blob/1a5fa60285bc2a864a5cd539c55a81f13b31eba0/crates/proxy/src/tlsmap.rs#L115-L130) · [子规则解析](https://github.com/concord-net/concord/blob/1a5fa60285bc2a864a5cd539c55a81f13b31eba0/crates/config/src/profile/rules.rs#L36-L57)
+- 使用 FlClash v0.9.6 的 QuickJS 执行器对合成订阅做了离线验证。内核加载、客户端导入和真实连接仍需验证。[FlClash 执行器源码](https://github.com/concord-net/FlClash/blob/v0.9.6/plugins/rust_api/rust/src/script/mod.rs#L28-L93)
+
+
 ## 预发布版历史参考
 
 > 复核于 2026-12-15。覆盖 Rust 内核 **Concord**（`concord-net/concord`）与内置它的 **FlClash v0.9.6-pre.4** 预发布版。它与仍内置 Mihomo 的 FlClash v0.9.5 及更早版本不同；Mihomo 入口见 [FlClash Mihomo 参考](../../Mihomo内核系/FlClash/REFERENCE-flclash.md)。
@@ -66,3 +73,6 @@
 ## 仓库检查与待完成 App 验收
 - 由 `node --test tools/tests/flclash-concord-profile.test.js` 与 `node tools/validate-artifact-contracts.js --strict-ruby` 检查（组/provider/规则数量、与 CMFA 段一致、QUIC 规则、fake-IP 过滤、业务 DNS 策略、Ruby YAML 解析、provider 格式、不支持键省略）。
 - 本环境未检查：FlClash v0.9.6-pre.4 真实 UI 导入、Android VPN/TUN 行为、经所选代理的真实规则下载、真机连接测试。这些仍是明确的待验收项。
+
+## JavaScript 扩展入口
+v0.9.6 的 [脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) 和 [配置处理](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66) 支持为普通配置关联脚本。自定义配置跳过脚本。脚本复用现有 FlClash 动态处理逻辑，Concord 真机执行及未知节点、字段尚未验证。

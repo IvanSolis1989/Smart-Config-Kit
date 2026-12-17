@@ -5,6 +5,11 @@ on:
     paths:
       - 'Mihomo内核系/Clash Party/**/*.js'
       - 'Mihomo内核系/FlClash/**/*.js'
+      - 'Concord内核系/FlClash/**/*.js'
+      - 'tools/build-fused-rule-sets.js'
+      - 'tools/generate-flclash-concord.js'
+      - 'tools/tests/flclash-concord-script.test.js'
+      - 'rulesets/generated/fused/manifest.json'
       - 'rulesets/source/routing-graph.js'
       - 'rulesets/source/traffic-options.json'
       - 'tools/runtime/**'
@@ -37,6 +42,11 @@ on:
     paths:
       - 'Mihomo内核系/Clash Party/**/*.js'
       - 'Mihomo内核系/FlClash/**/*.js'
+      - 'Concord内核系/FlClash/**/*.js'
+      - 'tools/build-fused-rule-sets.js'
+      - 'tools/generate-flclash-concord.js'
+      - 'tools/tests/flclash-concord-script.test.js'
+      - 'rulesets/generated/fused/manifest.json'
       - 'rulesets/source/routing-graph.js'
       - 'rulesets/source/traffic-options.json'
       - 'tools/runtime/**'
@@ -91,6 +101,11 @@ jobs:
 
       - name: Install isolated QuickJS test dependencies
         run: npm --prefix tools/js-engine-tests ci --ignore-scripts
+
+      - name: Validate generated FlClash Concord overwrite
+        run: |
+          node tools/generate-flclash-concord.js --check
+          node --test tools/tests/flclash-concord-script.test.js
 
       - name: Validate real QuickJS syntax and complete output equivalence
         run: |

@@ -92,8 +92,9 @@
   "每项能力的“证据”都是仓库内可机械校验的文件与 marker；`tools/validate-artifact-contracts.js` 会验证 schema、15 个产品、4 个固定列、文件存在性与 marker。": "Every evidence entry is a repository file and mechanically checked marker. `tools/validate-artifact-contracts.js` verifies the schema, 15 products, four fixed columns, file existence and exact markers.",
   "延伸阅读：": "Further reading: ",
   "私有节点 DNS：受限投影与跨端边界": "Private endpoint DNS: restricted projection and client boundaries",
-  "FlClash Concord（静态 YAML）": "FlClash Concord (static YAML)",
   "Concord 内核系列": "Concord family",
-  "url-test 与业务选择组由 Concord 直接按 YAML 配置运行。": "Concord runs url-test and business selection groups directly from the YAML profile.",
-  "静态 YAML 的节点 DNS 与业务 DNS 使用本配置 DNS 段，不读取订阅源配置。": "The static YAML resolves node and service DNS through its own DNS section and does not read provider source configuration."
+  "首选 JS 覆写，关联后处理内联节点。使用静态 YAML 时填写 Subscribe provider 的 URL，由客户端拉取。": "Use the JS override first for inline nodes after attaching it to a subscription. For the static YAML, set the Subscribe provider URL so the client can fetch the nodes.",
+  "JS 刷新时分类节点并重建策略组。静态 YAML 由 Concord 按配置运行 url-test 与业务选择组。": "The JS override classifies nodes and rebuilds policy groups on refresh. With the static YAML, Concord runs its configured url-test and business selection groups.",
+  "JS 只投影活动节点 FQDN 的 DNS 提示。静态 YAML 的节点 DNS 和业务 DNS 由自身 DNS 段配置。": "The JS override projects DNS hints for active endpoint FQDNs only. The static YAML configures endpoint and service DNS in its own DNS section.",
+  "Node-DNS profile 随 JS 覆写提供，由本地信任设置决定。静态 YAML 使用配置中的 DNS 字段。": "The JS override provides a Node-DNS profile controlled by trusted local settings. The static YAML uses the DNS fields in its configuration."
 }
