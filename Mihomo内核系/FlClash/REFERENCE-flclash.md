@@ -3,6 +3,8 @@
 
 **English** | [简体中文](REFERENCE-flclash.zh-CN.md)
 
+> Reviewed 2026-12-17: [v0.9.6](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) uses Concord and retains JS extensions. The [script selector](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) associates a script; [profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66) applies it. Import complete YAML as a profile with extension None. The Mihomo script's on-device Concord compatibility remains unverified. Earlier dated notes describe historical releases.
+
 > Reviewed 2026-12-15: stable remains v0.9.5. The v0.9.6-pre.3+1 / pre.4 prereleases run Concord and allow omitting rule-provider behavior/format and mixing domains with IPs in one rule set; the generated profiles keep explicit behavior/format and the stable baseline.
 > English translation of the dated reference below. Historical findings, uncertainties, and original illustrative code are retained; translation is not a new compatibility or device-validation claim.
 

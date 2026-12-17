@@ -5,13 +5,13 @@
   <img src="../../docs/assets/readme/page-flclash.svg" alt="FlClash import guide" width="100%">
 </picture>
 
-# FlClash import guide
+# FlClash JavaScript extension guide
 
-Create and associate a dedicated JS override with a Mihomo node subscription to generate regional and service groups. It uses **url-test, not Smart / LightGBM**. Create the script first, then associate it.
+Extend an existing subscription with JavaScript to generate regional and service groups. The Mihomo script in this directory uses **url-test** regional groups.
 
-<p><a href="../../docs/guide/downloads.md#mihomo"><img src="../../docs/assets/readme/nav-downloads.svg" alt="Downloads" width="145" height="38"></a> <a href="../../docs/README.md"><img src="../../docs/assets/readme/nav-docs.svg" alt="Documentation" width="145" height="38"></a> <a href="#verification"><img src="../../docs/assets/readme/nav-verify.svg" alt="Post-import verification" width="145" height="38"></a></p>
+<p><a href="../../docs/guide/downloads.md#flclash"><img src="../../docs/assets/readme/nav-downloads.svg" alt="Downloads" width="145" height="38"></a> <a href="../../docs/README.md"><img src="../../docs/assets/readme/nav-docs.svg" alt="Documentation" width="145" height="38"></a> <a href="#verification"><img src="../../docs/assets/readme/nav-verify.svg" alt="Post-import verification" width="145" height="38"></a></p>
 
-[Preparation](#before-you-start) · [Files](#downloads) · [Import](#import) · [Troubleshooting](#faq) · [Reference](#reference)
+[v0.9.6 script setup](#script-096) · [Concord YAML import](../../Concord内核系/FlClash/README.md#import) · [Preparation](#before-you-start) · [Files](#downloads) · [Older versions](#import) · [Troubleshooting](#faq) · [Reference](#reference)
 
 <a id="before-you-start"></a>
 
@@ -22,7 +22,23 @@ In **🌍 全球节点**, choose **♻️ 全球自动** to select automatically
 
 ## Before you start: version and subscription
 
-These steps cover the [official stable FlClash v0.9.5](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) (still current as of 2026-12-15) and earlier Mihomo-based releases that support JS. The v0.9.6-pre.3+1 / pre.4 prereleases move to the Concord core and allow omitting provider behavior/format and mixing domains with IPs in one rule set; they remain outside this stable guide. The stable build uses the FlClash fork of Mihomo. For [FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1), use the separate [Concord compatibility reference](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) to check the profile and core features you need.
+[FlClash v0.9.6 stable](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) uses Concord and **supports JavaScript extensions** on regular subscription and file profiles. Custom profiles created in the app skip script execution. This directory’s `FlClash(mihomo).js` targets Mihomo and still needs on-device verification with Concord.
+
+**Downloaded `FlClash(concord).yaml`?** Follow the [Concord profile guide](../../Concord内核系/FlClash/README.md#import). Set your subscription URL locally, import via **Profiles → Add → File**, and leave **Extend script** set to **None**. If you assigned the YAML as a script, clear that selection on the original profile first.
+
+<a id="script-096"></a>
+
+### Add and associate a script in v0.9.6
+
+1. Under **Profiles**, open the subscription’s menu and choose **Extend**.
+2. Under **Script**, choose **Go to script configuration → +**. Use **Import from URL** or **Import from file** for a `.js` file. Alternatively, choose **Start from scratch**, paste the full script including `main(config)`, and save.
+3. Return to **Extend** and select the saved script under **Extend script**. Reapply the profile and check the rules and actual outbound. Repeat for each subscription you want to extend.
+
+If you see `invalid first character of private name at eval_script:1:1`, check whether you selected a YAML file starting with `#`. [Issue #213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) · [Script selection](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [Profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
+
+### Older Mihomo builds and interfaces
+
+The legacy Mihomo-based FlClash v0.9.5 and earlier script-capable releases use the FlClash fork of Mihomo. For Concord features see the [compatibility reference](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md).
 
 You need **FlClash ≥ v0.8.85**, a Mihomo node subscription and this directory's JS. Get the client from the [official repository](https://github.com/Vialibrex/FlClash), then choose the procedure for your [interface version](#ui-version).
 
@@ -195,7 +211,7 @@ Inspect final DNS configuration and actual connection records. A correct script 
 
 ### Only Extend is visible, not Override scripts?
 
-Follow the [new-interface steps](#ui-version): Extend → Script → Go to configure scripts. After creating it, return to the same profile and select the script. Standard mode or script creation alone will not execute this JS. Legacy users can follow the old screenshots without changing client versions solely to import.
+In v0.9.6, open **Extend → Script → Go to script configuration**. After saving the script, return to the same profile and select it under **Extend script**. See the [v0.9.6 steps](#script-096) for regular subscription and file profiles. If your version has an extension mode switch, follow the [older interface examples](#ui-version) to select Script mode and associate the script.
 
 ### Proxies / Rules tabs disappeared?
 

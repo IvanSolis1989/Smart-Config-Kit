@@ -1,4 +1,13 @@
-# Concord / FlClash v0.9.6-pre.4 reference
+# Concord / FlClash v0.9.6 reference
+
+## FlClash v0.9.6 stable (reviewed 2026-12-17)
+
+- The [stable release](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) runs Concord. To use this YAML, set `proxy-providers.Subscribe.url` locally, then choose **Profiles → Add → File**. [File import](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/add.dart#L126-L139)
+- **Extend script** accepts a saved JavaScript extension or **None**. Regular profiles can run scripts. Custom profiles skip them. [Script selector](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [Profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
+- Offline QuickJS reproduced the error in [#213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) at the first `#` of this YAML. On-device compatibility of the older Mihomo script with Concord remains unverified.
+
+## Prerelease reference
+
 > Reviewed 2026-12-15. Covers the Rust **Concord** core (`concord-net/concord`) and the **FlClash v0.9.6-pre.4** prerelease that embeds it. This is separate from FlClash v0.9.5 and older releases that embed Mihomo; see [the FlClash Mihomo reference](../../Mihomo内核系/FlClash/REFERENCE-flclash.md).
 ## Sources reviewed (2026-12-15)
 - Concord repository: <https://github.com/concord-net/concord> (Rust, GPL-3.0; reviewed `main` at `e101dffb` on 2026-12-14).

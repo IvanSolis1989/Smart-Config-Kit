@@ -1,6 +1,10 @@
 # FlClash Concord — Changelog
 
-> Standalone static routing profile for FlClash v0.9.6-pre.4 and its Rust Concord core. The Mihomo FlClash entry remains in `Mihomo内核系/FlClash/`.
+> Standalone YAML profile for FlClash with the Concord core. The Mihomo JS override lives in `Mihomo内核系/FlClash/`.
+
+## FlClash v0.9.6 documentation (2026-12-17)
+
+- Document file import and JavaScript extensions in the stable release, including how to recover after selecting YAML as a script. [Issue #213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213)
 
 ## v6.0.36-concord.6 (2026-12-16)
 - ★ WECHAT-PROCESS：从 `rulesets/supplemental/clash/local-process-direct.list` 移除 Windows `Weixin.exe` / `WeChatAppEx.exe` / `WeChat.exe` 的三条强制 DIRECT 进程规则；微信流量现在按普通规则匹配（保留早期精确 DIRECT 例外、广告守卫，然后进入 `🏠 国内网站`、`📺 国内流媒体`、`📥 下载更新`、`🌐 国外网站` 等业务组），可由分组选择或本地覆写控制出口。

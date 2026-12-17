@@ -17,6 +17,8 @@
 2. 选择 **Full** 全部业务、**Lite**（AI、即时通讯、会议协作和 YouTube）或 **Custom** 自选业务，按需调整页面提供的参数。
 3. 下载配置并按对应客户端教程导入。单文件保留原扩展名；需要伴随清单、Passwall 列表或 AEROVE 分片和预算的入口以 ZIP 保留目录结构。可选方案的 YAML 使用 JSON 兼容 YAML；Full 保留发布文本的 LF 换行。
 
+**FlClash v0.9.6** 支持两种入口。将下载的 `.js` 关联到已有订阅的[扩展脚本](../Mihomo内核系/FlClash/README.zh-CN.md)。要用[完整 Concord YAML](../Concord内核系/FlClash/README.zh-CN.md)，先在本地填入订阅链接，再从「配置 → 添加 → 文件」导入，扩展脚本选「无」。
+
 | 客户端 | 可选参数 |
 | --- | --- |
 | Clash Party Smart / Normal、FlClash | 测速、QUIC、节点 DNS、倍率、ZeroTier、AI 服务香港节点排除、Windows 指定浏览器 UDP 保护 |

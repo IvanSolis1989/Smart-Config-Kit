@@ -13,9 +13,9 @@ Find your client, select the matching format, and follow its import guide.
 
 [Project home](../../README.en.md) · [Documentation](../README.md) · [Post-import validation](dns-and-verification.md#verification)
 
-Download buttons open Raw files on `main`; right-click to copy a URL. The **16 client entries and 20 distinct files** have import guides, including the FlClash v0.9.6-pre.4 Concord preview profile. There are also **two Meow-family candidates**: official Meow YAML and AEROVE Lite JS. Compatible entries may share a file. Candidate app validation is recorded separately.
+Download buttons open Raw files on `main`. Right-click to copy a URL. The **16 client entries and 20 distinct files** have import guides. The **two Meow-family candidates** are the official Meow YAML and AEROVE Lite JS. Compatible entries may share a file. Candidate app validation is recorded separately.
 
-[Mihomo](#mihomo) · [sing-box](#sing-box) · [Xray](#xray) · [Dual-core](#dual-core) · [Independent clients](#independent) · [Meow adapters](#meow)
+[Mihomo](#mihomo) · [FlClash](#flclash) · [sing-box](#sing-box) · [Xray](#xray) · [Dual-core](#dual-core) · [Independent clients](#independent) · [Meow adapters](#meow)
 
 ## <a id="mihomo"></a>Mihomo family
 
@@ -37,13 +37,16 @@ Choose either Smart or Normal SH and install it at the fixed custom-script path 
 
 [![Download Smart SH](../assets/readme/button-smart-sh.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo-smart%29.sh) [![Download Normal SH](../assets/readme/button-normal-sh.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo%29.sh) [![Download UI CONF](../assets/readme/button-ui-conf.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo%29.conf) [![Import guide](../assets/readme/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/README.md)
 
-### FlClash
+## <a id="flclash"></a>FlClash
 
-The recommended JS override attaches to the active subscription and uses url-test regional groups. CMFA YAML is a static alternative. The app manages TUN and ports.
+**v0.9.6 stable (Concord)** supports both full profiles and JavaScript extensions.
+
+- **Import a complete profile.** Download [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), set `proxy-providers.Subscribe.url` locally, then use **Profiles → Add → File**. Leave the extension script set to **None**. [YAML import guide](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
+- **Extend an existing subscription.** Open the regular profile’s extension settings and select a `.js` script with a `main(config)` entry point. Selecting YAML as a script causes a JavaScript syntax error. [JS setup guide](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
+
+**v0.9.5 (Mihomo)** can use the JS override or the alternative CMFA YAML below. The JS override still needs on-device verification with Concord.
 
 [![Download FlClash JS](../assets/readme/button-flclash-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js) [![Download alternative CMFA YAML](../assets/readme/button-cmfa-yaml.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Meta%20For%20Android/CMFA%28mihomo%29.yaml) [![Import guide](../assets/readme/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
-
-For **FlClash v0.9.6-pre.4** (the prerelease that replaces Mihomo with the Rust **Concord** core), use the [FlClash Concord YAML](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml) and its [import guide](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md). Stable v0.9.5 continues to use the Mihomo JS entry above.
 
 ## <a id="sing-box"></a>sing-box family
 

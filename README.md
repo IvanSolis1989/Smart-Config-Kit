@@ -47,8 +47,8 @@
   <a href="docs/guide/downloads.zh-CN.md#mihomo">Clash Party / Clash Verge Rev / Mihomo Party</a> ·
   <a href="docs/guide/downloads.zh-CN.md#mihomo">CMFA / ClashMi</a> ·
   <a href="docs/guide/downloads.zh-CN.md#mihomo">OpenClash</a> ·
-  <a href="docs/guide/downloads.zh-CN.md#mihomo">FlClash</a> ·
-  <a href="Concord内核系/FlClash/README.zh-CN.md">FlClash Concord</a> ·
+  <a href="Concord内核系/FlClash/README.zh-CN.md">FlClash Concord（YAML 配置）</a> ·
+  <a href="Mihomo内核系/FlClash/README.zh-CN.md">FlClash（JS 扩展脚本）</a> ·
   <a href="docs/guide/downloads.zh-CN.md#sing-box">SingBox / Hiddify / HomeProxy</a> ·
   <a href="docs/guide/downloads.zh-CN.md#sing-box">Karing</a> ·
   <a href="docs/guide/downloads.zh-CN.md#xray">v2rayN</a> ·

@@ -5,13 +5,13 @@
   <img src="../../docs/assets/readme/zh-CN/page-flclash.svg" alt="FlClash 导入指南" width="100%">
 </picture>
 
-# FlClash 导入指南
+# FlClash JavaScript 扩展脚本指南
 
-为 Mihomo 节点订阅创建并关联专用 JS 覆写，自动生成区域与业务分组。使用 **url-test，不支持 Smart / LightGBM**；先创建，再关联。
+用 JavaScript 扩展已有订阅，自动生成区域与业务分组。本目录的 Mihomo 脚本使用 **url-test** 区域组。
 
-<p><a href="../../docs/guide/downloads.zh-CN.md#mihomo"><img src="../../docs/assets/readme/zh-CN/nav-downloads.svg" alt="下载目录" width="145" height="38"></a> <a href="../../docs/README.zh-CN.md"><img src="../../docs/assets/readme/zh-CN/nav-docs.svg" alt="文档中心" width="145" height="38"></a> <a href="#verification"><img src="../../docs/assets/readme/zh-CN/nav-verify.svg" alt="导入后验收" width="145" height="38"></a></p>
+<p><a href="../../docs/guide/downloads.zh-CN.md#flclash"><img src="../../docs/assets/readme/zh-CN/nav-downloads.svg" alt="下载目录" width="145" height="38"></a> <a href="../../docs/README.zh-CN.md"><img src="../../docs/assets/readme/zh-CN/nav-docs.svg" alt="文档中心" width="145" height="38"></a> <a href="#verification"><img src="../../docs/assets/readme/zh-CN/nav-verify.svg" alt="导入后验收" width="145" height="38"></a></p>
 
-[开始前](#before-you-start) · [选择文件](#downloads) · [导入步骤](#import) · [常见问题](#faq) · [进阶与参考](#reference)
+[v0.9.6 脚本设置](#script-096) · [Concord YAML 导入](../../Concord内核系/FlClash/README.zh-CN.md#import) · [开始前](#before-you-start) · [选择文件](#downloads) · [旧版导入步骤](#import) · [常见问题](#faq) · [进阶与参考](#reference)
 
 <a id="before-you-start"></a>
 
@@ -23,7 +23,23 @@
 
 ## 开始前：确认版本与节点订阅
 
-本指南用于 [FlClash v0.9.5 正式版](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5)（截至 2026-12-15 仍为当前正式版）和支持 JS 的旧版 Mihomo 系 App。v0.9.6-pre.3+1 / pre.4 预发布改用 Concord 内核，并允许省略 provider 的 behavior/format、单规则集混合域名与 IP；仍以正式版为准。正式版内置 FlClash 的 Mihomo 分支。[FlClash RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1) 使用 Concord 内核，请按独立的 [Concord 兼容文档](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md) 核对要用的配置和内核功能。
+[FlClash v0.9.6 正式版](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) 使用 Concord，**仍支持 JavaScript 扩展脚本**。普通订阅和文件配置可关联脚本，应用内的「自定义配置」跳过脚本。本目录的 `FlClash(mihomo).js` 面向 Mihomo，其 Concord 真机兼容性尚未验证。
+
+**下载的是 `FlClash(concord).yaml`？** 按 [Concord 配置教程](../../Concord内核系/FlClash/README.zh-CN.md#import)在本地替换订阅链接，从「配置 → 添加 → 文件」导入，扩展脚本选「无」。误选为脚本时，先在原配置里解除关联。
+
+<a id="script-096"></a>
+
+### v0.9.6 添加与关联脚本
+
+1. 在「配置」中打开要使用的订阅菜单，选择「扩展」。
+2. 在「脚本」下点「前往配置脚本」→「+」。选择「通过URL导入」或「通过文件导入」加载 `.js`，也可选「从零开始」，粘贴含 `main(config)` 的脚本全文并保存。
+3. 返回该配置的「扩展」页，在「扩展脚本」中选中已保存的脚本。重新应用配置，核对规则和实际出口。多个订阅需分别关联。
+
+如果看到 `invalid first character of private name at eval_script:1:1`，请检查是否误选了以 `#` 开头的 YAML 文件。[问题 #213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) · [脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
+
+### 旧版 Mihomo 脚本与界面
+
+旧版 [FlClash v0.9.5](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) 使用 FlClash 的 Mihomo 分支。Concord 的配置与内核功能见 [Concord 兼容文档](https://github.com/Vialibrex/concord/blob/faaadad9c93d1967d44a65732bfcb02b7a93aefc/docs/compatibility.md)。
 
 需要 **FlClash ≥ v0.8.85**、Mihomo 节点订阅及本目录 JS。[官方仓库](https://github.com/Vialibrex/FlClash)提供客户端；按下方[界面版本](#ui-version)选择操作路径。
 
@@ -180,7 +196,7 @@ node tools/configure.js --settings '.../settings.json' --output-dir '.../全新�
 
 ### Q: 找不到「覆写脚本」，只看到「扩展」？
 
-按[新版界面步骤](#ui-version)进入「扩展」，选择「脚本」，再点「前往配置脚本」。创建后返回同一份配置选择脚本；保持「标准」模式或只创建脚本都不会执行本仓库 JS。旧版用户继续按旧版截图操作，无需为了导入脚本更换客户端版本。
+v0.9.6 在「扩展」的「脚本」区域点「前往配置脚本」，创建后回到同一份配置，在「扩展脚本」中选中它。[v0.9.6 操作步骤](#script-096)适用于普通订阅或文件配置。旧版若有「扩展模式」开关，请按[旧版界面示例](#ui-version)选「脚本」并关联。
 
 ### Q: 代理/规则标签消失了？
 

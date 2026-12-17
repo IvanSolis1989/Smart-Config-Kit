@@ -2,6 +2,8 @@
 
 [English](REFERENCE-flclash.md) | **简体中文**
 
+> 2026-12-17 复核：[v0.9.6](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) 使用 Concord，保留 JS 扩展。[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44)关联脚本，[配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)应用扩展。完整 YAML 作为配置导入，扩展选「无」。Mihomo 脚本的 Concord 真机兼容性尚未验证。下方历次记录对应当时版本。
+
 > 复核于 2026-12-15：稳定版仍为 v0.9.5。v0.9.6-pre.3+1 / pre.4 预发布改用 Concord，并允许省略 rule-provider 的 behavior/format、单规则集混合域名与 IP；生成的配置继续显式写明 behavior/format，保持稳定基线。
 > 核对于 2026-11-28。[v0.9.5 正式版](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5) 内置 [FlClash 的 Mihomo 分支 `fea2926`](https://github.com/MetaCubeX/mihomo/compare/v1.19.34...chen08209:fea29264f541cba170bb8b7dda84697aa1dbcc3b)，基于 v1.19.34 加 13 个提交。[RS v0.9.5-rs.2+1](https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1) 另有独立预发布安装包，内置 Concord，按 [Concord 官方兼容范围](https://github.com/Vialibrex/concord/blob/4d5893409d1aff1b7e068510190080052398dac1/docs/compatibility.md) 单独核对。
 

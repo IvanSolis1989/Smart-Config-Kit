@@ -1,4 +1,13 @@
-# Concord / FlClash v0.9.6-pre.4 参考
+# Concord / FlClash v0.9.6 参考
+
+## FlClash v0.9.6 正式版（2026-12-17 复核）
+
+- [正式版](https://github.com/concord-net/FlClash/releases/tag/v0.9.6)采用 Concord。使用本 YAML 时，在本地填好 `proxy-providers.Subscribe.url`，再从「配置 → 添加 → 文件」导入。[文件导入入口](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/add.dart#L126-L139)
+- 「扩展脚本」可以选择已保存的 JavaScript 脚本或「无」。普通配置可以执行脚本，应用内的「自定义配置」会跳过脚本。[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
+- 用 QuickJS 离线解析本 YAML，在首个 `#` 处复现了 [#213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) 的报错。旧版 Mihomo 脚本在 Concord 上的真机兼容性尚未验证。
+
+## 预发布版历史参考
+
 > 复核于 2026-12-15。覆盖 Rust 内核 **Concord**（`concord-net/concord`）与内置它的 **FlClash v0.9.6-pre.4** 预发布版。它与仍内置 Mihomo 的 FlClash v0.9.5 及更早版本不同；Mihomo 入口见 [FlClash Mihomo 参考](../../Mihomo内核系/FlClash/REFERENCE-flclash.md)。
 ## 已核对来源（2026-12-15）
 - Concord 仓库：<https://github.com/concord-net/concord>（Rust，GPL-3.0；复核 `main` 的 `e101dffb`，2026-12-14）。

@@ -13,9 +13,9 @@
 
 [项目首页](../../README.md) · [文档中心](../README.md) · [导入后验收](dns-and-verification.md#verification)
 
-点击下载按钮打开 `main` 的 Raw 文件，右键可复制链接。**16 个客户端入口、20 个独立文件**均附导入教程，其中包含 FlClash v0.9.6-pre.4 的 Concord 预览配置；另提供 **2 个 Meow 系候选入口**，分别是官方 Meow YAML 与 AEROVE Lite JS。兼容入口可能指向同一文件，候选入口的 App 验收状态单独记录。
+点击下载按钮打开 `main` 的 Raw 文件，右键可复制链接。**16 个客户端入口、20 个独立文件**均附导入教程，另提供 **2 个 Meow 系候选入口**，分别是官方 Meow YAML 与 AEROVE Lite JS。兼容入口可能指向同一文件，候选入口的 App 验收状态单独记录。
 
-[Mihomo](#mihomo) · [sing-box](#sing-box) · [Xray](#xray) · [双内核](#dual-core) · [独立客户端](#independent) · [Meow 适配](#meow)
+[Mihomo](#mihomo) · [FlClash](#flclash) · [sing-box](#sing-box) · [Xray](#xray) · [双内核](#dual-core) · [独立客户端](#independent) · [Meow 适配](#meow)
 
 ## <a id="mihomo"></a>Mihomo 内核系
 
@@ -37,13 +37,16 @@ Smart / Normal SH 二选一，放入教程指定的固定自定义脚本入口�
 
 [![下载 Smart SH](../assets/readme/zh-CN/button-smart-sh.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo-smart%29.sh) [![下载 Normal SH](../assets/readme/zh-CN/button-normal-sh.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo%29.sh) [![下载 UI CONF](../assets/readme/zh-CN/button-ui-conf.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/OpenClash%28mihomo%29.conf) [![导入教程](../assets/readme/zh-CN/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/OpenClash/README.md)
 
-### FlClash
+## <a id="flclash"></a>FlClash
 
-推荐 JS 关联当前活动订阅，区域组使用 url-test；CMFA YAML 是静态备选，TUN 与端口由应用管理。
+**v0.9.6 正式版（Concord）** 支持完整配置和 JS 扩展脚本，按用途选择入口。
 
-[![下载 FlClash JS](../assets/readme/zh-CN/button-flclash-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js) [![下载 备选 CMFA YAML](../assets/readme/zh-CN/button-cmfa-yaml.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Meta%20For%20Android/CMFA%28mihomo%29.yaml) [![导入教程](../assets/readme/zh-CN/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
+- **导入完整配置**。下载 [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)，在本地替换 `proxy-providers.Subscribe.url`，再用「配置 → 添加 → 文件」导入。扩展脚本选「无」。[YAML 导入教程](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
+- **给已有订阅加脚本**。在普通配置的「扩展 → 脚本」中关联带 `main(config)` 的 `.js` 文件。把 YAML 放到「扩展脚本」会触发 JavaScript 解析错误。[JS 关联教程](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
 
-**FlClash v0.9.6-pre.4**（改用 Rust **Concord** 内核的预发布版）请使用独立的 [FlClash Concord YAML](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml) 及[导入教程](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)；正式版 v0.9.5 继续使用上方 Mihomo JS 入口。
+**v0.9.5（Mihomo）** 可使用下方 JS 覆写或备选 CMFA YAML。该 JS 的 Concord 真机兼容性尚未验证。
+
+[![下载 FlClash JS](../assets/readme/zh-CN/button-flclash-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js) [![下载 备选 CMFA YAML](../assets/readme/zh-CN/button-cmfa-yaml.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Meta%20For%20Android/CMFA%28mihomo%29.yaml) [![导入教程](../assets/readme/zh-CN/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
 
 ## <a id="sing-box"></a>sing-box 内核系
 

@@ -24,8 +24,8 @@
 | 场景 | 选择与边界 |
 | --- | --- |
 | Smart 择路 | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Smart：需 Smart 内核 + LightGBM，消费融合规则集。 |
-| 普通 Mihomo | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Normal / [FlClash](../../Mihomo内核系/FlClash/README.md)：规则语义相同，区域组使用 url-test；Clash Verge Rev 默认选 Normal。 |
-| FlClash Concord（v0.9.6-pre.4） | [FlClash Concord](../../Concord内核系/FlClash/README.zh-CN.md)：预发布版 Rust **Concord** 内核的独立静态 YAML；正式版 v0.9.5 继续使用上方独立的 Mihomo JS 覆写。 |
+| 普通 Mihomo | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Normal / [FlClash v0.9.5 的 JS 覆写](../../Mihomo内核系/FlClash/README.zh-CN.md) 使用 url-test 区域组。Clash Verge Rev 默认选 Normal。 |
+| FlClash v0.9.6 正式版（Concord） | [完整 YAML](../../Concord内核系/FlClash/README.zh-CN.md) 从「配置 → 添加 → 文件」导入。给已有普通配置加 [JS 扩展脚本](../../Mihomo内核系/FlClash/README.zh-CN.md) 时，在该配置的「扩展」中选择 `.js`。 |
 | Android Mihomo | [CMFA](../../Mihomo内核系/Clash%20Meta%20For%20Android/README.md)：原生 YAML，同步产物，不是规则基准。 |
 | 官方 Meow / meow-rs | [Meow](../../Meow内核系/Meow/README.zh-CN.md)：原生 YAML，先替换节点订阅占位 URL；核心配置校验已通过，官方 Android/iOS 导入与连接待验。 |
 | AEROVE Lite（开发联调） | [AEROVE Lite](../../Meow内核系/Aerove%20Lite/README.zh-CN.md)：JS 覆写，节点先展开；生产 Meow 校验已接线，新分片已通过固定 Rust reader 与 App 原样头部/条目预算检查，固定 APK 全资源重验及真实路由待完成。 |
