@@ -21,6 +21,10 @@
 
 - Add the Concord JS entry for regular subscriptions and retain complete YAML as an alternative. See [Concord changelog](Concord内核系/FlClash/CHANGELOG.md). On-device execution remains unverified.
 
+## SubStore Fusion membership sync v1.0.0 (2026-12-27)
+
+The local Fusion collection now controls source coverage checks for published subscriptions and the Cloudflare replica. See [SubStore changes](SubStore/CHANGELOG.md).
+
 ## Local Codex Issue bridge v1.0.8 (2026-12-15)
 
 - Record where an unpublished attempt failed in the local task state and worker log. Explicit retry archives the prior failure, checkout and session metadata before starting a fresh attempt.

@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## SubStore Fusion membership sync v1.0.0 (2026-12-27)
+
+The Windows sync task reads the selected Sub-Store collection and updates the publication check after membership changes. The local profile export can continue serving its separate preview and full configuration keys.
+
 ## Maintenance tools (2026-12-07)
 
 - Accept Git's CRLF checkout in the shared artifact and Karing generation checks. Document the first explicit ZeroTier selection and the device cache lifecycle.

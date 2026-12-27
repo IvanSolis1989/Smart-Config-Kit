@@ -11,6 +11,15 @@
 
 [![Documentation](../docs/assets/readme/nav-docs.svg)](../docs/README.md) [Project home](../README.en.md) · [Repository documentation](../docs/README.md)
 
+## Fusion membership sync v1.0.0 (2026-12-27)
+
+- Derive required source prefixes from the configured collection and its subscription rename settings. Mirror accounts sharing one prefix count as one source.
+- Check the published YAML against the new source list before updating the Cloudflare policy and replica. Keep the last validated copy available if an upstream fails.
+- Install a Windows task that runs every five minutes while the user is logged in. The optional legacy migration gives the validated publisher sole responsibility for the ClashMeta fallback key.
+- Store a complete validated subscription together with its policy under one KV key. The Worker can use this copy when different edge locations see separate policy and content updates out of order.
+- Worker patcher v1.0.1 tracks retired prefixes that overlap an active brand so a stale Gist cannot reintroduce that retired source under a shorter name.
+- The collection traffic helper v1.0.1 reports the failing member number and operation without logging private upstream error payloads.
+
 ## Compatibility reference (2026-11-28)
 
 - Refresh the 2.44.31 subscription conversion guide with a reproduced Stash XHTTP REALITY omission and narrowly scoped input options.

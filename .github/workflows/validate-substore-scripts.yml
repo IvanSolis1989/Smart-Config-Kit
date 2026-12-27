@@ -3,6 +3,9 @@ name: Validate Sub-Store Scripts
 on:
   pull_request:
     paths:
+      - 'SubStore/scripts/*.ps1'
+      - 'SubStore/scripts/*.vbs'
+      - 'tools/tests/*fusion*.test.js'
       - 'SubStore/**/*.js'
       - 'SubStore/**/*.mjs'
       - 'SubStore/edge-extension/**'
@@ -17,6 +20,9 @@ on:
   push:
     branches: [main]
     paths:
+      - 'SubStore/scripts/*.ps1'
+      - 'SubStore/scripts/*.vbs'
+      - 'tools/tests/*fusion*.test.js'
       - 'SubStore/**/*.js'
       - 'SubStore/**/*.mjs'
       - 'SubStore/edge-extension/**'
@@ -51,6 +57,11 @@ jobs:
         run: |
           node --check SubStore/scripts/local/merge-subscription-userinfo.js
           node --test SubStore/scripts/local/merge-subscription-userinfo.test.js
+      - name: Validate Fusion membership changes
+        run: |
+          npm install --prefix "$RUNNER_TEMP/fusion" --ignore-scripts --no-save --package-lock=false yaml@2.9.0
+          export FUSION_TEST_YAML_MODULE="$RUNNER_TEMP/fusion/node_modules/yaml/dist/index.js"
+          node --test tools/tests/*fusion-membership.test.js SubStore/scripts/fusion-windows-transport.test.mjs
       - name: Validate browser link sync
         run: |
           node SubStore/edge-extension/build.mjs --check

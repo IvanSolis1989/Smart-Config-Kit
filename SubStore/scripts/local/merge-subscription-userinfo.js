@@ -1,5 +1,6 @@
 /**
- * Merge subscription-userinfo headers for a Sub-Store collection.
+ * Merge subscription-userinfo headers for a Sub-Store collection, v1.0.1.
+ * Change history: SubStore/CHANGELOG.md.
  *
  * Use this only as a Script Operator on a collection. It sums independent
  * subscriptions and collapses mirror subscriptions that share a
@@ -29,7 +30,8 @@ async function operator(proxies = [], targetPlatform, context) {
   const snapshots = [];
 
   for (const sub of allSubs) {
-    if (!subnames.includes(sub.name)) continue;
+    const memberNumber = subnames.indexOf(sub.name) + 1;
+    if (memberNumber === 0) continue;
 
     let subInfo;
     let flowInfo;
@@ -45,16 +47,16 @@ async function operator(proxies = [], targetPlatform, context) {
         );
         flowInfo = remoteInfo.flowInfo;
         subInfo = remoteInfo.subInfo;
-      } catch (err) {
-        log('error', `订阅 ${sub.name} 获取流量信息失败: ${JSON.stringify(err)}`);
+      } catch {
+        log('error', `[MergeUserinfo] member=${memberNumber} remote_flow_request_failed`);
       }
     }
 
     if (sub.subUserinfo) {
       try {
         subInfo = await readCustomSubUserinfo(sub, flowInfo, getFlowHeaders, normalizeFlowHeader);
-      } catch (err) {
-        log('error', `订阅 ${sub.name} 自定义流量信息获取失败: ${JSON.stringify(err)}`);
+      } catch {
+        log('error', `[MergeUserinfo] member=${memberNumber} custom_flow_request_failed`);
       }
     }
 
@@ -64,8 +66,8 @@ async function operator(proxies = [], targetPlatform, context) {
       const parsed = parseFlowHeaders(subInfo);
       const snapshot = createFlowSnapshot(parsed, subscriptionUrl.localArgs, subscriptionUrl.url);
       if (hasFlowSnapshotValues(snapshot)) snapshots.push(snapshot);
-    } catch (err) {
-      log('error', `订阅 ${sub.name} 解析 subscription-userinfo 失败: ${JSON.stringify(err)}`);
+    } catch {
+      log('error', `[MergeUserinfo] member=${memberNumber} invalid_flow_header`);
     }
   }
 

@@ -220,6 +220,59 @@ test('operator persists an automatically deduplicated collection userinfo header
   }
 });
 
+test('flow failures log fixed categories without exposing provider URLs or credentials', async () => {
+  const secret = 'synthetic-private-token';
+  const privateUrl = `https://provider.example/sub?token=${secret}`;
+  const malformedHeader = `invalid=${secret}`;
+  const subscriptions = [
+    { name: privateUrl, url: privateUrl, source: 'remote' },
+    { name: 'Custom request', subUserinfo: privateUrl, source: 'local' },
+    { name: 'Custom header', subUserinfo: malformedHeader, source: 'local' },
+    { name: 'Good header', subUserinfo: 'upload=100; download=200; total=1000', source: 'local' },
+  ];
+  const collection = { name: 'Test collection', subscriptions: subscriptions.map((sub) => sub.name) };
+  const collections = [{ ...collection }];
+  const errorLogs = [];
+  const restore = [
+    replaceGlobal('$substore', {
+      read(key) {
+        return key === 'subs' ? subscriptions : collections;
+      },
+      write() {},
+      error(message) {
+        errorLogs.push(message);
+      },
+    }),
+    replaceGlobal('flowUtils', {
+      async getFlowHeaders() {
+        throw Object.assign(new Error(privateUrl), { url: privateUrl, headers: { authorization: secret } });
+      },
+      normalizeFlowHeader(raw) {
+        return { 'subscription-userinfo': raw };
+      },
+      parseFlowHeaders(raw) {
+        if (raw === malformedHeader) throw { invalidHeader: raw };
+        return { usage: { upload: 100, download: 200 }, total: 1000 };
+      },
+    }),
+    replaceGlobal('$options', {}),
+  ];
+  try {
+    const proxies = [{ name: 'retained proxy' }];
+    assert.equal(await operator(proxies, 'Clash.Meta', { source: { _collection: collection } }), proxies);
+    assert.deepEqual(errorLogs, [
+      '[MergeUserinfo] member=1 remote_flow_request_failed',
+      '[MergeUserinfo] member=2 custom_flow_request_failed',
+      '[MergeUserinfo] member=3 invalid_flow_header',
+    ]);
+    assert.ok(errorLogs.every((message) => !message.includes(secret) && !message.includes('https://')));
+    assert.equal(collections[0].subUserinfo, 'upload=100; download=200; total=1000');
+    assert.equal(globalThis.$options._res.headers['subscription-userinfo'], collections[0].subUserinfo);
+  } finally {
+    restore.reverse().forEach((restoreGlobal) => restoreGlobal());
+  }
+});
+
 function replaceGlobal(name, value) {
   const previous = Object.getOwnPropertyDescriptor(globalThis, name);
   Object.defineProperty(globalThis, name, {
