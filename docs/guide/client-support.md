@@ -26,7 +26,7 @@ The [Meow core family](../../Meow内核系/README.md) has separate client entry 
 | --- | --- |
 | Smart route selection | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Smart: requires the Smart core and LightGBM; consumes fused rule sets. |
 | Standard Mihomo | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Normal and the [FlClash v0.9.5 JS override](../../Mihomo内核系/FlClash/README.md) use url-test regional groups. Use Normal by default for Clash Verge Rev. |
-| FlClash v0.9.6 (Concord) | [JS extension first, complete YAML alternative](../../Concord内核系/FlClash/README.md). Regular profiles can use scripts; custom profiles skip them. On-device compatibility remains unverified. |
+| FlClash v0.9.7 (Concord) | [Smart and Normal JS](../../Concord内核系/FlClash/README.md): Smart recommended; Normal uses `url-test`. Static YAML stays `url-test`. Offline core checks passed; device import/connectivity remain unverified. |
 | Android Mihomo | [CMFA](../../Mihomo内核系/Clash%20Meta%20For%20Android/README.md): native YAML; a synchronized output, not the rule authority. |
 | Official Meow / meow-rs | [Meow](../../Meow内核系/Meow/README.md): native YAML; replace the node-subscription placeholder URL first. Core configuration checks passed; official Android/iOS import and connections remain unverified. |
 | AEROVE Lite (development integration) | [AEROVE Lite](../../Meow内核系/Aerove%20Lite/README.md): JS override with nodes expanded first. Production Meow validation is connected, and the new shards passed the fixed Rust reader and the app’s unchanged header/entry budget checks. Full-resource retesting with the fixed APK and real routing remain pending. |

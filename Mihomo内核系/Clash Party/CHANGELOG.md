@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## FlClash Concord JS v6.0.36-concord-js.2 (2026-12-28)
+
+- FlClash 0.9.7 now offers Smart and Normal scripts on the shared routing baseline. See the [Concord changelog](../../Concord内核系/FlClash/CHANGELOG.md).
+
 ## SubStore Fusion membership sync v1.0.0 (2026-12-27)
 
 The Windows sync task reads the selected Sub-Store collection and updates the publication check after membership changes. The local profile export can continue serving its separate preview and full configuration keys.

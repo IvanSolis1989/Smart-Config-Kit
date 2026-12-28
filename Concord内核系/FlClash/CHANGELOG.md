@@ -2,6 +2,11 @@
 
 > JavaScript extension and complete YAML profile for FlClash with the Concord core.
 
+## v6.0.36-concord-js.2 (2026-12-28)
+
+- The existing `FlClash(concord).js` download now defaults to Concord Smart for Global Auto and populated regional and residential groups. Choose `FlClash(concord-normal).js` for the previous `url-test` behavior.
+- Reuse the same group members, health checks, rule providers and routing order in both modes. Update the guide for the v0.9.7 profile pipeline, DNS overrides and strict added-rule targets.
+
 ## v6.0.36-concord-js.1 (2026-12-17)
 
 - Add the Concord JavaScript extension as the recommended entry for regular subscriptions. Keep complete YAML available for file import. On-device execution remains unverified.

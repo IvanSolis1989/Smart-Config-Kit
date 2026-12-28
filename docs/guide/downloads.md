@@ -39,12 +39,12 @@ Choose either Smart or Normal SH and install it at the fixed custom-script path 
 
 ## <a id="flclash"></a>FlClash
 
-**v0.9.6 stable (Concord)** supports both full profiles and JavaScript extensions.
+**FlClash v0.9.7 (Concord)** offers Smart and Normal JS for regular subscriptions (both v6.0.36-concord-js.2): [download Smart](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) · [download Normal](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js). Smart is recommended; Normal uses `url-test`. Both affect probe groups only; static YAML remains `url-test`. App-added rules use post-script targets (missing targets reject) and go first. Offline core checks passed; device import and connectivity remain unverified.
 
 - **Recommended JS extension.** [Download JS](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) and associate it with a regular subscription. [JS setup guide](../../Concord内核系/FlClash/README.md#js-import)
 - **Alternative complete profile.** Download [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml), set `proxy-providers.Subscribe.url` locally, then use **Profiles → Add → File**. Leave the extension script set to **None**. [YAML import guide](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md#import)
 
-**v0.9.5 (Mihomo)** can use the JS override or the alternative CMFA YAML below. The JS override still needs on-device verification with Concord.
+**v0.9.5 (Mihomo)** uses the JS override or the alternative CMFA YAML below. These are separate from the v0.9.7 Concord extension above.
 
 [![Download FlClash JS](../assets/readme/button-flclash-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js) [![Download alternative CMFA YAML](../assets/readme/button-cmfa-yaml.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Meta%20For%20Android/CMFA%28mihomo%29.yaml) [![Import guide](../assets/readme/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.md)
 

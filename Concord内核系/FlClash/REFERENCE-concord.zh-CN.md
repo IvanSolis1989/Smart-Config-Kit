@@ -1,10 +1,13 @@
-# Concord / FlClash v0.9.6 参考
+# Concord / FlClash 参考
 
-## FlClash v0.9.6 正式版（2026-12-17 复核）
+## FlClash v0.9.7 正式版（2026-12-28 复核）
 
-- [正式版](https://github.com/concord-net/FlClash/releases/tag/v0.9.6)采用 Concord。使用本 YAML 时，在本地填好 `proxy-providers.Subscribe.url`，再从「配置 → 添加 → 文件」导入。[文件导入入口](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/add.dart#L126-L139)
-- 「扩展脚本」可以选择已保存的 JavaScript 脚本或「无」。普通配置可以执行脚本，应用内的「自定义配置」会跳过脚本。[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) · [配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)
-- 用 QuickJS 离线解析本 YAML，在首个 `#` 处复现了 [#213](https://github.com/IvanSolis1989/Smart-Config-Kit/issues/213) 的报错。旧版 Mihomo 脚本在 Concord 上的真机兼容性尚未验证。
+- [v0.9.7 发布页](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) 是当前 Concord 入口。已核对 App tag `d488ab617865816df06690b39a98f5a14c9b7f46`；内置 Concord 源码固定在 `75f4014f32e149732979cf167485820199263400`。
+- 普通订阅配置可关联扩展脚本。App 先构造源配置 recipe、运行脚本，再应用 App patch。URL 订阅默认不信任源入站；启用该配置的 trust-inbounds 选项后才允许保留。[源配置 recipe](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/common/recipe.dart#L136-L159) · [处理与补丁顺序](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/providers/actions/setup_profile.dart#L48-L87)
+- App「附加规则」与映射出口按脚本处理后的有效组和节点选择；目标选择器读取处理后的配置预览，缺失目标会拒绝配置。[附加规则目标选择器](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/views/profiles/extend/added_rules.dart#L266-L290) · [v0.9.7 发布说明](https://github.com/concord-net/FlClash/releases/tag/v0.9.7)。脚本执行完成后，App 将附加规则放在输出规则列表最前。[规则 patch](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/common/recipe.dart#L487-L500) · App 原文说明为 “Inserted after the script runs, ahead of the profile's rules.”
+- DNS 覆写按字段生效。选中的非空 nameserver 覆写会整体替换服务器列表；「追加系统 DNS」是独立设置。[DNS patch 实现](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/common/recipe.dart#L432-L455)
+- FlClash v0.9.7 提供两个 v6.0.36-concord-js.2 JS 成品：推荐 Smart，Normal 使用 `url-test`。两者仅切换全局自动组及生成的地区/家宽测速组类型；静态 YAML 仍为 `url-test`。内置 Concord 的 smart 组会避开间歇性变慢的成员。[官方 smart-groups 用法](https://github.com/concord-net/concord/blob/75f4014f32e149732979cf167485820199263400/docs/usage.md#smart-groups) · [v0.9.7 发布说明](https://github.com/concord-net/FlClash/releases/tag/v0.9.7)
+- 离线验收使用官方 FlClash v0.9.7 Windows 核心执行 `-t -c <recipe> --document`：两种模式各有 3 个正例（最小配置、地区/家宽、含合成 App 附加规则和 DNS）以 0 warnings 通过；每种模式各 1 个错目标负例被拒绝。读回除预期组 `type` 差异外完全一致；106 个本地 MRS 文件均解码成功。该结果不代表已完成设备导入或连通性验收。
 
 ## Concord JS 扩展适配
 
@@ -75,4 +78,4 @@
 - 本环境未检查：FlClash v0.9.6-pre.4 真实 UI 导入、Android VPN/TUN 行为、经所选代理的真实规则下载、真机连接测试。这些仍是明确的待验收项。
 
 ## JavaScript 扩展入口
-v0.9.6 的 [脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) 和 [配置处理](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66) 支持为普通配置关联脚本。自定义配置跳过脚本。脚本复用现有 FlClash 动态处理逻辑，Concord 真机执行及未知节点、字段尚未验证。
+v0.9.7 的[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/views/profiles/extend/script.dart#L32-L44)与[配置处理](https://github.com/concord-net/FlClash/blob/v0.9.7/lib/providers/actions/setup_profile.dart#L48-L87)支持普通订阅配置关联脚本。扩展入口为 `main(config)`，并复用现有 FlClash 动态处理逻辑。Smart / Normal 两份成品共用动态处理逻辑，仅测速组类型不同；不影响完整 YAML。Concord 真机执行和未知节点、字段尚未验证。

@@ -54,8 +54,8 @@
     {
       "english": "README.en.md",
       "chinese": "README.md",
-      "english_sha256": "d65a94f58c150017bc1eae777148091d067aaa315a55f88fa74545bc84c02449",
-      "chinese_sha256": "fbdfc2eb2e745af769ef689f8480227ba913c659d961bc92a11480963981c623"
+      "english_sha256": "f8d978c98d9b79d249a32245fc2043213631efcb59d911c22eafb15688f39aba",
+      "chinese_sha256": "3c51acb51bf25edc60bc11904c636f099f077602139d26effe014dd94d3ee59a"
     },
     {
       "english": "Sing-box内核系/Karing/README.md",
@@ -222,8 +222,8 @@
     {
       "english": "Concord内核系/FlClash/README.md",
       "chinese": "Concord内核系/FlClash/README.zh-CN.md",
-      "english_sha256": "a9d58ab31939e15e7a31d7b919ee74251c8c35aebaffc565ba6ec7559d5e619c",
-      "chinese_sha256": "824b14307556a919ca688764f814b32e12b838b2861718c8feb21e941f4691c4"
+      "english_sha256": "3c57a5b2b2a62c1a95636c7bb50b145dd7ca45bfa03c369826182ca9f6dba0c6",
+      "chinese_sha256": "2e929993e48b6f60ab2e9e06988d4d2b912ec3b6d6f4d7ef29aa81f953d14929"
     }
   ]
 }

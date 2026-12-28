@@ -94,7 +94,7 @@
   "私有节点 DNS：受限投影与跨端边界": "Private endpoint DNS: restricted projection and client boundaries",
   "Concord 内核系列": "Concord family",
   "首选 JS 覆写，关联后处理内联节点。使用静态 YAML 时填写 Subscribe provider 的 URL，由客户端拉取。": "Use the JS override first for inline nodes after attaching it to a subscription. For the static YAML, set the Subscribe provider URL so the client can fetch the nodes.",
-  "JS 刷新时分类节点并重建策略组。静态 YAML 由 Concord 按配置运行 url-test 与业务选择组。": "The JS override classifies nodes and rebuilds policy groups on refresh. With the static YAML, Concord runs its configured url-test and business selection groups.",
+  "Smart 和常规版 JS 均分类节点并重建策略组。Smart 版默认使用 Concord smart，常规版和静态 YAML 默认使用 url-test。": "Both Smart and Normal JS classify nodes and rebuild policy groups. Smart defaults to Concord smart, while Normal and the static YAML default to url-test.",
   "JS 只投影活动节点 FQDN 的 DNS 提示。静态 YAML 的节点 DNS 和业务 DNS 由自身 DNS 段配置。": "The JS override projects DNS hints for active endpoint FQDNs only. The static YAML configures endpoint and service DNS in its own DNS section.",
   "Node-DNS profile 随 JS 覆写提供，由本地信任设置决定。静态 YAML 使用配置中的 DNS 字段。": "The JS override provides a Node-DNS profile controlled by trusted local settings. The static YAML uses the DNS fields in its configuration."
 }

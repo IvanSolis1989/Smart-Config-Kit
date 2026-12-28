@@ -148,27 +148,27 @@
 
 ### FlClash Concord
 
-产物：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+产物：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **订阅输入 · 内置自动**
   首选 JS 覆写，关联后处理内联节点。使用静态 YAML 时填写 Subscribe provider 的 URL，由客户端拉取。
 
-  `subscription_input` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `subscription_input` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **动态分组 · 内置自动**
-  JS 刷新时分类节点并重建策略组。静态 YAML 由 Concord 按配置运行 url-test 与业务选择组。
+  Smart 和常规版 JS 均分类节点并重建策略组。Smart 版默认使用 Concord smart，常规版和静态 YAML 默认使用 url-test。
 
-  `dynamic_grouping` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `dynamic_grouping` → `runtime_hook`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **节点 DNS 提示 · 内置自动**
   JS 只投影活动节点 FQDN 的 DNS 提示。静态 YAML 的节点 DNS 和业务 DNS 由自身 DNS 段配置。
 
-  `node_dns_hint` → `restricted_projection`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `node_dns_hint` → `restricted_projection`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **可选 Node-DNS sidecar · 内置自动**
   Node-DNS profile 随 JS 覆写提供，由本地信任设置决定。静态 YAML 使用配置中的 DNS 字段。
 
-  `optional_node_dns_sidecar` → `integrated_runtime_profile`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `optional_node_dns_sidecar` → `integrated_runtime_profile`。证据：[FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)、[FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)、[FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 ## Sing-box 内核系列
 

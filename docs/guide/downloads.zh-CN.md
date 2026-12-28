@@ -39,12 +39,12 @@ Smart / Normal SH 二选一，放入教程指定的固定自定义脚本入口�
 
 ## <a id="flclash"></a>FlClash
 
-**v0.9.6 正式版（Concord）** 支持完整配置和 JS 扩展脚本，按用途选择入口。
+**FlClash v0.9.7（Concord）** 普通订阅可关联 Smart / Normal JS（均为 v6.0.36-concord-js.2）：[下载 Smart](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) · [下载 Normal](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)。推荐 Smart；Normal 使用 `url-test`。两者只切换测速组类型，静态 YAML 仍为 `url-test`。App 附加规则使用脚本后的目标（目标缺失会拒绝配置），并置于输出规则列表最前。核心离线检查已通过；真机导入和连通性待验。
 
 - **推荐 JS 扩展**。[下载 Concord JS](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)，在普通配置的扩展设置中关联脚本。[JS 关联教程](../../Concord内核系/FlClash/README.zh-CN.md#js-import)
 - **备选完整配置**。下载 [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)，在本地替换 `proxy-providers.Subscribe.url`，再用「配置 → 添加 → 文件」导入。扩展脚本选「无」。[YAML 导入教程](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md#import)
 
-**v0.9.5（Mihomo）** 可使用下方 JS 覆写或备选 CMFA YAML。该 JS 的 Concord 真机兼容性尚未验证。
+**v0.9.5（Mihomo）** 使用下方 Mihomo JS 覆写或备选 CMFA YAML，与上方 v0.9.7 Concord JS 扩展分属不同内核入口。
 
 [![下载 FlClash JS](../assets/readme/zh-CN/button-flclash-js.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28mihomo%29.js) [![下载 备选 CMFA YAML](../assets/readme/zh-CN/button-cmfa-yaml.svg)](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/Clash%20Meta%20For%20Android/CMFA%28mihomo%29.yaml) [![导入教程](../assets/readme/zh-CN/nav-tutorial.svg)](../../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md)
 

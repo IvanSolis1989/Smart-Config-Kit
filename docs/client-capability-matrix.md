@@ -148,27 +148,27 @@ Artifacts: [FlClash(mihomo).js](../Mihomo%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlC
 
 ### FlClash Concord
 
-Artifacts: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+Artifacts: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **Subscription input · Built-in**
   Use the JS override first for inline nodes after attaching it to a subscription. For the static YAML, set the Subscribe provider URL so the client can fetch the nodes.
 
-  `subscription_input` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `subscription_input` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **Dynamic grouping · Built-in**
-  The JS override classifies nodes and rebuilds policy groups on refresh. With the static YAML, Concord runs its configured url-test and business selection groups.
+  Both Smart and Normal JS classify nodes and rebuild policy groups. Smart defaults to Concord smart, while Normal and the static YAML default to url-test.
 
-  `dynamic_grouping` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `dynamic_grouping` → `runtime_hook`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **Endpoint DNS hints · Built-in**
   The JS override projects DNS hints for active endpoint FQDNs only. The static YAML configures endpoint and service DNS in its own DNS section.
 
-  `node_dns_hint` → `restricted_projection`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `node_dns_hint` → `restricted_projection`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 - **Optional Node-DNS sidecar · Built-in**
   The JS override provides a Node-DNS profile controlled by trusted local settings. The static YAML uses the DNS fields in its configuration.
 
-  `optional_node_dns_sidecar` → `integrated_runtime_profile`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
+  `optional_node_dns_sidecar` → `integrated_runtime_profile`. Evidence: [FlClash(concord).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js), [FlClash(concord-normal).js](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js), [FlClash(concord).yaml](../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)
 
 ## sing-box family
 

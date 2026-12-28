@@ -46,7 +46,9 @@ Choose a client family for **raw downloads, version selection, and import instru
   <a href="docs/guide/downloads.md#mihomo">Clash Party / Clash Verge Rev / Mihomo Party</a> ·
   <a href="docs/guide/downloads.md#mihomo">CMFA / ClashMi</a> ·
   <a href="docs/guide/downloads.md#mihomo">OpenClash</a> ·
-  <a href="Concord内核系/FlClash/README.md">FlClash Concord (JS / YAML)</a> ·
+  <a href="https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js">FlClash Concord Smart JS</a> ·
+  <a href="https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js">FlClash Concord Normal JS</a> ·
+  <a href="Concord内核系/FlClash/README.md">FlClash Concord YAML / guide</a> ·
   <a href="Mihomo内核系/FlClash/README.md">FlClash (JS extension script)</a> ·
   <a href="docs/guide/downloads.md#sing-box">SingBox / Hiddify / HomeProxy</a> ·
   <a href="docs/guide/downloads.md#sing-box">Karing</a> ·

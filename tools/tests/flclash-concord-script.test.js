@@ -13,6 +13,9 @@ const root = path.resolve(__dirname, '../..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n');
 const source = read('Mihomo内核系/FlClash/FlClash(mihomo).js');
 const script = read('Concord内核系/FlClash/FlClash(concord).js');
+const normalScript = read('Concord内核系/FlClash/FlClash(concord-normal).js');
+const smartMode = "const SCKI_CONCORD_GROUP_MODE = 'smart'";
+const normalMode = "const SCKI_CONCORD_GROUP_MODE = 'url-test'";
 
 function load(text = script) {
   const context = vm.createContext({ console: undefined });
@@ -28,15 +31,22 @@ function node(name, server = '203.0.113.11', fields = {}) {
   return { name, server, type: 'trojan', port: 443, password: 'fixture-only', tls: true, ...fields };
 }
 
-test('the standalone Concord script is generated deterministically from the same graph revision', () => {
-  assert.equal(script, renderConcordScript(source));
-  assert.equal(script, renderConcordScript(source.replace(/\n/g, '\r\n')));
-  assert.ok(script.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.`));
+test('both standalone Concord scripts are generated deterministically from the same graph revision', () => {
+  for (const [file, label, mode, option] of [
+    [script, 'Smart', 'smart', smartMode],
+    [normalScript, 'Normal', 'url-test', normalMode],
+  ]) {
+    assert.equal(file, renderConcordScript(source, mode));
+    assert.equal(file, renderConcordScript(source.replace(/\n/g, '\r\n'), mode));
+    assert.ok(file.startsWith(`// FlClash Concord ${label} JavaScript`));
+    assert.ok(file.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.2'`));
+    assert.ok(file.includes(option));
+  }
   assert.equal(manifest.baseline_version, SOURCE_GRAPH_VERSION);
   assert.throws(() => renderConcordScript(source.replace('function main(config)', 'function run(config)')), /source anchor missing/);
 });
 
-test('subscription extension preserves shared routing and confined DNS with Concord-compatible settings', () => {
+test('Normal preserves Mihomo routing and confined DNS with Concord-compatible settings', () => {
   const fixture = {
     proxies: [
       node('KOR 01 Seoul Home x1', 'kr.edge.private.test', { 'client-fingerprint': 'safari' }),
@@ -65,7 +75,7 @@ test('subscription extension preserves shared routing and confined DNS with Conc
     'geox-url': { geoip: 'https://example.test/GeoIP.dat', geosite: 'https://example.test/GeoSite.dat' },
     profile: { tracing: true },
   };
-  const output = run(load(), structuredClone(fixture));
+  const output = run(load(normalScript), structuredClone(fixture));
   const mihomo = run(load(source), structuredClone(fixture));
   assert.deepEqual(output.rules, mihomo.rules);
   assert.deepEqual(output['rule-providers'], mihomo['rule-providers']);
@@ -101,6 +111,59 @@ test('subscription extension preserves shared routing and confined DNS with Conc
     assert.ok(!Object.hasOwn(output, key), key);
   }
   assert.ok(!Object.hasOwn(output.profile, 'tracing'));
+});
+
+test('Smart and Normal differ only in automatic group types, switch modes, and inherit health-check profiles', () => {
+  const fixture = {
+    proxies: [node('KOR 01 Seoul Home x1'), node('HKG 01 x1'), node('USA 01 x1')],
+    'proxy-groups': [{ name: '订阅自动', type: 'url-test', proxies: ['DIRECT'] }],
+    rules: ['MATCH,订阅自动'],
+  };
+  for (const [profile, interval] of [['standard', 300], ['power-save', 900]]) {
+    const withHealth = file => file.replace("const SCKI_HEALTH_CHECK_PROFILE = 'standard'",
+      `const SCKI_HEALTH_CHECK_PROFILE = '${profile}'`);
+    const smart = withHealth(script);
+    const normal = withHealth(normalScript);
+    const baseline = run(load(normal), structuredClone(fixture));
+    const selected = run(load(smart), structuredClone(fixture));
+    assert.deepEqual(run(load(smart.replace(smartMode, normalMode)), structuredClone(fixture)), baseline);
+    assert.deepEqual(run(load(normal.replace(normalMode, smartMode)), structuredClone(fixture)), selected);
+    const groups = selected['proxy-groups'];
+    const smartGroups = groups.filter(group => group.type === 'smart');
+    const smartNames = new Set(smartGroups.map(group => group.name));
+
+    for (const name of ['♻️ 全球自动', '🏡 全球家宽', '🇭🇰 香港节点', '🇯🇵 日韩节点', '🏡 日韩家宽', '🇺🇸 美国节点']) {
+      assert.ok(smartNames.has(name), name);
+    }
+    const byName = new Map(groups.map(group => [group.name, group]));
+    for (const name of ['🏡 香港家宽', '🇹🇼 台湾节点', '🇪🇺 欧洲节点', '订阅自动']) {
+      assert.ok(!byName.has(name), name);
+    }
+    assert.equal(byName.get('🌍 全球节点').type, 'select');
+    assert.equal(byName.get('🤖 AI 服务').type, 'select');
+    assert.ok(groups.every(group => group.type !== 'url-test'));
+
+    for (const group of smartGroups) {
+      assert.equal(group.interval, interval, group.name);
+      assert.equal(group.lazy, true, group.name);
+      group.type = 'url-test';
+    }
+    assert.deepEqual(selected, baseline);
+  }
+});
+
+test('both scripts reject an invalid local Concord group mode before modifying the subscription', () => {
+  const config = {
+    proxies: [node('HKG 01 x1'), node('剩余流量 10G')],
+    'proxy-groups': [{ name: '订阅自动', type: 'url-test', proxies: ['DIRECT'] }],
+    rules: ['MATCH,订阅自动'],
+  };
+  for (const [file, option] of [[script, smartMode], [normalScript, normalMode]]) {
+    const invalid = file.replace(option, "const SCKI_CONCORD_GROUP_MODE = 'fallback'");
+    const input = structuredClone(config);
+    assert.throws(() => load(invalid).main(input), /Invalid SCKI_CONCORD_GROUP_MODE.*url-test.*smart/);
+    assert.deepEqual(input, config);
+  }
 });
 
 test('literal inline providers work and dynamic providers receive an actionable rejection', () => {

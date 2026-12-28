@@ -25,7 +25,7 @@
 | --- | --- |
 | Smart 择路 | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Smart：需 Smart 内核 + LightGBM，消费融合规则集。 |
 | 普通 Mihomo | [Clash Party](../../Mihomo内核系/Clash%20Party/README.md) Normal / [FlClash v0.9.5 的 JS 覆写](../../Mihomo内核系/FlClash/README.zh-CN.md) 使用 url-test 区域组。Clash Verge Rev 默认选 Normal。 |
-| FlClash v0.9.6（Concord） | [JS 扩展优先，完整 YAML 备选](../../Concord内核系/FlClash/README.zh-CN.md)。普通配置可关联脚本，自定义配置跳过脚本。真机兼容性待验证。 |
+| FlClash v0.9.7（Concord） | [Smart / Normal JS](../../Concord内核系/FlClash/README.zh-CN.md)：推荐 Smart；Normal 使用 `url-test`。静态 YAML 仍为 `url-test`。核心离线检查已通过，真机导入/连通性待验。 |
 | Android Mihomo | [CMFA](../../Mihomo内核系/Clash%20Meta%20For%20Android/README.md)：原生 YAML，同步产物，不是规则基准。 |
 | 官方 Meow / meow-rs | [Meow](../../Meow内核系/Meow/README.zh-CN.md)：原生 YAML，先替换节点订阅占位 URL；核心配置校验已通过，官方 Android/iOS 导入与连接待验。 |
 | AEROVE Lite（开发联调） | [AEROVE Lite](../../Meow内核系/Aerove%20Lite/README.zh-CN.md)：JS 覆写，节点先展开；生产 Meow 校验已接线，新分片已通过固定 Rust reader 与 App 原样头部/条目预算检查，固定 APK 全资源重验及真实路由待完成。 |

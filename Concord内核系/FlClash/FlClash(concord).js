@@ -1,11 +1,11 @@
-// FlClash Concord JavaScript 覆写脚本 v6.0.36-concord-js.1 | Build: 2026-12-17
-// FlClash v0.9.6 (Concord) · 普通 URL 或文件配置的扩展脚本 · 动态分组与融合规则
+// FlClash Concord Smart JavaScript 覆写脚本 v6.0.36-concord-js.2 | Build: 2026-12-28
+// FlClash v0.9.7 (Concord) · 普通 URL 或文件配置的扩展脚本 · 动态分组、smart 与融合规则
 // 规则源：rulesets/source/routing-graph.js v6.0.36
 // 变更历史：见 Concord内核系/FlClash/CHANGELOG.md
 // 由 node tools/generate-flclash-concord.js 从 Mihomo内核系/FlClash/FlClash(mihomo).js 生成，请在生成器或上游源中修改。
 // 订阅需要内联 proxies 或纯 type: inline 的 provider payload，远程 provider 需先导出为内联节点。
 
-const VERSION = 'v6.0.36-concord-js.1'
+const VERSION = 'v6.0.36-concord-js.2'
 const GLOBAL_AUTO = '♻️ 全球自动'
 
 // 受信任的本地订阅适配模式：off | policy | adaptive | enhanced | hosts-only。
@@ -15,6 +15,8 @@ const SCKI_SUBSCRIPTION_ADAPTER_PROFILE = 'adaptive'
 const SCKI_MAX_NODE_MULTIPLIER = null
 
 // SCKI local traffic options. Sync restores health/QUIC presets and preserves the explicit local ZeroTier choice.
+// 测速组模式：'smart' 使用 Concord 原生智能组选路，'url-test' 按测速结果选路。本版本默认 'smart'。
+const SCKI_CONCORD_GROUP_MODE = 'smart'
 const SCKI_HEALTH_CHECK_PROFILE = 'standard'
 const SCKI_QUIC_POLICY = 'block-foreign'
 const SCKI_ZEROTIER_PLANET_PROXY = false
@@ -852,14 +854,14 @@ function buildSeaProxies() {
 }
 
 // ================================================================
-//  模块 E：区域组创建（url-test，非 Smart 内核等价写法）
+//  模块 E：构建区域测速组
 // ================================================================
 
 function upsertUrlTestGroup(config, name, proxies) {
   var group = { name: name, type: 'url-test', url: 'https://www.gstatic.com/generate_204', interval: 300, tolerance: 10, lazy: true, proxies: proxies.slice() }
   var idx = config['proxy-groups'].findIndex(function(g) { return g && g.name === name })
   if (idx !== -1) { config['proxy-groups'][idx] = group } else { config['proxy-groups'].push(group) }
-  log(`[${VERSION}] url-test: "${name}" -> ${proxies.length} nodes`)
+  log(`[${VERSION}] ${SCKI_CONCORD_GROUP_MODE}: "${name}" -> ${proxies.length} nodes`)
 }
 
 // ================================================================
@@ -1904,8 +1906,7 @@ function sanitizeFakeIpFilterEntries(list, mode) {
 // ================================================================
 
 function cleanupSubscription(config) {
-  // FlClash: 必须用原地修改（splice/length=0），不能重新赋值（= []）。
-  //    QuickJS ↔ Dart FFI 桥接层：若创建新数组，Dart 端仍持有旧引用 → 修改丢失。
+  // 原地清空订阅组和规则数组，再按基线重建。
   //    旧注释(v5.2.6-normal.1 FIX#26-P0): 4 关键词黑名单无法清除机场模板 → 全量重建。
   var removed = (config['proxy-groups'] || []).length
   if (config['proxy-groups'] && config['proxy-groups'].length > 0) {
@@ -1935,7 +1936,7 @@ function sortProxyGroups(config) {
   bizGroups.sort((a, b) => bizOrder.indexOf(a.name) - bizOrder.indexOf(b.name))
   const smartOrder = [SMART.GLOBAL, GLOBAL_AUTO].concat(Object.values(SMART))
   smartGroups.sort((a, b) => { const ia = smartOrder.indexOf(a.name); const ib = smartOrder.indexOf(b.name); return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib) })
-  // FlClash: 必须原地修改，不能重新赋值（QuickJS FFI 桥接层限制）
+  // 原地写回排序后的分组。
   var globalGroup = null, globalAutoGroup = null, restSmartGroups = []
   for (var s = 0; s < smartGroups.length; s++) {
     if (smartGroups[s].name === SMART.GLOBAL) { globalGroup = smartGroups[s] }
@@ -1957,6 +1958,9 @@ function sortProxyGroups(config) {
 function main(config) {
   if (!config || typeof config !== 'object' || Array.isArray(config)) {
     throw new Error('FlClash Concord: expected a subscription configuration object')
+  }
+  if (SCKI_CONCORD_GROUP_MODE !== 'url-test' && SCKI_CONCORD_GROUP_MODE !== 'smart') {
+    throw new Error("Invalid SCKI_CONCORD_GROUP_MODE: expected 'url-test' or 'smart'")
   }
   var localDefaults = {}
   localDefaults.healthCheckProfile = 'standard'; try { localDefaults.healthCheckProfile = SCKI_HEALTH_CHECK_PROFILE } catch (_) {}
@@ -1991,7 +1995,7 @@ function main(config) {
   })) {
     throw new Error(`[${VERSION}] A rematch node depends on subscription sub-rules; use its original profile or export a plain node subscription`)
   }
-  // Preflight is side-effect free; keep FlClash's source array reference when committing it.
+  // Preflight is side-effect free. Replace subscription entries after validation.
   if (!Array.isArray(config.proxies)) config.proxies = []
   else config.proxies.splice(0, config.proxies.length)
   for (var np = 0; np < nodePlan.proxies.length; np++) config.proxies.push(nodePlan.proxies[np])
@@ -2071,7 +2075,7 @@ function main(config) {
   var activeSmartNames = new Set(config['proxy-groups'].filter(function(g) { return g && g.type === 'url-test' }).map(function(g) { return g.name }))
   activeSmartNames.add('DIRECT'); activeSmartNames.add('REJECT')
   activeSmartNames.add(SMART.GLOBAL)
-  log(`[${VERSION}] Active url-test region groups: ${[...activeSmartNames].filter(function(n) { return n !== 'DIRECT' && n !== 'REJECT' }).join(', ')}`)
+  log(`[${VERSION}] Active business group candidates: ${[...activeSmartNames].filter(function(n) { return n !== 'DIRECT' && n !== 'REJECT' }).join(', ')}`)
 
   injectBusinessGroups(config, activeSmartNames)
   applyMihomoFusedRuleSets(config)
@@ -2083,6 +2087,12 @@ function main(config) {
   SckiTrafficOptions.applyBusinessGroupToggles(config, ruleOptionsEnable, SCKI_SERVICE_TOGGLES)
   applySckiGroupIcons(config)
   sortProxyGroups(config)
+  // 业务候选和测速参数确定后，再切换已生成测速组的组型。
+  if (SCKI_CONCORD_GROUP_MODE === 'smart') {
+    config['proxy-groups'].forEach(function(group) {
+      if (group.type === 'url-test' && activeSmartNames.has(group.name)) group.type = 'smart'
+    })
+  }
   log(`[${VERSION}] Done! Groups: ${config['proxy-groups'].length}, Rules: ${config.rules.length}, Providers: ${Object.keys(config['rule-providers']).length}`)
   return config
 }

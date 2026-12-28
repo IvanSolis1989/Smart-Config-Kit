@@ -15,6 +15,9 @@
 
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.en.md) · [Documentation center](docs/README.md)
 
+## FlClash Concord JS v6.0.36-concord-js.2 (2026-12-28)
+
+- Publish separate Smart and Normal scripts for FlClash 0.9.7. The existing JS download now defaults to Smart. See the [Concord changelog](Concord内核系/FlClash/CHANGELOG.md).
 
 
 ### FlClash Concord JS extension (2026-12-17)
