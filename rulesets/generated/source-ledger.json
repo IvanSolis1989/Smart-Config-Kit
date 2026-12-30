@@ -129716,7 +129716,7 @@
     },
     {
       "path": "tools/generate-stash-from-cmfa.js",
-      "sha256": "f80038395070fc940bc50c92a36aea04ea3b260186d8962c133b02649426dc29",
+      "sha256": "f6e372bad191f9489e1a7ccbe1ae4d7912d2604523c6e5a4f1adc0bf25d7411d",
       "bytes": 9654,
       "text_normalization": "LF"
     },
