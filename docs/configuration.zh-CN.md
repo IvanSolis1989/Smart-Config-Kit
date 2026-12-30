@@ -80,7 +80,7 @@ node tools/configure.js --target 'D:\Configs\local.js' --source 'D:\Configs\new.
 
 ## 策略组图标、Bettbox 开关与自定义节点
 
-三款桌面 JS（Clash Party Smart、Clash Party Normal、FlClash）在脚本前部带 Bettbox 兼容声明，并暴露 `ruleOptionsEnable` 与各业务组开关。关闭 24 个可选业务组之一会移除该专属组及可裁剪规则，并把剩余目标映射到受保护的国内或国外基础组；未显式设为 `false` 时，默认 55 组契约、规则、rule-provider、广告拦截和 `MATCH` 兜底均保持不变。同一批 JS 以及 CMFA、Concord、OpenClash 还会为策略组写入仓库自有 SVG `icon` 元数据；Stash 因其文档字段集不含 `icon` 而不输出。
+三款桌面 JS（Clash Party Smart、Clash Party Normal、FlClash）在脚本前部带 Bettbox 兼容声明，并暴露 `ruleOptionsEnable` 与各业务组开关。关闭 24 个可选业务组之一会移除该专属组及可裁剪规则，并把剩余目标映射到受保护的国内或国外基础组；未显式设为 `false` 时，默认 55 组契约、规则、rule-provider、广告拦截和 `MATCH` 兜底均保持不变。策略组名称保留 emoji 前缀，例如 🌍 全球节点、🏡 全球家宽。
 
 在桌面 JS 中增加自建出站时，在脚本顶部 `SCKI_CUSTOM_PROXIES` 数组填写标准 Mihomo proxy 对象（`name`、`type`、`server`、`port` 及协议字段）。与订阅节点、保留组或 `DIRECT`/`REJECT` 重名时自动加 `自建-` 前缀；数组内部重名会在写入前拒绝。生成 `🧩 自建节点` 组并加入 `🌍 全球节点`。设置 `SCKI_CHAIN_PROXY = true` 或在配置页选择**链式代理**后，自定义节点通过自动生成的 `🔗 链式中转` 组拨号，该组从订阅节点中选择；没有订阅节点时跳过链式，自定义节点保留自身 `dialer-proxy`。IP 版本选项只向订阅节点写入 `ip-version: ipv4-prefer` 或 `ipv6-prefer`，不含自定义节点与内置出站；同时选择 IPv4 与 IPv6 优先时按 `off` 处理。
 

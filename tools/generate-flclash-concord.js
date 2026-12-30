@@ -12,8 +12,8 @@ const VARIANTS = {
   'url-test': { label: 'Normal', output: 'Concord内核系/FlClash/FlClash(concord-normal).js' },
 };
 const CHANGELOG = 'Concord内核系/FlClash/CHANGELOG.md';
-const VERSION = `${SOURCE_GRAPH_VERSION}-concord-js.2`;
-const BUILD = '2026-12-28';
+const VERSION = `${SOURCE_GRAPH_VERSION}-concord-js.3`;
+const BUILD = '2026-12-30';
 
 const lf = source => source.replace(/\r\n/g, '\n');
 

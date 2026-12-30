@@ -2,6 +2,10 @@
 
 > JavaScript extension and complete YAML profile for FlClash with the Concord core.
 
+## v6.0.36-concord-js.3 / v6.0.36-concord.7 (2026-12-30)
+
+- Smart、Normal 和完整 YAML 均使用原组名开头的 emoji，取消附加的 SVG 图标。默认组选路模式、成员顺序与规则引用保持不变。
+
 ## v6.0.36-concord-js.2 (2026-12-28)
 
 - The existing `FlClash(concord).js` download now defaults to Concord Smart for Global Auto and populated regional and residential groups. Choose `FlClash(concord-normal).js` for the previous `url-test` behavior.

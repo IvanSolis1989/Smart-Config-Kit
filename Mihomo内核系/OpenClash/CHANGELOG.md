@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## v6.0.36-oc-normal.36 / v6.0.36-oc-smart.37 (2026-12-30)
+
+- 两版覆写脚本均保留业务组和动态区域组的原有 emoji 前缀，取消 Ruby 在重建组后附加远程 SVG 的步骤。
+
 ## v6.0.36-oc-normal.35 / v6.0.36-oc-smart.36 (2026-12-16)
 - ★ WECHAT-PROCESS：从 `rulesets/supplemental/clash/local-process-direct.list` 移除 Windows `Weixin.exe` / `WeChatAppEx.exe` / `WeChat.exe` 的三条强制 DIRECT 进程规则；微信流量现在按普通规则匹配（保留早期精确 DIRECT 例外、广告守卫，然后进入 `🏠 国内网站`、`📺 国内流媒体`、`📥 下载更新`、`🌐 国外网站` 等业务组），可由分组选择或本地覆写控制出口。
 - ★ TESTS/DOCS：更新 Issue #187 微信下载回归与 Clash Party Q9 / DNS 验证指南，记录微信进程不再强制直连；其余进程规则、55 组契约、分段 ID 与融合 provider/规则数不变。

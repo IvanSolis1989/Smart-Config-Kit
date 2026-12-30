@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
-const { CATALOG } = require('../lib/group-icons');
+const { BIZ, GLOBAL_SELECTOR } = require('../../rulesets/source/routing-graph');
 const root = path.resolve(__dirname, '../..');
 const jsTargets = [
   'Mihomo内核系/Clash Party/ClashParty(mihomo-smart).js',
@@ -34,31 +34,50 @@ function run(target, mutate = '', input = fixture()) {
   const output = plain(vm.runInContext('main(input)', context));
   return { context, output };
 }
-test('all Mihomo JS adapters expose Bettbox-compatible metadata and repository group icons', () => {
+test('adapters use the original emoji names without overriding them with SVG group icons', () => {
+  const groupNames = [
+    GLOBAL_SELECTOR.name, GLOBAL_SELECTOR.automatic, ...GLOBAL_SELECTOR.regions,
+    ...GLOBAL_SELECTOR.residential, ...Object.values(BIZ),
+  ].sort();
+  const allNames = [...groupNames, '🛰️ ZeroTier 根节点', '🧩 自建节点', '🔗 链式中转'].sort();
   for (const target of jsTargets) {
     const source = read(target);
     assert.match(source.slice(0, 2000), /Compatible_With_Bettbox/, target);
-    const { context, output } = run(target);
-    const metadata = JSON.parse(vm.runInContext('JSON.stringify({options:ruleOptionsEnable,icons:serviceConfigs.filter(function(item){return typeof item.name === "string" && typeof item.icon === "string"}).map(function(item){return item.name}),policyGroupOptions:Compatible_With_Bettbox.policyGroupOptions})', context));
+    const { context } = run(target);
+    const metadata = plain(vm.runInContext('({options:ruleOptionsEnable, services:serviceConfigs, policyGroupOptions:Compatible_With_Bettbox.policyGroupOptions})', context));
     assert.ok(metadata.policyGroupOptions.includes('🤖 AI 服务'));
     assert.ok(metadata.policyGroupOptions.includes('📺 国内流媒体'));
     assert.ok(!metadata.policyGroupOptions.includes('🐟 漏网之鱼'));
     assert.ok(!metadata.policyGroupOptions.includes('🛑 广告拦截'));
-    assert.equal(metadata.icons.length, CATALOG.length);
+    assert.deepEqual(metadata.services.map(item => item.name).sort(), allNames, target);
+    assert.ok(metadata.services.every(item => item.icon === ''), target);
     assert.equal(metadata.options['节点IPv4优先'], false);
     assert.equal(metadata.options['节点IPv6优先'], false);
     assert.equal(metadata.options['订阅Node-DNS增强'], false);
     assert.equal(metadata.options['链式代理'], false);
-    for (const group of output['proxy-groups']) assert.match(group.icon, /\/docs\/assets\/group-icons\/.+\.svg\?scki=v/, `${target}: ${group.name}`);
+  }
+  for (const target of [...jsTargets, 'Concord内核系/FlClash/FlClash(concord).js',
+    'Concord内核系/FlClash/FlClash(concord-normal).js', 'Meow内核系/Aerove Lite/AeroveLite(meow).js']) {
+    const { output } = run(target);
+    const groups = output['proxy-groups'];
+    for (const name of ['🌍 全球节点', '🇭🇰 香港节点', '🤖 AI 服务', '🧑‍💼 会议协作', 'Ⓜ️ 微软服务']) {
+      assert.ok(groups.some(group => group.name === name), `${target}: ${name}`);
+    }
+    for (const group of groups) {
+      assert.ok(allNames.includes(group.name), `${target}: ${group.name}`);
+      assert.equal(Object.hasOwn(group, 'icon'), false, `${target}: ${group.name}`);
+    }
   }
   for (const relative of ['Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml', 'Concord内核系/FlClash/FlClash(concord).yaml']) {
     const text = read(relative);
-    assert.equal((text.match(/^  icon: "https:\/\/raw\.githubusercontent\.com\/IvanSolis1989\/Smart-Config-Kit\/main\/docs\/assets\/group-icons\//gm) || []).length, 56, relative);
+    const names = Array.from(text.matchAll(/^(?:- |  )name: '([^']+)'/gm), match => match[1]);
+    assert.deepEqual(names.sort(), groupNames, relative);
+    assert.doesNotMatch(text, /^  icon:/m, relative);
   }
   for (const relative of ['Mihomo内核系/OpenClash/OpenClash(mihomo).sh', 'Mihomo内核系/OpenClash/OpenClash(mihomo-smart).sh']) {
     const text = read(relative);
-    assert.match(text, /SCKI_GROUP_ICONS = \{/);
-    assert.match(text, /group\["icon"\] = icon if icon/);
+    assert.doesNotMatch(text, /SCKI_GROUP_ICONS|group\["icon"\] =|\/group-icons\//, relative);
+    assert.match(text, /🌍 全球节点.*♻️ 全球自动/, relative);
   }
 });
 test('Bettbox service toggles remove groups and retarget rules to direct or international fallbacks', () => {
@@ -105,10 +124,10 @@ test('custom nodes, collision renaming and chain relay work in all desktop JS ad
     assert.ok(output.proxies.slice(0, 2).every(proxy => proxy['ip-version'] === 'ipv4-prefer'), target);
     const chain = output['proxy-groups'].find(group => group.name === '🔗 链式中转');
     assert.deepEqual(chain.proxies, ['香港 HK 01', '美国 US 01'], target);
-    assert.ok(chain.icon, target);
+    assert.equal(Object.hasOwn(chain, 'icon'), false, target);
     const customGroup = output['proxy-groups'].find(group => group.name === '🧩 自建节点');
     assert.deepEqual(customGroup.proxies, customNames, target);
-    assert.ok(customGroup.icon, target);
+    assert.equal(Object.hasOwn(customGroup, 'icon'), false, target);
     const global = output['proxy-groups'].find(group => group.name === '🌍 全球节点');
     assert.ok(global.proxies.includes('🧩 自建节点') && global.proxies.includes('🔗 链式中转'), target);
   }

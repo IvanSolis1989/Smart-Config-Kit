@@ -31,7 +31,7 @@
 
 本仓库不提供节点或订阅。模板中的 `proxy-providers.Subscribe.url` 是不可用的占位地址，先替换为自己的 Clash 格式节点订阅。原文件不能直接启动，也不能将仓库模板 URL 当成个人可运行配置。
 
-本仓库当前生成 v6.0.36-meow.24（Build 2026-12-16，基线 v6.0.36）；上游 meow-rs 最新为 v0.31.3（2026-12-15）。官方 Android GitHub v1.0.11 内嵌 meow-rs v0.29.0。iOS/tvOS App Store 2.0 内嵌 v0.21.2，新增 Apple TV 配置同步和定时刷新。按实际安装渠道和版本使用对应说明，详见 [REFERENCE](REFERENCE-meow-rs.zh-CN.md)。
+原生 YAML 为 v6.0.36-meow.20（Build 2026-12-16，基线 v6.0.36）；AEROVE Lite 脚本为 v6.0.36-meow.25（Build 2026-12-30）。2026-12-30 核对了上游 meow-rs v0.34.1 的发布说明。官方 Android GitHub v1.0.11 内嵌 meow-rs v0.29.0。iOS/tvOS App Store 2.0 内嵌 v0.21.2，新增 Apple TV 配置同步和定时刷新。按实际安装渠道和版本使用对应说明，详见 [REFERENCE](REFERENCE-meow-rs.zh-CN.md)。
 
 ## 导入步骤
 

@@ -1,5 +1,7 @@
 # Mihomo (MetaCubeX) 官方配置文档参考
 
+> 2026-12-30 复核。[Clash Party v2.0.6](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6) 调整了代理组加载与刷新。[Mihomo v1.19.36](https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36) 的[代理组 `icon` 字段](https://wiki.metacubex.one/config/proxy-groups/#icon)将图标信息单独传给前端。两版脚本均在 `name` 中保留 emoji，省略图片地址。
+
 [English](REFERENCE-mihomo-wiki.md) | **简体中文**
 
 

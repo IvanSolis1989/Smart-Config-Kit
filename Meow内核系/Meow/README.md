@@ -30,7 +30,7 @@ Download [Meow(meow).yaml](Meow%28meow%29.yaml). Official clients use native YAM
 
 This repository does not provide nodes or subscriptions. `proxy-providers.Subscribe.url` is an unusable placeholder; replace it with your own Clash-format node subscription. The original file cannot start as-is, and the repository template URL is not a runnable personal configuration.
 
-This repository generates v6.0.36-meow.24 (build 2026-12-16, baseline v6.0.36); upstream meow-rs latest is v0.31.3 (2026-12-15). The official Android GitHub release v1.0.11 embeds meow-rs v0.29.0. The iOS/tvOS App Store 2.0 release embeds v0.21.2 and adds Apple TV configuration transfer and scheduled refresh. Check the installation channel and build before applying version-specific instructions. See [REFERENCE](REFERENCE-meow-rs.md).
+The native YAML is v6.0.36-meow.20 (build 2026-12-16, baseline v6.0.36); the AEROVE Lite script is v6.0.36-meow.25 (build 2026-12-30). The upstream release notes reviewed on 2026-12-30 cover meow-rs v0.34.1. The official Android GitHub release v1.0.11 embeds meow-rs v0.29.0. The iOS/tvOS App Store 2.0 release embeds v0.21.2 and adds Apple TV configuration transfer and scheduled refresh. Check the installation channel and build before applying version-specific instructions. See [REFERENCE](REFERENCE-meow-rs.md).
 
 ## Import steps
 

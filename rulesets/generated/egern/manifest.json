@@ -3,7 +3,7 @@
   "generator": "tools/generate-egern-from-cmfa.js",
   "asset_revision": "v6.0.36",
   "source": {
-    "cmfa_sha256": "3ba8f01965dc5d37e151fdbbe3a9ce74ce80dd062472b2176cbf69b1241a94d4",
+    "cmfa_sha256": "c2157971359d8d94a06e0ad05547b979169f2ed86f43a8f0ef73091427a19742",
     "routing_graph_sha256": "6d1de1142dd8c644271aaf7790a8a24dae86261dfefb1924012a1c7491c33426",
     "cmfa_provider_count": 148,
     "cmfa_rule_count": 167

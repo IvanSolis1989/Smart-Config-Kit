@@ -1,8 +1,8 @@
 # ================================================================
-# Stash Smart v6.0.36-stash.32 - Stash (Clash Premium) 配置
-# Build: 2026-12-16
+# Stash Smart v6.0.36-stash.33 - Stash (Clash Premium) 配置
+# Build: 2026-12-30
 # 架构：由 CMFA 自动裁剪生成；22 url-test 区域组（11 全部 + 11 家宽）+ 33 业务策略组 + 148 融合 rule-providers / 167 rules（源 525/1028）
-# 规则源：rulesets/source/routing-graph.js v6.0.36 / 派生：CMFA v6.0.36-cmfa.32
+# 规则源：rulesets/source/routing-graph.js v6.0.36 / 派生：CMFA v6.0.36-cmfa.33
 # 生成：node tools/generate-stash-from-cmfa.js（禁止手工修改 独立内核系/Stash/Stash.yaml）
 # 变更历史：见 `独立内核系/Stash/CHANGELOG.md`
 # 注意：Stash 不支持 Mihomo Smart + LightGBM；本产物使用 url-test 区域组

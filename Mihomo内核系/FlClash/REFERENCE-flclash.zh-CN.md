@@ -1,5 +1,7 @@
 # FlClash 参考文档
 
+> 2026-12-30 复核。[FlClash v0.9.7](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) 使用 Concord，缺少规则目标时会拒绝配置。Mihomo 与 Concord 适配保留相同的 emoji 组名，省略远程组图标。详见 [Concord 参考](../../Concord内核系/FlClash/REFERENCE-concord.zh-CN.md)。
+
 [English](REFERENCE-flclash.md) | **简体中文**
 
 > 2026-12-17 复核：[v0.9.6](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) 使用 Concord，保留 JS 扩展。[脚本选择页](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44)关联脚本，[配置执行流程](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66)应用扩展。完整 YAML 作为配置导入，扩展选「无」。Mihomo 脚本的 Concord 真机兼容性尚未验证。下方历次记录对应当时版本。

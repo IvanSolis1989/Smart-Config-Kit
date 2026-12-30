@@ -1,5 +1,7 @@
 # Concord / FlClash 参考
 
+> 2026-12-30 复核。v6.0.36-concord-js.3 的 Smart 和 Normal 均通过本地 FlClash 内核检查。两版加载后的组名均保留 emoji，未附加远程 SVG，规则引用不存在的组时均按预期拒绝。未验证真机导入与连通性。
+
 ## FlClash v0.9.7 正式版（2026-12-28 复核）
 
 - [v0.9.7 发布页](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) 是当前 Concord 入口。已核对 App tag `d488ab617865816df06690b39a98f5a14c9b7f46`；内置 Concord 源码固定在 `75f4014f32e149732979cf167485820199263400`。

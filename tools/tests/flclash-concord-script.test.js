@@ -39,7 +39,7 @@ test('both standalone Concord scripts are generated deterministically from the s
     assert.equal(file, renderConcordScript(source, mode));
     assert.equal(file, renderConcordScript(source.replace(/\n/g, '\r\n'), mode));
     assert.ok(file.startsWith(`// FlClash Concord ${label} JavaScript`));
-    assert.ok(file.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.2'`));
+    assert.ok(file.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.3'`));
     assert.ok(file.includes(option));
   }
   assert.equal(manifest.baseline_version, SOURCE_GRAPH_VERSION);

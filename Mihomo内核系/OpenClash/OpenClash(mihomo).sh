@@ -2,8 +2,8 @@
 . /usr/share/openclash/log.sh
 
 # ============================================================================
-# Clash Smart v6.0.36-oc-normal.35 — OpenClash 覆写脚本（非 Smart 内核 / url-test 区域组）
-# Build: 2026-12-16
+# Clash Smart v6.0.36-oc-normal.36 — OpenClash 覆写脚本（非 Smart 内核 / url-test 区域组）
+# Build: 2026-12-30
 # ============================================================================
 # 定位：与同目录 OpenClash(mihomo-smart).sh 规则 100% 等价的「非 Smart 内核」版本。
 #       两者唯一区别：22 个区域组（11 全部 + 11 家宽）从 type: smart（uselightgbm）换成 type: url-test。
@@ -26,7 +26,7 @@
 
 
 
-VERSION_TAG="v6.0.36-oc-normal.35"
+VERSION_TAG="v6.0.36-oc-normal.36"
 CONFIG_FILE="$1"
 LOG_FILE="/tmp/openclash.log"
 SCKI_DEFAULT_HEALTH_CHECK_PROFILE="standard"
@@ -2069,7 +2069,7 @@ cat > "$RUBY_SCRIPT" << 'RUBY_EOF'
 require 'yaml'
 require 'digest'
 
-VERSION = "v6.0.36-oc-normal.35"
+VERSION = "v6.0.36-oc-normal.36"
 
 STATUS_LOG = ARGV[2]
 def status(msg); File.open(STATUS_LOG, 'a') { |f| f.puts(msg) }; end
@@ -3135,69 +3135,6 @@ status "[region] 🏡 全球家宽: #{home_all_members.uniq.size} nodes"
 # 与 full 版唯一区别：type/uselightgbm/strategy/collectdata 替换为经典 url-test 字段集
 # 其余字段（url/interval/tolerance/lazy）完全保持一致，确保行为可比
 # ---------------------------------------------------------------
-# >>> SCKI GROUP ICONS: BEGIN — generated from tools/lib/group-icons.js; do not edit in adapters.
-SCKI_GROUP_ICONS = {
-  "🌍 全球节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global.svg?scki=v6.0.36",
-  "🏡 全球家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global-home.svg?scki=v6.0.36",
-  "🇭🇰 香港节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk.svg?scki=v6.0.36",
-  "🏡 香港家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk-home.svg?scki=v6.0.36",
-  "🇹🇼 台湾节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw.svg?scki=v6.0.36",
-  "🏡 台湾家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw-home.svg?scki=v6.0.36",
-  "🇸🇬 狮城节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg.svg?scki=v6.0.36",
-  "🏡 狮城家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg-home.svg?scki=v6.0.36",
-  "🇯🇵 日韩节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr.svg?scki=v6.0.36",
-  "🏡 日韩家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr-home.svg?scki=v6.0.36",
-  "🌏 亚太节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac.svg?scki=v6.0.36",
-  "🏡 亚太家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac-home.svg?scki=v6.0.36",
-  "🇺🇸 美国节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us.svg?scki=v6.0.36",
-  "🏡 美国家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us-home.svg?scki=v6.0.36",
-  "🇪🇺 欧洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu.svg?scki=v6.0.36",
-  "🏡 欧洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu-home.svg?scki=v6.0.36",
-  "🌎 美洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas.svg?scki=v6.0.36",
-  "🏡 美洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas-home.svg?scki=v6.0.36",
-  "🌍 非洲节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa.svg?scki=v6.0.36",
-  "🏡 非洲家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa-home.svg?scki=v6.0.36",
-  "🌏 其他节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other.svg?scki=v6.0.36",
-  "🏡 其他家宽" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other-home.svg?scki=v6.0.36",
-  "♻️ 全球自动" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/auto.svg?scki=v6.0.36",
-  "🤖 AI 服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ai.svg?scki=v6.0.36",
-  "💰 加密货币" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/crypto.svg?scki=v6.0.36",
-  "🏦 金融支付" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/payments.svg?scki=v6.0.36",
-  "💬 即时通讯" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/im.svg?scki=v6.0.36",
-  "📱 社交媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/social.svg?scki=v6.0.36",
-  "🧑‍💼 会议协作" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/work.svg?scki=v6.0.36",
-  "📺 国内流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cnmedia.svg?scki=v6.0.36",
-  "🎵 TikTok" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tiktok.svg?scki=v6.0.36",
-  "🎥 Netflix" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/netflix.svg?scki=v6.0.36",
-  "🎬 Disney+" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/disney.svg?scki=v6.0.36",
-  "📡 HBO/Max" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hbo.svg?scki=v6.0.36",
-  "📺 Hulu" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hulu.svg?scki=v6.0.36",
-  "🎬 Prime Video" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/primevideo.svg?scki=v6.0.36",
-  "📹 YouTube" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/youtube.svg?scki=v6.0.36",
-  "🎵 音乐流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/music.svg?scki=v6.0.36",
-  "🇭🇰 香港流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-hk.svg?scki=v6.0.36",
-  "🇹🇼 台湾流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-tw.svg?scki=v6.0.36",
-  "🇯🇵 日韩流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-jpkr.svg?scki=v6.0.36",
-  "🇪🇺 欧洲流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-eu.svg?scki=v6.0.36",
-  "🌐 其他国外流媒体" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-other.svg?scki=v6.0.36",
-  "🕹️ 国内游戏" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-cn.svg?scki=v6.0.36",
-  "🎮 国外游戏" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-intl.svg?scki=v6.0.36",
-  "🔍 Google 服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/google.svg?scki=v6.0.36",
-  "🔧 工具与服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tools.svg?scki=v6.0.36",
-  "Ⓜ️ 微软服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/microsoft.svg?scki=v6.0.36",
-  "🍎 苹果服务" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apple.svg?scki=v6.0.36",
-  "📥 下载更新" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/download.svg?scki=v6.0.36",
-  "🛰️ BT/PT Tracker" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tracker.svg?scki=v6.0.36",
-  "🏠 国内网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cn-site.svg?scki=v6.0.36",
-  "🚫 受限网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/gfw.svg?scki=v6.0.36",
-  "🌐 国外网站" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/intl-site.svg?scki=v6.0.36",
-  "🐟 漏网之鱼" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/final.svg?scki=v6.0.36",
-  "🛑 广告拦截" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ads.svg?scki=v6.0.36",
-  "🛰️ ZeroTier 根节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/zerotier.svg?scki=v6.0.36",
-  "🧩 自建节点" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/custom.svg?scki=v6.0.36",
-  "🔗 链式中转" => "https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/chain.svg?scki=v6.0.36"
-}.freeze
-# <<< SCKI GROUP ICONS: END
 def make_smart_group(name, health_profile:, proxies_filter_mode:, explicit_proxies: nil)
   g = {
     "name"               => name,
@@ -3282,10 +3219,6 @@ end
 # 🌍 全球节点移至最前，业务组居中，其余区域组兜底（smart_groups 首个元素即 🌍 全球节点）
 global_groups, region_groups = smart_groups.partition { |group| ["🌍 全球节点", "♻️ 全球自动"].include?(group["name"]) }
 config["proxy-groups"] = global_groups + override_biz_groups + region_groups
-config["proxy-groups"].each do |group|
-  icon = SCKI_GROUP_ICONS[group["name"]]
-  group["icon"] = icon if icon && !group.key?("icon")
-end
 
 # 清空并重建 rule-providers 和 rules
 config["rule-providers"] = override["rule-providers"] if override["rule-providers"]

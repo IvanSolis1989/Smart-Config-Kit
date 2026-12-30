@@ -1,6 +1,8 @@
 <a id="flclash-参考文档"></a>
 # FlClash reference
 
+> Reviewed 2026-12-30. [FlClash v0.9.7](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) uses Concord and rejects missing rule targets. The Mihomo and Concord adapters keep the same emoji-prefixed group names and omit remote group icons. See the [Concord reference](../../Concord内核系/FlClash/REFERENCE-concord.md).
+
 **English** | [简体中文](REFERENCE-flclash.zh-CN.md)
 
 > Reviewed 2026-12-17: [v0.9.6](https://github.com/concord-net/FlClash/releases/tag/v0.9.6) uses Concord and retains JS extensions. The [script selector](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/views/profiles/extend/script.dart#L32-L44) associates a script; [profile setup](https://github.com/concord-net/FlClash/blob/v0.9.6/lib/providers/actions/setup_profile.dart#L28-L66) applies it. Import complete YAML as a profile with extension None. The Mihomo script's on-device Concord compatibility remains unverified. Earlier dated notes describe historical releases.

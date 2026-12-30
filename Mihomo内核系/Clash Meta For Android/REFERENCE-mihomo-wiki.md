@@ -1,6 +1,8 @@
 <a id="mihomo-metacubex-官方配置文档参考"></a>
 # Mihomo (MetaCubeX) official-configuration reference
 
+> Reviewed 2026-12-30. [CMFA v2.11.39](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39) updates dependencies and retries failed scheduled profile updates. The YAML keeps the full emoji-prefixed `name` for all group references and omits the optional [group `icon`](https://wiki.metacubex.one/config/proxy-groups/#icon).
+
 **English** | [简体中文](REFERENCE-mihomo-wiki.zh-CN.md)
 
 

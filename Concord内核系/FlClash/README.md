@@ -4,9 +4,11 @@ For **FlClash v0.9.7 (Concord)**, use the JavaScript extension with a regular su
 
 [![Downloads](../../docs/assets/readme/nav-downloads.svg)](../../docs/guide/downloads.md#flclash) [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [![Validation](../../docs/assets/readme/nav-verify.svg)](../../docs/guide/dns-and-verification.md#verification)
 [JS setup](#js-import) · [Download YAML](#download) · [Import YAML](#import) · [Verification](#verification) · [FAQ](#faq) · [Advanced](#advanced)
-> Smart JS: `FlClash(concord).js` · **v6.0.36-concord-js.2**.
-> Normal JS: `FlClash(concord-normal).js` · **v6.0.36-concord-js.2**.
-> Complete YAML: `FlClash(concord).yaml` · **v6.0.36-concord.6** · Build: 2026-12-16. Source: `rulesets/source/routing-graph.js` v6.0.36. See [CHANGELOG](CHANGELOG.md) and the [Concord reference](REFERENCE-concord.md).
+> Smart JS: `FlClash(concord).js` · **v6.0.36-concord-js.3**.
+> Normal JS: `FlClash(concord-normal).js` · **v6.0.36-concord-js.3**.
+> Complete YAML: `FlClash(concord).yaml` · **v6.0.36-concord.7** · Build: 2026-12-30. Source: `rulesets/source/routing-graph.js` v6.0.36. See [CHANGELOG](CHANGELOG.md) and the [Concord reference](REFERENCE-concord.md).
+
+Policy group names retain their emoji prefixes, including 🌍 全球节点 and ♻️ 全球自动.
 <a id="js-import"></a>
 ## Recommended JavaScript extension
 [Download Smart JS: FlClash(concord).js](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) · [Download Normal JS: FlClash(concord-normal).js](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)

@@ -177,9 +177,9 @@ var SckiTrafficOptions = (function() {
     if (chainEnabled && !chainApplied) console.log('[SCKI] Chain proxy requires subscription nodes; custom nodes keep their own dialer-proxy');
     for (var i = 0; i < prepared.proxies.length; i++) config.proxies.push(prepared.proxies[i]);
     if (chainApplied) {
-      config['proxy-groups'].push({ name: chainGroupName, type: 'select', proxies: subscriptionNames.slice(), icon: options.chainIcon });
+      config['proxy-groups'].push({ name: chainGroupName, type: 'select', proxies: subscriptionNames.slice() });
     }
-    config['proxy-groups'].push({ name: customGroupName, type: 'select', proxies: prepared.names.slice(), icon: options.customIcon });
+    config['proxy-groups'].push({ name: customGroupName, type: 'select', proxies: prepared.names.slice() });
     return { installed: true, count: prepared.names.length, customGroupName: customGroupName, chainGroupName: chainApplied ? chainGroupName : null, chainApplied: chainApplied };
   }
 

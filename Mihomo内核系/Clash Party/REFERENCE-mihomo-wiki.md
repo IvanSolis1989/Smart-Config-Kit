@@ -1,6 +1,8 @@
 <a id="mihomo-metacubex-官方配置文档参考"></a>
 # Mihomo (MetaCubeX) official-configuration reference
 
+> Reviewed 2026-12-30. [Clash Party v2.0.6](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6) updates group loading and refresh. With [Mihomo v1.19.36](https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36), the [group `icon` field](https://wiki.metacubex.one/config/proxy-groups/#icon) supplies separate metadata for front ends. Both scripts keep the emoji in `name` and omit the image URL.
+
 **English** | [简体中文](REFERENCE-mihomo-wiki.zh-CN.md)
 
 

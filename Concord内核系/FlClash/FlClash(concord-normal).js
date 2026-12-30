@@ -1,11 +1,11 @@
-// FlClash Concord Normal JavaScript 覆写脚本 v6.0.36-concord-js.2 | Build: 2026-12-28
+// FlClash Concord Normal JavaScript 覆写脚本 v6.0.36-concord-js.3 | Build: 2026-12-30
 // FlClash v0.9.7 (Concord) · 普通 URL 或文件配置的扩展脚本 · 动态分组、url-test 与融合规则
 // 规则源：rulesets/source/routing-graph.js v6.0.36
 // 变更历史：见 Concord内核系/FlClash/CHANGELOG.md
 // 由 node tools/generate-flclash-concord.js 从 Mihomo内核系/FlClash/FlClash(mihomo).js 生成，请在生成器或上游源中修改。
 // 订阅需要内联 proxies 或纯 type: inline 的 provider payload，远程 provider 需先导出为内联节点。
 
-const VERSION = 'v6.0.36-concord-js.2'
+const VERSION = 'v6.0.36-concord-js.3'
 const GLOBAL_AUTO = '♻️ 全球自动'
 
 // 受信任的本地订阅适配模式：off | policy | adaptive | enhanced | hosts-only。
@@ -43,72 +43,69 @@ const ruleOptionsEnable = {
   '链式代理': typeof SCKI_CHAIN_PROXY !== 'undefined' && SCKI_CHAIN_PROXY === true,
 };
 // >>> SCKI GROUP ICONS: BEGIN — generated from tools/lib/group-icons.js; do not edit in adapters.
-var SCKI_GROUP_ICON_REVISION = "v6.0.36";
 var serviceConfigs = [
-  {"name":"🌍 全球节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global.svg?scki=v6.0.36"},
-  {"name":"🏡 全球家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/global-home.svg?scki=v6.0.36"},
-  {"name":"🇭🇰 香港节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk.svg?scki=v6.0.36"},
-  {"name":"🏡 香港家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hk-home.svg?scki=v6.0.36"},
-  {"name":"🇹🇼 台湾节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw.svg?scki=v6.0.36"},
-  {"name":"🏡 台湾家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tw-home.svg?scki=v6.0.36"},
-  {"name":"🇸🇬 狮城节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg.svg?scki=v6.0.36"},
-  {"name":"🏡 狮城家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/sg-home.svg?scki=v6.0.36"},
-  {"name":"🇯🇵 日韩节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr.svg?scki=v6.0.36"},
-  {"name":"🏡 日韩家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/jpkr-home.svg?scki=v6.0.36"},
-  {"name":"🌏 亚太节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac.svg?scki=v6.0.36"},
-  {"name":"🏡 亚太家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apac-home.svg?scki=v6.0.36"},
-  {"name":"🇺🇸 美国节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us.svg?scki=v6.0.36"},
-  {"name":"🏡 美国家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/us-home.svg?scki=v6.0.36"},
-  {"name":"🇪🇺 欧洲节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu.svg?scki=v6.0.36"},
-  {"name":"🏡 欧洲家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/eu-home.svg?scki=v6.0.36"},
-  {"name":"🌎 美洲节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas.svg?scki=v6.0.36"},
-  {"name":"🏡 美洲家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/americas-home.svg?scki=v6.0.36"},
-  {"name":"🌍 非洲节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa.svg?scki=v6.0.36"},
-  {"name":"🏡 非洲家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/africa-home.svg?scki=v6.0.36"},
-  {"name":"🌏 其他节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other.svg?scki=v6.0.36"},
-  {"name":"🏡 其他家宽","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/other-home.svg?scki=v6.0.36"},
-  {"name":"♻️ 全球自动","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/auto.svg?scki=v6.0.36"},
-  {"name":"🤖 AI 服务","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ai.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"💰 加密货币","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/crypto.svg?scki=v6.0.36"},
-  {"name":"🏦 金融支付","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/payments.svg?scki=v6.0.36"},
-  {"name":"💬 即时通讯","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/im.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"📱 社交媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/social.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🧑‍💼 会议协作","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/work.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"📺 国内流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cnmedia.svg?scki=v6.0.36","policyGroup":true,"fallback":"🏠 国内网站"},
-  {"name":"🎵 TikTok","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tiktok.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🎥 Netflix","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/netflix.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🎬 Disney+","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/disney.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"📡 HBO/Max","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hbo.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"📺 Hulu","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/hulu.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🎬 Prime Video","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/primevideo.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"📹 YouTube","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/youtube.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🎵 音乐流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/music.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🇭🇰 香港流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-hk.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🇹🇼 台湾流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-tw.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🇯🇵 日韩流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-jpkr.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🇪🇺 欧洲流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-eu.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🌐 其他国外流媒体","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/stream-other.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🕹️ 国内游戏","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-cn.svg?scki=v6.0.36","policyGroup":true,"fallback":"🏠 国内网站"},
-  {"name":"🎮 国外游戏","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/game-intl.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🔍 Google 服务","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/google.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🔧 工具与服务","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tools.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"Ⓜ️ 微软服务","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/microsoft.svg?scki=v6.0.36","policyGroup":true,"fallback":"🌐 国外网站"},
-  {"name":"🍎 苹果服务","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/apple.svg?scki=v6.0.36","policyGroup":true,"fallback":"🏠 国内网站"},
-  {"name":"📥 下载更新","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/download.svg?scki=v6.0.36"},
-  {"name":"🛰️ BT/PT Tracker","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/tracker.svg?scki=v6.0.36"},
-  {"name":"🏠 国内网站","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/cn-site.svg?scki=v6.0.36"},
-  {"name":"🚫 受限网站","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/gfw.svg?scki=v6.0.36"},
-  {"name":"🌐 国外网站","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/intl-site.svg?scki=v6.0.36"},
-  {"name":"🐟 漏网之鱼","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/final.svg?scki=v6.0.36"},
-  {"name":"🛑 广告拦截","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/ads.svg?scki=v6.0.36"},
-  {"name":"🛰️ ZeroTier 根节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/zerotier.svg?scki=v6.0.36"},
-  {"name":"🧩 自建节点","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/custom.svg?scki=v6.0.36"},
-  {"name":"🔗 链式中转","icon":"https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/docs/assets/group-icons/chain.svg?scki=v6.0.36"}
+  {"name":"🌍 全球节点","icon":""},
+  {"name":"🏡 全球家宽","icon":""},
+  {"name":"🇭🇰 香港节点","icon":""},
+  {"name":"🏡 香港家宽","icon":""},
+  {"name":"🇹🇼 台湾节点","icon":""},
+  {"name":"🏡 台湾家宽","icon":""},
+  {"name":"🇸🇬 狮城节点","icon":""},
+  {"name":"🏡 狮城家宽","icon":""},
+  {"name":"🇯🇵 日韩节点","icon":""},
+  {"name":"🏡 日韩家宽","icon":""},
+  {"name":"🌏 亚太节点","icon":""},
+  {"name":"🏡 亚太家宽","icon":""},
+  {"name":"🇺🇸 美国节点","icon":""},
+  {"name":"🏡 美国家宽","icon":""},
+  {"name":"🇪🇺 欧洲节点","icon":""},
+  {"name":"🏡 欧洲家宽","icon":""},
+  {"name":"🌎 美洲节点","icon":""},
+  {"name":"🏡 美洲家宽","icon":""},
+  {"name":"🌍 非洲节点","icon":""},
+  {"name":"🏡 非洲家宽","icon":""},
+  {"name":"🌏 其他节点","icon":""},
+  {"name":"🏡 其他家宽","icon":""},
+  {"name":"♻️ 全球自动","icon":""},
+  {"name":"🤖 AI 服务","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"💰 加密货币","icon":""},
+  {"name":"🏦 金融支付","icon":""},
+  {"name":"💬 即时通讯","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"📱 社交媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🧑‍💼 会议协作","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"📺 国内流媒体","icon":"","policyGroup":true,"fallback":"🏠 国内网站"},
+  {"name":"🎵 TikTok","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🎥 Netflix","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🎬 Disney+","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"📡 HBO/Max","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"📺 Hulu","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🎬 Prime Video","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"📹 YouTube","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🎵 音乐流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🇭🇰 香港流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🇹🇼 台湾流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🇯🇵 日韩流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🇪🇺 欧洲流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🌐 其他国外流媒体","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🕹️ 国内游戏","icon":"","policyGroup":true,"fallback":"🏠 国内网站"},
+  {"name":"🎮 国外游戏","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🔍 Google 服务","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🔧 工具与服务","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"Ⓜ️ 微软服务","icon":"","policyGroup":true,"fallback":"🌐 国外网站"},
+  {"name":"🍎 苹果服务","icon":"","policyGroup":true,"fallback":"🏠 国内网站"},
+  {"name":"📥 下载更新","icon":""},
+  {"name":"🛰️ BT/PT Tracker","icon":""},
+  {"name":"🏠 国内网站","icon":""},
+  {"name":"🚫 受限网站","icon":""},
+  {"name":"🌐 国外网站","icon":""},
+  {"name":"🐟 漏网之鱼","icon":""},
+  {"name":"🛑 广告拦截","icon":""},
+  {"name":"🛰️ ZeroTier 根节点","icon":""},
+  {"name":"🧩 自建节点","icon":""},
+  {"name":"🔗 链式中转","icon":""}
 ];
-var SCKI_GROUP_ICONS = {};
 var SCKI_SERVICE_TOGGLES = [];
 serviceConfigs.forEach(function(item) {
-  SCKI_GROUP_ICONS[item.name] = item.icon;
   if (item.policyGroup) SCKI_SERVICE_TOGGLES.push({ name: item.name, fallback: item.fallback });
 });
 if (typeof ruleOptionsEnable !== 'undefined' && ruleOptionsEnable && typeof ruleOptionsEnable === 'object') {
@@ -118,17 +115,6 @@ if (typeof ruleOptionsEnable !== 'undefined' && ruleOptionsEnable && typeof rule
 }
 if (typeof Compatible_With_Bettbox !== 'undefined' && Compatible_With_Bettbox && typeof Compatible_With_Bettbox === 'object') {
   Compatible_With_Bettbox.policyGroupOptions = SCKI_SERVICE_TOGGLES.map(function(item) { return item.name; });
-}
-function sckiGroupIcon(name) { return SCKI_GROUP_ICONS[name] || ''; }
-function applySckiGroupIcons(config) {
-  if (!config || !Array.isArray(config['proxy-groups'])) return config;
-  for (var i = 0; i < config['proxy-groups'].length; i++) {
-    var group = config['proxy-groups'][i];
-    if (!group || typeof group.name !== 'string') continue;
-    var icon = SCKI_GROUP_ICONS[group.name];
-    if (icon) group.icon = icon;
-  }
-  return config;
 }
 // <<< SCKI GROUP ICONS: END
 // >>> SCKI TRAFFIC OPTIONS: BEGIN — generated from tools/runtime/traffic-options.js, routing-graph.js and traffic-options.json.
@@ -311,9 +297,9 @@ var SckiTrafficOptions = (function() {
     if (chainEnabled && !chainApplied) console.log('[SCKI] Chain proxy requires subscription nodes; custom nodes keep their own dialer-proxy');
     for (var i = 0; i < prepared.proxies.length; i++) config.proxies.push(prepared.proxies[i]);
     if (chainApplied) {
-      config['proxy-groups'].push({ name: chainGroupName, type: 'select', proxies: subscriptionNames.slice(), icon: options.chainIcon });
+      config['proxy-groups'].push({ name: chainGroupName, type: 'select', proxies: subscriptionNames.slice() });
     }
-    config['proxy-groups'].push({ name: customGroupName, type: 'select', proxies: prepared.names.slice(), icon: options.customIcon });
+    config['proxy-groups'].push({ name: customGroupName, type: 'select', proxies: prepared.names.slice() });
     return { installed: true, count: prepared.names.length, customGroupName: customGroupName, chainGroupName: chainApplied ? chainGroupName : null, chainApplied: chainApplied };
   }
 
@@ -2051,9 +2037,7 @@ function main(config) {
     chainEnabled: runtimeOptions.chainProxy,
     reservedGroupNames: Object.values(SMART).concat([GLOBAL_AUTO], Object.values(BIZ), ['🛰️ ZeroTier 根节点']),
     customGroupName: '🧩 自建节点',
-    chainGroupName: '🔗 链式中转',
-    customIcon: sckiGroupIcon('🧩 自建节点'),
-    chainIcon: sckiGroupIcon('🔗 链式中转')
+    chainGroupName: '🔗 链式中转'
   })
   if (customInfo.installed) log()
   // Concord requires a recognized client fingerprint for REALITY. Preserve explicit node choices.
@@ -2085,7 +2069,6 @@ function main(config) {
   SckiTrafficOptions.applyZeroTierPlanetProxy(config.rules, runtimeOptions.zeroTierPlanetProxy, config['proxy-groups'].map(function(group) { return group.name }))
   SckiTrafficOptions.applyBrowserUdpPolicy(config.rules, runtimeOptions.browserUdpPolicy)
   SckiTrafficOptions.applyBusinessGroupToggles(config, ruleOptionsEnable, SCKI_SERVICE_TOGGLES)
-  applySckiGroupIcons(config)
   sortProxyGroups(config)
   // 业务候选和测速参数确定后，再切换已生成测速组的组型。
   if (SCKI_CONCORD_GROUP_MODE === 'smart') {

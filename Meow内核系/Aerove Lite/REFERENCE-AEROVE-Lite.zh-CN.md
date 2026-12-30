@@ -1,5 +1,7 @@
 # AEROVE Lite 宿主接口依据
 
+> 2026-12-30 复核。[meow-rs v0.34.1](https://github.com/meow-rs/meow-rs/releases/tag/v0.34.1) 涉及原生内核打包与 32 位定时器修复。Lite 脚本保留带 emoji 的组名，显示方式由宿主决定，尚未做设备验收。
+
 [English](REFERENCE-AEROVE-Lite.md) | **简体中文**
 
 

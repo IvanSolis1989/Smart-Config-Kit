@@ -1,5 +1,7 @@
 # Mihomo (MetaCubeX) 官方配置文档参考
 
+> 2026-12-30 复核。[CMFA v2.11.39](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39) 更新了依赖并修复定期更新失败后的重试。YAML 用带 emoji 的完整 `name` 引用各组，省略可选的[代理组 `icon`](https://wiki.metacubex.one/config/proxy-groups/#icon)。
+
 [English](REFERENCE-mihomo-wiki.md) | **简体中文**
 
 

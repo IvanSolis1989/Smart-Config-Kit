@@ -16,6 +16,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## v6.0.36-flclash.44 (2026-12-30)
+
+- Mihomo 覆写脚本使用组名中的 emoji，取消附加的 SVG 图标，保留区域测速、业务开关与自定义节点。FlClash v0.9.7 的两个 [Concord 脚本](../../Concord内核系/FlClash/CHANGELOG.md)同步生成。
+
 ## Documentation: FlClash v0.9.6 (2026-12-17)
 
 - Clarify JS extension association and separate static YAML import in both languages. Record the Concord compatibility boundary and fixed-tag source references.

@@ -15,6 +15,10 @@
 
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.en.md) · [Documentation center](docs/README.md)
 
+## v6.0.36 · 策略组与节点组图标 (2026-12-30)
+
+- 恢复使用组名开头的 emoji，移除脚本和静态配置附加的远程 SVG，离线配置页同步更新。详见 [Clash Party 变更日志](Mihomo内核系/Clash%20Party/CHANGELOG.md)。
+
 ## FlClash Concord JS v6.0.36-concord-js.2 (2026-12-28)
 
 - Publish separate Smart and Normal scripts for FlClash 0.9.7. The existing JS download now defaults to Smart. See the [Concord changelog](Concord内核系/FlClash/CHANGELOG.md).

@@ -18,6 +18,11 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## v6.0.36-dns.44 / v6.0.36-normal.44 (2026-12-30)
+
+- Smart 和 Normal 沿用 `68387f51` 的组名，例如 `🌍 全球节点`、`🇭🇰 香港节点`、`🤖 AI 服务`。停止向代理组写入远程 SVG，家宽、ZeroTier、自建和链式组同样使用原有 emoji。
+- 保留 Bettbox 业务开关、用户节点名、候选顺序与规则目标。同步 FlClash、Concord、CMFA、OpenClash、AEROVE Lite 和离线配置页。复核 [Clash Party v2.0.6](https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6) 和 [Mihomo 代理组字段](https://wiki.metacubex.one/config/proxy-groups/#icon)。
+
 ## FlClash Concord JS v6.0.36-concord-js.2 (2026-12-28)
 
 - FlClash 0.9.7 now offers Smart and Normal scripts on the shared routing baseline. See the [Concord changelog](../../Concord内核系/FlClash/CHANGELOG.md).

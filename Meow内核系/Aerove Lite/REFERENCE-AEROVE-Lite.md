@@ -1,6 +1,8 @@
 <a id="aerove-lite-宿主接口依据"></a>
 # AEROVE Lite host-interface evidence
 
+> Reviewed 2026-12-30. [meow-rs v0.34.1](https://github.com/meow-rs/meow-rs/releases/tag/v0.34.1) covers native core packaging and a 32-bit timer fix. The Lite script retains group names with emoji and leaves their display to the host. No device acceptance is implied.
+
 **English** | [简体中文](REFERENCE-AEROVE-Lite.zh-CN.md)
 
 

@@ -1,5 +1,7 @@
 # Concord / FlClash reference
 
+> Reviewed 2026-12-30. The local FlClash core accepted v6.0.36-concord-js.3 in Smart and Normal modes. Both retained emoji in group names without remote SVG icons and rejected a rule targeting an absent group. Device import and connectivity remain unverified.
+
 ## FlClash v0.9.7 stable (reviewed 2026-12-28)
 
 - The [v0.9.7 release](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) is the current Concord entry. The reviewed App tag is `d488ab617865816df06690b39a98f5a14c9b7f46`; the embedded Concord core source is pinned at `75f4014f32e149732979cf167485820199263400`.

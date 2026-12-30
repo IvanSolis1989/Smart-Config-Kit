@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "version": "v6.0.36-meow.24",
-  "build": "2026-12-16",
+  "version": "v6.0.36-meow.25",
+  "build": "2026-12-30",
   "client": "Meow",
   "kernel": "meow-rs",
   "status": "pre-adapted-awaiting-app",
   "source_authority": "rulesets/source/routing-graph.js",
   "queue": "docs/support-queue.md#meow",
   "input_sha256_lf": {
-    "Mihomo内核系/FlClash/FlClash(mihomo).js": "fd3d0de2ce9d3aa334a26078fe7d84cb45406db8fbcece5ee8dcfa48c237cf21",
-    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "3ba8f01965dc5d37e151fdbbe3a9ce74ce80dd062472b2176cbf69b1241a94d4",
+    "Mihomo内核系/FlClash/FlClash(mihomo).js": "6b0d5845aee8ec2acf286f629e3c66027bd98a35ce034d7df4d028e3520d074d",
+    "Mihomo内核系/Clash Meta For Android/CMFA(mihomo).yaml": "c2157971359d8d94a06e0ad05547b979169f2ed86f43a8f0ef73091427a19742",
     "rulesets/source/routing-graph.js": "6d1de1142dd8c644271aaf7790a8a24dae86261dfefb1924012a1c7491c33426",
     "rulesets/generated/fused/manifest.json": "216be62879a5de831d9d25b049009a71451309d9312265549c1e214d95942f8c",
-    "tools/generate-meow.js": "4f59bae59ce17872a9ee44bfe4160fdfe8cbb2d37d21fe25060571ac253cf55e",
+    "tools/generate-meow.js": "d257289b5f33bb65e481d5b2109620d5ca0a8c11c9a02ff37e7d4d8a37397c50",
     "tools/lib/meow-native-profile.js": "41a027ba125409aaf9dfe14eb8423adba5d01f7d64f3fb1f125b7dba41f937ed",
     "tools/lib/aerove-rule-assets.js": "99a4fa684a0473944746907ca6b4a453f43d0746ce8eb6a63a5dae3865f45f75",
     "tools/lib/aerove-rule-projection.js": "3ced72d0842c47cce7fcf19acab930e45bfc5018c619f92df768e8ab7c6b2c4b",
@@ -21,7 +21,7 @@
   },
   "output": {
     "path": "Meow内核系/Aerove Lite/AeroveLite(meow).js",
-    "sha256_lf": "dcd3357a446516713dd5d0b5625badaa3dad531b4e84ed4cfd84ae2299fa63da"
+    "sha256_lf": "ae106da53bff649fb0b7a4f8a1f687e2f4ce059a67240800dd93ab42f12e2cce"
   },
   "native_output": {
     "path": "Meow内核系/Meow/Meow(meow).yaml",

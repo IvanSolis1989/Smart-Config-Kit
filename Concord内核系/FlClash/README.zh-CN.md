@@ -4,9 +4,11 @@
 
 [![下载目录](../../docs/assets/readme/zh-CN/nav-downloads.svg)](../../docs/guide/downloads.zh-CN.md#flclash) [![文档中心](../../docs/assets/readme/zh-CN/nav-docs.svg)](../../docs/README.zh-CN.md) [![导入验收](../../docs/assets/readme/zh-CN/nav-verify.svg)](../../docs/guide/dns-and-verification.zh-CN.md#verification)
 [JS 关联](#js-import) · [YAML 下载](#download) · [YAML 导入](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
-> Smart JS：`FlClash(concord).js` · **v6.0.36-concord-js.2**。
-> Normal JS：`FlClash(concord-normal).js` · **v6.0.36-concord-js.2**。
-> 完整 YAML 版本：`FlClash(concord).yaml` · **v6.0.36-concord.6** · Build：2026-12-16。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+> Smart JS：`FlClash(concord).js` · **v6.0.36-concord-js.3**。
+> Normal JS：`FlClash(concord-normal).js` · **v6.0.36-concord-js.3**。
+> 完整 YAML 版本：`FlClash(concord).yaml` · **v6.0.36-concord.7** · Build：2026-12-30。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
+
+策略组名称保留 emoji 前缀，例如 🌍 全球节点、♻️ 全球自动。
 <a id="before-you-start"></a>
 <a id="js-import"></a>
 ## 推荐使用 JS 扩展
