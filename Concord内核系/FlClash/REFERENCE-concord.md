@@ -2,6 +2,8 @@
 
 > Reviewed 2026-12-30. The local FlClash core accepted v6.0.36-concord-js.3 in Smart and Normal modes. Both retained emoji in group names without remote SVG icons and rejected a rule targeting an absent group. Device import and connectivity remain unverified.
 
+- In FlClash v0.9.7, the app stores proxy selection per subscription and passes it when applying the prepared profile. Concord resolves a `select` member of `PASS` by continuing through the remaining rules. The ZeroTier JS selector relies on these two behaviors. [FlClash saved selection](https://github.com/concord-net/FlClash/blob/d488ab617865816df06690b39a98f5a14c9b7f46/lib/providers/actions/proxies.dart#L242-L268) · [Apply selection](https://github.com/concord-net/FlClash/blob/d488ab617865816df06690b39a98f5a14c9b7f46/lib/providers/actions/setup_apply.dart#L230-L245) · [Concord route matching](https://github.com/concord-net/concord/blob/75f4014f32e149732979cf167485820199263400/crates/tunnel/src/route.rs#L461-L489)
+
 ## FlClash v0.9.7 stable (reviewed 2026-12-28)
 
 - The [v0.9.7 release](https://github.com/concord-net/FlClash/releases/tag/v0.9.7) is the current Concord entry. The reviewed App tag is `d488ab617865816df06690b39a98f5a14c9b7f46`; the embedded Concord core source is pinned at `75f4014f32e149732979cf167485820199263400`.

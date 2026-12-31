@@ -39,7 +39,7 @@ Smart / Normal SH 二选一，放入教程指定的固定自定义脚本入口�
 
 ## <a id="flclash"></a>FlClash
 
-**FlClash v0.9.7（Concord）** 普通订阅可关联 Smart / Normal JS（均为 v6.0.36-concord-js.3）：[下载 Smart](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) · [下载 Normal](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)。推荐 Smart；Normal 使用 `url-test`。两者只切换测速组类型，静态 YAML 仍为 `url-test`。App 附加规则使用脚本后的目标（目标缺失会拒绝配置），并置于输出规则列表最前。两个脚本均通过离线内核检查。真机导入和连通性待验。
+**FlClash v0.9.7（Concord）** 普通订阅可关联 Smart / Normal JS（均为 v6.0.36-concord-js.4）：[下载 Smart](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js) · [下载 Normal](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord-normal%29.js)。推荐 Smart；Normal 使用 `url-test`。两者只切换测速组类型，静态 YAML 仍为 `url-test`。App 附加规则使用脚本后的目标（目标缺失会拒绝配置），并置于输出规则列表最前。两个脚本均通过离线内核检查。真机导入和连通性待验。
 
 - **推荐 JS 扩展**。[下载 Concord JS](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.js)，在普通配置的扩展设置中关联脚本。[JS 关联教程](../../Concord内核系/FlClash/README.zh-CN.md#js-import)
 - **备选完整配置**。下载 [FlClash(concord).yaml](https://raw.githubusercontent.com/IvanSolis1989/Smart-Config-Kit/main/Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/FlClash%28concord%29.yaml)，在本地替换 `proxy-providers.Subscribe.url`，再用「配置 → 添加 → 文件」导入。扩展脚本选「无」。[YAML 导入教程](../../Concord%E5%86%85%E6%A0%B8%E7%B3%BB/FlClash/README.zh-CN.md#import)

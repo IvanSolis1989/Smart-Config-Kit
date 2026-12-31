@@ -2,7 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { SOURCE_GRAPH_VERSION } = require('../rulesets/source/routing-graph');
+const { SOURCE_GRAPH_VERSION, getClashPartyZeroTierPlanetProxyPolicy } = require('../rulesets/source/routing-graph');
 const { writeRepositoryArtifact } = require('./lib/write-repository-artifact');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -12,8 +12,8 @@ const VARIANTS = {
   'url-test': { label: 'Normal', output: 'Concord内核系/FlClash/FlClash(concord-normal).js' },
 };
 const CHANGELOG = 'Concord内核系/FlClash/CHANGELOG.md';
-const VERSION = `${SOURCE_GRAPH_VERSION}-concord-js.3`;
-const BUILD = '2026-12-30';
+const VERSION = `${SOURCE_GRAPH_VERSION}-concord-js.4`;
+const BUILD = '2026-12-31';
 
 const lf = source => source.replace(/\r\n/g, '\n');
 
@@ -45,6 +45,7 @@ function renderConcordScript(input, groupMode = 'smart') {
   source = replaceOnce(source, healthCheckOption, [
     `// 测速组模式：'smart' 使用 Concord 原生智能组选路，'url-test' 按测速结果选路。本版本默认 '${groupMode}'。`,
     `const SCKI_CONCORD_GROUP_MODE = '${groupMode}'`,
+    `const CONCORD_ZEROTIER_SELECTOR = ${JSON.stringify(getClashPartyZeroTierPlanetProxyPolicy())}`,
     healthCheckOption,
   ].join('\n'));
 
@@ -129,6 +130,22 @@ function renderConcordScript(input, groupMode = 'smart') {
     '  // 原地写回排序后的分组。');
   source = replaceOnce(source, "    // Preflight is side-effect free; keep FlClash's source array reference when committing it.",
     '    // Preflight is side-effect free. Replace subscription entries after validation.');
+
+  const nodePreflight = 'SckiSubscriptionNodeFilter.preflight(config, Object.values(SMART).concat([GLOBAL_AUTO], Object.values(BIZ)), SCKI_MAX_NODE_MULTIPLIER)';
+  source = replaceOnce(source, nodePreflight,
+    'SckiSubscriptionNodeFilter.preflight(config, Object.values(SMART).concat([GLOBAL_AUTO, CONCORD_ZEROTIER_SELECTOR.groupName], Object.values(BIZ)), SCKI_MAX_NODE_MULTIPLIER)');
+  const zeroTierApply = "    SckiTrafficOptions.applyZeroTierPlanetProxy(config.rules, runtimeOptions.zeroTierPlanetProxy, config['proxy-groups'].map(function(group) { return group.name }))";
+  source = replaceOnce(source, zeroTierApply, [
+    '    // FlClash applies the saved profile choice after JS. PASS resumes rule matching in Concord.',
+    '    const { groupName, disabledChoice, targetGroup, rules } = CONCORD_ZEROTIER_SELECTOR',
+    '    const zeroTierChoices = [disabledChoice]',
+    "    if (config['proxy-groups'].some(group => group.name === targetGroup)) {",
+    '      if (runtimeOptions.zeroTierPlanetProxy) zeroTierChoices.unshift(targetGroup)',
+    '      else zeroTierChoices.push(targetGroup)',
+    '    }',
+    "    config['proxy-groups'].push({ name: groupName, type: 'select', proxies: zeroTierChoices })",
+    '    config.rules.unshift(...rules)',
+  ].join('\n'));
 
   const sortGroups = '    sortProxyGroups(config)';
   source = replaceOnce(source, sortGroups, [

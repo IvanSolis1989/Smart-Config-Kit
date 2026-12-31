@@ -2,6 +2,10 @@
 
 > JavaScript extension and complete YAML profile for FlClash with the Concord core.
 
+## v6.0.36-concord-js.4 (2026-12-31)
+
+- Smart and Normal route the four exact ZeroTier root UDP/9993 rules through a dedicated selector. FlClash restores the device's saved choice when the same subscription is reapplied. `PASS` is the default and continues matching the original rules.
+
 ## v6.0.36-concord-js.3 / v6.0.36-concord.7 (2026-12-30)
 
 - Smart、Normal 和完整 YAML 均使用原组名开头的 emoji，取消附加的 SVG 图标。默认组选路模式、成员顺序与规则引用保持不变。

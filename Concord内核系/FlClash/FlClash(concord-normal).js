@@ -1,11 +1,11 @@
-// FlClash Concord Normal JavaScript 覆写脚本 v6.0.36-concord-js.3 | Build: 2026-12-30
+// FlClash Concord Normal JavaScript 覆写脚本 v6.0.36-concord-js.4 | Build: 2026-12-31
 // FlClash v0.9.7 (Concord) · 普通 URL 或文件配置的扩展脚本 · 动态分组、url-test 与融合规则
 // 规则源：rulesets/source/routing-graph.js v6.0.36
 // 变更历史：见 Concord内核系/FlClash/CHANGELOG.md
 // 由 node tools/generate-flclash-concord.js 从 Mihomo内核系/FlClash/FlClash(mihomo).js 生成，请在生成器或上游源中修改。
 // 订阅需要内联 proxies 或纯 type: inline 的 provider payload，远程 provider 需先导出为内联节点。
 
-const VERSION = 'v6.0.36-concord-js.3'
+const VERSION = 'v6.0.36-concord-js.4'
 const GLOBAL_AUTO = '♻️ 全球自动'
 
 // 受信任的本地订阅适配模式：off | policy | adaptive | enhanced | hosts-only。
@@ -17,6 +17,7 @@ const SCKI_MAX_NODE_MULTIPLIER = null
 // SCKI local traffic options. Sync restores health/QUIC presets and preserves the explicit local ZeroTier choice.
 // 测速组模式：'smart' 使用 Concord 原生智能组选路，'url-test' 按测速结果选路。本版本默认 'url-test'。
 const SCKI_CONCORD_GROUP_MODE = 'url-test'
+const CONCORD_ZEROTIER_SELECTOR = {"groupName":"🛰️ ZeroTier 根节点","disabledChoice":"PASS","targetGroup":"🇺🇸 美国节点","rules":["AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,103.195.103.66/32,no-resolve)),🛰️ ZeroTier 根节点","AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,79.127.159.187/32,no-resolve)),🛰️ ZeroTier 根节点","AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,84.17.53.155/32,no-resolve)),🛰️ ZeroTier 根节点","AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,185.152.67.145/32,no-resolve)),🛰️ ZeroTier 根节点"]}
 const SCKI_HEALTH_CHECK_PROFILE = 'standard'
 const SCKI_QUIC_POLICY = 'block-foreign'
 const SCKI_ZEROTIER_PLANET_PROXY = false
@@ -1963,7 +1964,7 @@ function main(config) {
   SckiTrafficOptions.validate(runtimeOptions)
   var rawCustomProxies = typeof SCKI_CUSTOM_PROXIES !== 'undefined' ? SCKI_CUSTOM_PROXIES : []
   try { SckiTrafficOptions.prepareCustomProxies(rawCustomProxies, [], false, '') } catch (customError) { throw new Error(`[${VERSION}] Custom proxy rejected: ${customError.message}`) }
-  var nodePlan = SckiSubscriptionNodeFilter.preflight(config, Object.values(SMART).concat([GLOBAL_AUTO], Object.values(BIZ)), SCKI_MAX_NODE_MULTIPLIER)
+  var nodePlan = SckiSubscriptionNodeFilter.preflight(config, Object.values(SMART).concat([GLOBAL_AUTO, CONCORD_ZEROTIER_SELECTOR.groupName], Object.values(BIZ)), SCKI_MAX_NODE_MULTIPLIER)
   if (!nodePlan.ok) {
     var nextStep = nodePlan.reason === 'provider-input'
       ? '; export inline proxies in Sub-Store or import the standalone Concord YAML profile for a remote provider'
@@ -2066,7 +2067,15 @@ function main(config) {
   SckiTrafficOptions.applyAiHongKongPolicy(config, runtimeOptions.aiHongKongPolicy, c.HK, BIZ.AI)
   SckiTrafficOptions.applyHealthCheckProfile(config, runtimeOptions.healthCheckProfile, 'normal')
   SckiTrafficOptions.applyQuicPolicy(config.rules, runtimeOptions.quicPolicy)
-  SckiTrafficOptions.applyZeroTierPlanetProxy(config.rules, runtimeOptions.zeroTierPlanetProxy, config['proxy-groups'].map(function(group) { return group.name }))
+  // FlClash applies the saved profile choice after JS. PASS resumes rule matching in Concord.
+  const { groupName, disabledChoice, targetGroup, rules } = CONCORD_ZEROTIER_SELECTOR
+  const zeroTierChoices = [disabledChoice]
+  if (config['proxy-groups'].some(group => group.name === targetGroup)) {
+    if (runtimeOptions.zeroTierPlanetProxy) zeroTierChoices.unshift(targetGroup)
+    else zeroTierChoices.push(targetGroup)
+  }
+  config['proxy-groups'].push({ name: groupName, type: 'select', proxies: zeroTierChoices })
+  config.rules.unshift(...rules)
   SckiTrafficOptions.applyBrowserUdpPolicy(config.rules, runtimeOptions.browserUdpPolicy)
   SckiTrafficOptions.applyBusinessGroupToggles(config, ruleOptionsEnable, SCKI_SERVICE_TOGGLES)
   sortProxyGroups(config)

@@ -16,6 +16,10 @@ const script = read('Concord内核系/FlClash/FlClash(concord).js');
 const normalScript = read('Concord内核系/FlClash/FlClash(concord-normal).js');
 const smartMode = "const SCKI_CONCORD_GROUP_MODE = 'smart'";
 const normalMode = "const SCKI_CONCORD_GROUP_MODE = 'url-test'";
+const zeroTierSelector = '🛰️ ZeroTier 根节点';
+const usGroup = '🇺🇸 美国节点';
+const zeroTierRules = ['103.195.103.66', '79.127.159.187', '84.17.53.155', '185.152.67.145']
+  .map(address => 'AND,((NETWORK,UDP),(DST-PORT,9993),(IP-CIDR,' + address + '/32,no-resolve)),' + zeroTierSelector);
 
 function load(text = script) {
   const context = vm.createContext({ console: undefined });
@@ -39,7 +43,7 @@ test('both standalone Concord scripts are generated deterministically from the s
     assert.equal(file, renderConcordScript(source, mode));
     assert.equal(file, renderConcordScript(source.replace(/\n/g, '\r\n'), mode));
     assert.ok(file.startsWith(`// FlClash Concord ${label} JavaScript`));
-    assert.ok(file.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.3'`));
+    assert.ok(file.includes(`const VERSION = '${SOURCE_GRAPH_VERSION}-concord-js.4'`));
     assert.ok(file.includes(option));
   }
   assert.equal(manifest.baseline_version, SOURCE_GRAPH_VERSION);
@@ -77,16 +81,16 @@ test('Normal preserves Mihomo routing and confined DNS with Concord-compatible s
   };
   const output = run(load(normalScript), structuredClone(fixture));
   const mihomo = run(load(source), structuredClone(fixture));
-  assert.deepEqual(output.rules, mihomo.rules);
+  assert.deepEqual(output.rules.slice(zeroTierRules.length), mihomo.rules);
   assert.deepEqual(output['rule-providers'], mihomo['rule-providers']);
-  assert.deepEqual(output['proxy-groups'], mihomo['proxy-groups']);
-  assert.equal(output.rules.length, manifest.fused_rule_count);
+  assert.deepEqual(output['proxy-groups'].filter(group => group.name !== zeroTierSelector), mihomo['proxy-groups']);
+  assert.equal(output.rules.length, manifest.fused_rule_count + zeroTierRules.length);
   const providers = Object.values(output['rule-providers']);
   assert.equal(providers.length, manifest.fused_provider_count);
   assert.ok(providers.every(provider => provider.format === (provider.behavior === 'classical' ? 'yaml' : 'mrs')));
   assert.ok(providers.every(provider => !Object.hasOwn(provider, 'path-in-bundle')));
   const groupNames = new Set(output['proxy-groups'].map(group => group.name));
-  const validTargets = new Set([...groupNames, ...output.proxies.map(proxy => proxy.name), 'DIRECT', 'REJECT']);
+  const validTargets = new Set([...groupNames, ...output.proxies.map(proxy => proxy.name), 'DIRECT', 'REJECT', 'PASS']);
   assert.ok(output['proxy-groups'].every(group => group.proxies.every(target => validTargets.has(target))));
   assert.deepEqual(output.proxies.map(proxy => proxy.name), fixture.proxies.slice(0, 3).map(proxy => proxy.name));
   const korea = output['proxy-groups'].find(group => group.name === '🇯🇵 日韩节点');
@@ -111,6 +115,44 @@ test('Normal preserves Mihomo routing and confined DNS with Concord-compatible s
     assert.ok(!Object.hasOwn(output, key), key);
   }
   assert.ok(!Object.hasOwn(output.profile, 'tracing'));
+});
+
+test('Concord preserves an explicit per-profile ZeroTier choice across remote script refresh', () => {
+  const freshSubscription = () => ({
+    proxies: [node('USA 01 x1', '203.0.113.12', { udp: true }), node('KOR 01 x1')],
+    'proxy-groups': [{ name: zeroTierSelector, type: 'select', proxies: [usGroup] }],
+    rules: ['MATCH,DIRECT'],
+  });
+  // FlClash supplies the saved profile selection to the core after each script run.
+  const effectiveChoice = (group, selection) => group.proxies.includes(selection[group.name])
+    ? selection[group.name] : group.proxies[0];
+  for (const file of [script, normalScript]) {
+    const enabledCopy = file.replace('const SCKI_ZEROTIER_PLANET_PROXY = false', 'const SCKI_ZEROTIER_PLANET_PROXY = true');
+    const first = run(load(enabledCopy), freshSubscription());
+    const refreshed = run(load(file), freshSubscription());
+    const reapplied = run(load(file), structuredClone(refreshed));
+    for (const output of [first, refreshed, reapplied]) {
+      const roots = output.rules.filter(rule => rule.includes('(DST-PORT,9993)'));
+      assert.deepEqual(roots, zeroTierRules);
+      assert.deepEqual(output.rules.slice(0, zeroTierRules.length), zeroTierRules);
+      assert.equal(output['proxy-groups'].filter(group => group.name === zeroTierSelector).length, 1);
+    }
+    const selectorIn = config => config['proxy-groups'].find(group => group.name === zeroTierSelector);
+    assert.deepEqual(selectorIn(first).proxies, [usGroup, 'PASS']);
+    const remote = selectorIn(refreshed);
+    assert.deepEqual(remote, { name: zeroTierSelector, type: 'select', proxies: ['PASS', usGroup] });
+    const officeSelection = { [zeroTierSelector]: usGroup };
+    assert.equal(effectiveChoice(remote, officeSelection), usGroup);
+    assert.equal(effectiveChoice(selectorIn(reapplied), officeSelection), usGroup);
+    assert.equal(effectiveChoice(remote, {}), 'PASS');
+    assert.deepEqual(first.rules, refreshed.rules);
+    assert.deepEqual(refreshed.rules, reapplied.rules);
+    const noUs = freshSubscription();
+    noUs.proxies.shift();
+    const unavailable = selectorIn(run(load(file), noUs));
+    assert.deepEqual(unavailable.proxies, ['PASS']);
+    assert.equal(effectiveChoice(unavailable, officeSelection), 'PASS');
+  }
 });
 
 test('Smart and Normal differ only in automatic group types, switch modes, and inherit health-check profiles', () => {

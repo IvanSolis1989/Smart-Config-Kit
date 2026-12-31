@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## FlClash Concord JS v6.0.36-concord-js.4 (2026-12-31)
+
+- FlClash 0.9.7 保存 ZeroTier 根节点组的本机选择，并在同一订阅重新应用时恢复。详见 [Concord 变更日志](../../Concord内核系/FlClash/CHANGELOG.md)。
+
 ## v6.0.36-dns.44 / v6.0.36-normal.44 (2026-12-30)
 
 - Smart 和 Normal 沿用 `68387f51` 的组名，例如 `🌍 全球节点`、`🇭🇰 香港节点`、`🤖 AI 服务`。停止向代理组写入远程 SVG，家宽、ZeroTier、自建和链式组同样使用原有 emoji。

@@ -4,8 +4,8 @@ For **FlClash v0.9.7 (Concord)**, use the JavaScript extension with a regular su
 
 [![Downloads](../../docs/assets/readme/nav-downloads.svg)](../../docs/guide/downloads.md#flclash) [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [![Validation](../../docs/assets/readme/nav-verify.svg)](../../docs/guide/dns-and-verification.md#verification)
 [JS setup](#js-import) · [Download YAML](#download) · [Import YAML](#import) · [Verification](#verification) · [FAQ](#faq) · [Advanced](#advanced)
-> Smart JS: `FlClash(concord).js` · **v6.0.36-concord-js.3**.
-> Normal JS: `FlClash(concord-normal).js` · **v6.0.36-concord-js.3**.
+> Smart JS: `FlClash(concord).js` · **v6.0.36-concord-js.4**.
+> Normal JS: `FlClash(concord-normal).js` · **v6.0.36-concord-js.4**.
 > Complete YAML: `FlClash(concord).yaml` · **v6.0.36-concord.7** · Build: 2026-12-30. Source: `rulesets/source/routing-graph.js` v6.0.36. See [CHANGELOG](CHANGELOG.md) and the [Concord reference](REFERENCE-concord.md).
 
 Policy group names retain their emoji prefixes, including 🌍 全球节点 and ♻️ 全球自动.
@@ -16,6 +16,12 @@ Policy group names retain their emoji prefixes, including 🌍 全球节点 and 
 1. Add a regular subscription in FlClash and update its nodes.
 2. Open the subscription’s **Extend** menu. Under **Script**, choose **Go to script configuration → + → Import from file**. Save the script, return to **Extend**, select it under **Extend script**, and apply the profile. Custom profiles skip scripts.
 3. Check the final groups, rule downloads and connection logs. Keep your subscription URL private.
+
+### Save the ZeroTier choice on this device
+
+After applying the new script to the existing subscription, open `🛰️ ZeroTier 根节点` under **Proxies**. On the device that needs the proxy, select `🇺🇸 美国节点`. If a local copy already shows that choice initially, select `PASS` and then select the U.S. group to save it explicitly. Refresh the script or subscription in place, reapply and verify the saved choice and actual UDP replies.
+
+FlClash saves the choice per subscription on this device. The published script defaults to `PASS`, which continues through the original routing rules. If the U.S. group is unavailable, the published script offers only `PASS`. Setting `SCKI_ZEROTIER_PLANET_PROXY` to `true` in a local copy makes the U.S. group the initial choice and requires it to exist. Keep the selector name reserved and rename any subscription node with that exact name.
 
 Both JS files reuse FlClash dynamic processing and accept inline proxies or `type: inline` providers; expand external providers first. Smart is the default recommendation; Normal keeps `url-test`. Both affect the global automatic and generated regional/home broadband probe groups while retaining probe settings and routing rules. Concord smart scoring is model-free, not LightGBM. The static YAML remains `url-test`. FlClash removes untrusted source inbounds after the script unless **Trust subscription** is enabled; App patches follow. Added-rule targets use the resulting groups/proxies, missing targets reject the profile, and added rules go at the front of output rules. Device execution and unknown inputs remain unverified.
 

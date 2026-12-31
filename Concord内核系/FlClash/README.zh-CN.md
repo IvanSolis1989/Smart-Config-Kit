@@ -4,8 +4,8 @@
 
 [![下载目录](../../docs/assets/readme/zh-CN/nav-downloads.svg)](../../docs/guide/downloads.zh-CN.md#flclash) [![文档中心](../../docs/assets/readme/zh-CN/nav-docs.svg)](../../docs/README.zh-CN.md) [![导入验收](../../docs/assets/readme/zh-CN/nav-verify.svg)](../../docs/guide/dns-and-verification.zh-CN.md#verification)
 [JS 关联](#js-import) · [YAML 下载](#download) · [YAML 导入](#import) · [导入验收](#verification) · [常见问题](#faq) · [进阶参考](#advanced)
-> Smart JS：`FlClash(concord).js` · **v6.0.36-concord-js.3**。
-> Normal JS：`FlClash(concord-normal).js` · **v6.0.36-concord-js.3**。
+> Smart JS：`FlClash(concord).js` · **v6.0.36-concord-js.4**。
+> Normal JS：`FlClash(concord-normal).js` · **v6.0.36-concord-js.4**。
 > 完整 YAML 版本：`FlClash(concord).yaml` · **v6.0.36-concord.7** · Build：2026-12-30。规则源：`rulesets/source/routing-graph.js` v6.0.36。历史见 [CHANGELOG](CHANGELOG.md)，内核与客户端依据见 [Concord 参考](REFERENCE-concord.zh-CN.md)。
 
 策略组名称保留 emoji 前缀，例如 🌍 全球节点、♻️ 全球自动。
@@ -17,6 +17,12 @@
 1. 在 FlClash 添加普通订阅并更新节点。
 2. 保存 JS 文件，打开订阅菜单的「扩展」，在「脚本」下选择「前往配置脚本 → + → 通过文件导入」。保存后返回「扩展」，在「扩展脚本」选中它并应用配置。应用内的「自定义配置」会跳过脚本。
 3. 检查最终策略组、规则下载和连接日志。保留订阅链接，勿公开分享。
+
+### 在本机保存 ZeroTier 分流选择
+
+给原订阅应用新版脚本后，到「代理」打开「🛰️ ZeroTier 根节点」，在需要代理的设备上选择「🇺🇸 美国节点」。如果本地副本已把美国组显示为初始选项，先选一次 `PASS`，再切回美国组，确保 FlClash 写入选择。原位刷新脚本或订阅、重新应用后，核对该选择和实际 UDP 回包。
+
+FlClash 在本机按订阅保存选择。发布脚本默认选 `PASS`，继续匹配原分流规则。发布脚本在美国组缺失时只提供 `PASS`。若把本地副本的 `SCKI_ZEROTIER_PLANET_PROXY` 手动设为 `true`，初始选项会改为美国组，加载时也要求该组存在。该选择组名为保留名，订阅中恰好同名的节点需先改名。
 
 两个 JS 文件复用 FlClash 动态处理逻辑，支持内联 proxies 或 `type: inline` provider；外部 provider 请先展开节点。推荐 Smart 版；Normal 版使用 `url-test`。两者只切换全局自动组与生成的地区/家宽测速组类型，保留测速参数和分流规则；Concord smart 为无模型评分，不使用 LightGBM。静态 YAML 仍为 `url-test`。脚本后会移除不受信任的源入站，除非启用「信任订阅」；随后应用 App 覆写。附加规则目标按最终组/节点选择，缺失目标会拒绝配置，附加规则放在输出规则列表最前。真机执行及未知输入尚未验证。
 
