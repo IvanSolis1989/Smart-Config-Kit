@@ -8,7 +8,7 @@ const source = (await readFile(new URL('./popup.js', import.meta.url), 'utf8'))
 const { createPopup, pageOrigin, globalSettingsFrom, resultView, parseConnectionConfig } =
   await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'));
 const clone = value => structuredClone(value);
-const SETTINGS = Object.freeze({ enabled: true, backendUrl: 'http://127.0.0.1:38324', frontendUrl: 'http://127.0.0.1:14122', cloudEnabled: false, cloudBackendUrl: '' });
+const SETTINGS = Object.freeze({ enabled: true, backendUrl: 'http://127.0.0.1:38324', frontendUrl: 'http://127.0.0.1:14122', localEnabled: true, cloudEnabled: false, cloudBackendUrl: '' });
 const VERSION = '1.3.0', ORIGIN = 'https://airport.example.com';
 
 test('durable snapshot outcomes name content rather than advertising URL synchronization', () => {
@@ -302,13 +302,13 @@ test('extension and own local Sub-Store pages wait for a website instead of show
 
 test('five global settings preserve other-window changes without saving per-site identity', async () => {
   assert.deepEqual(Object.keys(globalSettingsFrom({ ...SETTINGS, profiles: [], subscriptionName: 'ignored' })).sort(),
-    ['backendUrl', 'cloudBackendUrl', 'cloudEnabled', 'enabled', 'frontendUrl']);
+    ['backendUrl', 'cloudBackendUrl', 'cloudEnabled', 'enabled', 'frontendUrl', 'localEnabled']);
   const f = await fixture();
   f.input('backend', 'http://127.0.0.1:3001');
   f.state.settings.frontendUrl = 'http://127.0.0.1:3002';
   await f.click('save');
   assert.deepEqual(f.messages.find(message => message.type === 'SAVE_SETTINGS').settings,
-    { enabled: true, backendUrl: 'http://127.0.0.1:3001', frontendUrl: 'http://127.0.0.1:3002', cloudEnabled: false, cloudBackendUrl: '' });
+    { enabled: true, backendUrl: 'http://127.0.0.1:3001', frontendUrl: 'http://127.0.0.1:3002', localEnabled: true, cloudEnabled: false, cloudBackendUrl: '' });
   assert.equal(f.$('dirty').hidden, true);
 });
 
@@ -448,7 +448,7 @@ test('only an explicit failed cleanup error appends fixed guidance without expos
   const base = { status: 'error', code: 'backend_unavailable', extensionVersion: VERSION };
   const context = { extensionVersion: VERSION };
   const original = resultView(base, SETTINGS, context).detail;
-  assert.equal(original, '无法连接本机 Sub-Store，请启动客户端并核对端口。');
+  assert.equal(original, '无法连接该目标的 Sub-Store，请检查后端服务。');
   const failed = resultView({ ...base, cleanupFailed: true,
     cleanupErrors: ['https://secret.example/token=private', { message: 'chrome-private-exception' }] }, SETTINGS, context);
   assert.equal(failed.detail, original + '临时本机标签页清理未完成，请人工关闭该失败标签页后重试。');
@@ -561,6 +561,29 @@ test('cloud origin is never offered as an airport trust target even when disable
   await f.popup.load();
   assert.equal(f.$('trust').disabled, true);
   assert.ok(!f.$('trustTarget').textContent.includes('private'));
+});
+test('Cloudflare-only popup asks the exact source host on the permission click and resumes only after approval', async () => {
+  for (const permissionGranted of [false, true]) {
+    const f = await fixture({ permissionGranted });
+    f.state.settings = { ...SETTINGS, cloudEnabled: true, cloudBackendUrl: 'https://sync.example.net/private' };
+    delete f.state.settings.localEnabled;
+    f.state.sites[ORIGIN].sourcePermissionOrigin = 'http://source.example.org:8443';
+    await f.popup.load();
+    const before = f.messages.length;
+    assert.equal(f.$('localResult').hidden, true);
+    assert.equal(f.$('restore').hidden, true);
+    assert.equal(f.$('allowSource').hidden, false);
+    assert.match(f.$('sourcePermission').textContent, /http:\/\/source\.example\.org:8443/);
+    await f.click('allowSource');
+    assert.deepEqual(f.permissionRequests, [{ origins: ['http://source.example.org/*'] }]);
+    assert.deepEqual(f.permissionEvents, [{ userGesture: true, messages: before }]);
+    if (permissionGranted) assert.deepEqual(f.messages.find(message => message.type === 'SYNC_PENDING'),
+      { type: 'SYNC_PENDING', origin: ORIGIN, dryRun: false });
+    else {
+      assert.equal(f.messages.some(message => message.type === 'SYNC_PENDING'), false);
+      assert.match(f.$('notice').textContent, /尚未授权/);
+    }
+  }
 });
 
 test('partial results show both target outcomes without private backend or raw error values', async () => {

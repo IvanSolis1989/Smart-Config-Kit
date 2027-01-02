@@ -4,7 +4,7 @@ import { createSiteAccess, permissionPattern } from './site-access.mjs';
 
 const A = 'https://panel.example';
 const B = 'http://192.0.2.19:8080';
-const SETTINGS = { enabled: true, backendUrl: 'http://127.0.0.1:38324', frontendUrl: 'http://127.0.0.1:14122', cloudEnabled: false, cloudBackendUrl: '' };
+const SETTINGS = { enabled: true, backendUrl: 'http://127.0.0.1:38324', frontendUrl: 'http://127.0.0.1:14122', localEnabled: true, cloudEnabled: false, cloudBackendUrl: '' };
 const OWNED = ['scki-site-main', 'scki-site-bridge'];
 const copy = value => value === undefined ? undefined : structuredClone(value);
 function deferred() { let resolve; const promise = new Promise(done => { resolve = done; }); return { promise, resolve }; }

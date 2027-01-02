@@ -1,7 +1,7 @@
 import { settingsFrom, SyncError, normalizeCloudBackendUrl } from './core.mjs';
 
 const errors = {
-  invalid_settings: '请核对本机端口和 Cloudflare HTTPS 后端地址，云端地址不得含查询参数或片段。',
+  invalid_settings: '请启用一个同步目标并填写对应地址。Cloudflare 地址使用 HTTPS，且不含查询参数或片段。',
   invalid_connection_config: '连接配置格式不正确；只接受 Cloudflare 开关和完整 HTTPS 后端地址。',
   cloud_permission_required: '尚未获得 Cloudflare 后端访问许可，请在高级设置重新保存并允许。',
   cloud_request_invalid: 'Cloudflare 请求不符合允许范围，已停止。',
@@ -20,12 +20,12 @@ const errors = {
   invalid_fragment: '附加参数无法安全解析，已保留原链接。',
   auto_match_none: '未能在 Sub-Store 中唯一匹配该机场的现有订阅，未写入。',
   auto_match_ambiguous: 'Sub-Store 中存在多个可能匹配的订阅，未写入。',
-  catalog_unavailable: '无法读取 Sub-Store 订阅目录，请检查本机服务与端口。',
-  backend_unavailable: '无法连接本机 Sub-Store，请启动客户端并核对端口。',
+  catalog_unavailable: '无法读取该目标的 Sub-Store 订阅目录，请检查后端服务。',
+  backend_unavailable: '无法连接该目标的 Sub-Store，请检查后端服务。',
   backend_timeout: 'Sub-Store 验证超时，请稍后重试。',
-  backend_http_error: 'Sub-Store 接口未成功，请核对本机服务与端口。',
+  backend_http_error: 'Sub-Store 接口返回错误，请核对该目标的服务和订阅设置。',
   backend_rejected: 'Sub-Store 无法完成预览，请检查该订阅的处理脚本与网络。',
-  backend_invalid_json: '该地址未返回 Sub-Store API 数据，请核对后端端口。',
+  backend_invalid_json: '该地址未返回 Sub-Store API 数据，请核对后端地址。',
   backend_response_too_large: '返回内容超过安全大小，已停止。',
   unsupported_subscription: '仅支持现有的一条远程订阅；多源合并或本地订阅需人工处理。',
   preview_invalid: 'Sub-Store 预览结果不完整，已保留原链接。',
@@ -51,6 +51,13 @@ const errors = {
   local_backend_request_failed: '本机 Sub-Store 前端无法完成请求，请核对端口后重试。',
   unexpected_error: '操作未完成，请重新检查。',
   source_snapshot_policy_invalid: '云端原始节点快照策略无效，已停止。',
+  source_snapshot_rejected: '云端未接受新快照。请核对订阅是否返回足够的真实节点，已有订阅仍可使用。',
+  source_permission_required: '请允许扩展读取此订阅源，才能继续同步。',
+  source_permission_denied: '浏览器尚未授权读取此订阅源。',
+  source_url_unsupported: '订阅源地址不适合由浏览器读取。',
+  source_fetch_failed: '浏览器无法直接取得有效订阅响应。请在仪表盘核对该订阅源。',
+  source_response_too_large: '订阅源的响应超出大小限制。',
+  source_snapshot_upgrade_required: '此订阅需要 Cloudflare 后端支持浏览器快照，请先更新后端。',
   source_snapshot_insufficient_nodes: '本机验证的原始节点未达到云端要求，未上传快照。',
   source_snapshot_invalid_response: '云端快照保存结果不完整，已停止后续更新。',
   snapshot_nodes_invalid: '新快照未通过真实节点完整性或最低数量验证，已保留旧快照。',
@@ -60,7 +67,7 @@ const errors = {
   local_snapshot_conflict: '云端快照配置已变化，请重新验证后再操作。',
   local_snapshot_too_large: '快照超出云端大小限制，已停止更新。',
 };
-const GLOBAL_FIELDS = ['enabled', 'backendUrl', 'frontendUrl', 'cloudEnabled', 'cloudBackendUrl'];
+const GLOBAL_FIELDS = ['enabled', 'backendUrl', 'frontendUrl', 'localEnabled', 'cloudEnabled', 'cloudBackendUrl'];
 const PAGE_STAGES = {
   bridge_ready: '已检测到网页',
   observer_ready: '页面监听已就绪',
@@ -114,7 +121,9 @@ function safeName(value, fallback) {
 export function resultView(result, settings, { extensionVersion, observation, subscriptionName } = {}) {
   if (subscriptionName && result?.subscriptionName && result.subscriptionName !== subscriptionName) result = null;
   const status = result?.status;
-  const outcome = (result?.mode === 'local_snapshot' ? { updated: '本地快照已更新并读回验证', unchanged: '本地快照内容已一致', dry_run: '本地快照验证通过，未写入', restored: '旧快照已恢复', partial: '部分成功，请核对未完成目标', error: '本地快照暂未更新' } :
+  const snapshot = ['local_snapshot', 'browser_source_snapshot'].includes(result?.mode);
+  const snapshotName = result?.targetId === 'cloud' ? '云端快照' : '本地快照';
+  const outcome = (snapshot ? { updated: snapshotName + '已更新并读回验证', unchanged: snapshotName + '内容已一致', dry_run: snapshotName + '验证通过，未写入', restored: '旧快照已恢复', partial: '部分成功，请核对未完成目标', error: snapshotName + '暂未更新' } :
     { updated: '已更新并读回验证', unchanged: '当前链接已一致', dry_run: '验证通过，未写入', restored: '已恢复上次链接', disabled: '自动同步已关闭', partial: '部分成功，请核对未完成目标', error: '暂未同步' })[status];
   let title = outcome || '等待网站自动返回订阅';
   let detail = status === 'error' ? errors[result.code] || errors.unexpected_error : '打开已登录的机场仪表盘，扩展会自动识别并匹配已有订阅。';
@@ -166,7 +175,7 @@ export function createPopup(document, chromeApi) {
   }
   function errorNotice(result, prefix = '') { notice(prefix + (errors[result?.code] || errors.unexpected_error), true); }
   function globals() { return { enabled: $('enabled').checked, backendUrl: $('backend').value.trim(), frontendUrl: $('frontend').value.trim(),
-    cloudEnabled: $('cloudEnabled').checked, cloudBackendUrl: $('cloudBackend').value.trim() }; }
+    localEnabled: $('localEnabled').checked, cloudEnabled: $('cloudEnabled').checked, cloudBackendUrl: $('cloudBackend').value.trim() }; }
   function dirty() { return !!saved && GLOBAL_FIELDS.some(key => globals()[key] !== saved[key]); }
   function site() { return selectedOrigin ? state.sites?.[selectedOrigin] : null; }
   function trusted(origin) { return trustKnown && !!origin && Array.isArray(state.trustedOrigins) && state.trustedOrigins.includes(origin); }
@@ -198,12 +207,14 @@ export function createPopup(document, chromeApi) {
       !trustKnown ? '自动同步：许可状态待确认' : selectedOrigin && !trusted(selectedOrigin) ? '自动同步：等待首次许可' : '自动同步：已开启';
     const current = site();
     $('siteName').textContent = safeName(current?.siteName, selectedOrigin ? '等待自动识别' : '等待打开网站');
-    $('subscriptionName').textContent = safeName(current?.subscriptionName, '等待自动匹配');
+    const mainTarget = saved?.cloudEnabled ? 'cloud' : 'local';
+    const subscriptionName = current?.targets?.[mainTarget]?.subscriptionName || (mainTarget === 'local' ? current?.subscriptionName : '');
+    $('subscriptionName').textContent = safeName(subscriptionName, '等待自动匹配');
     // A legacy global record without origin must never be assigned to an unrelated website.
     const result = current?.lastResult || (selectedOrigin && state.lastResult?.origin === selectedOrigin ? state.lastResult : null);
     const view = resultView(result, saved || { enabled: true }, {
       extensionVersion: state.extensionVersion || chromeApi.runtime.getManifest?.()?.version,
-      observation: current?.observation, subscriptionName: current?.subscriptionName,
+      observation: current?.observation, subscriptionName,
     });
     if (!selectedOrigin) {
       view.title = saved?.enabled ? '等待打开机场网站' : '全局自动同步已关闭';
@@ -226,8 +237,11 @@ export function createPopup(document, chromeApi) {
         restored: '已恢复上次链接', disabled: '已关闭', error: '暂未同步' }[targetResult?.status] || '等待同步';
       const name = safeName(targetResult?.subscriptionName || targetResult?.name || record?.subscriptionName, '');
       let text = label + '：' + outcome + (name ? ' · ' + name : '');
-      if (targetResult?.mode === 'local_snapshot') text = label + '：' + ({updated:'本地快照已更新并读回验证',unchanged:'本地快照内容已一致',restored:'旧快照已恢复',dry_run:'本地快照验证通过，未写入',error:'本地快照暂未更新'}[targetResult.status] || outcome) + (name ? ' · ' + name : '');
-      if (targetId === 'cloud' && !saved?.cloudEnabled) text = label + '：未启用';
+      if (['local_snapshot', 'browser_source_snapshot'].includes(targetResult?.mode)) {
+        text = label + '：' + ({updated:'快照已更新并读回验证',unchanged:'快照内容已一致',restored:'旧快照已恢复',dry_run:'快照验证通过，未写入',error:'快照暂未更新'}[targetResult.status] || outcome) + (name ? ' · ' + name : '');
+      }
+      $(targetId + 'Result').hidden = !saved?.[`${targetId}Enabled`];
+      if (!saved?.[`${targetId}Enabled`]) text = label + '：未启用';
       else if (!saved?.enabled) text = label + '：全局自动同步已关闭';
       else if (targetResult?.status === 'error') text += '。' + (errors[targetResult.code] || errors.unexpected_error);
       else if (Number.isInteger(targetResult?.originalNodes) && Number.isInteger(targetResult?.processedNodes)) {
@@ -248,12 +262,24 @@ export function createPopup(document, chromeApi) {
     }
     $('pending').textContent = selectedOrigin && !trusted(selectedOrigin) ? '此网站尚未许可，当前不会自动同步。' :
       current?.hasPending ? '已捕获此网站的订阅链接，扩展自动处理。' : '等待此网站自动返回订阅链接。';
-    const count = backupCount();
-    $('backup').textContent = `此网站可用备份：本机 ${count} 份，Cloudflare ${backupCount('cloud')} 份。`;
+    const counts = [];
+    if (saved?.cloudEnabled) counts.push(`Cloudflare ${backupCount('cloud')} 份`);
+    if (saved?.localEnabled) counts.push(`本机 ${backupCount()} 份`);
+    $('backup').textContent = counts.length ? '此网站可用备份：' + counts.join('，') + '。' : '';
+  }
+  function sourcePermissionOrigin() {
+    if (!saved?.enabled || !saved.cloudEnabled || !validActiveTab() || selectedOrigin !== activeOrigin || !trusted(selectedOrigin) || !site()?.hasPending) return '';
+    try {
+      const origin = site().sourcePermissionOrigin;
+      const url = new URL(origin);
+      return ['http:', 'https:'].includes(url.protocol) && origin === url.origin ? origin : '';
+    } catch { return ''; }
   }
   function renderControls() {
     document.body.setAttribute('aria-busy', String(working || refreshing));
-    for (const id of ['site', 'enabled', 'backend', 'frontend', 'cloudEnabled', 'cloudBackend', 'connectionFile', 'importConnection', 'save']) $(id).disabled = working || !saved;
+    for (const id of ['site', 'enabled', 'localEnabled', 'cloudEnabled', 'connectionFile', 'importConnection', 'save']) $(id).disabled = working || !saved;
+    for (const id of ['backend', 'frontend']) $(id).disabled = working || !saved || !$('localEnabled').checked;
+    $('cloudBackend').disabled = working || !saved || !$('cloudEnabled').checked;
     const currentTrusted = trusted(activeOrigin);
     $('trustStatus').textContent = !validActiveTab() ? '请先打开要允许的机场网站' :
       !trustKnown ? '暂无法确认网站许可，请重新打开弹窗' : currentTrusted ? '已允许此网站自动同步' : '首次使用：此网站尚未获准自动同步';
@@ -262,9 +288,15 @@ export function createPopup(document, chromeApi) {
     $('trust').disabled = working || refreshing || !saved || !trustKnown || !validActiveTab() || currentTrusted;
     const currentAllowed = validActiveTab() && selectedOrigin === activeOrigin && trusted(selectedOrigin);
     const canSync = !!saved?.enabled && currentAllowed && !!site()?.hasPending && !dirty() && !working && !refreshing;
+    const sourceOrigin = sourcePermissionOrigin();
+    $('sourcePermission').hidden = $('allowSource').hidden = !sourceOrigin;
+    $('sourcePermission').textContent = sourceOrigin ? '需要读取订阅源 ' + sourceOrigin + '，内容仅提交给已配置的 Cloudflare 后端。' : '';
+    $('allowSource').disabled = !sourceOrigin || !canSync;
     $('sync').disabled = !canSync;
     $('check').disabled = !canSync;
-    $('restore').disabled = working || refreshing || !saved?.enabled || !currentAllowed || dirty() || !backupCount();
+    $('restore').hidden = !saved?.localEnabled;
+    $('restore').disabled = working || refreshing || !saved?.enabled || !saved?.localEnabled || !currentAllowed || dirty() || !backupCount();
+    $('restoreCloud').hidden = !saved?.cloudEnabled;
     $('restoreCloud').disabled = working || refreshing || !saved?.enabled || !saved?.cloudEnabled || !currentAllowed || dirty() || !backupCount('cloud');
     $('untrust').disabled = working || refreshing || !saved || !trusted(selectedOrigin);
     $('dirty').hidden = !dirty();
@@ -275,6 +307,7 @@ export function createPopup(document, chromeApi) {
     saved = globalSettingsFrom(settings);
     activeOrigin = pageOrigin(activeOrigin, saved);
     $('enabled').checked = saved.enabled;
+    $('localEnabled').checked = saved.localEnabled;
     $('backend').value = saved.backendUrl;
     $('frontend').value = saved.frontendUrl;
     $('cloudEnabled').checked = saved.cloudEnabled;
@@ -331,6 +364,7 @@ export function createPopup(document, chromeApi) {
       const files = $('connectionFile').files;
       if (!files || files.length !== 1 || files[0].size > 16384) throw new SyncError('invalid_connection_config');
       const connection = parseConnectionConfig(await files[0].text());
+      if (!saved.cloudEnabled) $('localEnabled').checked = false;
       $('cloudEnabled').checked = connection.cloudEnabled;
       $('cloudBackend').value = connection.cloudBackendUrl;
       notice('连接配置已读入，尚未保存。点击“保存全局设置”并允许 Cloudflare 访问后生效。');
@@ -388,6 +422,19 @@ export function createPopup(document, chromeApi) {
       notice('已允许此网站，后台正在刷新当前标签页；之后自动识别与同步。');
     });
   }
+  function allowSourceFromClick() {
+    const origin = sourcePermissionOrigin();
+    if (!origin || $('allowSource').disabled) return;
+    const url = new URL(origin);
+    let permission;
+    try { permission = chromeApi.permissions.request({ origins: [url.protocol + '//' + url.hostname + '/*'] }); }
+    catch { errorNotice({ code: 'source_permission_denied' }); return; }
+    return busy(async () => {
+      try { if (!await permission) throw new Error(); }
+      catch { errorNotice({ code: 'source_permission_denied' }); return; }
+      await run('SYNC_PENDING', false);
+    });
+  }
   async function untrustSite() {
     const origin = selectedOrigin;
     if (!trusted(origin)) return;
@@ -401,9 +448,15 @@ export function createPopup(document, chromeApi) {
   }
 
   $('trust').addEventListener('click', trustCurrentSite);
+  $('allowSource').addEventListener('click', allowSourceFromClick);
   $('untrust').addEventListener('click', () => busy(untrustSite));
   $('site').addEventListener('change', () => { selectedOrigin = $('site').value; notice(); renderStatus(); renderControls(); });
-  for (const id of ['enabled', 'backend', 'frontend', 'cloudEnabled', 'cloudBackend']) $(id).addEventListener('input', renderControls);
+  for (const id of ['enabled', 'localEnabled', 'backend', 'frontend', 'cloudEnabled', 'cloudBackend']) $(id).addEventListener('input', renderControls);
+  $('cloudEnabled').addEventListener('change', () => {
+    if (saved && !saved.cloudEnabled && $('cloudEnabled').checked) $('localEnabled').checked = false;
+    if (saved && !$('cloudEnabled').checked && !$('localEnabled').checked) $('localEnabled').checked = true;
+    renderControls();
+  });
   $('save').addEventListener('click', saveFromClick);
   $('importConnection').addEventListener('click', () => $('connectionFile').click());
   $('connectionFile').addEventListener('change', () => busy(importConnection));

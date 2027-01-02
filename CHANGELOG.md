@@ -15,6 +15,10 @@
 
 [![Documentation](docs/assets/readme/nav-docs.svg)](docs/README.md) [Back to README](README.en.md) · [Documentation center](docs/README.md)
 
+## Cloudflare Sub-Store publishing and browser helper v1.9.0 (2027-01-02)
+
+The cloud collection now drives Fusion source checks, Gist publishing and the existing download endpoint. See [SubStore changes](SubStore/CHANGELOG.md).
+
 ## FlClash Concord JS v6.0.36-concord-js.4 (2026-12-31)
 
 - FlClash 0.9.7 在同一订阅重新应用时恢复本机保存的 ZeroTier 策略组选择。详见 [Concord 变更日志](Concord内核系/FlClash/CHANGELOG.md)。

@@ -3,7 +3,7 @@ import { createLocalFetcher } from './local-fetch.mjs';
 import { createCloudFetcher } from './cloud-fetch.mjs';
 import { chooseSubscription } from './auto-match.mjs';
 import { createSiteAccess } from './site-access.mjs';
-import { prepareSourceSnapshot } from './source-snapshot.mjs';
+import { browserSourceOrigin, captureBrowserSource, prepareSourceSnapshot } from './source-snapshot.mjs';
 import { snapshotPolicy, chooseSnapshotSubscription, captureSnapshot, syncDurableSnapshot, verifyDurableSnapshot } from './durable-snapshot.mjs';
 
 let queue = Promise.resolve();
@@ -28,7 +28,7 @@ function fromPopup(sender) { return sender?.id === chrome.runtime.id && sender.u
 function rootSettings(value = {}) {
   const checked = settingsFrom({ ...value, subscriptionName: 'auto' });
   return { enabled: checked.enabled, backendUrl: checked.backendUrl, frontendUrl: checked.frontendUrl,
-    cloudEnabled: checked.cloudEnabled, cloudBackendUrl: checked.cloudBackendUrl };
+    localEnabled: checked.localEnabled, cloudEnabled: checked.cloudEnabled, cloudBackendUrl: checked.cloudBackendUrl };
 }
 async function getSettings() { return rootSettings((await chrome.storage.local.get('settings')).settings); }
 const siteAccess = createSiteAccess(chrome, { getSettings, onInvalidate: invalidateAccess });
@@ -184,29 +184,25 @@ function recoverPendingDocument(origin, pending, candidate = false) {
   observedTabs.set(pending.tabId, { origin, documentKey: pending.documentKey, documentNonce: pending.documentNonce, tabId: pending.tabId });
   return state;
 }
+async function assertObserved(control) {
+  await control.checkpoint();
+  await siteAccess.require(control.ticket.origin);
+  if (!await documentPresent(control.ticket, control.requiresCandidate)) {
+    invalidateCurrentDocument(control.ticket); throw new SyncError('candidate_superseded');
+  }
+  await control.checkpoint();
+}
 function currentFetcher(settings, control) {
   if (settings.targetId === 'cloud') return createCloudFetcher(chrome, settings, {
-    assertCurrent: async () => {
-      await control.checkpoint();
-      await siteAccess.require(control.ticket.origin);
-      if (!await documentPresent(control.ticket, control.requiresCandidate)) {
-        invalidateCurrentDocument(control.ticket); throw new SyncError('candidate_superseded');
-      }
-      await control.checkpoint();
-    }, onWriteSent: () => { control.writeSent = true; },
+    assertCurrent: () => assertObserved(control), onWriteSent: () => { control.writeSent = true; },
+    onWriteRejected: () => { control.writeSent = false; },
   });
   return async (input, request = {}) => {
     await control.checkpoint();
     // Hidden-frame readiness must not reopen the final authorization race.
     return createLocalFetcher(chrome, settings, {
       async beforeSend(message) {
-        await control.checkpoint();
-        await siteAccess.require(control.ticket.origin);
-        if (!await documentPresent(control.ticket, control.requiresCandidate)) {
-          invalidateCurrentDocument(control.ticket);
-          throw new SyncError('candidate_superseded');
-        }
-        await control.checkpoint();
+        await assertObserved(control);
         if (request.signal?.aborted) throw new DOMException('The operation was aborted.', 'AbortError');
         if (message.method === 'PATCH') control.writeSent = true;
       },
@@ -285,7 +281,8 @@ async function syncOneTarget(origin, pending, control, settings, dryRun = false,
     ledgerKey = await sha256([targetId, settings.backendUrl, pending.candidateUrl]);
     const ledger = (await chrome.storage.session.get('targetAttempts')).targetAttempts || {};
     previousAttempt = ledger[ledgerKey];
-    if (!dryRun && !manual && previousAttempt?.result?.mode === 'local_snapshot') {
+    if (!dryRun && previousAttempt?.result?.mode === 'local_snapshot' &&
+        (!manual || !settings.localEnabled || previousAttempt.result.browserCaptured)) {
       const previous = previousAttempt.result, chosen = { ...settings, subscriptionName: previous.subscriptionName };
       const verified = await verifyDurableSnapshot({ settings: chosen, policy: snapshotPolicy(origin, previous.subscriptionName),
         expectedRevision: previous.revision, fetcher: currentFetcher(chosen, control), checkpoint: () => control.checkpoint() });
@@ -303,16 +300,13 @@ async function syncOneTarget(origin, pending, control, settings, dryRun = false,
     snapshotMode = match.mode;
     const selected = catalog.find(item => item?.name === matchedName);
     const chosen = { ...settings, subscriptionName: match.subscriptionName };
-    if (targetId === 'cloud' && match.mode !== 'local_snapshot') {
-      const global = await siteAccess.require(origin);
+    const markAttempt = async () => {
+      const attempts = (await chrome.storage.session.get('targetAttempts')).targetAttempts || {};
       await control.checkpoint();
-      const localSettings = targetSettingsFrom(global, 'local');
-      sourceSnapshot = await prepareSourceSnapshot({ cloudSettings: chosen, localSettings,
-        candidateUrl: pending.candidateUrl, expectedBeforeURL: selected.url, siteNames: pending.siteNames,
-        allowOriginChange: match.method === 'unique_name_new_origin', dryRun,
-        cloudFetcher: currentFetcher(chosen, control), localFetcherFor: value => currentFetcher(value, control),
-        readLocalCatalog: () => readCatalog(localSettings, control), checkpoint: () => control.checkpoint() });
-    }
+      attempts[ledgerKey] = { at: Date.now() };
+      await chrome.storage.session.set({ targetAttempts: attempts });
+      attemptWritten = true;
+    };
     const saveBackup = async backup => {
         await control.checkpoint();
         const previous = (await chrome.storage.local.get('backups')).backups || [];
@@ -325,20 +319,28 @@ async function syncOneTarget(origin, pending, control, settings, dryRun = false,
         await control.checkpoint();
         // Persist before dispatch. A worker crash in this narrow window must
         // require explicit review rather than silently replaying a PATCH.
-        if (!dryRun) {
-          const attempts = (await chrome.storage.session.get('targetAttempts')).targetAttempts || {};
-          await control.checkpoint();
-          attempts[ledgerKey] = { at: Date.now() };
-          await chrome.storage.session.set({ targetAttempts: attempts });
-          attemptWritten = true;
-        }
+        if (!dryRun) await markAttempt();
       };
-    const result = match.mode === 'local_snapshot' ? await syncDurableSnapshot({ settings: chosen,
+    let browserResult;
+    if (targetId === 'cloud' && match.mode !== 'local_snapshot') {
+      const localSettings = targetSettingsFrom(await siteAccess.require(origin), 'local');
+      await control.checkpoint();
+      const prepared = await prepareSourceSnapshot({ cloudSettings: chosen, localSettings,
+        candidateUrl: pending.candidateUrl, expectedBeforeURL: selected.url, siteNames: pending.siteNames,
+        allowOriginChange: match.method === 'unique_name_new_origin', dryRun, saveBackup, markAttempt,
+        browserCapture: (candidateUrl, userAgent) => captureBrowserSource({ candidateUrl, userAgent, chromeApi: chrome,
+          backendUrl: chosen.backendUrl, checkpoint: () => assertObserved(control) }),
+        cloudFetcher: currentFetcher(chosen, control), localFetcherFor: value => currentFetcher(value, control),
+        readLocalCatalog: () => readCatalog(localSettings, control), checkpoint: () => control.checkpoint() });
+      browserResult = prepared?.result;
+      if (!browserResult) sourceSnapshot = prepared;
+    }
+    const result = browserResult || (match.mode === 'local_snapshot' ? await syncDurableSnapshot({ settings: chosen,
       policy: snapshotPolicy(origin, matchedName), capture: sharedCapture, dryRun,
       checkpoint: () => control.checkpoint(), fetcher: currentFetcher(chosen, control), saveBackup }) :
       await syncSubscription({ settings: chosen, candidateUrl: pending.candidateUrl, dryRun,
         expectedBeforeURL: selected.url, allowOriginChange: match.method === 'unique_name_new_origin',
-        assertCurrent: control.assertCurrent, fetcher: currentFetcher(chosen, control), saveBackup });
+        assertCurrent: control.assertCurrent, fetcher: currentFetcher(chosen, control), saveBackup }));
     await control.checkpoint();
     const safe = { ...result, targetId, targetKey, matchMethod: match.method, ...(sourceSnapshot ? { sourceSnapshot } : {}) };
     if (!dryRun && (control.writeSent || result.mode === 'local_snapshot' || (manual && previousAttempt))) {
@@ -356,13 +358,12 @@ async function syncOneTarget(origin, pending, control, settings, dryRun = false,
       else delete attempts[ledgerKey];
       await chrome.storage.session.set({ targetAttempts: attempts });
     }
+    // Restore the previous backups when this attempt could not have committed.
+    if (backupWritten && !control.writeSent) {
+      const current = (await chrome.storage.local.get('backups')).backups || [];
+      if (JSON.stringify(current) === JSON.stringify(backupWritten)) await chrome.storage.local.set({ backups: backupBefore });
+    }
     if (error?.code === 'candidate_superseded') {
-      // Keep a backup once a PATCH may have been dispatched. Before dispatch,
-      // undo only our exact backup snapshot; never overwrite another writer.
-      if (backupWritten && !control.writeSent) {
-        const current = (await chrome.storage.local.get('backups')).backups || [];
-        if (JSON.stringify(current) === JSON.stringify(backupWritten)) await chrome.storage.local.set({ backups: backupBefore });
-      }
       return { status: 'error', code: 'candidate_superseded' };
     }
     return { targetId, targetKey, status: 'error', code: error instanceof SyncError ? error.code : 'unexpected_error',
@@ -377,27 +378,35 @@ async function syncOneTarget(origin, pending, control, settings, dryRun = false,
 async function syncCandidate(origin, pending, control, dryRun = false, manual = false, selectedTarget) {
   const settings = await siteAccess.require(origin);
   if (selectedTarget !== undefined && !['local', 'cloud'].includes(selectedTarget)) throw new SyncError('invalid_settings');
-  if (selectedTarget === 'cloud' && !settings.cloudEnabled) throw new SyncError('disabled');
+  if (selectedTarget && !settings[`${selectedTarget}Enabled`]) throw new SyncError('disabled');
   const targets = {};
   let captured;
-  const sharedCapture = () => {
+  const sharedCapture = ({ browser = false, userAgent } = {}) => {
     if (!captured) captured = (async () => {
+      const source = candidateURL(pending.candidateUrl);
+      source.hash = '';
+      const captureKey = await sha256([origin, source.href, 'burn_capture']);
+      const markCapture = async () => {
+        const attempts = (await chrome.storage.session.get('burnCaptures')).burnCaptures || {};
+        await control.checkpoint();
+        if (attempts[captureKey] && (!manual || browser || attempts[captureKey].browser)) throw new SyncError('snapshot_capture_retry_blocked');
+        // Persist only that a one-use read may have started, never its raw result.
+        await chrome.storage.session.set({ burnCaptures: capped({ ...attempts, [captureKey]: { at: Date.now(), browser } }) });
+      };
+      if (browser) return captureBrowserSource({ candidateUrl: pending.candidateUrl, userAgent, chromeApi: chrome,
+        backendUrl: settings.cloudBackendUrl, checkpoint: () => assertObserved(control), beforeFetch: markCapture });
       const local = { ...targetSettingsFrom(await siteAccess.require(origin), 'local'), subscriptionName: '都是梦' };
-      const captureKey = await sha256([origin, local.backendUrl, pending.candidateUrl, 'burn_capture']);
-      const attempts = (await chrome.storage.session.get('burnCaptures')).burnCaptures || {};
-      await control.checkpoint();
-      if (attempts[captureKey] && !manual) throw new SyncError('snapshot_capture_retry_blocked');
-      // Persist only that a one-use read may have started, never its raw result.
-      await chrome.storage.session.set({ burnCaptures: capped({ ...attempts, [captureKey]: { at: Date.now() } }) });
-      await control.checkpoint();
+      if (!local.enabled) throw new SyncError('source_snapshot_upgrade_required');
+      await markCapture();
       return captureSnapshot({ settings: local, candidateUrl: pending.candidateUrl, policy: snapshotPolicy(origin, local.subscriptionName),
         fetcher: currentFetcher(local, control), checkpoint: () => control.checkpoint() });
     })();
     return captured;
   };
-  for (const targetId of ['local', 'cloud']) {
+  const order = snapshotPolicy(origin, '都是梦') ? ['cloud', 'local'] : ['local', 'cloud'];
+  for (const targetId of order) {
     if (selectedTarget && targetId !== selectedTarget) continue;
-    if (targetId === 'cloud' && !settings.cloudEnabled) continue;
+    if (!settings[`${targetId}Enabled`]) continue;
     await control.checkpoint();
     const targetControl = { ...control, writeSent: false };
     targets[targetId] = await syncOneTarget(origin, pending, targetControl, targetSettingsFrom(settings, targetId), dryRun, manual, sharedCapture);
@@ -407,7 +416,7 @@ async function syncCandidate(origin, pending, control, dryRun = false, manual = 
   const values = Object.values(targets), success = values.filter(item => ['updated', 'unchanged', 'dry_run'].includes(item.status));
   const status = success.length && success.length < values.length ? 'partial' : !success.length ? 'error' :
     values.some(item => item.status === 'updated') ? 'updated' : dryRun ? 'dry_run' : 'unchanged';
-  return record(origin, { ...(targets.local || values[0]), status, targets }, pending.siteNames, control);
+  return record(origin, { ...(targets.cloud || values[0]), status, targets }, pending.siteNames, control);
 }
 async function status() {
   const settings = await getSettings();
@@ -416,26 +425,37 @@ async function status() {
   const sites = { ...local.sites };
   for (const [origin, page] of Object.entries(session.pageObservations || {})) sites[origin] = { ...sites[origin], ...page };
   for (const [origin, site] of Object.entries(sites)) {
-    site.hasPending = !!session.pendingByOrigin?.[origin] && Date.now() - session.pendingByOrigin[origin].at <= 30 * 60 * 1000;
-    site.backupCount = (local.backups || []).filter(item => item.origin === origin && item.subscriptionName === site.subscriptionName && item.backendUrl === settings.backendUrl).length;
+    const pending = session.pendingByOrigin?.[origin];
+    site.hasPending = !!pending && Date.now() - pending.at <= 30 * 60 * 1000;
+    site.backupCount = settings.localEnabled ? (local.backups || []).filter(item => item.origin === origin &&
+      item.subscriptionName === site.subscriptionName && item.backendUrl === settings.backendUrl && (item.targetId || 'local') === 'local').length : 0;
     site.targets = { ...site.targets };
     for (const targetId of ['local', 'cloud']) {
       const target = site.targets[targetId] || {};
       const backendUrl = targetId === 'local' ? settings.backendUrl : settings.cloudBackendUrl;
       const stale = target.lastResult && target.lastResult.targetKey !== await sha256([targetId, backendUrl]);
       const lastResult = stale ? { ...target.lastResult, status: 'error', code: 'target_settings_changed' } : target.lastResult;
-      site.targets[targetId] = { ...target, ...(lastResult ? { lastResult } : {}), backupCount: (local.backups || []).filter(item => item.origin === origin &&
-        item.subscriptionName === target.subscriptionName && item.backendUrl === backendUrl && (item.targetId || 'local') === targetId).length };
+      site.targets[targetId] = { ...target, ...(lastResult ? { lastResult } : {}), backupCount: !settings[`${targetId}Enabled`] ? 0 :
+        (local.backups || []).filter(item => item.origin === origin && item.subscriptionName === target.subscriptionName &&
+          item.backendUrl === backendUrl && (item.targetId || 'local') === targetId).length };
       if (stale && site.lastResult?.targets?.[targetId]) {
         site.lastResult = { ...site.lastResult, targets: { ...site.lastResult.targets, [targetId]: lastResult } };
       }
     }
     if (site.lastResult?.targets) {
-      const results = Object.values(site.lastResult.targets);
-      if (results.some(item => item.code === 'target_settings_changed')) site.lastResult.status = results.some(item => ['updated', 'unchanged', 'restored', 'dry_run'].includes(item.status)) ? 'partial' : 'error';
+      const targets = Object.fromEntries(Object.entries(site.lastResult.targets).filter(([id]) => settings[`${id}Enabled`]));
+      const results = Object.values(targets);
+      if (!results.length) delete site.lastResult;
+      else if (results.length === 1) site.lastResult = { ...site.lastResult, ...results[0], targets };
+      else if (results.some(item => item.code === 'target_settings_changed')) site.lastResult.status = results.some(item => ['updated', 'unchanged', 'restored', 'dry_run'].includes(item.status)) ? 'partial' : 'error';
+    } else if (!settings.localEnabled) delete site.lastResult;
+    if (settings.enabled && settings.cloudEnabled && site.hasPending && site.targets.cloud?.lastResult?.code === 'source_permission_required' &&
+        site.targets.cloud.lastResult.candidateHost === candidateURL(pending.candidateUrl).host) {
+      try { site.sourcePermissionOrigin = browserSourceOrigin(pending.candidateUrl, settings.cloudBackendUrl); } catch {}
     }
   }
-  return { settings, extensionVersion: version(), sites, trustedOrigins: await siteAccess.trustedOrigins(), lastResult: local.lastResult || null };
+  return { settings, extensionVersion: version(), sites, trustedOrigins: await siteAccess.trustedOrigins(),
+    lastResult: sites[local.lastResult?.origin]?.lastResult || (settings.localEnabled && !local.lastResult?.origin ? local.lastResult : null) };
 }
 
 async function currentPopupTab(origin, expectedId) {
@@ -529,11 +549,12 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     const selectedOrigin = siteOrigin(message?.origin);
     if (!selectedOrigin) throw new SyncError('open_dashboard_first');
     const settings = await siteAccess.require(selectedOrigin);
-    await currentPopupTab(selectedOrigin);
+    const tab = await currentPopupTab(selectedOrigin);
     if (message.type === 'SYNC_PENDING') {
       await settledAdmissions(selectedOrigin);
       const pending = (await chrome.storage.session.get('pendingByOrigin')).pendingByOrigin?.[selectedOrigin];
       if (!pending || Date.now() - pending.at > 30 * 60 * 1000 || !validNonce(pending.documentNonce) || !Number.isInteger(pending.tabId)) throw new SyncError('open_dashboard_first');
+      if (tab.id !== pending.tabId) throw new SyncError('document_changed');
       let state = generations.get(selectedOrigin);
       if (!state) {
         // A service-worker restart may keep an unexpired session candidate.
@@ -545,8 +566,8 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
         documentKey: state.documentKey, documentNonce: state.documentNonce, tabId: state.tabId }), message.dryRun === true, true, message.targetId);
     }
     if (message.type === 'RESTORE_LATEST') {
-      const targetId = message.targetId || 'local';
-      if (!['local', 'cloud'].includes(targetId) || (targetId === 'cloud' && !settings.cloudEnabled)) throw new SyncError('backup_not_found');
+      const targetId = message.targetId || (settings.localEnabled ? 'local' : 'cloud');
+      if (!['local', 'cloud'].includes(targetId) || !settings[`${targetId}Enabled`]) throw new SyncError('backup_not_found');
       const site = (await chrome.storage.local.get('sites')).sites?.[selectedOrigin];
       const backups = (await chrome.storage.local.get('backups')).backups || [];
       const selected = targetSettingsFrom(settings, targetId);

@@ -18,6 +18,10 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Back to README](../../README.en.md) · [Documentation center](../../docs/README.md)
 
+## Cloudflare Sub-Store publishing (2027-01-02)
+
+Fusion can run entirely in Cloudflare after removing Clash Party. Browser helper v1.9.0 uses the cloud backend by default for existing cloud connections.
+
 ## FlClash Concord JS v6.0.36-concord-js.4 (2026-12-31)
 
 - FlClash 0.9.7 保存 ZeroTier 根节点组的本机选择，并在同一订阅重新应用时恢复。详见 [Concord 变更日志](../../Concord内核系/FlClash/CHANGELOG.md)。

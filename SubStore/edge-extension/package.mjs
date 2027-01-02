@@ -99,8 +99,8 @@ export function referencedFiles(relative, contents) {
   return refs;
 }
 
-function manifestRefs(manifest) {
-  const refs = [];
+export function runtimeEntries(manifest) {
+  const refs = [...REQUIRED_RUNTIME];
   if (manifest.background?.service_worker) refs.push(rootTarget(manifest.background.service_worker));
   if (manifest.action?.default_popup) refs.push(rootTarget(manifest.action.default_popup));
   for (const item of manifest.content_scripts ?? []) refs.push(...(item.js ?? []).map(rootTarget), ...(item.css ?? []).map(rootTarget));
@@ -130,7 +130,7 @@ async function main() {
     const entries = await readdir(out);
     const manifest = JSON.parse(await readFile(path.join(out, 'manifest.json'), 'utf8'));
     const listed = new Set(entries);
-    const todo = [...manifestRefs(manifest), ...REQUIRED_RUNTIME];
+    const todo = runtimeEntries(manifest);
     const seen = new Set();
     while (todo.length) {
       const name = todo.pop();
@@ -162,16 +162,12 @@ async function main() {
     if (name === 'manifest.json') {
       let manifest;
       try { manifest = JSON.parse(textOf(data)); } catch (error) { fail(`Source manifest is invalid JSON: ${error.message}`); }
-      todo.push(...manifestRefs(manifest));
+      todo.push(...runtimeEntries(manifest));
     } else {
       todo.push(...referencedFiles(name, data));
     }
     sources.set(name, data);
   }
-  for (const name of REQUIRED_RUNTIME) {
-    if (!sources.has(name)) sources.set(name, showFile(ref, name));
-  }
-
   let outExists = false;
   try { await stat(out); outExists = true; } catch (error) { if (error.code !== 'ENOENT') throw error; }
   if (outExists) {

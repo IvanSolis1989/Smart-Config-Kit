@@ -28,7 +28,7 @@ function registryOrigins(value) {
 function globalSettings(value) {
   const checked = settingsFrom({ ...value, subscriptionName: 'auto' });
   return { enabled: checked.enabled, backendUrl: checked.backendUrl, frontendUrl: checked.frontendUrl,
-    cloudEnabled: checked.cloudEnabled, cloudBackendUrl: checked.cloudBackendUrl };
+    localEnabled: checked.localEnabled, cloudEnabled: checked.cloudEnabled, cloudBackendUrl: checked.cloudBackendUrl };
 }
 
 export function createSiteAccess(chromeApi, { getSettings, onInvalidate = () => {} }) {

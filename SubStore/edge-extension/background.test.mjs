@@ -37,6 +37,10 @@ test('automatic authorized-site matching and local relay',async t=>{
  };
  reset();
  globalThis.fetch=async(url,request)=>{
+  if(state.providerBody && url === CANDIDATE){
+    state.providerCalls.push({url,method:request.method,credentials:request.credentials,redirect:request.redirect});
+    return new Response(state.providerBody);
+  }
   assert.ok(state.cloudSubs,'Native extension fetch requires an explicit synthetic cloud fixture');
   assert.ok(url.startsWith('https://worker.example/private-prefix/api/'));
   const path=url.slice('https://worker.example/private-prefix'.length),body=request.body?JSON.parse(request.body):undefined;
@@ -46,23 +50,37 @@ test('automatic authorized-site matching and local relay',async t=>{
   if(path.startsWith('/api/local-snapshot/')){
     const sub=state.cloudSubs.get(decodeURIComponent(path.slice('/api/local-snapshot/'.length)));
     assert.ok(sub);const revision=await sha256(sub);
-    if(request.method==='GET')data={allowed:true,name:sub.name,minNodes:18,revision,originalNodes:18,processedNodes:18};
+    if(request.method==='GET')data={allowed:true,name:sub.name,minNodes:18,revision,originalNodes:18,processedNodes:18,
+      ...(state.providerBody ? {capture:'raw'} : {})};
     else{
       assert.equal(body.expectedRevision,revision);
-      assert.ok(body.original||typeof body.restoreContent==='string');
-      if(!body.dryRun)sub.content=body.original?JSON.stringify({proxies:body.original}):body.restoreContent;
-      data={status:body.dryRun?'dry_run':'updated',name:sub.name,revision:await sha256(sub),originalNodes:18,processedNodes:18};
+      assert.ok(body.original||typeof body.restoreContent==='string'||body.content===state.providerBody);
+      const content=body.original?JSON.stringify({proxies:body.original}):body.restoreContent||JSON.stringify({proxies:state.preview.original});
+      if(!body.dryRun)sub.content=content;
+      data={status:body.dryRun?'dry_run':'updated',name:sub.name,revision:await sha256(sub),originalNodes:18,processedNodes:18,
+        ...(body.content ? {contentHash:await sha256(content)} : {})};
       if(state.durableLostResponse)throw Error('LOST-DURABLE-RESPONSE');
     }
   }
   else if(path.startsWith('/api/source-snapshot/')){
+    const sub=state.cloudSubs.get(decodeURIComponent(path.slice('/api/source-snapshot/'.length)));
     if(request.method==='GET'){
       if(state.cloudSnapshotLegacyStatus)return new Response('{}',{status:state.cloudSnapshotLegacyStatus});
-      data=state.cloudSnapshotPolicy||{allowed:false};
+      data=state.cloudSnapshotPolicy ? {...state.cloudSnapshotPolicy,...state.cloudCapturedReceipt} : {allowed:false};
+    }
+    else if(state.cloudSnapshotPolicy?.capture==='raw') {
+      assert.equal(body.expectedUrl,sub.url);
+      assert.equal(body.expectedRevision,state.cloudSnapshotPolicy.revision);
+      assert.equal(body.content,state.providerBody);
+      if(state.rejectCloudCapture)return new Response('{}',{status:400});
+      const revision='b'.repeat(64), contentHash=await sha256(body.content);
+      const status=body.url===sub.url?'unchanged':'updated';
+      sub.url=body.url;
+      state.cloudCapturedReceipt={available:true,revision,contentHash,nodeCount:2,processedNodes:2};
+      data={...state.cloudCapturedReceipt,stored:true,status};
     }
     else{
       assert.deepEqual(Object.keys(body).sort(),['expectedUrl','original','url']);
-      const sub=state.cloudSubs.get(decodeURIComponent(path.slice('/api/source-snapshot/'.length)));
       assert.equal(body.expectedUrl,sub.url);state.cloudSnapshotUploads=(state.cloudSnapshotUploads||[]).concat([body]);
       data={stored:true,nodeCount:body.original.length,capturedAt:new Date().toISOString(),expiresAt:new Date(Date.now()+86400000).toISOString()};
     }
@@ -81,7 +99,7 @@ test('automatic authorized-site matching and local relay',async t=>{
   onConnect:{addListener(fn){connectListener=fn}},async getContexts(){return offscreenExists?[{documentUrl:'chrome-extension://'+ID+'/offscreen.html'}]:[]},
   async sendMessage(m){assert.equal(m.type,'CONFIGURE_LOCAL_OFFSCREEN');const port={name:'scki-local-offscreen-v1',sender:{id:ID,url:m.frontendUrl+'/?api='+encodeURIComponent(m.backendUrl),origin:m.frontendUrl},onMessage:portEvent(),onDisconnect:portEvent(),disconnect(){this.onDisconnect.emit()},postMessage(message){localBackend(message).then(reply=>port.onMessage.emit({...reply,type:'LOCAL_BACKEND_RESPONSE',requestId:message.requestId}),()=>port.disconnect())}};transportPort=port;connectListener(port);port.onMessage.emit({type:'LOCAL_TRANSPORT_HELLO',nonce:m.nonce});return{configured:true}},
  },offscreen:{async createDocument(){if(state.createFailures){state.createFailures--;throw Error('PRIVATE-CREATE-FAILURE')}offscreenExists=true},async closeDocument(){offscreenExists=false;transportPort?.disconnect()}},
- permissions:{onRemoved:{addListener(fn){permissionRemoved=fn}},async contains(){if(state.pauseStage==='patch_transport'&&!state.paused&&state.calls.at(-1)?.method==='GET'&&state.calls.some(call=>call.method==='POST')){state.paused=true;state.entered.resolve();await state.release.promise}if(state.permissionGate&&!state.permissionPaused){state.permissionPaused=true;state.permissionGate.entered.resolve();await state.permissionGate.release.promise;return state.permissionGate.granted}return state.allowed}},storage:{local:area('local'),session:area('session')},action:{async setBadgeText(){},async setBadgeBackgroundColor(){}},scripting:{
+ permissions:{onRemoved:{addListener(fn){permissionRemoved=fn}},async contains(request){if(state.providerBody&&request.origins[0]==='http://198.51.100.20/*')return state.providerPermission;if(state.pauseStage==='patch_transport'&&!state.paused&&state.calls.at(-1)?.method==='GET'&&state.calls.some(call=>call.method==='POST')){state.paused=true;state.entered.resolve();await state.release.promise}if(state.permissionGate&&!state.permissionPaused){state.permissionPaused=true;state.permissionGate.entered.resolve();await state.permissionGate.release.promise;return state.permissionGate.granted}return state.allowed}},storage:{local:area('local'),session:area('session')},action:{async setBadgeText(){},async setBadgeBackgroundColor(){}},scripting:{
   async getRegisteredContentScripts({ids}={}){return[...state.scripts.values()].filter(script=>!ids||ids.includes(script.id)).map(clone)},
   async unregisterContentScripts({ids}){for(const id of ids)state.scripts.delete(id)},
   async registerContentScripts(scripts){for(const script of scripts)state.scripts.set(script.id,clone(script))},
@@ -135,7 +153,7 @@ test('automatic authorized-site matching and local relay',async t=>{
   background=await import('./background.js?auto='+Date.now());
   t.afterEach(async()=>{await background.whenIdle()});
   function enableCloud(){
-    state.local.settings={...state.local.settings,cloudEnabled:true,cloudBackendUrl:'https://worker.example/private-prefix'};
+    state.local.settings={...state.local.settings,localEnabled:true,cloudEnabled:true,cloudBackendUrl:'https://worker.example/private-prefix'};
     state.cloudSubs=new Map([['cloud-internal', {...source('cloud-internal'),displayName:'星海'}]]);state.cloudCalls=[];
   }
   const SNAP_ORIGIN='https://therun.6128888.xyz', SNAP_NAME='都是梦';
@@ -148,6 +166,47 @@ test('automatic authorized-site matching and local relay',async t=>{
     const sender={...PAGE,url:SNAP_ORIGIN+'/dashboard',origin:SNAP_ORIGIN,tab:{id:PAGE.tab.id,url:SNAP_ORIGIN+'/dashboard'},documentId:PAGE.documentId+'snapshot'};
     return sender;
   }
+  await t.test('existing Cloudflare settings capture a restricted remote source only after separate host permission',async()=>{
+    reset();enableCloud();delete state.local.settings.localEnabled;
+    state.cloudSnapshotPolicy={allowed:true,minNodes:2,capture:'raw',revision:'a'.repeat(64)};
+    state.providerBody='RAW-SOURCE-FIXTURE';state.providerCalls=[];state.providerPermission=false;
+    await observe();
+    const blocked=(await send({type:'GET_STATUS'},POPUP)).reply;
+    assert.equal(blocked.settings.localEnabled,false);
+    assert.deepEqual(Object.keys(blocked.lastResult.targets),['cloud']);
+    assert.equal(blocked.lastResult.code,'source_permission_required');
+    assert.equal(blocked.sites[ORIGIN].sourcePermissionOrigin,'http://198.51.100.20');
+    assert.equal(state.providerCalls.length,0);
+    assert.equal(state.cloudCalls.some(call=>call.method==='POST'||call.method==='PATCH'),false);
+    state.providerPermission=true;
+    state.rejectCloudCapture=true;
+    const rejected=(await send({type:'SYNC_PENDING',origin:ORIGIN},POPUP)).reply;
+    assert.equal(rejected.targets.cloud.code,'source_snapshot_rejected');
+    assert.equal(rejected.targets.cloud.writeState,undefined);
+    assert.equal(state.cloudSubs.get('cloud-internal').url,OLD);
+    assert.deepEqual(state.local.backups,[]);
+    state.rejectCloudCapture=false;state.providerCalls=[];
+    const {reply}=await send({type:'SYNC_PENDING',origin:ORIGIN},POPUP);
+    assert.equal(reply.targets.cloud.status,'updated');
+    assert.equal(reply.targets.cloud.mode,'browser_source_snapshot');
+    assert.equal(state.cloudSubs.get('cloud-internal').url,CANDIDATE+'#flowDedup=fixture');
+    assert.deepEqual(state.providerCalls,[{url:CANDIDATE,method:'GET',credentials:'omit',redirect:'error'}]);
+    assert.equal(state.calls.length,0);assert.equal(offscreenExists,false);
+    assert.equal(state.cloudCalls.some(call=>call.method==='PATCH'||call.path.startsWith('/api/preview')),false);
+    assert.doesNotMatch(JSON.stringify(state.local),/RAW-SOURCE-FIXTURE/);
+  });
+  await t.test('Cloudflare-only durable snapshots consume the one-use response once and verify repeats',async()=>{
+    const sender=setupDurable();delete state.local.settings.localEnabled;
+    state.providerBody='RAW-BURN-FIXTURE';state.providerCalls=[];state.providerPermission=true;
+    await send({type:'OBSERVED_SUBSCRIPTION',candidateUrl:CANDIDATE,siteNames:[SNAP_NAME]},sender);
+    assert.equal(state.local.lastResult.targets.cloud.status,'updated');
+    const {reply}=await send({type:'SYNC_PENDING',origin:SNAP_ORIGIN},POPUP);
+    assert.equal(reply.targets.cloud.status,'unchanged');
+    assert.equal(state.providerCalls.length,1);
+    assert.equal(state.calls.length,0);assert.equal(offscreenExists,false);
+    assert.equal(state.cloudCalls.filter(call=>call.method==='POST'&&!call.body.dryRun).length,1);
+    assert.doesNotMatch(JSON.stringify(state.local),/RAW-BURN-FIXTURE|NEW-PRIVATE-FIXTURE/);
+  });
   await t.test('bound local snapshots share one burn capture, preserve configuration and restore old content on both targets',async()=>{
     const sender=setupDurable();const before=clone(state.subs.get(SNAP_NAME));
     await send({type:'OBSERVED_SUBSCRIPTION',candidateUrl:CANDIDATE,siteNames:[SNAP_NAME]},sender);
@@ -557,7 +616,7 @@ test('automatic authorized-site matching and local relay',async t=>{
     reset();await observe();assert.equal((await send({type:'GET_STATUS'})).accepted,false);
     assert.equal((await send({type:'SAVE_SETTINGS',settings:{enabled:false}}, {...POPUP,url:POPUP.url+'?fake'})).accepted,false);
     const restore=(await send({type:'RESTORE_LATEST',origin:ORIGIN},POPUP)).reply;assert.equal(restore.status,'restored');assert.equal(state.subs.get('星海').url,OLD);assert.equal(state.local.backups.length,0);
-    const save=(await send({type:'SAVE_SETTINGS',settings:{enabled:false,backendUrl:'http://127.0.0.1:38324',frontendUrl:'http://127.0.0.1:14122',subscriptionName:'attacker'}},POPUP)).reply;assert.deepEqual(Object.keys(save.settings).sort(),['backendUrl','cloudBackendUrl','cloudEnabled','enabled','frontendUrl']);
+    const save=(await send({type:'SAVE_SETTINGS',settings:{enabled:false,backendUrl:'http://127.0.0.1:38324',frontendUrl:'http://127.0.0.1:14122',subscriptionName:'attacker'}},POPUP)).reply;assert.deepEqual(Object.keys(save.settings).sort(),['backendUrl','cloudBackendUrl','cloudEnabled','enabled','frontendUrl','localEnabled']);
     state.calls=[];await observe();assert.equal(state.calls.length,0);
   });
   await t.test('legacy trust arrays and historical site records cannot authorize automatic, manual or restore writes',async()=>{

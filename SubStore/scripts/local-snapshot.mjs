@@ -1,7 +1,7 @@
-// Durable local snapshot v1.0.0 — Build 2026-10-18.
+// Durable local snapshot v1.1.0 — Build 2027-01-02.
 // Existing local subscriptions only; change history: SubStore/CHANGELOG.md.
 import { canonical, realNodeCount, sha256 } from '../edge-extension/core.mjs';
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 
 const MAX_BYTES = 4 * 1024 * 1024;
 const controls = /[\u0000-\u001f\u007f-\u009f]/u;
@@ -15,6 +15,8 @@ function failure(status) {
 }
 const success = data => ({ status: 200, data });
 export const localSnapshotRevision = sub => sha256(canonical(sub));
+const bodyFields = new Set(['expectedRevision,original', 'expectedRevision,restoreContent', 'dryRun,expectedRevision,original',
+  'content,expectedRevision', 'content,dryRun,expectedRevision']);
 
 function validName(value) {
   return typeof value === 'string' && value.length > 0 && value.length <= 100 && value.trim().length > 0 && !controls.test(value) && !/[\\/]/u.test(value);
@@ -57,20 +59,25 @@ export async function executeLocalSnapshotOperation(env, name, body, adapters, s
       const preview = await adapters.previewSubscription({ ...JSON.parse(JSON.stringify(before)), noCache: true, ignoreFailedRemoteSub: false });
       const originalNodes = validateNodes(preview?.original, policy.minNodes);
       const processedNodes = validateNodes(preview?.processed, policy.minNodes);
-      return success({ name, allowed: true, minNodes: policy.minNodes, revision, originalNodes, processedNodes });
+      return success({ name, allowed: true, capture: 'raw', minNodes: policy.minNodes, revision, originalNodes, processedNodes,
+        contentHash: await sha256(before.content), ...(typeof before.ua === 'string' && before.ua.trim() ? { userAgent: before.ua } : {}) });
     } catch { return failure(400); }
   }
   if (signal?.aborted) return failure(408);
   if (!body || typeof body !== 'object' || Array.isArray(body)) return failure(400);
   const fields = Object.keys(body).sort().join(',');
-  if (!['expectedRevision,original', 'expectedRevision,restoreContent', 'dryRun,expectedRevision,original'].includes(fields)
+  if (!bodyFields.has(fields)
     || (Object.hasOwn(body, 'dryRun') && body.dryRun !== true) || !/^[a-f0-9]{64}$/.test(body.expectedRevision || '')) return failure(400);
   if (body.expectedRevision !== revision) return failure(409);
   if (typeof adapters.previewSubscription !== 'function' || typeof adapters.writeContent !== 'function') return failure(503);
+  const rawCapture = Object.hasOwn(body, 'content');
   let content;
   try {
     if (Object.hasOwn(body, 'original')) { validateNodes(body.original, policy.minNodes); content = JSON.stringify({ proxies: body.original }); }
-    else { if (typeof body.restoreContent !== 'string' || !body.restoreContent.trim()) return failure(400); content = body.restoreContent; }
+    else {
+      content = rawCapture ? body.content : body.restoreContent;
+      if (typeof content !== 'string' || !content.trim()) return failure(400);
+    }
     if (bytes(content) > MAX_BYTES) return failure(413);
   } catch { return failure(400); }
   const candidate = { ...JSON.parse(JSON.stringify(before)), content, noCache: true, ignoreFailedRemoteSub: false };
@@ -81,19 +88,24 @@ export async function executeLocalSnapshotOperation(env, name, body, adapters, s
     processedNodes = validateNodes(preview?.processed, policy.minNodes);
     // Normalized original arrays must survive parsing without loss/replacement.
     if (Object.hasOwn(body, 'original') && originalNodes !== body.original.length) return failure(400);
+    if (rawCapture) {
+      content = JSON.stringify({ proxies: preview.original });
+      if (bytes(content) > MAX_BYTES) return failure(413);
+    }
   } catch { return failure(400); }
   if (signal?.aborted) return failure(408);
   try {
     const current = await adapters.readSubscription(name);
     if (!current || await localSnapshotRevision(current) !== revision) return failure(409);
     if (signal?.aborted) return failure(408);
-    if (body.dryRun === true) return success({ status: 'dry_run', name, revision, originalNodes, processedNodes });
+    const contentHash = await sha256(content);
+    if (body.dryRun === true) return success({ status: 'dry_run', name, revision, originalNodes, processedNodes, contentHash });
     if (content !== before.content) await adapters.writeContent(content, before);
     const after = await adapters.readSubscription(name);
     const expected = { ...before, content };
     if (!after || canonical(after) !== canonical(expected)) return failure(503);
     return success({ status: content === before.content ? 'unchanged' : 'updated', name,
-      revision: await localSnapshotRevision(after), originalNodes, processedNodes });
+      revision: await localSnapshotRevision(after), originalNodes, processedNodes, contentHash });
   } catch { return failure(503); }
 }
 
@@ -142,7 +154,7 @@ export async function routeLocalSnapshotRequest(request, env, operate) {
   if (request.method === 'POST') {
     const decoded = await boundedBody(request); if (decoded.status) return response(decoded); body = decoded.body;
     if (!body || typeof body !== 'object' || Array.isArray(body)
-      || !['expectedRevision,original', 'expectedRevision,restoreContent', 'dryRun,expectedRevision,original'].includes(Object.keys(body).sort().join(','))
+      || !bodyFields.has(Object.keys(body).sort().join(','))
       || (Object.hasOwn(body, 'dryRun') && body.dryRun !== true)) return response(failure(400));
   }
   if (request.signal.aborted) return response(failure(408));

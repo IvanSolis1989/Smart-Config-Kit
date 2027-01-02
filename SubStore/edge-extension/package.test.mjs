@@ -72,6 +72,8 @@ try {
   assert.equal(names.includes('durable-snapshot.mjs'), durableSnapshotImported,
     'durable-snapshot.mjs must be packaged exactly when a runtime module imports it');
   assert(!names.some((name) => /(?:\.test\.|secret|\.env)/i.test(name)));
+  assert(!names.includes('browser-e2e.mjs'));
+  assert(!/\b__fixture(?:Initialize|Status|WhenIdle)\b/.test(await readFile(path.join(out, 'background.js'), 'utf8')));
   assert(!names.includes('package.test.mjs'));
   assert(!names.includes('build.mjs'));
 

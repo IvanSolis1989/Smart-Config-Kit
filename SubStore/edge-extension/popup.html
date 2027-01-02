@@ -36,18 +36,21 @@
     </div>
     <small id="time"></small>
     <p id="pending" class="hint"></p>
+    <p id="sourcePermission" class="hint" hidden></p>
+    <button id="allowSource" type="button" hidden disabled>允许读取此订阅源</button>
     <p id="backup" class="hint"></p>
   </section>
   <details id="advanced">
     <summary>高级设置与排查</summary>
     <p class="hint">正常使用无需操作下列表单或按钮。站点访问范围由浏览器的扩展权限管理。</p>
     <label class="toggle"><input id="enabled" type="checkbox" disabled> 全局自动同步</label>
+    <label class="toggle"><input id="localEnabled" type="checkbox" disabled> 启用本机 Sub-Store 同步</label>
     <label for="backend">本机 Sub-Store 后端</label>
     <input id="backend" type="url" spellcheck="false" autocomplete="off" disabled>
     <label for="frontend">本机 Sub-Store 前端</label>
     <input id="frontend" type="url" spellcheck="false" autocomplete="off" disabled>
     <p class="hint">前后端均使用 http://127.0.0.1:端口。</p>
-    <label class="toggle"><input id="cloudEnabled" type="checkbox" disabled> 同时同步独立 Cloudflare Sub-Store</label>
+    <label class="toggle"><input id="cloudEnabled" type="checkbox" disabled> 启用 Cloudflare Sub-Store</label>
     <label for="cloudBackend">Cloudflare 完整 HTTPS 后端地址</label>
     <input id="cloudBackend" type="password" spellcheck="false" autocomplete="off" autocapitalize="off" disabled>
     <p class="hint">填写含私密管理前缀的后端地址，无需云端前端。地址仅保存在本机扩展中；保存时另行申请后端访问权限，不会将其设为机场信任网站。</p>
@@ -63,7 +66,7 @@
     <button id="restoreCloud" class="text" type="button" disabled>撤销 Cloudflare 上次替换</button>
     <button id="untrust" class="text" type="button" disabled>撤销所选网站信任</button>
   </details>
-  <p class="foot">两端独立验证与写入；部分成功请分别核对。链接更新不代表 Gist 已发布或手机已刷新。扩展不读取机场密码、Cookie 或登录 Token。</p>
+  <p class="foot">同步结果反映 Sub-Store 的保存状态。客户端在下次刷新时读取订阅。扩展不读取机场密码、Cookie 或登录 Token。</p>
   <script type="module" src="popup.js"></script>
 </body>
 </html>

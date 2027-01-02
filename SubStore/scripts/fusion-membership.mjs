@@ -1,9 +1,8 @@
-// Fusion collection membership and publication contract v1.0.0.
+// Fusion collection membership and publication contract v1.1.0.
 // Subscription publication only. Change history: SubStore/CHANGELOG.md.
-import flow from './local/merge-subscription-userinfo.js';
 import { validateFusionContract, validateFusionPublication } from './fusion-publication-guard.mjs';
 
-const DEFAULT_MINIMUM_NODES = 150;
+export const DEFAULT_MINIMUM_NODES = 150;
 const DEFAULT_SEPARATOR = '-';
 const DEFAULT_LINK_LABEL = '机场';
 const STANDARD_FLAG = /^(?:\p{Regional_Indicator}{2}|🏳\uFE0F?|🌐)$/u;
@@ -14,6 +13,7 @@ const STRING_LITERAL = String.raw`(?:"([^"\\\r\n]*)"|'([^'\\\r\n]*)')`;
 const AIRPORT_FALLBACK = new RegExp(String.raw`^\s*const\s+airport\s*=\s*(?:String\(\s*args\.name\s*\|\|\s*${STRING_LITERAL}\s*\)\.trim\(\)|args\.name\s*\|\|\s*${STRING_LITERAL})\s*;?\s*$`);
 const SEPARATOR_FALLBACK = new RegExp(String.raw`^\s*const\s+separator\s*=\s*(?:args\.separator\s*!==\s*undefined\s*\?\s*String\(args\.separator\)\s*:\s*|args\.separator\s*\|\|\s*)?${STRING_LITERAL}\s*;?\s*$`);
 const OPERATOR_END = /(^[ \t]*function[ \t]+operator\(proxies(?:[ \t]*=[ \t]*\[\])?\)[ \t]*\{\s*const[ \t]+contract[ \t]*=[ \t]*)(\{(?:[^{}"]|"(?:[^"\\\r\n]|\\.)*")*\})(;\r?\n[ \t]*validateFusionPublication\([^\r\n]*,[ \t]*contract\);\r?\n[ \t]*return[ \t]+proxies;\r?\n[ \t]*\}\s*(?![\s\S]))/m;
+const MANAGED_GUARD = 'Smart-Config-Kit Fusion publication validation';
 const MANAGED_RENAME = 'Smart-Config-Kit Fusion membership prefix';
 const MANAGED_RENAME_SOURCE = String.raw`function operator(proxies) {
   const prefixes = new Map($arguments.prefixes);
@@ -61,12 +61,20 @@ function literalFallback(lines, pattern, field) {
 
 function renameLinkOptions(content) {
   const fragment = content.split('#')[1] ?? '';
+  if (!fragment) return {};
   try {
-    const optionKeys = fragment.split('&').map((pair) => pair.split('=')[0]);
-    if (['name', 'separator', 'fallback'].some((key) => optionKeys.filter((option) => option === key).length > 1)) {
-      throw new Error();
+    let options;
+    try {
+      options = JSON.parse(decodeURIComponent(fragment));
+    } catch {
+      options = Object.create(null);
+      for (const pair of fragment.split('&')) {
+        if (!pair) continue;
+        const [key, value] = pair.split('=');
+        if (['name', 'separator', 'fallback'].includes(key) && Object.hasOwn(options, key)) throw new Error();
+        options[key] = value ? decodeURIComponent(value) : true;
+      }
     }
-    const options = flow.parseHashArguments(fragment);
     if (!isRecord(options)) throw new Error();
     return options;
   } catch {
@@ -146,7 +154,12 @@ function resolveMembership(collection, subs, minimumNodes) {
     throw new Error('Invalid fusion membership subscription inventory');
   }
 
-  const members = new Set(flow.expandCollectionSubscriptions(collection, subs));
+  // Follow Sub-Store's collection order: explicit subscriptions, then matching tags in inventory order.
+  const members = new Set(collection.subscriptions ?? []);
+  const tags = new Set(collection.subscriptionTags ?? []);
+  for (const sub of subs) {
+    if (sub.tag?.some((tag) => tags.has(tag))) members.add(sub.name);
+  }
   const inventory = new Map();
   for (const sub of subs) {
     if (!members.has(sub.name)) continue;
@@ -155,26 +168,28 @@ function resolveMembership(collection, subs, minimumNodes) {
   }
   if (inventory.size !== members.size) throw new Error('Missing fusion membership subscription');
   const prefixesByLabel = new Map();
-  const labelsByPrefix = new Map();
+  const membersByPrefix = new Map();
   const uniqueLabels = new Set();
   const pendingRenames = [];
   for (const name of members) {
     const { label, prefix, rename, requiresUniqueLabel } = getMembershipLabel(inventory.get(name));
     if ((prefixesByLabel.has(label) && prefixesByLabel.get(label) !== prefix)
-      || (labelsByPrefix.has(prefix) && labelsByPrefix.get(prefix) !== label)) {
+      || (membersByPrefix.has(prefix) && membersByPrefix.get(prefix).label !== label)) {
       throw new Error('Ambiguous fusion membership brand labels or separators');
     }
     if (uniqueLabels.has(label) || (requiresUniqueLabel && prefixesByLabel.has(label))) {
       throw new Error('Ambiguous fusion membership names for labels derived from subscription identity');
     }
     prefixesByLabel.set(label, prefix);
-    labelsByPrefix.set(prefix, label);
+    if (!membersByPrefix.has(prefix)) membersByPrefix.set(prefix, { label, names: [] });
+    membersByPrefix.get(prefix).names.push(name);
     if (requiresUniqueLabel) uniqueLabels.add(label);
     if (rename) pendingRenames.push([name, rename]);
   }
-  const contract = { schemaVersion: 1, minimumNodes, requiredNamePrefixes: [...labelsByPrefix.keys()] };
+  const contract = { schemaVersion: 1, minimumNodes, requiredNamePrefixes: [...membersByPrefix.keys()] };
   validateFusionContract(contract);
-  return { contract, pendingRenames };
+  const mirrorMemberNames = [...membersByPrefix.values()].filter(({ names }) => names.length > 1).flatMap(({ names }) => names);
+  return { contract, pendingRenames, memberNames: [...members], mirrorMemberNames };
 }
 
 export function buildFusionContract(collection, subs, minimumNodes = DEFAULT_MINIMUM_NODES) {
@@ -203,14 +218,12 @@ function updateManagedRename(steps, pendingRenames) {
   }
 }
 
-export function updateFusionOperator(collection, subs, minimumNodes = DEFAULT_MINIMUM_NODES) {
-  const { contract, pendingRenames } = resolveMembership(collection, subs, minimumNodes);
-  const updated = structuredClone(collection);
-  const steps = updated.process;
+function getPublicationOperator(steps, allowMissing) {
   if (!Array.isArray(steps)) throw new Error('Missing fusion publication Script Operator');
   const guards = steps.filter((step) => isEnabledScript(step)
     && typeof step.args?.content === 'string'
     && /\bvalidateFusionPublication\s*\(/.test(step.args.content));
+  if (!guards.length && allowMissing) return undefined;
   if (guards.length !== 1 || guards[0] !== steps.filter((step) => !step?.disabled).at(-1)
     || guards[0].args.mode !== 'script') {
     throw new Error('Missing, ambiguous or non-final fusion publication Script Operator');
@@ -230,14 +243,46 @@ export function updateFusionOperator(collection, subs, minimumNodes = DEFAULT_MI
   } catch {
     throw new Error('Fusion publication Script Operator must contain a valid static JSON contract');
   }
-  if (current.minimumNodes !== minimumNodes
+  return { args, target, current };
+}
+
+function createPublicationOperator(contract) {
+  // Inline scripts run in Sub-Store's own script environment, separately from the Worker module.
+  const content = [
+    validateFusionContract.toString(),
+    validateFusionPublication.toString(),
+    'function operator(proxies = []) {',
+    `  const contract = ${JSON.stringify(contract)};`,
+    String.raw`  validateFusionPublication({ proxies: proxies.map(({ name }) => ({ name: typeof name === 'string' ? name.replace(/^(?:\p{Regional_Indicator}{2}|🏳\uFE0F?|🌐)\s+/u, '') : name })) }, contract);`,
+    '  return proxies;',
+    '}',
+  ].join('\n');
+  return { type: 'Script Operator', customName: MANAGED_GUARD, args: { mode: 'script', content } };
+}
+
+export function planFusionMembership(collection, subs, {
+  minimumNodes = DEFAULT_MINIMUM_NODES, preserveMinimum = false, allowMissingGuard = false,
+} = {}) {
+  const updated = structuredClone(collection);
+  if (allowMissingGuard && isRecord(updated) && updated.process === undefined) updated.process = [];
+  const steps = updated?.process;
+  const guard = getPublicationOperator(steps, allowMissingGuard);
+  const { args, target, current } = guard ?? {};
+  const floor = preserveMinimum && current ? Math.max(current.minimumNodes, minimumNodes) : minimumNodes;
+  const { contract, pendingRenames, memberNames, mirrorMemberNames } = resolveMembership(collection, subs, floor);
+  if (!guard) steps.push(createPublicationOperator(contract));
+  else if (current.minimumNodes !== contract.minimumNodes
     || JSON.stringify(current.requiredNamePrefixes) !== JSON.stringify(contract.requiredNamePrefixes)) {
     const offset = target.index + target[1].length;
     args.content = args.content.slice(0, offset) + JSON.stringify(contract)
       + args.content.slice(offset + target[2].length);
   }
   updateManagedRename(steps, pendingRenames);
-  return updated;
+  return { collection: updated, contract, memberNames, mirrorMemberNames, previousContract: current };
+}
+
+export function updateFusionOperator(collection, subs, minimumNodes = DEFAULT_MINIMUM_NODES) {
+  return planFusionMembership(collection, subs, { minimumNodes }).collection;
 }
 
 export function validateCandidateNames(names, contract) {
@@ -248,7 +293,7 @@ export function validateCandidateNames(names, contract) {
   for (const name of names) {
     const prefix = prefixes.find((candidate) => name.startsWith(candidate));
     if (prefix === undefined) throw new Error('Fusion publication contains an unconfigured name prefix');
-    if (name.length === prefix.length) throw new Error('Fusion publication contains a name without a node label');
+    if (!name.slice(prefix.length).trim()) throw new Error('Fusion publication contains a name without a node label');
     covered.add(prefix);
   }
   if (covered.size !== prefixes.length) {

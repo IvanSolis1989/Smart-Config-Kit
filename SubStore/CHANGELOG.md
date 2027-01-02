@@ -11,6 +11,13 @@
 
 [![Documentation](../docs/assets/readme/nav-docs.svg)](../docs/README.md) [Project home](../README.en.md) · [Repository documentation](../docs/README.md)
 
+## Cloud Fusion v1.0.0 and browser helper v1.9.0 (2027-01-02)
+
+- Cloud collection membership and tags determine the source checks. The Worker generates ClashMeta output and verifies the designated Gist file before switching the download to a new validated copy. Failed generations retain the previous copy.
+- A cloud schedule checks for changes and refreshes upstream sources every six hours. Collection and source edits also trigger publication. The cloud publisher owns the Fusion file exclusively.
+- Fusion membership v1.1.0 runs in the Worker and on Node. The cloud snapshot routes accept browser captures for configured subscriptions and validate them with the stored processors.
+- The browser can refresh restricted sources with explicit host access. If the provider requires login or a new link, open its dashboard to obtain a fresh capture.
+
 ## Fusion membership sync v1.0.0 (2026-12-27)
 
 - Derive required source prefixes from the configured collection and its subscription rename settings. Mirror accounts sharing one prefix count as one source.

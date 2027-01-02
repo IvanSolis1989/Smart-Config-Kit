@@ -1,19 +1,19 @@
-// Verified source snapshot v1.0.0 — Build 2026-10-18.
-// Availability from user supplied original nodes, not independent source refresh.
+// Verified source snapshot v1.1.0 — Build 2027-01-02.
+// Browser captures are parsed and retained by the Cloudflare owner.
 // Change history: SubStore/CHANGELOG.md.
 import { realNodeCount, canonical, sha256, withoutCacheKey } from '../edge-extension/core.mjs';
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 
 const MAX_BYTES = 4 * 1024 * 1024;
 const TTL = 86400;
 const CANDIDATE_WINDOW = 120000;
-const errors = /在线设备数量超过套餐允许值|打开官网获取新订阅链接|请复制新订阅链接重新导入更新|使用的设备过多|请去官网获取新订阅链接/u;
+const errors = /设备.{0,12}(?:过多|超过|超限|上限|限制)|打开官网获取新订阅链接|请复制新订阅链接重新导入更新|请去官网获取新订阅链接/u;
 const controls = /[\u0000-\u001f\u007f-\u009f]/u;
 const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST', 'Access-Control-Allow-Headers': 'Content-Type', 'Cache-Control': 'no-store' };
 
 function reply(data, status = 200) {
   return { response: new Response(JSON.stringify(status === 200 ? { status: 'success', data } : {
-    status: 'failed', error: { code: status === 413 ? 'source_snapshot_too_large' : status === 503 ? 'source_snapshot_unavailable' : 'source_snapshot_rejected' },
+    status: 'failed', error: { code: status === 409 ? 'source_snapshot_conflict' : status === 413 ? 'source_snapshot_too_large' : status === 503 ? 'source_snapshot_unavailable' : 'source_snapshot_rejected' },
   }), { status, headers: { ...cors, 'Content-Type': 'application/json;charset=UTF-8' } }) };
 }
 
@@ -70,7 +70,7 @@ async function readBody(request) {
   if (Number(request.headers.get('Content-Length')) > MAX_BYTES) return { status: 413 };
   let reader;
   try {
-    reader = request.clone().body?.getReader();
+    reader = request.body?.getReader();
     if (!reader) return { status: 400 };
     const decoder = new TextDecoder('utf-8', { fatal: true });
     const parts = []; let size = 0;
@@ -88,7 +88,7 @@ async function readBody(request) {
   finally { reader?.releaseLock(); }
 }
 
-async function usable(env, record, policy, sub, logicalUrl) {
+async function usableLegacy(record, policy, sub, logicalUrl) {
   if (!record || record.schemaVersion !== 1 || record.name !== policy.name || sub?.name !== policy.name || sub.source !== 'remote') return false;
   const now = Date.now();
   if (!Number.isSafeInteger(record.capturedAt) || !Number.isSafeInteger(record.expiresAt) || record.capturedAt > now
@@ -104,11 +104,91 @@ async function usable(env, record, policy, sub, logicalUrl) {
   return document.proxies.length === record.nodeCount;
 }
 
-/** The secret prefix authenticates the trusted client. Original nodes are
- * normalized preview output, NOT the provider's byte-for-byte HTTP response.
- * The client must perform a fresh strict local preview before every POST.
+export const cloudSourceStorageKey = name => 'scki-cloud-source-snapshot:' + name;
+const NO_RECORDS = [];
+
+function cloudCaptureBody(body) {
+  return ['content,expectedRevision,expectedUrl,url', 'content,dryRun,expectedRevision,expectedUrl,url'].includes(Object.keys(body).sort().join(','))
+    && (!Object.hasOwn(body, 'dryRun') || body.dryRun === true)
+    && typeof body.expectedRevision === 'string' && /^[a-f0-9]{64}$/.test(body.expectedRevision)
+    && typeof body.content === 'string' && body.content.trim().length > 0;
+}
+
+async function usableCloud(records, policy, sub, requestedUrl) {
+  const ownUrl = identity(sub.url);
+  if (identity(requestedUrl) !== ownUrl) return null;
+  const record = records?.find(item => item?.url === ownUrl);
+  if (!record || record.schemaVersion !== 2 || record.name !== policy.name || sub.name !== policy.name
+    || !Number.isSafeInteger(record.capturedAt) || record.capturedAt <= 0 || record.capturedAt > Date.now()
+    || typeof record.body !== 'string' || new TextEncoder().encode(record.body).byteLength > MAX_BYTES
+    || record.configHash !== await digest(configuration(sub)) || record.sha256 !== await digest(record.body)) return null;
+  const document = JSON.parse(record.body);
+  if (!document || Object.keys(document).join(',') !== 'proxies') return null;
+  validateNodes(document.proxies, policy.minNodes);
+  return document.proxies.length === record.nodeCount ? record : null;
+}
+
+const cloudRevision = (sub, records) => digest([sub, records.map(record => [record.url, record.sha256])]);
+const result = (status, data) => ({ status, data });
+const cloudMetadata = record => ({ available: true, nodeCount: record.nodeCount, processedNodes: record.processedNodes,
+  capturedAt: new Date(record.capturedAt).toISOString(), expiresAt: null, contentHash: record.sha256 });
+
+/** Run under the owner queue; native preview cannot commit and only url may be patched. */
+export async function executeCloudSourceOperation(env, name, body, adapters) {
+  try {
+    const policy = policies(env).find(item => item.name === name);
+    if (!policy) return body === null ? result(200, { allowed: false }) : result(403);
+    const sub = await adapters.readSubscription(name);
+    if (sub?.name !== name || sub.source !== 'remote') return result(403);
+    const records = await adapters.readRecords(name) || NO_RECORDS;
+    const revision = await cloudRevision(sub, records);
+    if (body === null) {
+      const data = { allowed: true, capture: 'raw', minNodes: policy.minNodes, revision, available: false };
+      if (typeof sub.ua === 'string' && sub.ua.trim()) data.userAgent = sub.ua;
+      try {
+        const active = await usableCloud(records, policy, sub, sub.url);
+        if (active) Object.assign(data, cloudMetadata(active), { urlMatchesCurrent: true });
+      } catch { /* A stored capture rejected by current validation is unavailable. */ }
+      return result(200, data);
+    }
+    if (!cloudCaptureBody(body)) return result(400);
+    if (body.expectedUrl !== sub.url || body.expectedRevision !== revision) return result(409);
+    let record;
+    try {
+      const url = identity(body.url);
+      // Override source selection only. Processors and all other settings come from the owner.
+      const candidate = { ...sub, source: 'local', url: '', content: body.content, mergeSources: '', noCache: true, ignoreFailedRemoteSub: false };
+      const preview = await adapters.previewSubscription(candidate);
+      const original = preview.original.filter(node => !(typeof node?.name === 'string' &&
+        /^(剩余流量|套餐到期)[:：]/.test(node.name) && realNodeCount([node]) === 0));
+      validateNodes(original, policy.minNodes);
+      const processedNodes = realNodeCount(preview.processed);
+      if (!processedNodes) return result(400);
+      const content = JSON.stringify({ proxies: original });
+      if (new TextEncoder().encode(content).byteLength > MAX_BYTES) return result(413);
+      record = { schemaVersion: 2, name, url, capturedAt: Date.now(), nodeCount: original.length, processedNodes,
+        sha256: await digest(content), configHash: await digest(configuration(sub)), body: content };
+    } catch { return result(400); }
+    const metadata = cloudMetadata(record);
+    if (body.dryRun === true) return result(200, { ...metadata, available: false, stored: false, status: 'dry_run', revision });
+
+    const saved = records.find(item => item.url === record.url);
+    if (body.url === sub.url && saved?.sha256 === record.sha256 && saved.processedNodes === record.processedNodes
+      && await usableCloud(records, policy, sub, sub.url)) return result(200, { ...cloudMetadata(saved), stored: true, status: 'unchanged', revision });
+    const nextRecords = [record, ...records.filter(item => item.url !== record.url)].slice(0, 2);
+    const updated = { ...sub, url: body.url };
+    if (!await adapters.commit(updated, nextRecords)) return result(409);
+    const current = await adapters.readSubscription(name);
+    const currentRecords = await adapters.readRecords(name);
+    if (canonical(current) !== canonical(updated) || canonical(currentRecords) !== canonical(nextRecords)) return result(503);
+    return result(200, { ...metadata, stored: true, status: 'updated', revision: await cloudRevision(current, currentRecords) });
+  } catch { return result(503); }
+}
+
+/** The secret prefix authenticates the owner browser. Older clients may still
+ * upload original preview nodes to their short-lived candidate cache.
  */
-export async function routeSourceSnapshotRequest(request, env, readSubscription) {
+export async function routeSourceSnapshotRequest(request, env, readSubscription, operate) {
   const prefix = env?.SUB_STORE_EXTENSION_BACKEND_PATH;
   if (typeof prefix !== 'string' || !/^\/ext-[a-f0-9]{64}$/.test(prefix)) return null;
   const url = new URL(request.url);
@@ -122,6 +202,17 @@ export async function routeSourceSnapshotRequest(request, env, readSubscription)
   let allowed;
   try { allowed = policies(env).find(policy => policy.name === name); } catch { return reply(null, 503); }
   if (!allowed) return request.method === 'GET' ? reply({ allowed: false }) : reply(null, 403);
+  const decoded = request.method === 'POST' ? await readBody(request) : null;
+  if (decoded?.status) return reply(null, decoded.status);
+  const body = decoded?.body;
+  if (typeof operate === 'function' && (body === undefined || Object.hasOwn(body, 'content'))) {
+    if (body && !cloudCaptureBody(body)) return reply(null, 400);
+    if (request.signal.aborted) return reply(null, 408);
+    try {
+      const operation = await operate(name, body ?? null, request.signal);
+      return reply(operation.data, operation.status);
+    } catch { return reply(null, 503); }
+  }
   if (typeof readSubscription !== 'function' || !env.SUB_STORE_DATA?.get || !env.SUB_STORE_DATA?.put) return reply(null, 503);
   let sub;
   try { sub = await readSubscription(name); } catch { return reply(null, 503); }
@@ -131,13 +222,10 @@ export async function routeSourceSnapshotRequest(request, env, readSubscription)
     const data = { allowed: true, minNodes: allowed.minNodes, ttlSeconds: TTL, available: false };
     try {
       const record = await env.SUB_STORE_DATA.get(await key(name, sub.url), 'json');
-      if (await usable(env, record, allowed, sub, sub.url)) Object.assign(data, { available: true, nodeCount: record.nodeCount, capturedAt: new Date(record.capturedAt).toISOString(), expiresAt: new Date(record.expiresAt).toISOString(), urlMatchesCurrent: identity(record.url) === identity(sub.url) });
+      if (await usableLegacy(record, allowed, sub, sub.url)) Object.assign(data, { available: true, nodeCount: record.nodeCount, capturedAt: new Date(record.capturedAt).toISOString(), expiresAt: new Date(record.expiresAt).toISOString(), urlMatchesCurrent: identity(record.url) === identity(sub.url) });
     } catch { return reply(null, 503); }
     return reply(data);
   }
-  const decoded = await readBody(request);
-  if (decoded.status) return reply(null, decoded.status);
-  const body = decoded.body;
   if (Object.keys(body).sort().join(',') !== 'expectedUrl,original,url') return reply(null, 400);
   if (body.expectedUrl !== sub.url) return reply(null, 409);
   let record;
@@ -173,29 +261,85 @@ async function isChallenge(response) {
   } finally { void reader.cancel().catch(() => {}); reader.releaseLock(); }
 }
 
-/** Strict fetch first. The optional logicalUrl binds preview fragments that
- * never appear on HTTP requests; absent it, only the current persisted URL can
- * match. Callback reads the current request's durable configuration, no RPC to
- * the same queued Durable Object. Failures retain the exact upstream response.
+/** Some providers return a successful status for warning-only subscriptions. */
+async function containsProviderWarning(response) {
+  if (Number(response.headers.get('Content-Length')) > MAX_BYTES) return false;
+  const reader = response.clone().body?.getReader();
+  if (!reader) return false;
+  const decoder = new TextDecoder();
+  const parts = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > MAX_BYTES) return false;
+      parts.push(decoder.decode(value, { stream: true }));
+    }
+    const text = parts.join('') + decoder.decode();
+    const encoded = text.replace(/\s/g, '');
+    let decoded = text;
+    if (/^[A-Za-z0-9+/_-]+={0,2}$/.test(encoded)) {
+      try { decoded = decoder.decode(Uint8Array.from(atob(encoded.replace(/-/g, '+').replace(/_/g, '/')), char => char.charCodeAt(0))); }
+      catch { /* The response was not a Base64 subscription. */ }
+    }
+    const decodedNames = decoded.replace(/(?:%[a-f0-9]{2})+/gi, part => {
+      try { return decodeURIComponent(part); } catch { return part; }
+    });
+    return [text, decoded, decodedNames].some(value => errors.test(value));
+  } finally {
+    void reader.cancel().catch(() => {});
+    reader.releaseLock();
+  }
+}
+
+/** Read the last verified cloud copy for transient origin failures. Read through
+ * the active owner's storage accessor, without an RPC into its own queue.
  */
 export async function fetchWithSourceSnapshot(env, url, init = {}, fetchTarget, readSubscription, logicalUrl) {
-  const response = await fetchTarget(url, init);
-  if (String(init.method || 'GET').toUpperCase() !== 'GET' || init.signal?.aborted || typeof readSubscription !== 'function') return response;
+  let response, fetchError;
+  try { response = await fetchTarget(url, init); } catch (error) { fetchError = error; }
+  const readCloud = env?.__readCloudSourceSnapshot;
+  const canRecover = String(init.method || 'GET').toUpperCase() === 'GET' && !init.signal?.aborted && typeof readSubscription === 'function';
   try {
-    if (!await isChallenge(response)) return response;
-    const wireUrl = checkedUrl(url).href.split('#')[0];
-    for (const policy of policies(env)) {
-      const sub = await readSubscription(policy.name);
-      if (!sub || sub.source !== 'remote') continue;
-      const requested = logicalUrl || sub.url;
-      if (identity(requested).split('#')[0] !== wireUrl) continue;
-      const record = await env.SUB_STORE_DATA.get(await key(policy.name, requested), 'json');
-      if (!await usable(env, record, policy, sub, requested)) continue;
-      const actualAgent = new Headers(init.headers).get('user-agent');
-      if (sub.ua && actualAgent !== sub.ua) continue;
-      if (init.signal?.aborted) return response;
-      return new Response(record.body, { status: 200, headers: { 'Content-Type': 'application/json;charset=UTF-8', 'Cache-Control': 'no-store', 'X-Sub-Store-Source-Snapshot': '1' } });
+    if (canRecover) {
+      const challenge = response ? await isChallenge(response) : false;
+      const cloudStore = typeof readCloud === 'function';
+      const cloudFailure = cloudStore && (challenge || fetchError || response?.status === 429 || response?.status >= 500);
+      const mayContainWarning = cloudStore && response?.status === 200;
+      if (challenge || cloudFailure || mayContainWarning) {
+        const wireUrl = checkedUrl(url).href.split('#')[0];
+        const actualAgent = new Headers(init.headers).get('user-agent');
+        const matches = [];
+        for (const policy of policies(env)) {
+          const sub = await readSubscription(policy.name);
+          if (!sub || sub.source !== 'remote') continue;
+          const requested = logicalUrl || sub.url;
+          if (identity(requested).split('#')[0] !== wireUrl) continue;
+          if (sub.ua && actualAgent !== sub.ua) continue;
+          matches.push({ policy, sub, requested });
+          if (!logicalUrl && matches.length > 1) break;
+        }
+        // A collection request leaves fragments off the wire. Storage availability cannot disambiguate its source.
+        if (logicalUrl || matches.length === 1) {
+          for (const { policy, sub, requested } of matches) {
+            const cloudRecord = cloudFailure || mayContainWarning ? await usableCloud(await readCloud(policy.name), policy, sub, requested) : null;
+            if (mayContainWarning && (!cloudRecord || !await containsProviderWarning(response))) continue;
+            let record = cloudRecord;
+            if (!record && challenge && env.SUB_STORE_DATA?.get) {
+              const legacy = await env.SUB_STORE_DATA.get(await key(policy.name, requested), 'json');
+              if (await usableLegacy(legacy, policy, sub, requested)) record = legacy;
+            }
+            if (record && !init.signal?.aborted) {
+              void response?.body?.cancel().catch(() => {});
+              return new Response(record.body, { status: 200, headers: { 'Content-Type': 'application/json;charset=UTF-8', 'Cache-Control': 'no-store', 'X-Sub-Store-Source-Snapshot': cloudRecord ? '2' : '1' } });
+            }
+          }
+        }
+      }
     }
   } catch { /* An unusable snapshot cannot turn a failed origin into success. */ }
+  if (fetchError) throw fetchError;
   return response;
 }

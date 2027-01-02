@@ -1,5 +1,5 @@
 // Real-browser automatic-flow acceptance. All account/source data below is synthetic.
-// Run after build.mjs. No popup, reload, button interaction or existing profile is used.
+// No existing browser profile, subscriptions, or external services are used.
 import http from 'node:http';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -8,15 +8,14 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { buildEntries } from './build.mjs';
+import { referencedFiles, runtimeEntries } from './package.mjs';
 
 const extensionDirectory = path.dirname(fileURLToPath(import.meta.url));
-const RUNTIME_FILES = ['manifest.json', 'background.js', 'core.mjs', 'auto-match.mjs', 'site-access.mjs', 'local-fetch.mjs', 'cloud-fetch.mjs', 'source-snapshot.mjs', 'durable-snapshot.mjs',
-  'local-transport.js', 'offscreen.html', 'offscreen.js', 'page-main.bundle.js', 'page-bridge.bundle.js', 'popup.html', 'popup.js', 'popup.css',
-  'README.md', 'CHANGELOG.md', 'build.mjs', 'extractors.js', 'page-hook.js', 'bridge.js'];
 const CASE_TIMEOUT_MS = 8000;
 const FRAGMENT = '#flowDedup=account&ua=fixture%20ua&cacheKey=fixture-cache';
 const PREVIEW_FRAGMENT = '#flowDedup=account&ua=fixture%20ua';
 const CLOUD_BASE = 'https://cloud-fixture.example.invalid/private-fixture-prefix';
+const PROVIDER_USER_AGENT = 'Mihomo fixture browser/1.0';
 const NODES = [
   { name: 'Fixture HK', type: 'trojan', server: 'node-one.example.com', port: 443, password: 'fixture-node-one' },
   { name: 'Fixture JP', type: 'ss', server: 'node-two.example.com', port: 443, cipher: 'aes-128-gcm', password: 'fixture-node-two' },
@@ -157,8 +156,8 @@ function fixtures() {
       'Durable snapshot burns once and updates local and Cloudflare content', origin: 'https://therun.6128888.xyz',
       brand: '都是梦', name: '都是梦', mode: 'import', dual: true, durableSnapshot: true, providerFailure,
       expectedStatus: providerFailure ? 'error' : 'updated', expectedCode: providerFailure ? 'snapshot_nodes_invalid' : undefined,
-      operations: providerFailure ? ['GET:catalog', 'GET:sub', 'POST:preview'] :
-        ['GET:catalog', 'GET:sub', 'POST:preview', 'POST:preview', 'GET:sub', 'GET:sub', 'PATCH:sub', 'GET:sub'] };
+      operations: providerFailure ? ['POST:preview', 'GET:catalog', 'GET:sub'] :
+        ['POST:preview', 'GET:catalog', 'GET:sub', 'POST:preview', 'GET:sub', 'GET:sub', 'PATCH:sub', 'GET:sub'] };
   });
   const cases = [...good, ...bad, untrusted, ...crossResponse, ...leaving, ...withdrawn, ...dual, ...durable, offline]
     .map(fixture => ({ ...fixture, pageURL: fixture.origin + '/__scki_fixture__/' + fixture.id }));
@@ -319,18 +318,60 @@ async function poll(checkValue, timeout = CASE_TIMEOUT_MS) {
   return null;
 }
 
+async function copyFixtureRuntime(profileDirectory) {
+  const runtimeDirectory = path.join(profileDirectory, 'extension-under-test');
+  const packaged = process.env.SCKI_E2E_PACKAGED_EXTENSION;
+  const input = packaged ? path.resolve(packaged) : extensionDirectory;
+  const manifestBytes = await fs.readFile(path.join(input, 'manifest.json'));
+  const manifest = JSON.parse(manifestBytes);
+  const todo = runtimeEntries(manifest);
+  const seen = new Set();
+  await fs.mkdir(runtimeDirectory);
+  await fs.writeFile(path.join(runtimeDirectory, 'manifest.json'), manifestBytes);
+  while (todo.length) {
+    const file = todo.pop();
+    if (seen.has(file)) continue;
+    seen.add(file);
+    const bytes = await fs.readFile(path.join(input, file));
+    await fs.writeFile(path.join(runtimeDirectory, file), bytes);
+    todo.push(...referencedFiles(file, bytes));
+  }
+  if (!packaged) {
+    await Promise.all(['extractors.js', 'page-hook.js', 'bridge.js'].map(file => fs.copyFile(path.join(input, file), path.join(runtimeDirectory, file))));
+    buildEntries(runtimeDirectory);
+  }
+  return { runtimeDirectory, manifest };
+}
+
+async function launchFixtureContext(profileDirectory, runtimeDirectory) {
+  const moduleName = process.env.PLAYWRIGHT_MODULE_PATH || 'playwright';
+  const playwright = moduleName.startsWith('file:') ? await import(moduleName) : createRequire(import.meta.url)(moduleName);
+  const executablePath = process.env.BROWSER_EXECUTABLE || (process.platform === 'win32' ? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' : undefined);
+  return playwright.chromium.launchPersistentContext(profileDirectory, { executablePath,
+    ...(executablePath ? {} : { channel: 'chromium' }), headless: true,
+    args: ['--disable-extensions-except=' + runtimeDirectory, '--load-extension=' + runtimeDirectory,
+      '--no-first-run', '--no-default-browser-check', '--no-proxy-server', '--disable-background-networking', '--disable-component-update', '--disable-sync'] });
+}
+
+async function fixtureWorker(context) {
+  return context.serviceWorkers().find(item => item.url().endsWith('/background.js')) ||
+    context.waitForEvent('serviceworker', { predicate: item => item.url().endsWith('/background.js'), timeout: 10000 });
+}
+
+async function removeFixtureDirectory(profileDirectory, temporaryRoot) {
+  if (!profileDirectory || process.env.SCKI_E2E_KEEP_ARTIFACTS === '1') return;
+  const resolved = await fs.realpath(profileDirectory).catch(() => null);
+  if (resolved && path.dirname(resolved) === temporaryRoot && path.basename(resolved).startsWith('scki-browser-e2e-')) {
+    await fs.rm(resolved, { recursive: true, force: true }).catch(() => {});
+  }
+}
+
 async function main() {
   let context, services, profileDirectory, temporaryRoot, worker;
   let label = 'bootstrap', passed = 0;
   const report = { status: 'running', cases: [] };
   try {
     temporaryRoot = await fs.realpath(process.env.SCKI_E2E_ARTIFACT_DIRECTORY || os.tmpdir());
-    const moduleName = process.env.PLAYWRIGHT_MODULE_PATH || 'playwright';
-    const playwright = moduleName.startsWith('file:')
-      ? await import(moduleName)
-      : createRequire(import.meta.url)(moduleName);
-    const { chromium } = playwright;
-    const executablePath = process.env.BROWSER_EXECUTABLE || (process.platform === 'win32' ? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' : undefined);
     const { cases, catalog } = fixtures();
     const executionCases = process.env.SCKI_E2E_CASE_ID ? cases.filter(fixture => fixture.id === process.env.SCKI_E2E_CASE_ID) : cases;
     check(executionCases.length > 0, 'fixture_case_not_found');
@@ -338,13 +379,8 @@ async function main() {
     services = await mockServices(cases, catalog);
     profileDirectory = await fs.mkdtemp(path.join(temporaryRoot, 'scki-browser-e2e-'));
     if (process.env.SCKI_E2E_KEEP_ARTIFACTS === '1') console.log('Private fixture artifacts: ' + profileDirectory);
-    const runtimeDirectory = path.join(profileDirectory, 'extension-under-test');
-    await fs.mkdir(runtimeDirectory);
-    await Promise.all(RUNTIME_FILES.map(file => fs.copyFile(path.join(extensionDirectory, file), path.join(runtimeDirectory, file))));
-    // Build only the disposable runtime, never the checked-out source bundles.
-    buildEntries(runtimeDirectory);
+    const { runtimeDirectory, manifest } = await copyFixtureRuntime(profileDirectory);
     const manifestPath = path.join(runtimeDirectory, 'manifest.json');
-    const manifest = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
     check(manifest.permissions.includes('scripting'), 'fixture_manifest_scripting_missing');
     check(manifest.content_scripts.every(script => script.js.includes('local-transport.js')), 'external_static_scripts_present');
     // Browser capability is deliberately wider than website consent. This copy
@@ -381,11 +417,8 @@ chrome.runtime.onMessage.addListener((message, sender) => {
   } catch {}
 });
 `);
-    context = await chromium.launchPersistentContext(profileDirectory, { executablePath, ...(executablePath ? {} : { channel: 'chromium' }), headless: true,
-      args: ['--disable-extensions-except=' + runtimeDirectory, '--load-extension=' + runtimeDirectory,
-        '--no-first-run', '--no-default-browser-check', '--no-proxy-server', '--disable-background-networking', '--disable-component-update', '--disable-sync'] });
-    worker = context.serviceWorkers().find(item => item.url().endsWith('/background.js')) ||
-      await context.waitForEvent('serviceworker', { predicate: item => item.url().endsWith('/background.js'), timeout: 10000 });
+    context = await launchFixtureContext(profileDirectory, runtimeDirectory);
+    worker = await fixtureWorker(context);
     const initialized = await poll(() => worker.evaluate(async () => Boolean((await chrome.storage.local.get('settings')).settings)));
     check(initialized, 'initialization_timeout');
     await worker.evaluate(async ({ settings, origins }) => {
@@ -393,7 +426,7 @@ chrome.runtime.onMessage.addListener((message, sender) => {
       await chrome.storage.local.set({ settings, trustedOrigins: { version: 1, origins } });
       await globalThis.__fixtureRefreshAccess();
       await globalThis.__fixtureWhenIdle();
-    }, { settings: { enabled: true, backendUrl: services.backend.origin, frontendUrl: services.frontend.origin },
+    }, { settings: { enabled: true, localEnabled: true, backendUrl: services.backend.origin, frontendUrl: services.frontend.origin },
       origins: [...new Set(cases.filter(fixture => !fixture.untrusted).map(fixture => fixture.origin))] });
 
     const documents = new Map(cases.map(fixture => [fixture.pageURL, fixture]));
@@ -677,9 +710,10 @@ chrome.runtime.onMessage.addListener((message, sender) => {
           check(equal(after, expectedAfter), 'stored_subscription_preservation_failed');
         }
         if ((fixture.expectedLocalStatus || fixture.expectedStatus) === 'updated') {
-          check(result.subscriptionName === fixture.name, 'automatic_name_match_failed');
-          if (fixture.expectedMatchMethod) check(result.matchMethod === fixture.expectedMatchMethod, 'automatic_match_method_failed');
-          check(result.originalNodes === (fixture.durableSnapshot ? 18 : 2) && result.processedNodes === (fixture.durableSnapshot ? 18 : 2), 'preview_node_count_failed');
+          const localResult = result.targets?.local || result;
+          check(localResult.subscriptionName === fixture.name, 'automatic_name_match_failed');
+          if (fixture.expectedMatchMethod) check(localResult.matchMethod === fixture.expectedMatchMethod, 'automatic_match_method_failed');
+          check(localResult.originalNodes === (fixture.durableSnapshot ? 18 : 2) && localResult.processedNodes === (fixture.durableSnapshot ? 18 : 2), 'preview_node_count_failed');
           check(operations.filter(operation => operation.kind !== 'catalog').every(operation => operation.name === fixture.name), 'wrong_subscription_requested');
           const backup = await worker.evaluate(async name => (await chrome.storage.local.get('backups')).backups?.find(item => item.subscriptionName === name), fixture.name);
           if (fixture.durableSnapshot) check(backup?.previousContent === originals.get(fixture.name).content && backup?.kind === 'content', 'durable_backup_preservation_failed');
@@ -862,14 +896,222 @@ chrome.runtime.onMessage.addListener((message, sender) => {
     for (const release of services?.state.previewGates.values() || []) release();
     await context?.close().catch(() => {});
     if (services) await Promise.all([closeServer(services.frontend.server), closeServer(services.backend.server)]);
-    if (profileDirectory && process.env.SCKI_E2E_KEEP_ARTIFACTS !== '1') {
-      // Delete only the exact private directory created by this invocation.
-      const resolved = await fs.realpath(profileDirectory).catch(() => null);
-      if (resolved && path.dirname(resolved) === temporaryRoot && path.basename(resolved).startsWith('scki-browser-e2e-')) {
-        await fs.rm(resolved, { recursive: true, force: true }).catch(() => {});
-      }
-    }
+    await removeFixtureDirectory(profileDirectory, temporaryRoot);
   }
 }
 
-await main();
+function cloudOnlyFixtures() {
+  return [
+    ['ordinary', 'updated'],
+    ['restricted', 'updated'],
+    ['permission', 'error'],
+    ['warning', 'error'],
+    ['burn', 'updated'],
+  ].map(([kind, expectedStatus]) => {
+    const id = 'cloud_only_' + kind;
+    const origin = kind === 'burn' ? 'https://therun.6128888.xyz' : `https://${kind}-panel.example.invalid`;
+    const name = kind === 'burn' ? '都是梦' : `${kind} fixture`;
+    const source = `https://${kind}-source.example.invalid/subscribe?token=`;
+    return { id, kind, expectedStatus, origin, name, brand: name, pageURL: `${origin}/__scki_fixture__/${id}`,
+      mode: kind === 'burn' ? 'import' : 'attribute', old: source + 'OLD-FIXTURE', candidate: source + 'NEW-FIXTURE' };
+  });
+}
+
+async function runCloudOnly(selected) {
+  const temporaryRoot = await fs.realpath(process.env.SCKI_E2E_ARTIFACT_DIRECTORY || os.tmpdir());
+  const profileDirectory = await fs.mkdtemp(path.join(temporaryRoot, 'scki-browser-e2e-cloud-'));
+  if (process.env.SCKI_E2E_KEEP_ARTIFACTS === '1') console.log('Private fixture artifacts: ' + profileDirectory);
+  const cases = cloudOnlyFixtures().filter(fixture => !selected || fixture.id === selected);
+  const report = { status: 'running', total: cases.length, cases: [] };
+  let context, worker, fixture, failure, result, blocked = 0;
+  const operations = [];
+  try {
+    check(cases.length > 0, 'fixture_case_not_found');
+    const { runtimeDirectory, manifest } = await copyFixtureRuntime(profileDirectory);
+    const cloudOrigin = new URL(CLOUD_BASE).origin;
+    const granted = [cloudOrigin, ...cases.map(item => item.origin), ...cases.filter(item => ['restricted', 'burn'].includes(item.kind))
+      .map(item => new URL(item.candidate).origin)];
+    manifest.host_permissions = [...(manifest.host_permissions || []), ...granted.map(origin => origin + '/*')];
+    await fs.writeFile(path.join(runtimeDirectory, 'manifest.json'), JSON.stringify(manifest) + '\n');
+    await fs.appendFile(path.join(runtimeDirectory, 'background.js'), `
+globalThis.__fixtureInitialize = initialize;
+globalThis.__fixtureStatus = status;
+globalThis.__fixtureWhenIdle = whenIdle;
+`);
+    context = await launchFixtureContext(profileDirectory, runtimeDirectory);
+    worker = await fixtureWorker(context);
+    check(await poll(() => worker.evaluate(async () => Boolean((await chrome.storage.local.get('settings')).settings))), 'initialization_timeout');
+    await worker.evaluate(async ({ cloudBackendUrl, trustedOrigins }) => {
+      await chrome.storage.local.set({ settings: { enabled: true, cloudEnabled: true, cloudBackendUrl,
+        backendUrl: 'http://127.0.0.1:38324', frontendUrl: 'http://127.0.0.1:14122' }, trustedOrigins });
+      await globalThis.__fixtureInitialize();
+      await globalThis.__fixtureWhenIdle();
+    }, { cloudBackendUrl: CLOUD_BASE, trustedOrigins: { version: 1, origins: cases.map(item => item.origin) } });
+    const migrated = await worker.evaluate(async () => {
+      const { settings } = await chrome.storage.local.get('settings');
+      return settings.cloudEnabled === true && settings.localEnabled === false;
+    });
+    check(migrated, 'legacy_cloud_settings_not_migrated');
+    let current, sourceBody, snapshotReceipt;
+    await context.route(/^https?:\/\//, async route => {
+      const request = route.request();
+      const url = new URL(request.url());
+      const respond = (data, status = 200) => route.fulfill({ status, contentType: 'application/json',
+        body: JSON.stringify(status === 200 ? { status: 'success', data } : { status: 'failed', error: { code: 'not_found' } }) });
+      try {
+        const method = request.method();
+        if (url.href === fixture?.pageURL && method === 'GET') {
+          await route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: pageHTML(fixture) });
+          return;
+        }
+        if (url.href === fixture?.candidate && method === 'GET') {
+          operations.push('GET:provider');
+          check(['restricted', 'burn'].includes(fixture.kind), 'unexpected_browser_provider_fetch');
+          check(operations.filter(operation => operation === 'GET:provider').length === 1, 'provider_fetch_repeated');
+          const agentRuleActive = await worker.evaluate(async ({ origin, userAgent }) => {
+            const rules = await chrome.declarativeNetRequest.getSessionRules();
+            return rules.some(rule => rule.condition.urlFilter === `|${origin}/` && rule.condition.initiatorDomains?.includes(chrome.runtime.id) &&
+              rule.action.requestHeaders?.some(header => header.header.toLowerCase() === 'user-agent' && header.value === userAgent));
+          }, { origin: url.origin, userAgent: PROVIDER_USER_AGENT });
+          check(agentRuleActive, 'cloud_only_provider_user_agent_rule_missing');
+          await route.fulfill({ status: 200, contentType: 'text/plain', body: sourceBody });
+          return;
+        }
+        if (!url.href.startsWith(CLOUD_BASE + '/')) {
+          blocked += 1;
+          await route.abort();
+          return;
+        }
+        const relative = url.href.slice(CLOUD_BASE.length);
+        const name = encodeURIComponent(fixture.name);
+        const durable = fixture.kind === 'burn';
+        const restricted = ['restricted', 'permission'].includes(fixture.kind);
+        if (relative === '/api/subs' && method === 'GET') {
+          operations.push('GET:catalog');
+          await respond([current]);
+        } else if (relative === '/api/sub/' + name && method === 'GET') {
+          operations.push('GET:sub');
+          await respond(current);
+        } else if (relative === '/api/source-snapshot/' + name && method === 'GET') {
+          operations.push('GET:source-policy');
+          if (!restricted) await respond(null, 404);
+          else await respond({ allowed: true, capture: 'raw', minNodes: 2, revision: revision(current), ...snapshotReceipt, userAgent: PROVIDER_USER_AGENT });
+        } else if (relative === '/api/local-snapshot/' + name && method === 'GET' && durable) {
+          operations.push('GET:durable-policy');
+          await respond({ allowed: true, capture: 'raw', name: fixture.name, minNodes: 18,
+            revision: revision(current), originalNodes: 18, processedNodes: 18, userAgent: PROVIDER_USER_AGENT });
+        } else if (relative === '/api/preview/sub?target=JSON' && method === 'POST' && !durable && !restricted) {
+          operations.push('POST:preview');
+          const { url: candidate, noCache, ignoreFailedRemoteSub, ...fields } = request.postDataJSON();
+          check(candidate === fixture.candidate + PREVIEW_FRAGMENT && noCache === true && ignoreFailedRemoteSub === false &&
+            equal(fields, withoutURL(current)), 'cloud_only_native_preview_contract_failed');
+          const nodes = fixture.kind === 'warning' ? [{ ...NODES[0], name: '订阅无效，请打开官网重新导入' }] : NODES;
+          await respond({ original: nodes, processed: nodes });
+        } else if (relative === '/api/sub/' + name && method === 'PATCH' && fixture.kind === 'ordinary') {
+          operations.push('PATCH:sub');
+          check(equal(request.postDataJSON(), { url: fixture.candidate + FRAGMENT }), 'cloud_only_patch_fields_failed');
+          current = { ...current, url: fixture.candidate + FRAGMENT };
+          await respond({});
+        } else if (relative === '/api/source-snapshot/' + name && method === 'POST' && fixture.kind === 'restricted') {
+          operations.push('POST:source-snapshot');
+          const body = request.postDataJSON();
+          check(equal(canonical(body), canonical({ expectedUrl: current.url, expectedRevision: revision(current),
+            url: fixture.candidate + FRAGMENT, content: sourceBody })), 'cloud_only_source_upload_contract_failed');
+          current = { ...current, url: body.url };
+          snapshotReceipt = { available: true, nodeCount: 2, processedNodes: 2, contentHash: createHash('sha256').update(sourceBody).digest('hex'),
+            capturedAt: new Date().toISOString(), expiresAt: null };
+          await respond({ stored: true, status: 'updated', ...snapshotReceipt, revision: revision(current) });
+        } else if (relative === '/api/local-snapshot/' + name && method === 'POST' && durable) {
+          const body = request.postDataJSON();
+          const dryRun = body.dryRun === true;
+          operations.push(dryRun ? 'POST:durable-preview' : 'POST:durable-snapshot');
+          check(equal(canonical(body), canonical({ expectedRevision: revision(current), content: sourceBody, ...(dryRun ? { dryRun: true } : {}) })),
+            'cloud_only_durable_upload_contract_failed');
+          if (!dryRun) current = { ...current, content: sourceBody };
+          await respond({ status: dryRun ? 'dry_run' : 'updated', name: fixture.name, revision: revision(current), originalNodes: 18, processedNodes: 18,
+            contentHash: createHash('sha256').update(sourceBody).digest('hex') });
+        } else check(false, 'cloud_only_unexpected_api');
+      } catch (error) {
+        failure ||= safeCode(error);
+        await route.abort().catch(() => {});
+      }
+    });
+    for (fixture of cases) {
+      operations.length = 0;
+      result = null;
+      const durable = fixture.kind === 'burn';
+      current = durable ? durableSubscription(fixture.name) : subscription(fixture.name, fixture.old);
+      const before = clone(current);
+      sourceBody = JSON.stringify({ proxies: durable ? DURABLE_NODES : NODES });
+      snapshotReceipt = undefined;
+      const readResult = () => worker.evaluate(async origin => (await chrome.storage.local.get('sites')).sites?.[origin]?.lastResult, fixture.origin);
+      const page = await context.newPage();
+      try {
+        await page.goto(fixture.pageURL, { waitUntil: 'domcontentloaded', timeout: CASE_TIMEOUT_MS });
+        result = await poll(readResult);
+        await worker.evaluate(() => globalThis.__fixtureWhenIdle());
+        check(!failure, failure);
+        check(result?.status === fixture.expectedStatus && result.targets?.cloud?.status === fixture.expectedStatus &&
+          !result.targets?.local, 'cloud_only_reported_incorrect_target_result');
+        const badge = await worker.evaluate(() => chrome.action.getBadgeText({}));
+        check(badge === (fixture.expectedStatus === 'updated' ? 'OK' : '!'), 'cloud_only_badge_false_success');
+        check(await worker.evaluate(async () => (await chrome.declarativeNetRequest.getSessionRules()).length === 0), 'cloud_only_provider_rule_leaked');
+        const writes = () => operations.filter(operation => ['PATCH:sub', 'POST:source-snapshot', 'POST:durable-snapshot'].includes(operation));
+        if (fixture.kind === 'ordinary') {
+          check(equal(writes(), ['PATCH:sub']) && operations.includes('POST:preview') && !operations.includes('GET:provider') &&
+            operations.at(-1) === 'GET:sub' && equal(current, { ...before, url: fixture.candidate + FRAGMENT }), 'cloud_only_ordinary_sync_failed');
+        } else if (fixture.kind === 'restricted') {
+          check(equal(writes(), ['POST:source-snapshot']) && operations.includes('GET:provider') && !operations.includes('POST:preview') &&
+            equal(operations.slice(-2), ['GET:sub', 'GET:source-policy']) &&
+            equal(current, { ...before, url: fixture.candidate + FRAGMENT }), 'cloud_only_restricted_sync_failed');
+        } else if (fixture.kind === 'permission') {
+          const sourceOrigin = new URL(fixture.candidate).origin;
+          const status = await worker.evaluate(async ({ panelOrigin, sourceOrigin }) => {
+            const state = await globalThis.__fixtureStatus();
+            return { site: state.sites[panelOrigin], granted: await chrome.permissions.contains({ origins: [sourceOrigin + '/*'] }) };
+          }, { panelOrigin: fixture.origin, sourceOrigin });
+          check(status.granted === false, 'cloud_only_permission_unexpected_native_grant');
+          check(result.targets.cloud.code === 'source_permission_required' && status.site?.sourcePermissionOrigin === sourceOrigin, 'cloud_only_permission_origin_missing');
+          check(!JSON.stringify(status.site).includes('NEW-FIXTURE') && !operations.includes('GET:provider') && writes().length === 0 && equal(current, before),
+            'cloud_only_permission_not_requested_safely');
+        } else if (fixture.kind === 'warning') {
+          check(result.targets.cloud.code === 'candidate_has_no_real_nodes' && writes().length === 0 && equal(current, before), 'cloud_only_warning_false_success');
+        } else {
+          check(result.mode === 'local_snapshot' && equal(writes(), ['POST:durable-snapshot']) && operations.includes('GET:provider') &&
+            operations.indexOf('POST:durable-preview') > operations.indexOf('GET:provider') && operations.indexOf('POST:durable-preview') < operations.indexOf('POST:durable-snapshot') &&
+            equal(current, { ...before, content: sourceBody }), 'cloud_only_durable_update_failed');
+          await worker.evaluate(async origin => {
+            const { sites } = await chrome.storage.local.get('sites');
+            sites[origin].lastResult = null;
+            await chrome.storage.local.set({ sites });
+          }, fixture.origin);
+          await page.reload({ waitUntil: 'domcontentloaded', timeout: CASE_TIMEOUT_MS });
+          const repeated = await poll(readResult);
+          check(!failure, failure);
+          check(repeated?.status === 'unchanged' && operations.filter(operation => operation === 'GET:provider').length === 1 &&
+            equal(writes(), ['POST:durable-snapshot']), 'cloud_only_durable_repeat_burned');
+        }
+        check(blocked === 0, 'cloud_only_unexpected_network');
+        report.cases.push({ id: fixture.id, status: result.status });
+        console.log(`${fixture.id}: PASS status=${result.status}`);
+      } finally { await page.close(); }
+    }
+    report.status = 'passed';
+    console.log(`Cloud-only browser automatic flow: PASS count=${report.cases.length}`);
+  } catch (error) {
+    report.status = 'failed'; report.failedCase = fixture?.id; report.code = safeCode(error);
+    console.error(`${fixture?.id || 'cloud-only bootstrap'}: FAIL status=${report.code} result=${result?.status || 'missing'} code=${result?.targets?.cloud?.code || 'none'} operations=${operations.join(',')}`);
+    process.exitCode = 1;
+  } finally {
+    await context?.close().catch(() => {});
+    await fs.writeFile(path.join(profileDirectory, 'report.json'), JSON.stringify(report, null, 2) + '\n').catch(() => {});
+    await removeFixtureDirectory(profileDirectory, temporaryRoot);
+  }
+}
+
+const selected = process.env.SCKI_E2E_CASE_ID;
+if (selected?.startsWith('cloud_only_')) await runCloudOnly(selected);
+else {
+  await main();
+  if (!selected) await runCloudOnly();
+}

@@ -7,8 +7,8 @@ import {buildEntries} from './build.mjs';
 const root=new URL('.',import.meta.url);
 const manifest=JSON.parse(fs.readFileSync(new URL('./manifest.json',import.meta.url),'utf8'));
 
-test('local durable snapshot release keeps fresh-install access optional',()=>{
- assert.equal(manifest.version,'1.8.1');
+test('Cloudflare-first release keeps external host access optional',()=>{
+ assert.equal(manifest.version,'1.9.0');
  assert.equal(manifest.minimum_chrome_version,'111');
  assert.match(manifest.description,/本机/);
  assert.match(manifest.description,/Cloudflare/);
@@ -26,7 +26,7 @@ test('fresh installation cannot inject or obtain external site access without an
  }]);
  buildEntries(undefined,{check:true});
  for(const file of [manifest.background.service_worker,manifest.action.default_popup,'site-access.mjs','page-main.bundle.js','page-bridge.bundle.js','offscreen.html','offscreen.js',...manifest.content_scripts.flatMap(s=>s.js)])assert.ok(fs.existsSync(new URL(file,root)),file);
- assert.deepEqual(manifest.permissions,['storage','activeTab','scripting','offscreen']);assert.deepEqual(manifest.host_permissions,['http://127.0.0.1/*']);
+ assert.deepEqual(manifest.permissions,['storage','activeTab','scripting','offscreen','declarativeNetRequestWithHostAccess']);assert.deepEqual(manifest.host_permissions,['http://127.0.0.1/*']);
  assert.equal(manifest.content_security_policy.extension_pages,"script-src 'self'; object-src 'self'; frame-src http://127.0.0.1:*");
  assert.deepEqual(manifest.optional_host_permissions,['http://*/*','https://*/*']);
  assert.equal(manifest.externally_connectable,undefined);assert.equal(manifest.web_accessible_resources,undefined);

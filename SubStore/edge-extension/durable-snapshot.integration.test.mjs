@@ -43,7 +43,10 @@ function fixture(){
   },
  });
  return {state,settings,fetcher,get:()=>structuredClone(sub),edit:()=>{sub.process.push({type:'Manual Edit'})},
-  run:options=>syncDurableSnapshot({settings,policy,capture:async()=>fresh(),fetcher,
+  run:options=>syncDurableSnapshot({settings,policy,capture:async({browser})=>{
+   assert.equal(browser,true);
+   return JSON.stringify({proxies:fresh()});
+  },fetcher,
    saveBackup:async backup=>{state.backups.push(backup)},...options})};
 }
 test('cloud client, transport, restricted route and operation agree on commit/readback/restore',async()=>{
@@ -77,6 +80,6 @@ test('lost server response or corrupt independent readback never becomes success
   const f=fixture();f.state[fault]=true;
   await assert.rejects(f.run(),{code:fault==='clientMismatch'?'writeback_verification_failed':'backend_http_error'});
   assert.equal(f.state.writes,1);assert.equal(f.state.markers,1);assert.equal(f.state.backups.length,1);
-  assert.equal(f.state.requests.filter(r=>r.method==='POST').length,1);
+  assert.equal(f.state.requests.filter(r=>r.method==='POST').length,2,'one dry run to qualify the backup and one write');
  }
 });

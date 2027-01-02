@@ -29,7 +29,7 @@ export const normalizeCloudBackendUrl = cloudBackendFrom;
 export function targetSettingsFrom(value = {}, targetId = 'local') {
   if (!['local', 'cloud'].includes(targetId)) throw new SyncError('invalid_settings');
   const checked = settingsFrom(value);
-  return targetId === 'local' ? { ...checked, targetId } : {
+  return targetId === 'local' ? { ...checked, enabled: checked.enabled && checked.localEnabled, targetId } : {
     ...checked, enabled: checked.enabled && checked.cloudEnabled,
     backendUrl: checked.cloudBackendUrl, targetId: 'cloud',
   };
@@ -44,6 +44,7 @@ function singleSettings(value) {
 export function settingsFrom(value = {}) {
   const settings = { ...DEFAULT_SETTINGS, ...value };
   try {
+    const localEnabled = Object.hasOwn(value ?? {}, 'localEnabled') ? value.localEnabled : !settings.cloudEnabled;
     const url = new URL(settings.backendUrl);
     const frontend = new URL(settings.frontendUrl);
     if (url.protocol !== 'http:' || url.hostname !== '127.0.0.1' || !url.port ||
@@ -54,10 +55,11 @@ export function settingsFrom(value = {}) {
         !settings.subscriptionName.trim() || settings.subscriptionName.length > 100 || /[\r\n\x00-\x1f]/.test(settings.subscriptionName)) {
       throw new Error();
     }
-    if (typeof settings.cloudEnabled !== 'boolean' || typeof settings.cloudBackendUrl !== 'string' || (settings.cloudEnabled && !settings.cloudBackendUrl)) throw new Error();
+    if (typeof localEnabled !== 'boolean' || typeof settings.cloudEnabled !== 'boolean' || typeof settings.cloudBackendUrl !== 'string' ||
+        (settings.cloudEnabled && !settings.cloudBackendUrl) || (settings.enabled && !localEnabled && !settings.cloudEnabled)) throw new Error();
     const cloudBackendUrl = settings.cloudBackendUrl ? cloudBackendFrom(settings.cloudBackendUrl) : '';
     return { enabled: settings.enabled, backendUrl: url.origin, frontendUrl: frontend.origin, subscriptionName: settings.subscriptionName,
-      cloudEnabled: settings.cloudEnabled, cloudBackendUrl };
+      localEnabled, cloudEnabled: settings.cloudEnabled, cloudBackendUrl };
   } catch { throw new SyncError('invalid_settings'); }
 }
 
@@ -180,7 +182,8 @@ export class SubStoreClient {
       if (['local_transport_invalid_settings', 'local_transport_invalid_request', 'local_transport_storage_failed',
         'local_transport_unavailable', 'local_transport_not_ready', 'local_transport_invalid_response',
         'local_backend_request_failed', 'cloud_transport_invalid_settings', 'cloud_transport_invalid_request',
-        'cloud_permission_required', 'cloud_backend_request_failed'].includes(error?.code)) {
+        'cloud_permission_required', 'cloud_backend_request_failed', 'concurrent_change', 'source_response_too_large',
+        'source_snapshot_rejected'].includes(error?.code)) {
         const safe = new SyncError(error.code);
         if (error.cleanupFailed === true) safe.cleanupFailed = true;
         throw safe;

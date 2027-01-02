@@ -9,6 +9,12 @@
 
 [![Documentation](../../docs/assets/readme/nav-docs.svg)](../../docs/README.md) [Project home](../../README.en.md) · [Repository documentation](../../docs/README.md)
 
+## v1.9.0 (2027-01-02)
+
+- Existing Cloudflare connections default to cloud-only synchronization. Local and dual-target users can choose their targets in settings.
+- Restricted subscriptions use explicit source-host permission and a single browser download. The Worker validates the captured contents and preserves the last usable copy on failure.
+- A temporary request rule supplies the configured client identifier for authorized source downloads. The extension removes the rule after use.
+
 ## v1.8.1 (2026-10-23)
 
 - Local-content synchronization rechecks complete configuration before returning unchanged/dry_run, and again after writing backups but before sending updates/restores. It rejects manual changes during preview/backup waits. The local API has no atomic conditional PATCH; a narrow final read/write race remains.
